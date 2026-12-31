@@ -20,7 +20,7 @@ and hard to find, so I built this site to help more people discover them.
 
 ## What you get
 
-- **34 sections, 161 lessons** in learning order, from first terms to Einstein Discovery
+- **34 sections, 181 lessons** in learning order, from first terms to Einstein Discovery
 - **Notes** for every lesson, for people who would rather read
 - **Interview questions** with short answers
 - **Snippets** of SAQL, bindings and JSON where they help
@@ -61,7 +61,7 @@ and hard to find, so I built this site to help more people discover them.
 | 25 | SAQL queries | Coming next |
 | 26 | [Performance tips](https://crm-analytics-training.imswarnil.com/en/performance-tips/) | 3 lessons |
 | 27 | [Einstein Prediction Builder](https://crm-analytics-training.imswarnil.com/en/einstein-prediction-builder/) | 6 lessons |
-| 28 | Einstein Discovery basics | Coming next |
+| 28 | [Einstein Discovery basics](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-intro/) | 20 lessons |
 | 29 | Einstein Discovery stories | Coming next |
 | 30 | Deploying predictions | Coming next |
 | 31 | [Model Manager](https://crm-analytics-training.imswarnil.com/en/model-manager/) | 3 lessons |

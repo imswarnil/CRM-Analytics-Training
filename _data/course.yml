@@ -107,7 +107,7 @@ sections:
     icon: brain
     videos:
       - { id: R1xLX3gdl0Q, seconds: 1618 }
-      - { id: 8j8znCSR_SU, seconds: 2102 }
+      - { id: 8j8znCSR_SU, seconds: 2102, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
       - { id: ihmdSFf7-6Y, seconds: 1426 }
   - slug: einstein-discovery-stories
     icon: book-marked
