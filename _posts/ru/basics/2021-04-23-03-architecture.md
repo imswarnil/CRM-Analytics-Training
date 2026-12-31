@@ -4,10 +4,10 @@ description: "Данные приходят из объектов Salesforce, к
 lang: ru
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "Архитектура"
 icon: network
-permalink: /ru/basics/how-data-flows/
+permalink: /ru/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

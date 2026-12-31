@@ -4,10 +4,10 @@ description: "डेटा Salesforce ऑब्जेक्ट, कनेक्�
 lang: hi
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "आर्किटेक्चर"
 icon: network
-permalink: /hi/basics/how-data-flows/
+permalink: /hi/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

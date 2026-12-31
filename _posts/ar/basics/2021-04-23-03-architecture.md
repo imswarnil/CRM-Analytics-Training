@@ -4,10 +4,10 @@ description: "تأتي البيانات من كائنات Salesforce أو الم
 lang: ar
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "البنية وتدفق البيانات"
 icon: network
-permalink: /ar/basics/how-data-flows/
+permalink: /ar/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

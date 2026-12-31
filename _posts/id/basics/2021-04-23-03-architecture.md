@@ -4,10 +4,10 @@ description: "Data datang dari objek Salesforce, konektor, file CSV, atau API, d
 lang: id
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "Arsitektur dan alur data"
 icon: network
-permalink: /id/basics/how-data-flows/
+permalink: /id/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

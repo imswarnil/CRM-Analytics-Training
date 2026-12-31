@@ -4,10 +4,10 @@ description: "ডেটা আসে Salesforce অবজেক্ট, কান
 lang: bn
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "আর্কিটেকচার"
 icon: network
-permalink: /bn/basics/how-data-flows/
+permalink: /bn/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

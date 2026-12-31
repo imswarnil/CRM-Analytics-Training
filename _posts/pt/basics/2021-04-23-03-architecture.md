@@ -4,10 +4,10 @@ description: "Os dados vÃªm de objetos do Salesforce, conectores, CSV ou API, sÃ
 lang: pt
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "Arquitetura"
 icon: network
-permalink: /pt/basics/how-data-flows/
+permalink: /pt/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

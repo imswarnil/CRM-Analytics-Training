@@ -4,10 +4,10 @@ description: "Objets Salesforce, connecteurs, CSV ou API : les donn√©es sont pr√
 lang: fr
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "Architecture"
 icon: network
-permalink: /fr/basics/how-data-flows/
+permalink: /fr/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

@@ -4,10 +4,10 @@ description: "数据来自 Salesforce 对象、连接器、CSV 文件或 API，�
 lang: zh
 section: basics
 number: 3
-slug: how-data-flows
+slug: architecture
 nav: "架构"
 icon: network
-permalink: /zh/basics/how-data-flows/
+permalink: /zh/basics/architecture/
 video: "aPwndqsmaGk"
 start: 515
 end: 662

@@ -26,7 +26,7 @@ story-statistics: statistics
 einstein-discovery-reports: analyze-reports
 crm-analytics-basics/free-practice-org: basics/how-to-get-a-free-practice-org
 crm-analytics-basics/what-is-crm-analytics: basics/what-is-crma
-crm-analytics-basics/architecture: basics/how-data-flows
+crm-analytics-basics/architecture: basics/architecture
 crm-analytics-basics/datasets-recipes-dataflows: basics/datasets-recipes-and-dataflows-explained
 crm-analytics-basics/lens-dashboard-app: basics/difference-between-lens-dashboard-and-app
 crm-analytics-basics/einstein-discovery: basics/what-is-einstein-discovery
@@ -323,7 +323,7 @@ einstein-discovery-reports/analyze-a-report: analyze-reports/how-to-use-the-anal
 einstein-discovery-reports/maximize-win-rate: analyze-reports/what-drives-the-win-rate
 einstein-discovery-reports/what-changed: analyze-reports/what-changed-since-last-time
 crm-analytics-basics/free-crm-analytics-org: basics/how-to-get-a-free-practice-org
-crm-analytics-basics/crm-analytics-architecture: basics/how-data-flows
+crm-analytics-basics/crm-analytics-architecture: basics/architecture
 crm-analytics-basics/analytics-studio-tour: basics/tour-of-analytics-studio
 crm-analytics-basics/data-manager-tour: basics/tour-of-data-manager
 crm-analytics-basics/einstein-discovery-story: basics/how-to-read-an-einstein-discovery-story
@@ -333,3 +333,4 @@ crm-analytics-setup/crm-analytics-permissions: setup/permission-sets-explained
 crm-analytics-setup/setup-org-walkthrough: setup/how-to-set-up-your-practice-org
 crm-analytics-setup/assign-license-to-user: setup/how-to-check-user-access
 crm-analytics-setup/create-permission-set: setup/how-to-create-a-limited-permission-set
+basics/how-data-flows: basics/architecture
