@@ -53,7 +53,6 @@ ui:
   made_by: 网站制作：
   faq: 常见问题
   interview: "面试题"
-  about_video: "关于本视频"
   loading: "视频加载中"
   coming_soon: "即将推出"
   mission: "希望让更多人发现这些免费视频。"
@@ -66,6 +65,11 @@ ui:
   copy: "复制"
   copied_code: "已复制"
   sidebar: "显示或隐藏课程目录"
+  share_to: "分享"
+  ask_ai: "问 AI"
+  ask_prompt: "请用简单的话讲解这节 CRM Analytics 课程，然后出几道题考我："
+  ad_tab: "广告"
+  email: "邮件"
 
 home:
   title: "免费 CRM Analytics 培训：学习 Salesforce CRM Analytics"

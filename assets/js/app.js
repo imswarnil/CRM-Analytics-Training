@@ -15,9 +15,24 @@
     root.dataset.theme = dark ? 'light' : 'dark'
     try { localStorage.theme = root.dataset.theme } catch { /* private mode */ }
   })
-  const menu = $('.menu')
-  document.addEventListener('click', e => { if (menu?.open && !menu.contains(e.target)) menu.open = false })
-  menu?.addEventListener('keydown', e => { if (e.key === 'Escape') { menu.open = false; $('summary', menu).focus() } })
+  const menus = $$('.menu')
+  document.addEventListener('click', e => menus.forEach(m => { if (!m.contains(e.target)) m.open = false }))
+  menus.forEach(m => {
+    // A panel that would leave the screen opens to the other side.
+    const panel = $('.panel', m)
+    if (panel) m.addEventListener('toggle', () => {
+      panel.classList.remove('to-end')
+      const box = panel.getBoundingClientRect()
+      panel.classList.toggle('to-end', box.left < 0 || box.right > root.clientWidth)
+    })
+    m.addEventListener('keydown', e => { if (e.key === 'Escape' && m.open) { m.open = false; $('summary', m).focus() } })
+    if (!('hover' in m.dataset) || !matchMedia('(hover: hover)').matches) return
+    // Opens under a mouse; a press of the mouse then keeps it open. Touch and keyboard toggle it.
+    let wait
+    m.addEventListener('mouseenter', () => { clearTimeout(wait); m.open = true })
+    m.addEventListener('mouseleave', () => { wait = setTimeout(() => { m.open = false }, 200) })
+    $('summary', m).addEventListener('click', e => { if (e.detail) e.preventDefault() })
+  })
 
   // Progress, kept in this browser only
   const done = new Set(store.get('done', []))
@@ -289,13 +304,13 @@
   }
 
   // Promotions: asked for when they come near the screen, hidden when empty.
-  const promos = $$('[data-promo]').filter(p => p.offsetParent)
+  const promos = $$('[data-promo]').filter(p => p.offsetParent || p.closest('[role="tabpanel"]'))
   const local = ['localhost', '127.0.0.1'].includes(location.hostname)
   if (promos.length && !local) {
     const request = p => {
       const ins = document.createElement('ins')
       ins.className = 'adsbygoogle'
-      const size = p.dataset.size?.split('x')
+      const size = p.dataset.fit ? [Math.min(p.clientWidth, 300), p.dataset.fit] : p.dataset.size?.split('x')
       ins.style.cssText = size ? `display:inline-block;width:${size[0]}px;height:${size[1]}px` : 'display:block'
       Object.assign(ins.dataset, { adClient: p.dataset.client, adSlot: p.dataset.slot })
       if (p.dataset.format) ins.dataset.adFormat = p.dataset.format

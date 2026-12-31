@@ -53,7 +53,6 @@ ui:
   made_by: "সাইটটি তৈরি করেছেন:"
   faq: প্রশ্ন ও উত্তর
   interview: "ইন্টারভিউ প্রশ্ন"
-  about_video: "এই ভিডিও সম্পর্কে"
   loading: "ভিডিও লোড হচ্ছে"
   coming_soon: "শিগগিরই আসছে"
   mission: "এই ফ্রি ভিডিওগুলো আরও বেশি মানুষের কাছে পৌঁছে দিতে তৈরি।"
@@ -66,6 +65,11 @@ ui:
   copy: "কপি করুন"
   copied_code: "কপি হয়েছে"
   sidebar: "কোর্সের সূচি দেখান বা লুকান"
+  share_to: "শেয়ার করুন"
+  ask_ai: "AI-কে জিজ্ঞাসা করুন"
+  ask_prompt: "CRM Analytics-এর এই পাঠটি সহজ ভাষায় বুঝিয়ে দিন, তারপর এ নিয়ে আমাকে প্রশ্ন করুন:"
+  ad_tab: "বিজ্ঞাপন"
+  email: "ইমেল"
 
 home:
   title: "ফ্রি CRM Analytics ট্রেনিং: Salesforce CRM Analytics শিখুন"

@@ -53,7 +53,6 @@ ui:
   made_by: Site made by
   faq: Questions and answers
   interview: Interview questions
-  about_video: About this video
   loading: Loading the video
   coming_soon: Coming soon
   mission: Made to help more people find these free videos.
@@ -66,6 +65,11 @@ ui:
   copy: Copy
   copied_code: Copied
   sidebar: Show or hide the course contents
+  share_to: "Share"
+  ask_ai: "Ask AI"
+  ask_prompt: "Explain this CRM Analytics lesson in simple words, then quiz me on it:"
+  ad_tab: "Ad"
+  email: "Email"
 
 home:
   title: "CRM Analytics Training Free: Learn Salesforce CRM Analytics"

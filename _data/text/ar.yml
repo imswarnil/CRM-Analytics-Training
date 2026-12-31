@@ -53,7 +53,6 @@ ui:
   made_by: "الموقع من إعداد"
   faq: "أسئلة وأجوبة"
   interview: "أسئلة المقابلات"
-  about_video: "عن هذا الفيديو"
   loading: "جارٍ تحميل الفيديو"
   coming_soon: "قريبًا"
   mission: "أُنشئ هذا الموقع ليكتشف مزيد من الناس هذه الفيديوهات المجانية."
@@ -66,6 +65,11 @@ ui:
   copy: "نسخ"
   copied_code: "تم النسخ"
   sidebar: "إظهار محتويات الدورة أو إخفاؤها"
+  share_to: "مشاركة"
+  ask_ai: "اسأل الذكاء الاصطناعي"
+  ask_prompt: "اشرح لي درس CRM Analytics هذا بكلمات بسيطة، ثم اختبرني فيه:"
+  ad_tab: "إعلان"
+  email: "البريد الإلكتروني"
 
 home:
   title: "دورة CRM Analytics مجانية: تعلّم Salesforce CRM Analytics"

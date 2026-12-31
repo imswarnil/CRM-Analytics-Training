@@ -100,7 +100,7 @@ bundle exec jekyll serve
 | `_data/moved.yml` | Old lesson addresses and where they lead now |
 | `_plugins/course.rb` | Home and section pages, JSON-LD, search, sitemap, `llms.txt` |
 | `_layouts`, `_includes`, `_sass`, `assets` | The pages |
-| `_icons/` | [Lucide](https://lucide.dev) icons, built into one file |
+| `_icons/` | [Lucide](https://lucide.dev) icons, and brand icons from [Simple Icons](https://simpleicons.org), built into one file |
 | `bin/thumbnails` | Draws the lesson pictures (needs `rsvg-convert`, macOS and the Figtree font) |
 | `bin/translate` | Drafts missing translations with [LibreTranslate](https://libretranslate.com) |
 

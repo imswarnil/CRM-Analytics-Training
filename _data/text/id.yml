@@ -53,7 +53,6 @@ ui:
   made_by: "Situs dibuat oleh"
   faq: "Tanya jawab"
   interview: "Pertanyaan interview"
-  about_video: "Tentang video ini"
   loading: "Memuat video"
   coming_soon: "Segera hadir"
   mission: "Dibuat agar lebih banyak orang menemukan video gratis ini."
@@ -66,6 +65,11 @@ ui:
   copy: "Salin"
   copied_code: "Tersalin"
   sidebar: "Tampilkan atau sembunyikan isi kursus"
+  share_to: "Bagikan"
+  ask_ai: "Tanya AI"
+  ask_prompt: "Jelaskan pelajaran CRM Analytics ini dengan kata sederhana, lalu uji saya:"
+  ad_tab: "Iklan"
+  email: "Email"
 
 home:
   title: "Kursus CRM Analytics Gratis: Belajar Salesforce CRM Analytics"

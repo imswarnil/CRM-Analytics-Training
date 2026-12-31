@@ -53,7 +53,6 @@ ui:
   made_by: Site créé par
   faq: Questions fréquentes
   interview: "Questions d'entretien"
-  about_video: "À propos de cette vidéo"
   loading: "Chargement de la vidéo"
   coming_soon: "Bientôt disponible"
   mission: "Créé pour aider plus de personnes à trouver ces vidéos gratuites."
@@ -66,6 +65,11 @@ ui:
   copy: "Copier"
   copied_code: "Copié"
   sidebar: "Afficher ou masquer le sommaire du cours"
+  share_to: "Partager"
+  ask_ai: "Demander à l'IA"
+  ask_prompt: "Explique-moi cette leçon CRM Analytics avec des mots simples, puis interroge-moi :"
+  ad_tab: "Pub"
+  email: "E-mail"
 
 home:
   title: "Formation CRM Analytics gratuite : Salesforce CRM Analytics"

@@ -1,0 +1,11 @@
+{% assign link = site.url | append: l.url | url_encode %}{% assign words = l.title | url_encode | replace: "+", "%20" %}{% assign ask = t.ask_prompt | append: " " | append: l.title | append: " " | append: site.url | append: l.url | url_encode | replace: "+", "%20" %}<details class="menu pop"><summary class="button">{% include icon.html name="share" %}{{ t.share_to }}</summary>
+<div class="panel"><ul><li><button type="button" data-share data-copied="{{ t.copied }}">{% include icon.html name="link" %}<span>{{ t.share }}</span></button></li>
+<li><a href="https://www.linkedin.com/sharing/share-offsite/?url={{ link }}" rel="nofollow noopener" target="_blank">{% include icon.html name="linkedin" %}LinkedIn</a></li>
+<li><a href="https://x.com/intent/post?url={{ link }}&amp;text={{ words }}" rel="nofollow noopener" target="_blank">{% include icon.html name="x" %}X</a></li>
+<li><a href="https://wa.me/?text={{ words }}%20{{ link }}" rel="nofollow noopener" target="_blank">{% include icon.html name="whatsapp" %}WhatsApp</a></li>
+<li><a href="https://www.facebook.com/sharer/sharer.php?u={{ link }}" rel="nofollow noopener" target="_blank">{% include icon.html name="facebook" %}Facebook</a></li>
+<li><a href="mailto:?subject={{ words }}&amp;body={{ link }}">{% include icon.html name="mail" %}{{ t.email }}</a></li></ul></div></details>
+<details class="menu pop"><summary class="button">{% include icon.html name="sparkles" %}{{ t.ask_ai }}</summary>
+<div class="panel"><ul><li><a href="https://chatgpt.com/?q={{ ask }}" rel="nofollow noopener" target="_blank">{% include icon.html name="chatgpt" %}ChatGPT</a></li>
+<li><a href="https://claude.ai/new?q={{ ask }}" rel="nofollow noopener" target="_blank">{% include icon.html name="claude" %}Claude</a></li>
+<li><a href="https://www.perplexity.ai/search?q={{ ask }}" rel="nofollow noopener" target="_blank">{% include icon.html name="perplexity" %}Perplexity</a></li></ul></div></details>

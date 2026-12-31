@@ -14,11 +14,12 @@
   .icon { width: 52%; height: 52%; stroke-width: 1.5; }
 }
 @media (max-width: 63.99rem) {
-  .stage { position: sticky; top: 3.5rem; z-index: 4; background: var(--card); border-bottom: 1px solid var(--line); .bar { border: 0; } }
+  .stage { position: sticky; top: 3.5rem; z-index: 4; margin-inline: -1rem; background: var(--card); border-bottom: 1px solid var(--line); .bar { border: 0; } }
 }
 // A phone on its side has no height to give to a sticky video.
 @media (max-height: 30rem) { .stage { position: static; } }
-// As wide as the pane. On low screens YouTube adds bars at the sides instead.
+@media (min-width: 64rem) { .stage { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--card); .bar { border: 0; } } .stage + .about { padding-top: 1rem; } }
+// On low screens YouTube adds bars at the sides instead.
 .player { position: relative; aspect-ratio: 16 / 9; width: 100%; max-height: calc(100dvh - 8rem); min-height: 12rem; overflow: hidden; background: #000; @media (min-width: 64rem) { max-height: max(20rem, calc(100dvh - 16rem)); } .poster { border-radius: 0; position: absolute; inset: 0; z-index: 1; aspect-ratio: auto; padding: clamp(1rem, 3%, 2rem); } iframe { display: block; width: 100%; height: 100%; border: 0; } }
 .unmute { min-height: 2.25rem; padding-block: .25rem; margin-inline: .25rem .5rem; white-space: nowrap; }
 .bar {
@@ -43,7 +44,7 @@
 .tabs {
   margin-top: 1.75rem; section { padding-block: 1rem; > p { max-width: 65ch; margin-bottom: .75rem; } } section > h2 { display: flex; align-items: center; gap: .5rem; font-size: 1.125rem; margin-bottom: .75rem; }
   [role="tablist"] { display: flex; overflow-x: auto; border-bottom: 1px solid var(--line); scrollbar-width: none; }
-  [role="tab"] { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .5rem 1rem; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--ink2); font-weight: 600; font-size: .9375rem; white-space: nowrap; &:hover { color: var(--ink); } &[aria-selected="true"] { border-color: var(--signal); color: var(--link); } }
+  [role="tab"] { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .5rem .75rem; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--ink2); font-weight: 600; font-size: .9375rem; white-space: nowrap; &:hover { color: var(--ink); } &[aria-selected="true"] { border-color: var(--signal); color: var(--link); } }
   &.is-ready section > h2 { display: none; }
 }
 // The table of contents of the video.
@@ -64,4 +65,19 @@
   margin: 0 0 1.25rem; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card);
   figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-inline-start: 1rem; border-bottom: 1px solid var(--line); font-weight: 600; font-size: .9375rem; .tool { padding-inline: 1rem; font-weight: 600; font-size: .875rem; } }
   pre { margin: 0; padding: 1rem; overflow-x: auto; font: .875rem/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; tab-size: 2; }
+}
+// Buttons that open a small panel: about the video, share, ask an assistant.
+.pop {
+  summary.button { height: auto; min-height: 2.75rem; padding: .5rem 1rem; color: var(--link); font-size: .9375rem; .icon-chevron-down { width: 1rem; color: var(--ink2); } }
+  &[open] summary { border-color: var(--signal); }
+  .panel { position: absolute; z-index: 6; inset-inline-start: 0; top: calc(100% + .375rem); width: max-content; min-width: 13rem; max-width: min(21rem, calc(100vw - 2rem)); padding: .375rem; border: 1px solid var(--line); border-radius: 12px; background: var(--card); box-shadow: 0 12px 32px -12px rgb(3 45 96 / .35); p { padding: .5rem .625rem .625rem; color: var(--ink2); font-size: .9375rem; line-height: 1.5; } }
+  .to-end { inset-inline: auto 0; }
+  // Keeps the panel open while the mouse crosses the gap.
+  .panel::before { content: ""; position: absolute; inset: -.5rem 0 auto; height: .5rem; }
+  // This one opens upwards, so that it never covers the buttons below it.
+  &[data-hover] .panel { top: auto; bottom: calc(100% + .375rem); &::before { inset: auto 0 -.5rem; } }
+  ul { position: static; width: auto; padding: 0; border: 0; box-shadow: none; background: none; }
+  li button { display: flex; align-items: center; gap: .625rem; width: 100%; padding: .375rem .5rem; border: 0; border-radius: 8px; background: none; color: var(--ink); font: inherit; text-align: start; &:hover { background: var(--tint); } }
+  li > * { min-height: 2.5rem; font-size: .9375rem; }
+  li .icon { color: var(--ink2); }
 }
