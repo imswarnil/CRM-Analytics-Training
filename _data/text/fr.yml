@@ -1,0 +1,121 @@
+name: Français
+locale: fr_FR
+dir: ltr
+
+ui:
+  site: CRM Analytics Training
+  skip: Aller au contenu
+  search: Rechercher
+  search_placeholder: Rechercher une leçon ou une section
+  search_empty: Aucune leçon ne correspond. Essayez un mot plus court.
+  language: Langue
+  theme: Passer du mode clair au mode sombre
+  menu: Sommaire du cours
+  home: Accueil
+  close: Fermer
+  section: Section
+  sections: sections
+  lesson: Leçon
+  lessons: leçons
+  min: min
+  start: Commencer la leçon 1
+  continue: Reprendre où vous en étiez
+  all_lessons: Voir toutes les leçons
+  play: Lire la leçon
+  key_moments: Moments clés
+  previous: Leçon précédente
+  next: Leçon suivante
+  next_section: Section suivante
+  autoplay: Lire automatiquement la leçon suivante
+  speed: Vitesse
+  back10: Reculer de 10 secondes
+  pause: Lecture ou pause
+  wide: Lecteur large
+  share: Copier le lien
+  copied: Lien copié
+  done: Terminée
+  mark_done: Marquer comme terminée
+  watched: Vue
+  of: sur
+  soon: Leçons bientôt disponibles
+  on_youtube: Regarder sur YouTube
+  video_by: Vidéo de
+  recorded: "Vidéo enregistrée en 2021, quand CRM Analytics s'appelait Tableau CRM. Les noms et les écrans de votre org peuvent être différents."
+  ad: Publicité
+  offline: "Vous êtes hors ligne. Les pages enregistrées s'ouvrent toujours, mais les vidéos ont besoin d'une connexion."
+  install: "Installer l'application"
+  not_found: "Cette page n'existe pas"
+  not_found_text: "L'adresse est peut-être ancienne ou mal saisie. Toutes les leçons sont sur la page d'accueil."
+  practice: "Org gratuite pour s'entraîner"
+  github: Code source sur GitHub
+  privacy: Confidentialité
+  made_by: Site créé par
+  faq: Questions fréquentes
+
+home:
+  title: "Formation Salesforce CRM Analytics gratuite en vidéo"
+  description: "Apprenez Salesforce CRM Analytics gratuitement en 34 sections vidéo : jeux de données, recettes, tableaux de bord, bindings, SAQL et Einstein Discovery."
+  h1: Formation Salesforce CRM Analytics gratuite
+  lead: "Apprenez CRM Analytics (ex Tableau CRM et Einstein Analytics) avec de courtes leçons vidéo. Choisissez un sujet et lancez la lecture. Aucun compte requis."
+  contents: Sommaire du cours
+  contents_lead: "34 sections, dans l'ordre d'apprentissage. Les deux premières sont déjà ouvertes. Les autres se regardent sur YouTube en attendant leurs leçons."
+  tracks:
+    start: Commencer ici
+    data: Expert données
+    design: Concepteur de tableaux de bord
+    ai: Einstein Discovery
+  academy_title: "Envie d'aller plus loin ? Rejoignez CRM Analytics Academy"
+  academy_text: "Continuez avec des leçons pratiques, des données d'exemple et des projets complets. C'est aussi gratuit."
+  academy_cta: "Découvrir l'Academy"
+  credit_title: Qui a fait ces vidéos
+  credit_text: "Les vidéos viennent de la chaîne YouTube Salesforce Releases et sont présentées par Ziad Fayad. Ce site les découpe en courtes leçons et n'est pas affilié à Salesforce."
+  privacy_text: "Ce site n'a pas de comptes. Votre progression reste dans votre navigateur. Google AdSense affiche des publicités et peut utiliser des cookies. YouTube ne se charge que lorsque vous lancez la lecture."
+  faq:
+    - q: "Cette formation CRM Analytics est-elle gratuite ?"
+      a: "Oui. Toutes les leçons sont gratuites et sans inscription. La publicité finance le site."
+    - q: "Qu'est-ce que Salesforce CRM Analytics ?"
+      a: "CRM Analytics est la plateforme d'analyse intégrée à Salesforce. Elle stocke les données dans des jeux de données rapides, les affiche dans des tableaux de bord interactifs et ajoute des prédictions avec Einstein Discovery."
+    - q: "CRM Analytics, Tableau CRM et Einstein Analytics, est-ce la même chose ?"
+      a: "Oui. Le produit s'est d'abord appelé Wave Analytics, puis Einstein Analytics, Tableau CRM et maintenant CRM Analytics. Les vidéos disent Tableau CRM, car elles datent de 2021."
+    - q: "Faut-il une licence Salesforce pour s'entraîner ?"
+      a: "Non. Créez une org Developer Edition gratuite avec CRM Analytics inclus. La première leçon montre comment faire."
+    - q: "Faut-il savoir coder ?"
+      a: "Pas pour débuter. Les jeux de données, les recettes et les tableaux de bord se créent en quelques clics. Le code arrive plus tard, dans les sections sur les bindings et SAQL."
+    - q: "Combien de temps dure la formation ?"
+      a: "La playlist complète représente environ 17 heures de vidéo. Les deux premières sections durent environ 42 minutes."
+
+sections:
+  crm-analytics-basics: { title: "Les bases de CRM Analytics", description: "Les notions à connaître d'abord : jeux de données, recettes, lentilles, tableaux de bord, applications et Einstein Discovery, avec une visite du produit." }
+  crm-analytics-setup: { title: "Configurer CRM Analytics", description: "Donnez aux utilisateurs la bonne licence et les bonnes autorisations, comprenez les deux utilisateurs spéciaux et vérifiez les paramètres avant de créer." }
+  creating-datasets: { title: "Créer des jeux de données" }
+  lens-and-explorations: { title: "Lentilles et explorations" }
+  designing-dashboards: { title: "Concevoir des tableaux de bord" }
+  collaboration: { title: "Collaboration" }
+  compare-tables: { title: "Tableaux comparatifs" }
+  dashboard-actions: { title: "Actions dans les tableaux de bord" }
+  layouts-mobile-app: { title: "Mises en page et application mobile" }
+  embedding-dashboards: { title: "Intégrer des tableaux de bord" }
+  connect-data-sources: { title: "Connecter des sources de données" }
+  dashboard-pages: { title: "Pages de tableau de bord" }
+  custom-maps-geojson: { title: "Cartes personnalisées avec GeoJSON" }
+  analytics-apps: { title: "Applications Analytics" }
+  technical-terms: { title: "Termes techniques" }
+  data-sync: { title: "Synchronisation des données" }
+  recipes-data-prep: { title: "Préparer les données avec les recettes" }
+  dataflow-editor: { title: "Éditeur de dataflow" }
+  multi-value-lookup: { title: "Recherche à valeurs multiples (lookup)" }
+  dataset-fields-xmd: { title: "Champs du jeu de données et XMD" }
+  dataset-security: { title: "Sécurité des jeux de données" }
+  migration-encryption-sdk: { title: "Migration, chiffrement et SDK" }
+  project-best-practices: { title: "Bonnes pratiques de projet" }
+  bindings: { title: "Bindings dans les tableaux de bord" }
+  saql: { title: "Requêtes SAQL" }
+  performance-tips: { title: "Conseils de performance" }
+  einstein-prediction-builder: { title: "Einstein Prediction Builder" }
+  einstein-discovery-intro: { title: "Introduction à Einstein Discovery" }
+  einstein-discovery-stories: { title: "Stories Einstein Discovery" }
+  deploy-predictions: { title: "Déployer des prédictions" }
+  model-manager: { title: "Model Manager" }
+  advanced-einstein-discovery: { title: "Einstein Discovery avancé" }
+  story-statistics: { title: "Les statistiques derrière les stories" }
+  einstein-discovery-reports: { title: "Einstein Discovery pour les rapports" }

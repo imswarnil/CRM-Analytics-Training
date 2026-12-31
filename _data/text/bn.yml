@@ -1,0 +1,121 @@
+name: বাংলা
+locale: bn_BD
+dir: ltr
+
+ui:
+  site: CRM Analytics Training
+  skip: সরাসরি মূল অংশে যান
+  search: খুঁজুন
+  search_placeholder: লেসন ও সেকশন খুঁজুন
+  search_empty: এমন কোনো লেসন পাওয়া যায়নি। আরও ছোট শব্দ দিয়ে দেখুন।
+  language: ভাষা
+  theme: লাইট বা ডার্ক মোড বদলান
+  menu: কোর্সের সূচি
+  home: হোম
+  close: বন্ধ করুন
+  section: সেকশন
+  sections: টি সেকশন
+  lesson: লেসন
+  lessons: টি লেসন
+  min: মিনিট
+  start: লেসন ১ শুরু করুন
+  continue: যেখানে থেমেছিলেন সেখান থেকে দেখুন
+  all_lessons: সব লেসন দেখুন
+  play: লেসন চালান
+  key_moments: গুরুত্বপূর্ণ অংশ
+  previous: আগের লেসন
+  next: পরের লেসন
+  next_section: পরের সেকশন
+  autoplay: পরের লেসন নিজে থেকে চালান
+  speed: গতি
+  back10: ১০ সেকেন্ড পেছনে
+  pause: চালান বা থামান
+  wide: চওড়া প্লেয়ার
+  share: লিংক কপি করুন
+  copied: লিংক কপি হয়েছে
+  done: শেষ
+  mark_done: শেষ হয়েছে বলে চিহ্নিত করুন
+  watched: দেখা হয়েছে
+  of: /
+  soon: লেসন শিগগিরই আসছে
+  on_youtube: YouTube-এ দেখুন
+  video_by: "ভিডিও:"
+  recorded: ভিডিওটি ২০২১ সালে রেকর্ড করা, তখন CRM Analytics-এর নাম ছিল Tableau CRM। আপনার অর্গে নাম ও স্ক্রিন আলাদা দেখাতে পারে।
+  ad: বিজ্ঞাপন
+  offline: আপনি অফলাইনে আছেন। সেভ করা পেজ খুলবে, তবে ভিডিও দেখতে ইন্টারনেট লাগবে।
+  install: অ্যাপ ইনস্টল করুন
+  not_found: এই পেজটি নেই
+  not_found_text: ঠিকানাটি পুরোনো বা ভুল টাইপ করা হতে পারে। সব লেসন হোম পেজে আছে।
+  practice: ফ্রি প্র্যাকটিস অর্গ
+  github: GitHub-এ সোর্স কোড
+  privacy: প্রাইভেসি
+  made_by: "সাইটটি তৈরি করেছেন:"
+  faq: প্রশ্ন ও উত্তর
+
+home:
+  title: "ফ্রি Salesforce CRM Analytics ট্রেনিং: ভিডিও কোর্স"
+  description: "ফ্রিতে Salesforce CRM Analytics শিখুন। ৩৪টি সেকশনে ছোট ভিডিও: ডেটাসেট, রেসিপি, ড্যাশবোর্ড, বাইন্ডিং, SAQL ও Einstein Discovery। সাইন-আপ লাগে না।"
+  h1: ফ্রি Salesforce CRM Analytics ট্রেনিং
+  lead: ছোট ছোট ভিডিও লেসনে CRM Analytics (আগের নাম Tableau CRM ও Einstein Analytics) শিখুন। টপিক বেছে নিয়ে প্লে চাপুন। অ্যাকাউন্ট লাগবে না।
+  contents: কোর্সের সূচি
+  contents_lead: শেখার ক্রম অনুযায়ী ৩৪টি সেকশন। প্রথম দুটি এখনই খুলুন। বাকিগুলোর লেসন তৈরি না হওয়া পর্যন্ত সেগুলো YouTube-এ চলবে।
+  tracks:
+    start: এখান থেকে শুরু করুন
+    data: ডেটা এক্সপার্ট
+    design: ড্যাশবোর্ড ডিজাইনার
+    ai: Einstein Discovery
+  academy_title: আরও শিখতে চান? CRM Analytics Academy-তে যোগ দিন
+  academy_text: হাতে-কলমে লেসন, স্যাম্পল ডেটা ও পূর্ণাঙ্গ প্রজেক্ট দিয়ে আরও এগিয়ে যান। এটিও ফ্রি।
+  academy_cta: Academy-তে যান
+  credit_title: ভিডিওগুলো কারা বানিয়েছেন
+  credit_text: ভিডিওগুলো YouTube চ্যানেল Salesforce Releases-এর, উপস্থাপনায় Ziad Fayad। এই সাইট সেগুলোকে ছোট লেসনে ভাগ করে এবং Salesforce-এর সঙ্গে যুক্ত নয়।
+  privacy_text: এই সাইটে কোনো অ্যাকাউন্ট নেই। আপনার অগ্রগতি আপনার ব্রাউজারেই থাকে। Google AdSense বিজ্ঞাপন দেখায় ও কুকি ব্যবহার করতে পারে। আপনি প্লে চাপলে তবেই YouTube লোড হয়।
+  faq:
+    - q: এই CRM Analytics ট্রেনিং কি ফ্রি?
+      a: হ্যাঁ। প্রতিটি লেসন ফ্রি, সাইন-আপও করতে হয় না। সাইটের খরচ আসে বিজ্ঞাপন থেকে।
+    - q: Salesforce CRM Analytics কী?
+      a: CRM Analytics হলো Salesforce-এর ভেতরের অ্যানালিটিক্স প্ল্যাটফর্ম। এটি দ্রুতগতির ডেটাসেটে ডেটা রাখে, ইন্টারঅ্যাক্টিভ ড্যাশবোর্ডে দেখায় এবং Einstein Discovery দিয়ে প্রেডিকশন যোগ করে।
+    - q: CRM Analytics, Tableau CRM আর Einstein Analytics কি একই জিনিস?
+      a: হ্যাঁ। শুরুতে এর নাম ছিল Wave Analytics, পরে Einstein Analytics, তারপর Tableau CRM, আর এখন CRM Analytics। ভিডিওগুলো ২০২১ সালের, তাই সেখানে Tableau CRM বলা হয়েছে।
+    - q: প্র্যাকটিস করতে কি Salesforce লাইসেন্স লাগবে?
+      a: না। CRM Analytics-সহ একটি ফ্রি Developer Edition অর্গের জন্য সাইন-আপ করুন। কীভাবে করবেন, প্রথম লেসনেই দেখানো আছে।
+    - q: কোডিং জানা কি জরুরি?
+      a: শুরু করতে জরুরি নয়। ডেটাসেট, রেসিপি ও ড্যাশবোর্ড ক্লিক করেই বানানো যায়। কোড আসে পরে, বাইন্ডিং ও SAQL সেকশনে।
+    - q: কোর্সটি শেষ করতে কত সময় লাগে?
+      a: পুরো প্লেলিস্টে প্রায় ১৭ ঘণ্টার ভিডিও আছে। প্রথম দুটি সেকশনে প্রায় ৪২ মিনিট লাগে।
+
+sections:
+  crm-analytics-basics: { title: CRM Analytics-এর বেসিক, description: "শুরুতেই যেসব শব্দ ও স্তর জানা দরকার: ডেটাসেট, রেসিপি, লেন্স, ড্যাশবোর্ড, অ্যাপ ও Einstein Discovery, সঙ্গে প্রোডাক্টের ট্যুর।" }
+  crm-analytics-setup: { title: CRM Analytics সেটআপ, description: "ইউজারদের সঠিক লাইসেন্স ও পারমিশন দিন, দুটি বিশেষ ইউজারকে চিনুন এবং কাজ শুরুর আগে সেটিংস দেখে নিন।" }
+  creating-datasets: { title: ডেটাসেট তৈরি }
+  lens-and-explorations: { title: লেন্স ও এক্সপ্লোরেশন }
+  designing-dashboards: { title: ড্যাশবোর্ড ডিজাইন }
+  collaboration: { title: একসঙ্গে কাজ (কোলাবোরেশন) }
+  compare-tables: { title: কম্পেয়ার টেবিল }
+  dashboard-actions: { title: ড্যাশবোর্ড অ্যাকশন }
+  layouts-mobile-app: { title: লেআউট ও মোবাইল অ্যাপ }
+  embedding-dashboards: { title: ড্যাশবোর্ড এমবেড করা }
+  connect-data-sources: { title: ডেটা সোর্স কানেক্ট করা }
+  dashboard-pages: { title: ড্যাশবোর্ড পেজ }
+  custom-maps-geojson: { title: GeoJSON দিয়ে কাস্টম ম্যাপ }
+  analytics-apps: { title: অ্যানালিটিক্স অ্যাপ }
+  technical-terms: { title: টেকনিক্যাল শব্দ }
+  data-sync: { title: ডেটা সিঙ্ক }
+  recipes-data-prep: { title: ডেটা প্রস্তুতিতে রেসিপি }
+  dataflow-editor: { title: ডেটাফ্লো এডিটর }
+  multi-value-lookup: { title: মাল্টি-ভ্যালু লুকআপ }
+  dataset-fields-xmd: { title: ডেটাসেট ফিল্ড ও XMD }
+  dataset-security: { title: ডেটাসেট সিকিউরিটি }
+  migration-encryption-sdk: { title: "মাইগ্রেশন, এনক্রিপশন ও SDK" }
+  project-best-practices: { title: প্রজেক্টের বেস্ট প্র্যাকটিস }
+  bindings: { title: বাইন্ডিং }
+  saql: { title: SAQL কোয়েরি }
+  performance-tips: { title: পারফরম্যান্স টিপস }
+  einstein-prediction-builder: { title: Einstein Prediction Builder শিখুন }
+  einstein-discovery-intro: { title: Einstein Discovery পরিচিতি }
+  einstein-discovery-stories: { title: Einstein Discovery স্টোরি }
+  deploy-predictions: { title: প্রেডিকশন ডিপ্লয় করা }
+  model-manager: { title: Model Manager দিয়ে মডেল সামলানো }
+  advanced-einstein-discovery: { title: অ্যাডভান্সড Einstein Discovery }
+  story-statistics: { title: স্টোরির পেছনের পরিসংখ্যান }
+  einstein-discovery-reports: { title: রিপোর্টের জন্য Einstein Discovery }

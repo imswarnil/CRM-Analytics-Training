@@ -1,0 +1,7 @@
+---
+---
+# Everyone may crawl this site, search engines and AI assistants included.
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}/sitemap.xml

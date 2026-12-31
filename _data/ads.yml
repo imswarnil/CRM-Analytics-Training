@@ -1,0 +1,7 @@
+# AdSense units by name. height is reserved before the ad arrives.
+leaderboard: { slot: "4774277934", format: horizontal, height: 90 }
+horizontal: { slot: "8939839370", format: horizontal, height: 90 }
+square: { slot: "7663977887", format: rectangle, height: 250 }
+vertical: { slot: "3487917390", format: vertical, height: 600 }
+article: { slot: "6501428979", format: fluid, layout: in-article, height: 180 }
+multiplex: { slot: "6808134701", format: autorelaxed, height: 280 }

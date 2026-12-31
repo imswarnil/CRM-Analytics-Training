@@ -1,0 +1,1 @@
+<li><a class="row" href="{{ include.l.url }}" data-lesson="{{ include.l.slug }}"{% if page.lesson.slug == include.l.slug %} aria-current="page"{% endif %}><span class="num"><b>{{ include.l.number }}</b>{% include icon.html name="check" %}</span><span class="name">{{ include.l.title }}</span><time datetime="PT{{ include.l.seconds }}S">{{ include.l.time }}</time></a></li>

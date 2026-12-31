@@ -1,0 +1,53 @@
+.poster {
+  position: relative; display: grid; align-content: space-between; aspect-ratio: 16 / 9; padding: clamp(1rem, 4%, 2rem); border-radius: 16px; overflow: hidden; text-decoration: none; color: #fff;
+  background: var(--deep) radial-gradient(80% 120% at 0 100%, #0b5cab, transparent 70%);
+  .kicker { color: #b0d7ff; font-size: .9375rem; }
+  strong { max-width: 75%; font-size: clamp(1.125rem, .8rem + 1.7vw, 2rem); font-weight: 700; line-height: 1.25; align-self: end; }
+  .go { position: absolute; inset: 0 0 12%; margin: auto; display: grid; place-items: center; width: clamp(3rem, 12%, 5rem); aspect-ratio: 1; border-radius: 50%; background: #0176d3; box-shadow: 0 0 0 8px rgb(255 255 255 / .16); .icon { width: 42%; height: 42%; } }
+  &:hover .go { background: #1b96ff; }
+  time { position: absolute; inset-inline-end: 1rem; bottom: 1rem; padding: .125rem .5rem; border-radius: 4px; background: rgb(0 15 38 / .75); font-size: .875rem; }
+}
+.hero .poster { border: 1px solid rgb(255 255 255 / .2); }
+
+.watch {
+  display: grid; gap: 1.5rem 2rem; > * { min-width: 0; }
+  @media (min-width: 64rem) {
+    grid-template: "stage side" auto "about side" 1fr / minmax(0, 1fr) 21.5rem;
+    .stage { grid-area: stage; } .about { grid-area: about; } .side { grid-area: side; }
+    .is-wide & { grid-template: "stage stage" auto "about side" 1fr / minmax(0, 1fr) 21.5rem; .stage { width: min(100%, calc((100dvh - 9rem) * 16 / 9)); margin-inline: auto; } }
+  }
+  @media (max-width: 63.99rem) {
+    padding-top: 0;
+    .stage { position: sticky; top: 3.5rem; z-index: 4; margin-inline: -1rem; background: var(--card); border-bottom: 1px solid var(--line); .poster, .player { border-radius: 0; } .bar { border: 0; border-radius: 0; } }
+  }
+}
+// A phone on its side has no height to give to a sticky video.
+@media (max-height: 30rem) { .watch .stage { position: static; } }
+.player { aspect-ratio: 16 / 9; border-radius: 16px 16px 0 0; overflow: hidden; background: #000; .poster { border-radius: 0; height: 100%; } iframe { display: block; width: 100%; height: 100%; border: 0; } }
+.bar {
+  display: flex; align-items: center; gap: .25rem; padding: .25rem .5rem; background: var(--card); border: 1px solid var(--line); border-top: 0; border-radius: 0 0 16px 16px; direction: ltr;
+  output { min-width: 6.25rem; text-align: center; font-size: .875rem; color: var(--ink2); }
+  .text { font-weight: 600; font-size: .875rem; }
+  [data-toggle] .icon:last-child, &.is-playing [data-toggle] .icon:first-child { display: none; }
+  &.is-playing [data-toggle] .icon:last-child { display: block; }
+  @media (max-width: 63.99rem) { .wide-only { display: none; } }
+}
+.track-line { position: relative; flex: 1; display: flex; align-items: center; min-width: 3rem; input { width: 100%; height: 2.75rem; margin: 0; accent-color: var(--signal); } }
+.ticks { position: absolute; inset-inline: .5rem; top: calc(50% + .5rem); height: 0; pointer-events: none; i { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: var(--ink2); } }
+
+.about {
+  h1 { margin-block: .25rem .625rem; }
+  h2 { font-size: 1.0625rem; margin: 1.5rem 0 .5rem; }
+  .actions { margin-top: 1.5rem; }
+  .academy h2 { margin: 0; font-size: 1.25rem; }
+}
+.moments {
+  display: grid; gap: .5rem; @media (min-width: 48rem) { grid-template-columns: repeat(3, 1fr); }
+  a { display: grid; gap: .125rem; align-content: start; height: 100%; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; line-height: 1.4; &:hover, &.is-now { border-color: var(--signal); background: var(--tint); } }
+  time { color: var(--link); font-weight: 700; font-size: .875rem; }
+}
+.note { margin-top: 1rem; font-size: .875rem; color: var(--ink2); }
+.list { > header { padding: 1rem 1.25rem; align-items: center; justify-content: space-between; } h2 { font-size: 1.0625rem; margin: 0; a { color: inherit; text-decoration: none; } } > header + ol { display: block; } .row { padding-block: .5rem; min-height: 2.875rem; font-size: .9375rem; } }
+.auto { display: flex; align-items: center; gap: .625rem; padding: .75rem 1.25rem; border-top: 1px solid var(--line); font-size: .875rem; color: var(--ink2); input { width: 1.125rem; height: 1.125rem; accent-color: var(--signal); } }
+.more a { display: block; padding: .5rem 1.25rem; font-size: .9375rem; }
+@media (max-width: 30rem) { .bar output { min-width: 5.5rem; } .bar { gap: 0; } }

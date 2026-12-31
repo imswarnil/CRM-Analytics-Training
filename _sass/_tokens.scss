@@ -1,0 +1,21 @@
+// Colours and type of CRM Analytics Academy: Salesforce blue on a cool page.
+@mixin dark {
+  color-scheme: dark;
+  --paper: #02080f; --card: #081a30; --ink: #eaf2fb; --ink2: #93b0cf;
+  --line: rgb(124 190 255 / .16); --signal: #1b96ff; --link: #7cbeff; --tint: rgb(27 150 255 / .12);
+  --teal: #3cc9bf; --violet: #b78bf5; --pink: #ff85ad;
+}
+:root {
+  color-scheme: light;
+  --paper: #f6f9fc; --card: #fff; --ink: #0b1f3a; --ink2: #4a5d78;
+  --line: #dbe4ef; --signal: #0176d3; --link: #0b5cab; --tint: #eef6ff;
+  --teal: #06796f; --violet: #7a3fd0; --pink: #c42a63;
+  --navy: #032d60; --deep: #001a3e; --sky: #7cbeff;
+  --font: Figtree, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+:root[data-theme="dark"] { @include dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { @include dark; } }
+@font-face {
+  font-family: Figtree; src: url("/assets/fonts/figtree.woff2") format("woff2");
+  font-weight: 300 900; font-display: swap;
+}

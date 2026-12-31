@@ -1,0 +1,121 @@
+name: 简体中文
+locale: zh_CN
+dir: ltr
+
+ui:
+  site: CRM Analytics Training
+  skip: 跳到正文
+  search: 搜索
+  search_placeholder: 搜索课程和章节
+  search_empty: 没有找到相关课程，换个更短的词试试。
+  language: 语言
+  theme: 切换浅色或深色模式
+  menu: 课程目录
+  home: 首页
+  close: 关闭
+  section: 章节
+  sections: 个章节
+  lesson: 课程
+  lessons: 节课
+  min: 分钟
+  start: 开始第 1 课
+  continue: 从上次的位置继续
+  all_lessons: 查看全部课程
+  play: 播放本课
+  key_moments: 重点片段
+  previous: 上一课
+  next: 下一课
+  next_section: 下一章
+  autoplay: 自动播放下一课
+  speed: 播放速度
+  back10: 后退 10 秒
+  pause: 播放或暂停
+  wide: 宽屏播放
+  share: 复制链接
+  copied: 链接已复制
+  done: 已完成
+  mark_done: 标记为已完成
+  watched: 已观看
+  of: /
+  soon: 课程即将上线
+  on_youtube: 在 YouTube 上观看
+  video_by: 视频作者：
+  recorded: 视频录制于 2021 年，当时 CRM Analytics 还叫 Tableau CRM。您的组织中的名称和界面可能有所不同。
+  ad: 广告
+  offline: 您当前处于离线状态。已保存的页面仍可打开，但观看视频需要联网。
+  install: 安装应用
+  not_found: 页面不存在
+  not_found_text: 网址可能已失效或输入有误。所有课程都能在首页找到。
+  practice: 免费练习组织
+  github: GitHub 源代码
+  privacy: 隐私
+  made_by: 网站制作：
+  faq: 常见问题
+
+home:
+  title: "免费 Salesforce CRM Analytics 视频教程"
+  description: "免费学习 Salesforce CRM Analytics：34 个章节的短视频课程，涵盖数据集、配方、仪表板、绑定、SAQL 和 Einstein Discovery，无需注册。"
+  h1: 免费 Salesforce CRM Analytics 培训课程
+  lead: 通过短视频学习 CRM Analytics（原名 Tableau CRM 和 Einstein Analytics）。选个主题，点击播放即可，无需账号。
+  contents: 课程目录
+  contents_lead: 共 34 个章节，按学习顺序排列。前两章现在就能学，其余章节在课程准备好之前可先在 YouTube 上观看。
+  tracks:
+    start: 从这里开始
+    data: 数据专家
+    design: 仪表板设计师
+    ai: Einstein Discovery
+  academy_title: 想继续进阶？欢迎加入 CRM Analytics Academy
+  academy_text: 通过动手课程、示例数据和完整项目深入学习，同样免费。
+  academy_cta: 前往 Academy
+  credit_title: 视频作者是谁
+  credit_text: 视频来自 YouTube 频道 Salesforce Releases，由 Ziad Fayad 讲解。本站将视频拆分成短课，与 Salesforce 公司没有关联。
+  privacy_text: 本站没有账号系统，学习进度只保存在您的浏览器中。Google AdSense 会展示广告，并可能使用 Cookie；YouTube 只在您点击播放后才会加载。
+  faq:
+    - q: 这套 CRM Analytics 培训是免费的吗？
+      a: 是的。所有课程都免费，也无需注册。网站靠广告维持运营。
+    - q: 什么是 Salesforce CRM Analytics？
+      a: CRM Analytics 是 Salesforce 内置的分析平台。它把数据存放在查询速度很快的数据集中，用交互式仪表板展示，并通过 Einstein Discovery 提供预测。
+    - q: CRM Analytics 和 Tableau CRM、Einstein Analytics 是同一个产品吗？
+      a: 是的。它最早叫 Wave Analytics，后来改名为 Einstein Analytics、Tableau CRM，现在叫 CRM Analytics。视频录制于 2021 年，所以里面说的是 Tableau CRM。
+    - q: 练习需要购买 Salesforce 许可证吗？
+      a: 不需要。注册一个包含 CRM Analytics 的免费 Developer Edition 组织即可，第一课会演示怎么做。
+    - q: 需要会写代码吗？
+      a: 入门阶段不需要。数据集、配方和仪表板都可以通过点击完成。后面的绑定和 SAQL 章节才会用到代码。
+    - q: 学完整套课程要多久？
+      a: 完整播放列表约 17 小时，前两章约 42 分钟。
+
+sections:
+  crm-analytics-basics: { title: CRM Analytics 入门基础, description: "先掌握必备的术语和层次：数据集、配方、透镜、仪表板、应用程序和 Einstein Discovery，并快速浏览整个产品。" }
+  crm-analytics-setup: { title: CRM Analytics 设置, description: "为用户分配正确的许可证和权限，了解两个特殊用户，并在开始构建前检查各项设置。" }
+  creating-datasets: { title: 创建数据集 }
+  lens-and-explorations: { title: 透镜与数据探索 }
+  designing-dashboards: { title: 设计仪表板 }
+  collaboration: { title: 协作 }
+  compare-tables: { title: 比较表 }
+  dashboard-actions: { title: 仪表板操作 }
+  layouts-mobile-app: { title: 布局与移动应用 }
+  embedding-dashboards: { title: 嵌入仪表板 }
+  connect-data-sources: { title: 连接数据源 }
+  dashboard-pages: { title: 仪表板页面 }
+  custom-maps-geojson: { title: 用 GeoJSON 自定义地图 }
+  analytics-apps: { title: Analytics 应用程序 }
+  technical-terms: { title: 技术术语 }
+  data-sync: { title: 数据同步 }
+  recipes-data-prep: { title: 用配方准备数据 }
+  dataflow-editor: { title: 数据流编辑器 }
+  multi-value-lookup: { title: 多值查找 }
+  dataset-fields-xmd: { title: 数据集字段与 XMD }
+  dataset-security: { title: 数据集安全 }
+  migration-encryption-sdk: { title: 迁移、加密与 SDK }
+  project-best-practices: { title: 项目最佳实践 }
+  bindings: { title: 绑定 }
+  saql: { title: SAQL 查询 }
+  performance-tips: { title: 性能优化技巧 }
+  einstein-prediction-builder: { title: Einstein Prediction Builder 预测生成器 }
+  einstein-discovery-intro: { title: Einstein Discovery 入门 }
+  einstein-discovery-stories: { title: Einstein Discovery 故事 }
+  deploy-predictions: { title: 部署预测 }
+  model-manager: { title: Model Manager 模型管理 }
+  advanced-einstein-discovery: { title: Einstein Discovery 进阶 }
+  story-statistics: { title: 故事背后的统计学 }
+  einstein-discovery-reports: { title: 在报表中使用 Einstein Discovery }

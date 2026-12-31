@@ -1,0 +1,53 @@
+{% assign t = page.t %}<!doctype html>
+<html lang="{{ page.lang }}" dir="{{ page.text_dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% for a in page.alternates %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ site.url }}{{ a.url }}">
+{% endfor %}{% if page.alternates %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.alternates[0].url }}">
+{% endif %}<meta name="robots" content="max-image-preview:large, max-video-preview:-1, max-snippet:-1">
+{% if site.google_verification != "" %}<meta name="google-site-verification" content="{{ site.google_verification }}">
+{% endif %}<meta name="google-adsense-account" content="{{ site.adsense }}">
+{% if page.video_image %}{% capture image %}https://i.ytimg.com/vi/{{ page.video_image }}/maxresdefault.jpg{% endcapture %}{% else %}{% capture image %}{{ site.url }}/assets/img/og.png{% endcapture %}{% endif %}<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:locale" content="{{ page.locale }}">
+<meta property="og:image" content="{{ image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#032d60">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+{% assign v = site.time | date: "%s" %}<link rel="stylesheet" href="/assets/css/main.css?v={{ v }}">
+<script>try{var d=localStorage.theme;if(d)document.documentElement.dataset.theme=d;if(localStorage.wide==='1')document.documentElement.classList.add('is-wide')}catch(e){}</script>
+<script src="/assets/js/app.js?v={{ v }}" defer></script>
+{% if page.jsonld %}<script type="application/ld+json">{{ page.jsonld }}</script>
+{% endif %}</head>
+<body data-lang="{{ page.lang }}" data-home="{{ page.home_url }}">
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="{{ page.home_url }}"><img src="/assets/img/icon.svg" width="26" height="26" alt=""><span>CRM Analytics <b>Training</b></span></a>
+<button class="find" type="button" data-search>{% include icon.html name="search" %}<span>{{ t.search }}</span><kbd>/</kbd></button>
+{% if page.alternates %}<details class="menu"><summary aria-label="{{ t.language }}">{% include icon.html name="globe" %}<span>{{ page.lang | upcase }}</span></summary><ul>
+{% for a in page.alternates %}<li><a href="{{ a.url }}" lang="{{ a.lang }}" dir="{{ a.dir }}" hreflang="{{ a.lang }}"{% if a.lang == page.lang %} aria-current="true"{% endif %}>{{ a.name }}</a></li>
+{% endfor %}</ul></details>{% endif %}
+<button class="tool" type="button" data-theme-toggle aria-label="{{ t.theme }}">{% include icon.html name="theme" %}</button>
+<a class="tool" href="{{ site.github }}" aria-label="{{ t.github }}">{% include icon.html name="github" %}</a>
+</div></header>
+<p class="offline" hidden data-offline>{{ t.offline }}</p>
+<main id="main">
+{{ content }}
+</main>
+<footer class="foot"><div class="wrap">
+<p>{{ t.video_by }} <a href="{{ site.channel.url }}">{{ site.channel.name }}</a> · {{ t.made_by }} <a href="{{ site.author.url }}">{{ site.author.name }}</a></p>
+<ul><li><a href="{{ site.practice_org }}">{{ t.practice }}</a></li><li><a href="{{ site.github }}">{{ t.github }}</a></li><li><a href="{{ page.home_url }}#privacy">{{ t.privacy }}</a></li><li><button type="button" data-install hidden>{{ t.install }}</button></li></ul>
+</div></footer>
+<dialog class="search" data-dialog aria-label="{{ t.search }}"><form method="dialog"><label>{% include icon.html name="search" %}<input type="search" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}" autocomplete="off" enterkeyhint="go"></label><button class="tool" aria-label="{{ t.close }}">{% include icon.html name="close" %}</button></form><ul data-results></ul><p data-none hidden>{{ t.search_empty }}</p></dialog>
+</body>
+</html>

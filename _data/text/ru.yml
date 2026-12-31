@@ -1,0 +1,121 @@
+name: Русский
+locale: ru_RU
+dir: ltr
+
+ui:
+  site: CRM Analytics Training
+  skip: Перейти к содержанию
+  search: Поиск
+  search_placeholder: Поиск по урокам и разделам
+  search_empty: Ничего не найдено. Попробуйте слово покороче.
+  language: Язык
+  theme: Светлая или тёмная тема
+  menu: Содержание курса
+  home: Главная
+  close: Закрыть
+  section: Раздел
+  sections: разделов
+  lesson: Урок
+  lessons: уроков
+  min: мин
+  start: Начать с урока 1
+  continue: Продолжить с места остановки
+  all_lessons: Все уроки
+  play: Смотреть урок
+  key_moments: Ключевые моменты
+  previous: Предыдущий урок
+  next: Следующий урок
+  next_section: Следующий раздел
+  autoplay: Включать следующий урок автоматически
+  speed: Скорость
+  back10: Назад на 10 секунд
+  pause: Воспроизведение или пауза
+  wide: Широкий плеер
+  share: Скопировать ссылку
+  copied: Ссылка скопирована
+  done: Пройдено
+  mark_done: Отметить как пройденный
+  watched: Просмотрено
+  of: из
+  soon: Уроки скоро появятся
+  on_youtube: Смотреть на YouTube
+  video_by: Автор видео
+  recorded: Записано в 2021 году, когда CRM Analytics назывался Tableau CRM. Названия и экраны в вашей организации могут отличаться.
+  ad: Реклама
+  offline: Нет подключения к интернету. Сохранённые страницы открываются, но для видео нужна сеть.
+  install: Установить приложение
+  not_found: Такой страницы нет
+  not_found_text: Возможно, адрес устарел или введён с ошибкой. Все уроки есть на главной странице.
+  practice: Бесплатная организация для практики
+  github: Исходный код на GitHub
+  privacy: Конфиденциальность
+  made_by: Автор сайта
+  faq: Вопросы и ответы
+
+home:
+  title: "Курс Salesforce CRM Analytics: бесплатные видеоуроки"
+  description: "Изучайте Salesforce CRM Analytics бесплатно. Короткие видео в 34 разделах: датасеты, рецепты, дашборды, SAQL и Einstein Discovery. Без регистрации."
+  h1: Бесплатный курс по Salesforce CRM Analytics
+  lead: Изучайте CRM Analytics (ранее Tableau CRM и Einstein Analytics) по коротким видеоурокам. Выберите тему и нажмите «Смотреть». Регистрация не нужна.
+  contents: Содержание курса
+  contents_lead: 34 раздела в порядке изучения. Первые два уже открыты. Остальные можно смотреть на YouTube, пока готовятся их уроки.
+  tracks:
+    start: Начните здесь
+    data: Эксперт по данным
+    design: Дизайнер дашбордов
+    ai: Einstein Discovery
+  academy_title: Хотите больше? Вступайте в CRM Analytics Academy
+  academy_text: Практические уроки, примеры данных и полноценные проекты. Тоже бесплатно.
+  academy_cta: Перейти в Academy
+  credit_title: Кто сделал эти видео
+  credit_text: Видео созданы YouTube-каналом Salesforce Releases, ведущий Ziad Fayad. Этот сайт делит их на короткие уроки и не связан с компанией Salesforce.
+  privacy_text: На сайте нет аккаунтов. Ваш прогресс хранится в браузере. Google AdSense показывает рекламу и может использовать cookie, а YouTube загружается только после нажатия на воспроизведение.
+  faq:
+    - q: Этот курс по CRM Analytics бесплатный?
+      a: Да. Все уроки бесплатны, регистрация не нужна. Сайт существует за счёт рекламы.
+    - q: Что такое Salesforce CRM Analytics?
+      a: CRM Analytics - это платформа аналитики внутри Salesforce. Она хранит данные в быстрых датасетах, показывает их на интерактивных дашбордах и добавляет прогнозы Einstein Discovery.
+    - q: CRM Analytics, Tableau CRM и Einstein Analytics - это одно и то же?
+      a: Да. Сначала продукт назывался Wave Analytics, затем Einstein Analytics, Tableau CRM, а теперь CRM Analytics. В видео звучит Tableau CRM, потому что они записаны в 2021 году.
+    - q: Нужна ли лицензия Salesforce для практики?
+      a: Нет. Зарегистрируйте бесплатную организацию Developer Edition, в которую входит CRM Analytics. Как это сделать, показано в первом уроке.
+    - q: Нужно ли уметь программировать?
+      a: Для начала нет. Датасеты, рецепты и дашборды создаются мышкой. Код появится позже, в разделах о привязках и SAQL.
+    - q: Сколько длится курс?
+      a: Весь плейлист - это около 17 часов видео. Первые два раздела занимают около 42 минут.
+
+sections:
+  crm-analytics-basics: { title: "Основы CRM Analytics", description: "Главные понятия и уровни: датасеты, рецепты, линзы, дашборды, приложения и Einstein Discovery, а также обзор продукта." }
+  crm-analytics-setup: { title: "Настройка CRM Analytics", description: "Выдайте пользователям нужные лицензии и разрешения, разберитесь с двумя служебными пользователями и проверьте настройки до начала работы." }
+  creating-datasets: { title: "Создание датасетов" }
+  lens-and-explorations: { title: "Линзы и исследование данных" }
+  designing-dashboards: { title: "Проектирование дашбордов" }
+  collaboration: { title: "Совместная работа" }
+  compare-tables: { title: "Сравнительные таблицы" }
+  dashboard-actions: { title: "Действия на дашборде" }
+  layouts-mobile-app: { title: "Макеты и мобильное приложение" }
+  embedding-dashboards: { title: "Встраивание дашбордов" }
+  connect-data-sources: { title: "Подключение источников данных" }
+  dashboard-pages: { title: "Страницы дашборда" }
+  custom-maps-geojson: { title: "Свои карты с GeoJSON" }
+  analytics-apps: { title: "Приложения Analytics" }
+  technical-terms: { title: "Технические термины" }
+  data-sync: { title: "Синхронизация данных" }
+  recipes-data-prep: { title: "Рецепты для подготовки данных" }
+  dataflow-editor: { title: "Редактор потоков данных (dataflow)" }
+  multi-value-lookup: { title: "Поиск по нескольким значениям (lookup)" }
+  dataset-fields-xmd: { title: "Поля датасета и XMD" }
+  dataset-security: { title: "Безопасность датасетов" }
+  migration-encryption-sdk: { title: "Миграция, шифрование и SDK" }
+  project-best-practices: { title: "Лучшие практики для проектов" }
+  bindings: { title: "Привязки (bindings)" }
+  saql: { title: "Запросы SAQL" }
+  performance-tips: { title: "Советы по производительности" }
+  einstein-prediction-builder: { title: "Прогнозы в Einstein Prediction Builder" }
+  einstein-discovery-intro: { title: "Введение в Einstein Discovery" }
+  einstein-discovery-stories: { title: "Истории Einstein Discovery" }
+  deploy-predictions: { title: "Развёртывание прогнозов" }
+  model-manager: { title: "Управление моделями в Model Manager" }
+  advanced-einstein-discovery: { title: "Einstein Discovery для продвинутых" }
+  story-statistics: { title: "Статистика в основе историй" }
+  einstein-discovery-reports: { title: "Einstein Discovery для отчётов" }

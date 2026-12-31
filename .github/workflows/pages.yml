@@ -1,0 +1,52 @@
+name: Build and publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+      - run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      # Tells Bing and the assistants that use its index what changed.
+      - name: IndexNow
+        continue-on-error: true
+        run: |
+          site=https://crm-analytics-training.imswarnil.com
+          key=b73ffeca950f34668bf7a7b2225b56e3
+          curl -sf "$site/sitemap.xml" | grep -o '<loc>[^<]*' | cut -c6- |
+            jq -Rn --arg k "$key" '{host: "crm-analytics-training.imswarnil.com", key: $k, urlList: [inputs]}' |
+            curl -sf -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' -d @-

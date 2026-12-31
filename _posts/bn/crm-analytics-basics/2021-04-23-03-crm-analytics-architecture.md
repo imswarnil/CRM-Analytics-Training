@@ -1,0 +1,19 @@
+---
+title: "CRM Analytics আর্কিটেকচার: ডেটার পথ"
+description: "ডেটা আসে Salesforce অবজেক্ট, কানেক্টর, CSV ফাইল বা API থেকে, প্রস্তুত হয়ে যায় ডেটাসেট ও ড্যাশবোর্ডে। লাইভ কানেকশনে কপি না করলেও চলে।"
+lang: bn
+section: crm-analytics-basics
+number: 3
+slug: crm-analytics-architecture
+permalink: /bn/crm-analytics-basics/crm-analytics-architecture/
+video: "aPwndqsmaGk"
+start: 515
+end: 662
+moments:
+  - at: 515
+    label: "ডেটা আনার উপায়"
+  - at: 581
+    label: "লাইভ ও আউটপুট কানেকশন"
+  - at: 628
+    label: "আপনার অর্গ কেন ধীর হয় না"
+---

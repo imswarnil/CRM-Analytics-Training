@@ -1,0 +1,18 @@
+---
+---
+{
+  "id": "/", "name": "CRM Analytics Training", "short_name": "CRMA Training",
+  "description": {{ site.data.text.en.home.description | jsonify }},
+  "start_url": "/", "scope": "/", "display": "standalone", "lang": "en",
+  "background_color": "#f6f9fc", "theme_color": "#032d60", "categories": ["education"],
+  "icons": [
+    { "src": "/assets/img/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "CRM Analytics basics", "url": "/en/crm-analytics-basics/" },
+    { "name": "CRM Analytics setup", "url": "/en/crm-analytics-setup/" }
+  ]
+}

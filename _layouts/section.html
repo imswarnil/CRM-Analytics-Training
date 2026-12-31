@@ -1,0 +1,16 @@
+---
+layout: base
+---
+{% assign t = page.t %}{% assign s = page.section %}
+<div class="wrap page">
+<nav class="crumbs"><a href="{{ page.home_url }}">{{ t.home }}</a><span>{{ t.section }} {{ s.number }}</span></nav>
+<header class="head"><div><h1>{{ s.title }}</h1><p class="lead">{{ s.description }}</p>
+<p class="meta">{{ s.lessons.size }} {{ t.lessons }} · {{ s.minutes }} {{ t.min }} <span data-progress="{{ s.slug }}"></span></p></div>
+<a class="button primary" href="{{ s.lessons[0].url }}#play">{% include icon.html name="play" %}{{ t.play }}</a></header>
+<div class="cols"><div>
+<article class="unit"><ol data-unit="{{ s.slug }}">{% for l in s.lessons %}<li><a class="row tall" href="{{ l.url }}" data-lesson="{{ l.slug }}"><span class="num"><b>{{ l.number }}</b>{% include icon.html name="check" %}</span><span class="name"><strong>{{ l.title }}</strong><span>{{ l.description }}</span></span><time datetime="PT{{ l.seconds }}S">{{ l.time }}</time></a></li>{% if forloop.index == 5 %}</ol></article>{% include promo.html unit="article" %}<article class="unit"><ol data-unit="{{ s.slug }}">{% endif %}{% endfor %}</ol></article>
+{% if page.next_section %}<a class="next" href="{{ page.next_section.url }}"><small>{{ t.next_section }}</small><strong>{{ page.next_section.title }}</strong>{% include icon.html name="arrow" %}</a>{% else %}<a class="next" href="{{ page.home_url }}#contents"><small>{{ t.menu }}</small><strong>{{ t.all_lessons }}</strong>{% include icon.html name="arrow" %}</a>{% endif %}
+</div><aside class="side">{% include promo.html unit="vertical" %}</aside></div>
+{% include academy.html %}
+{% include promo.html unit="multiplex" %}
+</div>

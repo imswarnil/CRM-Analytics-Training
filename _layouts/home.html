@@ -1,0 +1,34 @@
+---
+layout: base
+---
+{% assign t = page.t %}{% assign h = page.home %}
+<section class="hero"><div class="wrap">
+<div>
+<h1>{{ h.h1 }}</h1>
+<p class="lead">{{ h.lead }}</p>
+<div class="actions"><a class="button light" href="{{ page.first.url }}#play" data-continue data-label="{{ t.continue }}">{% include icon.html name="play" %}<span>{{ t.start }}</span></a><a class="button ghost" href="#contents">{{ t.all_lessons }}</a></div>
+<p class="facts">{{ page.sections.size }} {{ t.sections }} · {{ page.course_lessons }} {{ t.lessons }}</p>
+</div>
+<a class="poster" href="{{ page.first.url }}#play" aria-label="{{ t.play }}: {{ page.first.title }}"><span class="kicker">{{ t.lesson }} 1</span><strong>{{ page.first.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ page.first.time }}</time></a>
+</div></section>
+<div class="wrap">
+{% include promo.html unit="leaderboard" %}
+<section id="contents" class="contents">
+<h2>{{ h.contents }}</h2>
+<p class="lead">{{ h.contents_lead }}</p>
+{% for track in page.tracks %}<h3 class="track track-{{ track.id }}">{{ track.title }}</h3>
+{% assign has_open = false %}{% for s in track.sections %}{% if s.open %}<article class="unit" id="{{ s.slug }}">
+<header><span class="badge">{{ s.number }}</span><div><h4><a href="{{ s.url }}">{{ s.title }}</a></h4><p>{{ s.description }}</p></div><span class="meta"><span data-progress="{{ s.slug }}"></span>{{ s.lessons.size }} {{ t.lessons }} · {{ s.minutes }} {{ t.min }}</span></header>
+<ol>{% for l in s.lessons %}{% include lesson-row.html l=l %}{% endfor %}</ol>
+</article>
+{% endif %}{% endfor %}<ul class="later">
+{% for s in track.sections %}{% unless s.open %}<li id="{{ s.slug }}"><span class="badge">{{ s.number }}</span><div><h4>{{ s.title }}</h4><p>{% for v in s.videos %}<a href="{{ v.url }}" aria-label="{{ t.on_youtube }}: {{ s.title }} {{ forloop.index }}">{% include icon.html name="youtube" %}{{ v.time }}</a>{% endfor %}</p></div></li>
+{% endunless %}{% endfor %}</ul>
+{% if track.id == "start" %}{% include promo.html unit="article" %}{% elsif track.id == "design" %}{% include promo.html unit="horizontal" %}{% endif %}
+{% endfor %}</section>
+{% include academy.html %}
+<section class="split" id="faq"><h2>{{ t.faq }}</h2><div>{% for f in h.faq %}<details{% if forloop.first %} open{% endif %}><summary><h3>{{ f.q }}</h3></summary><p>{{ f.a }}</p></details>{% endfor %}</div></section>
+<section class="split" id="credits"><h2>{{ h.credit_title }}</h2><div><p>{{ h.credit_text }}</p><p>{{ t.recorded }}</p><p><a class="button" href="https://www.youtube.com/playlist?list={{ site.data.course.playlist }}">{% include icon.html name="youtube" %}{{ t.on_youtube }}</a></p></div></section>
+<section class="split" id="privacy"><h2>{{ t.privacy }}</h2><div><p>{{ h.privacy_text }}</p><p><a href="{{ site.privacy }}">{{ site.privacy | remove: "https://" }}</a></p></div></section>
+{% include promo.html unit="multiplex" %}
+</div>

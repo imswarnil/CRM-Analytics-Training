@@ -1,0 +1,41 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Writes the lesson posts a language does not have yet, translated from the
+# English ones by LibreTranslate. Posts that exist are never touched.
+#
+#   LIBRETRANSLATE_URL=http://localhost:5000 bin/translate hi es
+#
+# A machine wrote the result: read it before you publish it.
+
+require "fileutils"
+require "json"
+require "net/http"
+require "yaml"
+
+url = ENV["LIBRETRANSLATE_URL"] or abort "Set LIBRETRANSLATE_URL"
+abort "Usage: bin/translate <language> ..." if ARGV.empty?
+Dir.chdir(File.expand_path("..", __dir__))
+
+translate = lambda do |texts, target|
+  body = { q: texts, source: "en", target: target, format: "text" }
+  body[:api_key] = ENV["LIBRETRANSLATE_API_KEY"] if ENV["LIBRETRANSLATE_API_KEY"]
+  res = Net::HTTP.post(URI.join("#{url.chomp("/")}/", "translate"), JSON.generate(body), "Content-Type" => "application/json")
+  abort "LibreTranslate said #{res.code}: #{res.body[0, 200]}" unless res.is_a?(Net::HTTPSuccess)
+  JSON.parse(res.body)["translatedText"]
+end
+
+ARGV.each do |lang|
+  Dir["_posts/en/**/*.md"].sort.each do |from|
+    to = from.sub("_posts/en/", "_posts/#{lang}/")
+    next if File.exist?(to)
+
+    post = YAML.safe_load(File.read(from).split(/^---$/)[1])
+    title, description, *labels = translate.call([post["title"], post["description"], *post["moments"].map { |m| m["label"] }], lang)
+    post.merge!("title" => title, "description" => description, "lang" => lang, "permalink" => post["permalink"].sub("/en/", "/#{lang}/"))
+    post["moments"].zip(labels) { |m, label| m["label"] = label }
+    FileUtils.mkdir_p(File.dirname(to))
+    File.write(to, "#{YAML.dump(post, line_width: -1)}---\n")
+    puts "wrote #{to}"
+  end
+end

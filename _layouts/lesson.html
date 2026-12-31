@@ -1,0 +1,39 @@
+---
+layout: base
+---
+{% assign t = page.t %}{% assign s = page.section %}{% assign l = page.lesson %}{% assign n = page.next_lesson %}
+<div class="wrap page watch">
+<div class="stage">
+<div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.slug }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
+<a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s" aria-label="{{ t.play }}: {{ l.title }}"><span class="kicker">{{ s.title }}</span><strong aria-hidden="true">{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
+</div>
+<div class="bar" data-bar>
+<button class="tool" type="button" data-toggle aria-label="{{ t.pause }}">{% include icon.html name="play" %}{% include icon.html name="pause" %}</button>
+<button class="tool" type="button" data-back aria-label="{{ t.back10 }}">{% include icon.html name="back" %}</button>
+<div class="track-line"><input type="range" min="0" max="{{ l.seconds }}" value="0" step="1" aria-label="{{ l.title }}" data-seek><span class="ticks">{% for m in l.moments %}{% if m.at > 0 %}<i style="inset-inline-start:{{ m.at | times: 100.0 | divided_by: l.seconds }}%"></i>{% endif %}{% endfor %}</span></div>
+<output data-clock>0:00 / {{ l.time }}</output>
+<button class="tool text" type="button" data-speed aria-label="{{ t.speed }}">1×</button>
+<button class="tool wide-only" type="button" data-wide aria-label="{{ t.wide }}">{% include icon.html name="wide" %}</button>
+</div>
+</div>
+<div class="about">
+<nav class="crumbs"><a href="{{ page.home_url }}">{{ t.home }}</a><a href="{{ s.url }}">{{ s.title }}</a><span>{{ t.lesson }} {{ l.number }} {{ t.of }} {{ s.lessons.size }}</span></nav>
+<h1>{{ l.title }}</h1>
+<p class="lead">{{ l.description }}</p>
+<h2>{{ t.key_moments }}</h2>
+<ol class="moments">{% for m in l.moments %}<li><a href="{{ l.url }}?t={{ m.at }}" data-at="{{ m.at }}"><time>{{ m.time }}</time>{{ m.label }}</a></li>{% endfor %}</ol>
+<div class="actions"><button class="button" type="button" data-done aria-pressed="false" data-on="{{ t.done }}" data-off="{{ t.mark_done }}">{% include icon.html name="check" %}<span>{{ t.mark_done }}</span></button><button class="button" type="button" data-share data-copied="{{ t.copied }}">{% include icon.html name="link" %}<span>{{ t.share }}</span></button><a class="button" href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s">{% include icon.html name="youtube" %}{{ t.on_youtube }}</a></div>
+<p class="note">{{ t.video_by }} <a href="{{ site.channel.url }}">{{ site.channel.name }}</a>. {{ t.recorded }} <a href="{{ site.practice_org }}">{{ t.practice }}</a></p>
+{% include promo.html unit="horizontal" %}
+<nav class="pager">{% if page.previous_lesson %}<a href="{{ page.previous_lesson.url }}"><small>{{ t.previous }}</small><strong>{{ page.previous_lesson.title }}</strong></a>{% endif %}{% if n %}<a class="to-next" href="{{ n.url }}#play" data-next-card><small>{{ t.next }} <span data-count></span></small><strong>{{ n.title }}</strong></a>{% endif %}</nav>
+{% include academy.html %}
+{% include promo.html unit="multiplex" %}
+</div>
+<aside class="side">
+<div class="unit list"><header><h2><a href="{{ s.url }}">{{ s.title }}</a></h2><span class="meta"><span data-progress="{{ s.slug }}"></span></span></header>
+<ol data-unit="{{ s.slug }}">{% for x in s.lessons %}{% include lesson-row.html l=x %}{% endfor %}</ol>
+<label class="auto"><input type="checkbox" data-autoplay checked>{{ t.autoplay }}</label></div>
+<ul class="more">{% for x in page.open_sections %}{% if x.slug != s.slug %}<li><a href="{{ x.url }}">{{ x.number }}. {{ x.title }}</a></li>{% endif %}{% endfor %}<li><a href="{{ page.home_url }}#contents">{{ t.menu }}</a></li></ul>
+{% include promo.html unit="square" %}
+</aside>
+</div>

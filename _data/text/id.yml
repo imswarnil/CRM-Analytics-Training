@@ -1,0 +1,121 @@
+name: Bahasa Indonesia
+locale: id_ID
+dir: ltr
+
+ui:
+  site: CRM Analytics Training
+  skip: Langsung ke konten
+  search: Cari
+  search_placeholder: Cari pelajaran dan bagian
+  search_empty: Tidak ada pelajaran yang cocok. Coba kata yang lebih pendek.
+  language: Bahasa
+  theme: Ganti mode terang atau gelap
+  menu: Isi kursus
+  home: Beranda
+  close: Tutup
+  section: Bagian
+  sections: bagian
+  lesson: Pelajaran
+  lessons: pelajaran
+  min: mnt
+  start: Mulai pelajaran 1
+  continue: Lanjutkan dari terakhir ditonton
+  all_lessons: Lihat semua pelajaran
+  play: Putar pelajaran
+  key_moments: Momen penting
+  previous: Pelajaran sebelumnya
+  next: Pelajaran berikutnya
+  next_section: Bagian berikutnya
+  autoplay: Putar pelajaran berikutnya otomatis
+  speed: Kecepatan
+  back10: Mundur 10 detik
+  pause: Putar atau jeda
+  wide: Pemutar lebar
+  share: Salin tautan
+  copied: Tautan disalin
+  done: Selesai
+  mark_done: Tandai selesai
+  watched: Sudah ditonton
+  of: dari
+  soon: Pelajaran segera hadir
+  on_youtube: Tonton di YouTube
+  video_by: Video oleh
+  recorded: Direkam tahun 2021, saat CRM Analytics masih bernama Tableau CRM. Nama dan tampilan di org Anda bisa berbeda.
+  ad: Iklan
+  offline: Anda sedang offline. Halaman tersimpan tetap bisa dibuka, tetapi video perlu koneksi internet.
+  install: Pasang aplikasi
+  not_found: Halaman ini tidak ada
+  not_found_text: Alamatnya mungkin sudah lama atau salah ketik. Semua pelajaran ada di beranda.
+  practice: Org latihan gratis
+  github: Kode sumber di GitHub
+  privacy: Privasi
+  made_by: Situs dibuat oleh
+  faq: Tanya jawab
+
+home:
+  title: "Kursus Salesforce CRM Analytics Gratis: Belajar via Video"
+  description: "Belajar Salesforce CRM Analytics gratis. Video singkat dalam 34 bagian: dataset, recipe, dashboard, binding, SAQL, dan Einstein Discovery. Tanpa daftar."
+  h1: Kursus Salesforce CRM Analytics gratis
+  lead: Belajar CRM Analytics (dulu Tableau CRM dan Einstein Analytics) lewat video singkat. Pilih topik, lalu tekan putar. Tidak perlu akun.
+  contents: Isi kursus
+  contents_lead: 34 bagian, sesuai urutan belajar. Dua bagian pertama sudah bisa dibuka. Sisanya diputar di YouTube sampai pelajarannya siap.
+  tracks:
+    start: Mulai di sini
+    data: Ahli data
+    design: Desainer dashboard
+    ai: Einstein Discovery
+  academy_title: Siap belajar lebih jauh? Gabung CRM Analytics Academy
+  academy_text: Lanjutkan dengan praktik langsung, data contoh, dan proyek lengkap. Juga gratis.
+  academy_cta: Kunjungi Academy
+  credit_title: Siapa pembuat video ini
+  credit_text: Video dibuat oleh channel YouTube Salesforce Releases dan dibawakan oleh Ziad Fayad. Situs ini membaginya menjadi pelajaran singkat dan tidak berafiliasi dengan Salesforce.
+  privacy_text: Situs ini tidak memakai akun. Progres Anda tersimpan di browser. Google AdSense menampilkan iklan dan dapat memakai cookie, dan YouTube baru dimuat setelah Anda menekan putar.
+  faq:
+    - q: Apakah kursus CRM Analytics ini gratis?
+      a: Ya. Semua pelajaran gratis dan tanpa pendaftaran. Situs ini dibiayai oleh iklan.
+    - q: Apa itu Salesforce CRM Analytics?
+      a: CRM Analytics adalah platform analitik di dalam Salesforce. Data disimpan dalam dataset yang cepat, ditampilkan di dashboard interaktif, dan dilengkapi prediksi dari Einstein Discovery.
+    - q: Apakah CRM Analytics sama dengan Tableau CRM dan Einstein Analytics?
+      a: Ya. Produk ini awalnya bernama Wave Analytics, lalu Einstein Analytics, Tableau CRM, dan sekarang CRM Analytics. Video menyebut Tableau CRM karena direkam tahun 2021.
+    - q: Apakah saya perlu lisensi Salesforce untuk berlatih?
+      a: Tidak. Daftar org Developer Edition gratis yang sudah menyertakan CRM Analytics. Caranya ada di pelajaran pertama.
+    - q: Apakah saya harus bisa coding?
+      a: Tidak untuk memulai. Dataset, recipe, dan dashboard dibuat dengan klik. Kode baru muncul nanti, di bagian binding dan SAQL.
+    - q: Berapa lama kursus ini?
+      a: Seluruh playlist berisi sekitar 17 jam video. Dua bagian pertama sekitar 42 menit.
+
+sections:
+  crm-analytics-basics: { title: "Dasar-dasar CRM Analytics", description: "Istilah dan lapisan yang perlu Anda tahu dulu: dataset, recipe, lens, dashboard, app, dan Einstein Discovery, plus tur produknya." }
+  crm-analytics-setup: { title: "Menyiapkan CRM Analytics", description: "Beri pengguna lisensi dan izin yang tepat, pahami dua pengguna khusus, dan periksa pengaturan sebelum mulai membangun." }
+  creating-datasets: { title: "Membuat dataset" }
+  lens-and-explorations: { title: "Lens dan eksplorasi data" }
+  designing-dashboards: { title: "Mendesain dashboard" }
+  collaboration: { title: "Kolaborasi" }
+  compare-tables: { title: "Tabel perbandingan (compare table)" }
+  dashboard-actions: { title: "Aksi di dashboard" }
+  layouts-mobile-app: { title: "Layout dan aplikasi seluler" }
+  embedding-dashboards: { title: "Menyematkan dashboard" }
+  connect-data-sources: { title: "Menghubungkan sumber data" }
+  dashboard-pages: { title: "Halaman dashboard" }
+  custom-maps-geojson: { title: "Peta kustom dengan GeoJSON" }
+  analytics-apps: { title: "Aplikasi analitik" }
+  technical-terms: { title: "Istilah teknis" }
+  data-sync: { title: "Sinkronisasi data (data sync)" }
+  recipes-data-prep: { title: "Recipe untuk menyiapkan data" }
+  dataflow-editor: { title: "Editor dataflow" }
+  multi-value-lookup: { title: "Lookup multinilai" }
+  dataset-fields-xmd: { title: "Field dataset dan XMD" }
+  dataset-security: { title: "Keamanan dataset" }
+  migration-encryption-sdk: { title: "Migrasi, enkripsi, dan SDK" }
+  project-best-practices: { title: "Praktik terbaik proyek" }
+  bindings: { title: "Binding di dashboard" }
+  saql: { title: "Query SAQL" }
+  performance-tips: { title: "Tips meningkatkan performa" }
+  einstein-prediction-builder: { title: "Belajar Einstein Prediction Builder" }
+  einstein-discovery-intro: { title: "Pengenalan Einstein Discovery" }
+  einstein-discovery-stories: { title: "Story di Einstein Discovery" }
+  deploy-predictions: { title: "Men-deploy prediksi" }
+  model-manager: { title: "Mengelola model di Model Manager" }
+  advanced-einstein-discovery: { title: "Einstein Discovery tingkat lanjut" }
+  story-statistics: { title: "Statistik di balik story" }
+  einstein-discovery-reports: { title: "Einstein Discovery untuk laporan" }

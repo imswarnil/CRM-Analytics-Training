@@ -1,0 +1,121 @@
+name: English
+locale: en_US
+dir: ltr
+
+ui:
+  site: CRM Analytics Training
+  skip: Skip to content
+  search: Search
+  search_placeholder: Search lessons and sections
+  search_empty: No lesson matches that. Try a shorter word.
+  language: Language
+  theme: Switch light or dark
+  menu: Course contents
+  home: Home
+  close: Close
+  section: Section
+  sections: sections
+  lesson: Lesson
+  lessons: lessons
+  min: min
+  start: Start lesson 1
+  continue: Continue where you stopped
+  all_lessons: See all lessons
+  play: Play lesson
+  key_moments: Key moments
+  previous: Previous lesson
+  next: Next lesson
+  next_section: Next section
+  autoplay: Play the next lesson automatically
+  speed: Speed
+  back10: Back 10 seconds
+  pause: Play or pause
+  wide: Wide player
+  share: Copy link
+  copied: Link copied
+  done: Done
+  mark_done: Mark as done
+  watched: Watched
+  of: of
+  soon: Lessons coming soon
+  on_youtube: Watch on YouTube
+  video_by: Video by
+  recorded: Recorded in 2021, when CRM Analytics was called Tableau CRM. Names and screens in your org can look different.
+  ad: Advertisement
+  offline: You are offline. Saved pages still open, but videos need a connection.
+  install: Install app
+  not_found: This page does not exist
+  not_found_text: The address may be old or mistyped. Every lesson is on the home page.
+  practice: Free practice org
+  github: Source code on GitHub
+  privacy: Privacy
+  made_by: Site made by
+  faq: Questions and answers
+
+home:
+  title: "CRM Analytics Training Free: Learn Salesforce CRM Analytics"
+  description: "Free CRM Analytics training in short videos. Learn Salesforce CRM Analytics (CRMA, formerly Tableau CRM and Einstein Analytics) from first dataset to SAQL."
+  h1: Free Salesforce CRM Analytics training
+  lead: Learn Salesforce CRM Analytics (CRMA), formerly Tableau CRM and Einstein Analytics, in short video lessons. Pick a topic and press play. No account needed.
+  contents: Course contents
+  contents_lead: 34 sections, in learning order. Open the first two now. The rest play on YouTube until their lessons are ready.
+  tracks:
+    start: Start here
+    data: Data expert
+    design: Dashboard designer
+    ai: Einstein Discovery
+  academy_title: Ready for more? Join CRM Analytics Academy
+  academy_text: Go further with hands-on lessons, sample data and full projects. Also free.
+  academy_cta: Visit the Academy
+  credit_title: Who made these videos
+  credit_text: The videos are by the Salesforce Releases channel on YouTube, presented by Ziad Fayad. This site splits them into short lessons and is not affiliated with Salesforce.
+  privacy_text: This site has no accounts. Your progress stays in your browser. Google AdSense shows ads and may use cookies, and YouTube loads only after you press play.
+  faq:
+    - q: Is this CRM Analytics training free?
+      a: Yes. Every lesson is free and there is no sign-up. Ads pay for the site.
+    - q: What is Salesforce CRM Analytics?
+      a: CRM Analytics is the analytics platform inside Salesforce. It stores data in fast datasets, shows it in interactive dashboards and adds predictions with Einstein Discovery.
+    - q: Is this also Tableau CRM training and Einstein Analytics training?
+      a: Yes. They are older names of the same product. It started as Wave Analytics, then became Einstein Analytics, Tableau CRM and now CRM Analytics, or CRMA for short. The videos say Tableau CRM because they were recorded in 2021.
+    - q: Do I need a Salesforce license to practise?
+      a: No. Sign up for a free Developer Edition org with CRM Analytics included. The first lesson shows how.
+    - q: Do I need to know how to code?
+      a: Not to begin. Datasets, recipes and dashboards are built by clicking. Code appears later, in the bindings and SAQL sections.
+    - q: How long does the course take?
+      a: The full playlist is about 17 hours of video. The first two sections take about 42 minutes.
+
+sections:
+  crm-analytics-basics: { title: CRM Analytics basics, description: "The words and layers you need first: datasets, recipes, lenses, dashboards, apps and Einstein Discovery, with a tour of the product." }
+  crm-analytics-setup: { title: CRM Analytics setup, description: "Give users the right license and permissions, understand the two special users, and check the settings before you build." }
+  creating-datasets: { title: Creating datasets }
+  lens-and-explorations: { title: Lenses and explorations }
+  designing-dashboards: { title: Designing dashboards }
+  collaboration: { title: Collaboration }
+  compare-tables: { title: Compare tables }
+  dashboard-actions: { title: Dashboard actions }
+  layouts-mobile-app: { title: Layouts and mobile app }
+  embedding-dashboards: { title: Embedding dashboards }
+  connect-data-sources: { title: Connecting data sources }
+  dashboard-pages: { title: Dashboard pages }
+  custom-maps-geojson: { title: Custom maps with GeoJSON }
+  analytics-apps: { title: Analytics apps }
+  technical-terms: { title: Technical terms }
+  data-sync: { title: Data sync }
+  recipes-data-prep: { title: Recipes for data prep }
+  dataflow-editor: { title: Dataflow editor }
+  multi-value-lookup: { title: Multi-value lookup }
+  dataset-fields-xmd: { title: Dataset fields and XMD }
+  dataset-security: { title: Dataset security }
+  migration-encryption-sdk: { title: "Migration, encryption and SDK" }
+  project-best-practices: { title: Project best practices }
+  bindings: { title: Bindings }
+  saql: { title: SAQL queries }
+  performance-tips: { title: Performance tips }
+  einstein-prediction-builder: { title: Einstein Prediction Builder }
+  einstein-discovery-intro: { title: Introduction to Einstein Discovery }
+  einstein-discovery-stories: { title: Einstein Discovery stories }
+  deploy-predictions: { title: Deploying predictions }
+  model-manager: { title: Model Manager }
+  advanced-einstein-discovery: { title: Advanced Einstein Discovery }
+  story-statistics: { title: Statistics behind stories }
+  einstein-discovery-reports: { title: Einstein Discovery for reports }

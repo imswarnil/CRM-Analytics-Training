@@ -1,0 +1,32 @@
+title: CRM Analytics Training
+url: https://crm-analytics-training.imswarnil.com
+baseurl: ""
+
+author:
+  name: Swarnil Singhai
+  url: https://imswarnil.com
+github: https://github.com/imswarnil/CRM-Analytics-Training
+channel:
+  name: Salesforce Releases
+  url: https://www.youtube.com/@SalesforceReleases
+presenter: Ziad Fayad
+practice_org: https://trailhead.salesforce.com/promo/orgs/analytics-de
+# The promotion shown on every page. Empty hides it.
+academy: https://crmanalytics.imswarnil.com
+privacy: https://imswarnil.com/privacy/
+
+# Order of the language menu. Each needs _data/text/<code>.yml.
+languages: [en, zh, hi, es, ar, fr, bn, pt, ru, id]
+default_language: en
+
+# Units in _data/ads.yml. Empty turns ads off.
+adsense: ca-pub-1291242080282540
+# Content of the google-site-verification tag for Search Console.
+google_verification: ""
+
+sass:
+  style: compressed
+strict_front_matter: true
+liquid:
+  error_mode: strict
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, bin, vendor]
