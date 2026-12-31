@@ -19,6 +19,8 @@ default_language: en
 
 # Units in _data/ads.yml. Empty turns ads off.
 adsense: ca-pub-1291242080282540
+# Google Analytics stream of this site. Empty turns counting off.
+analytics: G-QE44W88PM4
 # Content of the google-site-verification tag for Search Console.
 google_verification: ""
 

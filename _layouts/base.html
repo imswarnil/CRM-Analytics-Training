@@ -11,7 +11,12 @@
 {% endif %}<meta name="robots" content="{% if page.noindex %}noindex, {% endif %}max-image-preview:large, max-video-preview:-1, max-snippet:-1">
 {% if site.google_verification != "" %}<meta name="google-site-verification" content="{{ site.google_verification }}">
 {% endif %}<meta name="google-adsense-account" content="{{ site.adsense }}">
-{% assign image = page.image | default: "/assets/img/og.png" | prepend: site.url %}<meta property="og:site_name" content="{{ site.title }}">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+{% if site.analytics != "" %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('js',new Date());gtag('config','{{ site.analytics }}',{cookie_domain:location.hostname{% if page.section %},content_group:'{{ page.lang }}'{% endif %}});
+if(!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id={{ site.analytics }}';document.head.append(g)}</script>
+{% endif %}{% assign image = page.image | default: "/assets/img/og.png" | prepend: site.url %}<meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">

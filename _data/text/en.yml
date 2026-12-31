@@ -97,7 +97,7 @@ home:
     blogger: "Rikke Hovgaard's blog, with hundreds of articles on CRM Analytics and Einstein Discovery."
     play: "Pete Lyons shows CRM Analytics and SAQL step by step on YouTube."
     tossell: "Mark Tossell's blog, with ideas from a self-taught analytics engineer."
-  privacy_text: This site has no accounts. Your progress stays in your browser. Google AdSense shows ads and may use cookies, and YouTube loads only after you press play.
+  privacy_text: "This site has no accounts. Your progress stays in your browser. Google AdSense shows ads and may use cookies, and YouTube loads only after you press play. Google Analytics counts visits; in Europe it sets cookies only if you agree."
   faq:
     - q: Is this CRM Analytics training free?
       a: Yes. Every lesson is free and there is no sign-up. Ads pay for the site.

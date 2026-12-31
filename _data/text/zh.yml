@@ -97,7 +97,7 @@ home:
     blogger: "Rikke Hovgaard 的博客，有数百篇关于 CRM Analytics 和 Einstein Discovery 的文章。"
     play: "Pete Lyons 在 YouTube 上一步步演示 CRM Analytics 和 SAQL。"
     tossell: "Mark Tossell 的博客，分享一位自学成才的分析工程师的思路。"
-  privacy_text: 本站没有账号系统，学习进度只保存在您的浏览器中。Google AdSense 会展示广告，并可能使用 Cookie；YouTube 只在您点击播放后才会加载。
+  privacy_text: "本站没有账号系统，学习进度只保存在您的浏览器中。Google AdSense 会展示广告，并可能使用 Cookie；YouTube 只在您点击播放后才会加载。Google Analytics 用于统计访问量；在欧洲，只有在您同意后才会使用 Cookie。"
   faq:
     - q: 这套 CRM Analytics 培训是免费的吗？
       a: 是的。所有课程都免费，也无需注册。网站靠广告维持运营。
