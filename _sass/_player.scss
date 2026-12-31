@@ -55,6 +55,7 @@
 }
 .speed { padding: 0; select { height: 2.5rem; padding: 0 .5rem; border: 0; border-radius: 8px; background: none; color: inherit; font: 600 .875rem/1 inherit; font-family: inherit; appearance: none; text-align: center; cursor: pointer; } option { background: var(--card); color: var(--ink); } }
 // After the last second: what comes next. YouTube's frame is stopped and out of sight.
+.player.is-ours { cursor: pointer; iframe { pointer-events: none; } }
 .player.is-ended iframe { visibility: hidden; }
 .ended {
   position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; gap: .75rem; padding: 1rem; color: #fff; text-align: center; background: var(--deep) radial-gradient(80% 120% at 0 100%, #0b5cab, transparent 70%);

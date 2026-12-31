@@ -118,7 +118,7 @@
       const reveal = () => { box.classList.remove('is-loading'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
       player = new YT.Player(holder, {
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
-        playerVars: { autoplay: 1, controls: 0, disablekb: 1, start: Math.floor(start + from), end, rel: 0, iv_load_policy: 3, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
+        playerVars: { autoplay: 1, controls: 0, disablekb: 1, start: Math.floor(start + from), rel: 0, iv_load_policy: 3, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
         events: {
           onReady: () => {
             ready = true
@@ -128,11 +128,13 @@
             // Always with sound. A browser that does not allow that yet shows YouTube's play button instead.
             setTimeout(reveal, 4000)
           },
-          onApiChange: captions,
+          onApiChange: () => { lang === 'en' ? player.setOption('captions', 'track', {}) : captions() },
           onError: () => { location.href = link },
           onStateChange: e => {
             const on = e.data === YT.PlayerState.PLAYING
             bar.classList.toggle('is-playing', on)
+            // From the first picture on, the page takes the mouse. YouTube shows its title and other videos only to a mouse over its frame.
+            if (on) box.classList.add('is-ours')
             clearInterval(timer)
             if (on) {
               reveal()
@@ -220,6 +222,7 @@
     else full.hidden = true
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })
     $('[data-toggle]').addEventListener('click', toggle)
+    box.addEventListener('click', e => { if (e.target === box && ready && !finished) toggle() })
     $$('[data-jump]').forEach(b => b.addEventListener('click', () => jump(+b.dataset.jump)))
     seek.addEventListener('input', () => { dragging = true; clock.textContent = time(+seek.value); bar.style.setProperty('--at', seek.value / length) })
     seek.addEventListener('change', () => { dragging = false; play(Math.min(+seek.value, length - 1)) })
