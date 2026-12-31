@@ -30,6 +30,8 @@ ui:
   autoplay: "Putar pelajaran berikutnya otomatis"
   speed: "Kecepatan"
   back10: "Mundur 10 detik"
+  forward10: "Maju 10 detik"
+  mute: "Nyalakan atau matikan suara"
   pause: "Putar atau jeda"
   wide: "Pemutar lebar"
   share: "Salin tautan"

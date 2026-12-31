@@ -30,6 +30,8 @@ ui:
   autoplay: Play the next lesson automatically
   speed: Speed
   back10: Back 10 seconds
+  forward10: "Forward 10 seconds"
+  mute: "Sound on or off"
   pause: Play or pause
   wide: Wide player
   share: Copy link

@@ -30,6 +30,8 @@ ui:
   autoplay: 自动播放下一课
   speed: 播放速度
   back10: 后退 10 秒
+  forward10: "前进 10 秒"
+  mute: "打开或关闭声音"
   pause: 播放或暂停
   wide: 宽屏播放
   share: 复制链接

@@ -24,7 +24,7 @@ and hard to find, so I built this site to help more people discover them.
 - **Notes** for every lesson, for people who would rather read
 - **Interview questions** with short answers
 - **Snippets** of SAQL, bindings and JSON where they help
-- **A player for lessons:** the timeline shows only this lesson, from 0:00 to its end, cut into its key moments. When it ends, the lesson is marked as done and the next one starts by itself. Speed, full screen, audio track and captions are one press away
+- **A player for lessons:** the timeline shows only this lesson, from 0:00 to its end, with small marks where a key moment starts. Every button says what it does, and most have a key. When it ends, the lesson is marked as done and the next one starts by itself. Speed, full screen, audio track and captions are one press away
 - **Share and Ask AI:** send a lesson to a friend, or open it in ChatGPT, Claude or Perplexity with a ready question
 - **10 languages** for the site: English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, Bahasa Indonesia.
   Sections 1 and 2 are fully translated; the others are in English for now

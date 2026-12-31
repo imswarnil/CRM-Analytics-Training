@@ -79,20 +79,17 @@
     const seek = $('[data-seek]')
     const clock = $('[data-clock]')
     const auto = $('[data-autoplay]')
-    const speeds = [1, 1.25, 1.5, 1.75, 2, 0.75]
+    const speeds = [0.75, 1, 1.25, 1.5, 1.75, 2]
     let speed = store.get('speed', 1)
-    let player, ready, loading, timer, finished = false, dragging = false, controls = 0
+    let player, ready, loading, timer, finished = false, dragging = false, controls = 0, muted = false
     const time = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
     const at = () => Math.min(Math.max(player.getCurrentTime() - start, 0), length)
-    const segments = $$('.segments li')
     const link = $('[data-play]').href
     const ended = $('[data-ended]')
     const show = s => {
-      segments.forEach(e => e.style.setProperty('--done', Math.min(Math.max((s - e.dataset.from) / (e.dataset.to - e.dataset.from), 0), 1)))
       clock.textContent = time(s)
       seek.setAttribute('aria-valuetext', `${time(s)} / ${time(length)}`)
-      seek.style.setProperty('--at', s / length)
-      if (!dragging) seek.value = s
+      if (!dragging) { seek.value = s; bar.style.setProperty('--at', s / length) }
       const marks = $$('[data-at]')
       const now = marks.filter(m => +m.dataset.at <= s).pop()
       marks.forEach(m => m.classList.toggle('is-now', m === now))
@@ -126,7 +123,7 @@
         events: {
           onReady: () => {
             ready = true
-            player.unMute()
+            muted ? player.mute() : player.unMute()
             player.setPlaybackRate(speed)
             player.playVideo()
             // Always with sound. A browser that does not allow that yet shows YouTube's play button instead.
@@ -143,7 +140,7 @@
               cancel()
               ahead()
               if (at() < length - 1.5) finished = false
-              timer = setInterval(() => { show(at()); if (player.getCurrentTime() >= end) finish() }, 250)
+              timer = setInterval(() => { show(at()); if (player.isMuted() !== muted) quiet(player.isMuted()); if (player.getCurrentTime() >= end) finish() }, 250)
             }
             if (e.data === YT.PlayerState.ENDED) finish()
           }
@@ -187,15 +184,31 @@
     }
     const jump = by => ready && play(Math.min(Math.max(at() + by, 0), length - 1))
     const rate = $('[data-speed]')
-    const label = () => { rate.textContent = `${speed}×`; rate.setAttribute('aria-label', `${rate.dataset.label} ${speed}×`) }
-    label()
-    rate.addEventListener('click', () => {
-      speed = speeds[(speeds.indexOf(speed) + 1) % speeds.length]
+    if (!speeds.includes(speed)) speed = 1
+    rate.value = speed
+    rate.addEventListener('change', () => {
+      speed = +rate.value
       store.set('speed', speed)
-      label()
       if (ready) player.setPlaybackRate(speed)
     })
-    segments.forEach(e => e.addEventListener('click', () => play(+e.dataset.from)))
+    const sound = $('[data-mute]')
+    const quiet = on => { muted = on; sound.setAttribute('aria-pressed', on) }
+    const mute = () => { quiet(!muted); if (ready) muted ? player.mute() : player.unMute() }
+    sound.addEventListener('click', mute)
+    // What is at this place of the bar: the time and the key moment.
+    const peek = $('[data-peek]')
+    const moments = $$('.timeline [data-at]').map(a => ({ at: +a.dataset.at, label: $('strong', a).textContent }))
+    seek.addEventListener('pointermove', e => {
+      const r = seek.getBoundingClientRect()
+      const p = Math.min(Math.max((e.clientX - r.left - 8) / (r.width - 16), 0), 1)
+      const s = p * length
+      const m = moments.filter(x => x.at <= s).pop()
+      peek.textContent = m ? `${time(s)} · ${m.label}` : time(s)
+      peek.hidden = false
+      const half = peek.offsetWidth / 2
+      peek.style.left = `${Math.min(Math.max(8 + p * (r.width - 16), half), r.width - half)}px`
+    })
+    for (const x of ['pointerleave', 'pointerup', 'pointercancel']) seek.addEventListener(x, () => { peek.hidden = true })
     // Get the player ready as soon as a hand moves towards it.
     $('[data-play]').addEventListener('pointerenter', () => {
       document.head.append(Object.assign(document.createElement('link'), { rel: 'preconnect', href: 'https://www.youtube-nocookie.com' }))
@@ -221,8 +234,8 @@
     else full.hidden = true
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })
     $('[data-toggle]').addEventListener('click', toggle)
-    $('[data-back]').addEventListener('click', () => jump(-10))
-    seek.addEventListener('input', () => { dragging = true; clock.textContent = time(+seek.value) })
+    $$('[data-jump]').forEach(b => b.addEventListener('click', () => jump(+b.dataset.jump)))
+    seek.addEventListener('input', () => { dragging = true; clock.textContent = time(+seek.value); bar.style.setProperty('--at', seek.value / length) })
     seek.addEventListener('change', () => { dragging = false; play(Math.min(+seek.value, length - 1)) })
     $$('[data-at]').forEach(a => a.addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play(+a.dataset.at) } }))
     $('[data-wide]').addEventListener('click', () => { const on = root.classList.toggle('is-wide'); try { localStorage.wide = on ? '1' : '0' } catch { /* private mode */ } })
@@ -235,10 +248,11 @@
     auto.checked = store.get('autoplay', true)
     auto.addEventListener('change', () => { store.set('autoplay', auto.checked); if (!auto.checked) cancel() })
     document.addEventListener('keydown', e => {
-      if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, button, a, summary, dialog, pre')) return
+      if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, select, button, a, summary, dialog, pre')) return
       if (e.key === 'k' || e.key === ' ') { e.preventDefault(); toggle() }
       if (e.key === 'j') jump(-10)
       if (e.key === 'l') jump(10)
+      if (e.key === 'm') mute()
       if (e.key === 'f') full.click()
     })
     const t = parseInt(new URLSearchParams(location.search).get('t'), 10)

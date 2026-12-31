@@ -20,19 +20,39 @@
 @media (max-height: 30rem) { .stage { position: static; } }
 @media (min-width: 64rem) { .stage { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--card); .bar { border: 0; } } .stage + .about { padding-top: 1rem; } }
 // On low screens YouTube adds bars at the sides instead.
-.player { position: relative; aspect-ratio: 16 / 9; width: 100%; max-height: calc(100dvh - 8rem); min-height: 12rem; overflow: hidden; background: #000; @media (min-width: 64rem) { max-height: max(20rem, calc(100dvh - 16rem)); } .poster { border-radius: 0; position: absolute; inset: 0; z-index: 1; aspect-ratio: auto; padding: clamp(1rem, 3%, 2rem); } iframe { display: block; width: 100%; height: 100%; border: 0; } }
+.player { position: relative; aspect-ratio: 16 / 9; width: 100%; max-height: calc(100dvh - 8rem); min-height: 12rem; overflow: hidden; background: #000; @media (min-width: 64rem) { max-height: max(20rem, calc(100dvh - 17.75rem)); } .poster { border-radius: 0; position: absolute; inset: 0; z-index: 1; aspect-ratio: auto; padding: clamp(1rem, 3%, 2rem); } iframe { display: block; width: 100%; height: 100%; border: 0; } }
 .bar {
-  display: flex; align-items: center; gap: .25rem; padding: .25rem .5rem; background: var(--card); border-bottom: 1px solid var(--line); direction: ltr;
-  output, time { min-width: 2.75rem; text-align: center; font-size: .875rem; color: var(--ink2); }
-  output { color: var(--ink); font-weight: 600; }
+  position: relative; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: .125rem; padding: 0 .5rem .375rem; background: var(--card); border-bottom: 1px solid var(--line); direction: ltr;
+  .clock { margin-inline: .5rem auto; font-size: .875rem; color: var(--ink2); font-variant-numeric: tabular-nums; white-space: nowrap; output { color: var(--ink); font-weight: 600; } }
   [aria-pressed="true"] { background: var(--tint); color: var(--link); }
-  .text { font-weight: 600; font-size: .875rem; }
-  [data-toggle] .icon:last-child, &.is-playing [data-toggle] .icon:first-child { display: none; }
-  &.is-playing [data-toggle] .icon:last-child { display: block; }
+  [data-toggle] .icon:last-child, &.is-playing [data-toggle] .icon:first-child, [data-mute] .icon:last-child, [data-mute][aria-pressed="true"] .icon:first-child { display: none; }
+  &.is-playing [data-toggle] .icon:last-child, [data-mute][aria-pressed="true"] .icon:last-child { display: block; }
   @media (max-width: 63.99rem) { .wide-only { display: none; } }
 }
-.bar input[type="range"] { flex: 1; min-width: 3rem; height: 2.75rem; margin: 0; accent-color: var(--signal); }
-.segments { display: flex; gap: 3px; direction: ltr; background: var(--card); li { position: relative; flex: 1 1 0; height: 1rem; cursor: pointer; } li::before, i { content: ""; position: absolute; inset: 5px 0; border-radius: 3px; background: var(--line); } i { right: auto; width: calc(var(--done, 0) * 100%); background: var(--signal); } li:hover::before { background: var(--sky); } }
+// One line for the lesson. Small notches show where a key moment starts.
+.seek {
+  --x: calc(8px + var(--at, 0) * (100% - 16px)); position: relative; flex: 0 0 100%; height: 1.75rem;
+  .track { position: absolute; inset: 0 .5rem; margin-block: auto; height: 5px; border-radius: 3px; background: linear-gradient(var(--signal) 0 0) 0 / calc(var(--at, 0) * 100%) 100% no-repeat var(--line); transition: height .12s; }
+  i { position: absolute; top: 0; bottom: 0; left: calc(7px + var(--p) * (100% - 16px)); width: 2px; height: 9px; margin-block: auto; background: var(--card); }
+  &:hover .track { height: 7px; }
+  input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: none; appearance: none; cursor: pointer; touch-action: pan-y; &:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; border-radius: 6px; } }
+  input::-webkit-slider-runnable-track { background: none; }
+  input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; border: 3px solid var(--card); border-radius: 50%; background: var(--signal); box-shadow: 0 0 0 1px var(--signal); }
+  input::-moz-range-thumb { box-sizing: border-box; width: 16px; height: 16px; border: 3px solid var(--card); border-radius: 50%; background: var(--signal); box-shadow: 0 0 0 1px var(--signal); }
+}
+.peek, .bar [data-tip]::after { position: absolute; z-index: 5; bottom: calc(100% + .375rem); width: max-content; padding: .3125rem .625rem; border-radius: 6px; background: #001639; color: #fff; font-size: .8125rem; font-weight: 500; line-height: 1.4; pointer-events: none; }
+.peek { max-width: 90%; transform: translateX(-50%); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+// What a button does, and its key.
+.bar [data-tip] {
+  position: relative;
+  &::after { content: attr(data-tip); left: 50%; max-width: 15rem; transform: translateX(-50%); white-space: normal; text-align: center; visibility: hidden; opacity: 0; }
+  &[data-key]::after { content: attr(data-tip) " (" attr(data-key) ")"; }
+  &:is([data-toggle], [data-jump="-10"])::after { left: 0; transform: none; }
+  &:is([data-gear], [data-full], [data-wide])::after { left: auto; right: 0; transform: none; }
+  &:focus-visible::after, &:has(:focus-visible)::after { visibility: visible; opacity: 1; }
+  @media (hover: hover) { &:hover::after { visibility: visible; opacity: 1; transition: opacity .12s .25s; } }
+}
+.speed { padding: 0; select { height: 2.75rem; padding: 0 .5rem; border: 0; border-radius: 8px; background: none; color: inherit; font: 600 .875rem/1 inherit; font-family: inherit; appearance: none; text-align: center; cursor: pointer; } option { background: var(--card); color: var(--ink); } }
 // After the last second: what comes next. YouTube's frame is stopped and out of sight.
 .player.is-ended iframe { visibility: hidden; }
 .ended {
@@ -74,7 +94,7 @@
   time { color: var(--link); font-weight: 700; span { font-weight: 500; } } strong { font-weight: 600; } .length { color: var(--ink2); font-size: .875rem; font-variant-numeric: tabular-nums; }
   @media (max-width: 30rem) { a { grid-template-columns: 1fr auto; padding-inline: .625rem; } strong { grid-row: 2; grid-column: 1 / -1; } }
 }
-@media (max-width: 30rem) { .bar { gap: 0; padding-inline: .125rem; .tool { min-width: 2.5rem; } output, time { min-width: 2.25rem; } } }
+@media (max-width: 40rem) { .bar { gap: 0; padding-inline: .25rem; .roomy { display: none; } .tool { min-width: 2.25rem; padding-inline: .25rem; } .clock { margin-inline-start: .25rem; } } }
 
 .channel { font-weight: 600; img { border-radius: 50%; margin-inline-start: -.375rem; } }
 .notes { p, ol, ul { max-width: 65ch; margin-bottom: .875rem; } h3 { margin-block: 1.25rem .5rem; font-size: 1.0625rem; } ol { padding-inline-start: 1.5rem; list-style: decimal; } ul:not(.links) { padding-inline-start: 1.25rem; list-style: disc; } li { margin-bottom: .375rem; } code { padding: .0625rem .3125rem; border-radius: 4px; background: var(--tint); font-size: .9em; } }

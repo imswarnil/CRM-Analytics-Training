@@ -30,6 +30,8 @@ ui:
   autoplay: Lire automatiquement la leçon suivante
   speed: Vitesse
   back10: Reculer de 10 secondes
+  forward10: "Avancer de 10 secondes"
+  mute: "Activer ou couper le son"
   pause: Lecture ou pause
   wide: Lecteur large
   share: Copier le lien

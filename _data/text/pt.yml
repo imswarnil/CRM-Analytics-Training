@@ -30,6 +30,8 @@ ui:
   autoplay: Reproduzir a próxima aula automaticamente
   speed: Velocidade
   back10: Voltar 10 segundos
+  forward10: "Avançar 10 segundos"
+  mute: "Ligar ou desligar o som"
   pause: Reproduzir ou pausar
   wide: Player amplo
   share: Copiar link
