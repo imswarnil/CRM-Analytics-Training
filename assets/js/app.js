@@ -281,11 +281,22 @@
   if (side) {
     const state = () => side.setAttribute('aria-expanded', !root.classList.contains('is-wide'))
     state()
-    side.addEventListener('click', () => {
+    const turn = () => {
       const closed = root.classList.toggle('is-wide')
       try { localStorage.wide = closed ? '1' : '0' } catch { /* private mode */ }
       state()
-      if (!closed) toHere()
+      toHere()
+    }
+    side.addEventListener('click', turn)
+    // In the closed panel a section is only an icon: a press opens the panel at that section.
+    const tree = $('[data-tree]')
+    tree.addEventListener('click', e => {
+      const section = e.target.closest('summary')?.parentElement
+      if (!section || !root.classList.contains('is-wide') || !matchMedia('(min-width: 64rem)').matches) return
+      e.preventDefault()
+      turn()
+      section.open = true
+      tree.scrollTop = section.offsetTop - 56
     })
   }
 

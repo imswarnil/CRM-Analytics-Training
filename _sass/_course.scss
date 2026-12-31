@@ -133,8 +133,6 @@
   header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; height: 3rem; padding-inline: 1rem; background: var(--card); border-bottom: 1px solid var(--line); span { color: var(--ink2); font-size: .875rem; } }
   h2 { font-size: 1rem; margin-inline-end: auto; }
   [data-side] { margin-inline: .5rem -.5rem; .icon { [dir="rtl"] & { transform: scaleX(-1); } } @media (max-width: 63.99rem) { display: none; } }
-  // Closed: a narrow strip with only the button that opens it again.
-  .is-wide & { @media (min-width: 64rem) { overflow: hidden; > :not(header), header > :not(button) { display: none; } header { justify-content: center; padding: 0; border: 0; } [data-side] { margin: 0; } } }
   .group { padding: 1rem 1rem .375rem; color: var(--ink2); font-size: .8125rem; font-weight: 600; }
   summary { display: flex; align-items: center; gap: .625rem; min-height: 2.75rem; padding-inline: 1rem; cursor: pointer; list-style: none; font-weight: 500; font-size: .90625rem; &::-webkit-details-marker { display: none; } &:hover { background: var(--tint); } > span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } b { color: var(--ink2); font-weight: 600; } .icon { color: var(--link); } .icon-chevron-down { width: 1rem; color: var(--ink2); } }
   details[open] > summary .icon-chevron-down { transform: rotate(180deg); }
@@ -147,6 +145,16 @@
     time { color: var(--ink2); font-size: .8125rem; } &:hover { background: var(--tint); }
     &[aria-current] { background: var(--tint); border-color: var(--signal); font-weight: 700; i, time { color: var(--link); } }
     &.is-done i { color: var(--teal); &::after { content: " ✓"; } }
+  }
+}
+// Closed: a narrow strip with the icon of every section. A press on one opens the panel there.
+@media (min-width: 64rem) {
+  .is-wide .tree {
+    scrollbar-width: none; header { justify-content: center; padding: 0; > :not(button) { display: none; } } [data-side] { margin: 0; }
+    ol, .tree-promo, .icon-chevron-down { display: none; }
+    .group { height: 1px; margin: .5rem .75rem; padding: 0; overflow: hidden; background: var(--line); color: transparent; &:first-of-type { display: none; } }
+    summary { position: relative; justify-content: center; padding: 0; > span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); } }
+    .is-here > summary { background: var(--tint); box-shadow: inset 3px 0 var(--signal); [dir="rtl"] & { box-shadow: inset -3px 0 var(--signal); } }
   }
 }
 .tree-promo { margin: 1rem 0; padding-inline: .125rem; text-align: center; p { text-align: start; padding-inline: .875rem; } }

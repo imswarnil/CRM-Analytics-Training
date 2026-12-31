@@ -1,7 +1,7 @@
 {% assign t = page.t %}<nav class="tree" aria-label="{{ t.menu }}" data-tree>
 <header><h2>{{ t.menu }}</h2><span data-total="{{ page.course_lessons }}"></span><button class="tool" type="button" data-side aria-expanded="true" aria-label="{{ t.sidebar }}" title="{{ t.sidebar }}">{% include icon.html name="panel-left" %}</button></header>
 {% for track in page.tracks %}<p class="group">{{ track.title }}</p>
-{% for s in track.sections %}<details{% if s.slug == page.section.slug %} open class="is-here"{% endif %}><summary>{% include icon.html name=s.icon %}<span><b>{{ s.number }}</b> {{ s.title }}</span>{% include icon.html name="chevron-down" %}</summary>
+{% for s in track.sections %}<details{% if s.slug == page.section.slug %} open class="is-here"{% endif %}><summary title="{{ s.number }}. {{ s.title | escape }}">{% include icon.html name=s.icon %}<span><b>{{ s.number }}</b> {{ s.title }}</span>{% include icon.html name="chevron-down" %}</summary>
 <ol>{% for l in s.lessons %}<li><a href="{{ l.url }}" data-lesson="{{ l.key }}"{% if l.lang != page.lang %} hreflang="en"{% endif %}{% if l.key == page.lesson.key %} aria-current="page"{% endif %}><i>{{ l.label }}</i><span title="{{ l.title | escape }}">{{ l.nav }}</span><time>{{ l.time }}</time></a></li>
 {% endfor %}{% unless s.open %}{% for v in s.videos %}<li><a href="{{ v.url }}"><i>{% include icon.html name="youtube" %}</i><span>{{ t.on_youtube }}</span><time>{{ v.time }}</time></a></li>{% endfor %}{% endunless %}</ol></details>
 {% endfor %}{% include promo.html unit="small" class="tree-promo" %}
