@@ -65,7 +65,6 @@ ui:
   player_settings: "音轨、字幕和画质"
   full_screen: "全屏"
   dubbed_in: "本视频还提供以下语言的音频"
-  unmute: "打开声音"
   copy: "复制"
   copied_code: "已复制"
   sidebar: "显示或隐藏课程目录"
@@ -113,7 +112,7 @@ home:
     - q: 需要会写代码吗？
       a: 入门阶段不需要。数据集、配方和仪表板都可以通过点击完成。后面的绑定和 SAQL 章节才会用到代码。
     - q: 学完整套课程要多久？
-      a: 完整播放列表约 17 小时，前两章约 42 分钟。
+      a: "共 300 节课，约 16 小时视频。大多数课程只有两到五分钟，每天学一点就好。"
 
 sections:
   crm-analytics-basics: { title: CRM Analytics 入门基础, description: "先掌握必备的术语和层次：数据集、配方、透镜、仪表板、应用程序和 Einstein Discovery，并快速浏览整个产品。" }

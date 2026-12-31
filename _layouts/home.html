@@ -31,7 +31,7 @@ layout: base
 {% else %}<div class="h-wait" id="{{ s.slug }}"><span class="h-ico">{% include icon.html name=s.icon %}</span><h4><b>{{ s.number }}</b>{{ s.title }}</h4><p>{% for v in s.videos %}<a href="{{ v.url }}" aria-label="{{ s.title }}, {{ v.time }}, {{ t.on_youtube }}">{% include icon.html name="youtube" %}{{ v.time }}</a>{% endfor %}</p></div>
 {% endif %}{% endfor %}</div>
 </section>
-{% if track.id == "start" or track.id == "design" %}{% include promo.html unit="horizontal" %}{% endif %}
+{% unless forloop.last %}{% include promo.html unit="horizontal" %}{% endunless %}
 {% endfor %}</course-tracks>
 </section>
 <div class="h-wrap h-more">

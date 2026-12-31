@@ -65,7 +65,6 @@ ui:
   player_settings: "Áudio, legendas e qualidade"
   full_screen: "Tela cheia"
   dubbed_in: "Este vídeo também tem áudio em"
-  unmute: "Ativar o som"
   copy: "Copiar"
   copied_code: "Copiado"
   sidebar: "Mostrar ou ocultar o conteúdo do curso"
@@ -113,7 +112,7 @@ home:
     - q: Preciso saber programar?
       a: Para começar, não. Datasets, receitas e dashboards são criados com cliques. O código aparece mais tarde, nas seções de bindings e SAQL.
     - q: Quanto tempo dura o curso?
-      a: A playlist completa tem cerca de 17 horas de vídeo. As duas primeiras seções levam cerca de 42 minutos.
+      a: "Cerca de 16 horas de vídeo em 300 aulas. A maioria dura de dois a cinco minutos, então dá para aprender um pouco por dia."
 
 sections:
   crm-analytics-basics: { title: "Fundamentos do CRM Analytics", description: "Os termos e as camadas para conhecer primeiro: datasets, receitas, lentes, dashboards, apps e Einstein Discovery, com um tour pelo produto." }

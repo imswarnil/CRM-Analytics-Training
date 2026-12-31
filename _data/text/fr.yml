@@ -65,7 +65,6 @@ ui:
   player_settings: "Audio, sous-titres et qualité"
   full_screen: "Plein écran"
   dubbed_in: "Cette vidéo a aussi une piste audio en"
-  unmute: "Activer le son"
   copy: "Copier"
   copied_code: "Copié"
   sidebar: "Afficher ou masquer le sommaire du cours"
@@ -113,7 +112,7 @@ home:
     - q: "Faut-il savoir coder ?"
       a: "Pas pour débuter. Les jeux de données, les recettes et les tableaux de bord se créent en quelques clics. Le code arrive plus tard, dans les sections sur les bindings et SAQL."
     - q: "Combien de temps dure la formation ?"
-      a: "La playlist complète représente environ 17 heures de vidéo. Les deux premières sections durent environ 42 minutes."
+      a: "Environ 16 heures de vidéo en 300 leçons. La plupart durent de deux à cinq minutes : vous pouvez avancer un peu chaque jour."
 
 sections:
   crm-analytics-basics: { title: "Les bases de CRM Analytics", description: "Les notions à connaître d'abord : jeux de données, recettes, lentilles, tableaux de bord, applications et Einstein Discovery, avec une visite du produit." }

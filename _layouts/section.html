@@ -2,13 +2,14 @@
 layout: base
 ---
 {% assign t = page.t %}{% assign s = page.section %}{% assign first = s.lessons[0] %}
-<div class="cols">
+<div class="split-row">
 <div class="about">
+{% include promo.html unit="top" class="top-banner" %}
 <nav class="crumbs"><a href="{{ page.home_url }}">{{ t.home }}</a><span>{{ t.section }} {{ s.number }}</span></nav>
 <header class="head"><span class="badge big">{% include icon.html name=s.icon %}</span><div><h1>{{ s.title }}</h1><p class="lead">{{ s.description }}</p>
 <p class="meta">{{ s.lessons.size }} {{ t.lessons }} · {{ s.minutes }} {{ t.min }} <span data-progress="{{ s.slug }}"></span></p></div></header>
 <div class="actions"><a class="button primary" href="{{ s.lessons[0].url }}" data-lesson="{{ s.lessons[0].key }}">{% include icon.html name="play" %}{{ t.play }}</a>{% include channel.html by=first.by %}<a class="button" href="{{ site.practice_org }}">{% include icon.html name="key-round" %}{{ t.practice }}</a></div>
-<article class="unit"><ol data-unit="{{ s.slug }}">{% for l in s.lessons %}{% include lesson-row.html l=l %}{% endfor %}</ol></article>
+<article class="unit"><ol data-unit="{{ s.slug }}">{% for l in s.lessons %}{% include lesson-row.html l=l %}{% assign turn = forloop.index | modulo: 6 %}{% if turn == 0 and forloop.last != true %}<li>{% include promo.html unit="horizontal" class="in-list" %}</li>{% endif %}{% endfor %}</ol></article>
 {% include promo.html unit="article" %}
 <section id="interview" class="block"><h2>{% include icon.html name="mic" %}{{ t.interview }}</h2>
 {% for l in s.lessons %}<h3 class="topic"><a href="{{ l.url }}">{{ l.label }} {{ l.title }}</a></h3>{% include questions.html list=l.questions %}{% endfor %}</section>

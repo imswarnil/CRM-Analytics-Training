@@ -20,7 +20,7 @@ and hard to find, so I built this site to help more people discover them.
 
 ## What you get
 
-- **34 sections, 222 lessons** in learning order, from first terms to Einstein Discovery
+- **34 sections, 300 lessons** in learning order, from first terms to Einstein Discovery
 - **Notes** for every lesson, for people who would rather read
 - **Interview questions** with short answers
 - **Snippets** of SAQL, bindings and JSON where they help
@@ -60,13 +60,13 @@ and hard to find, so I built this site to help more people discover them.
 | 21 | [Dataset security](https://crm-analytics-training.imswarnil.com/en/dataset-security/) | 6 lessons |
 | 22 | [Migration, encryption, SDK](https://crm-analytics-training.imswarnil.com/en/migration-encryption-sdk/) | 4 lessons |
 | 23 | [Project best practices](https://crm-analytics-training.imswarnil.com/en/project-best-practices/) | 4 lessons |
-| 24 | Bindings | Coming next |
-| 25 | SAQL queries | Coming next |
+| 24 | [Bindings](https://crm-analytics-training.imswarnil.com/en/bindings/) | 28 lessons |
+| 25 | [SAQL queries](https://crm-analytics-training.imswarnil.com/en/saql/) | 15 lessons |
 | 26 | [Performance tips](https://crm-analytics-training.imswarnil.com/en/performance-tips/) | 3 lessons |
 | 27 | [Einstein Prediction Builder](https://crm-analytics-training.imswarnil.com/en/einstein-prediction-builder/) | 6 lessons |
 | 28 | [Einstein Discovery basics](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-intro/) | 20 lessons |
-| 29 | Einstein Discovery stories | Coming next |
-| 30 | Deploying predictions | Coming next |
+| 29 | [Einstein Discovery stories](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-stories/) | 18 lessons |
+| 30 | [Deploying predictions](https://crm-analytics-training.imswarnil.com/en/deploy-predictions/) | 17 lessons |
 | 31 | [Model Manager](https://crm-analytics-training.imswarnil.com/en/model-manager/) | 3 lessons |
 | 32 | [Advanced Einstein Discovery](https://crm-analytics-training.imswarnil.com/en/advanced-einstein-discovery/) | 11 lessons |
 | 33 | [Statistics behind stories](https://crm-analytics-training.imswarnil.com/en/story-statistics/) | 16 lessons |

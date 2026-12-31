@@ -89,14 +89,14 @@ sections:
   - slug: bindings
     icon: link-2
     videos:
-      - { id: vVw8j_tw7KQ, seconds: 1668 }
+      - { id: vVw8j_tw7KQ, seconds: 1668, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
       - { id: cTMxqvR6Txc, seconds: 1461, dubs: [es, fr, hi] }
-      - { id: gGfPFYeHgh8, seconds: 1868 }
+      - { id: gGfPFYeHgh8, seconds: 1868, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
       - { id: _PUHjhqmH9I, seconds: 1151, dubs: [es, fr, hi, id, pt] }
       - { id: -PB3oVmmQy8, seconds: 2015, dubs: [es, fr, id, pt] }
   - slug: saql
     icon: activity
-    videos: [{ id: jBpda8PQX58, seconds: 2021, dubs: [id, pt] }, { id: i0cy9wol9Oo, seconds: 1319 }]
+    videos: [{ id: jBpda8PQX58, seconds: 2021, dubs: [id, pt] }, { id: i0cy9wol9Oo, seconds: 1319, dubs: [ar, bn, es, fr, hi, id, pt, ru] }]
   - slug: performance-tips
     icon: gauge
     videos: [{ id: 7GnANeEAS60, seconds: 374 }]
@@ -113,11 +113,11 @@ sections:
     icon: book-marked
     videos:
       - { id: yys0c9zPyj4, seconds: 1134, dubs: [es, hi, id, pt] }
-      - { id: bUjPTIyI0cA, seconds: 1301 }
+      - { id: bUjPTIyI0cA, seconds: 1301, dubs: [ar, es, fr, hi, id] }
       - { id: N1Z7GYS16Ug, seconds: 2215, dubs: [es, fr, hi, id, pt] }
   - slug: deploy-predictions
     icon: send
-    videos: [{ id: yS1hQtdjGr4, seconds: 2474 }, { id: rrJG90wzjqw, seconds: 1101 }]
+    videos: [{ id: yS1hQtdjGr4, seconds: 2474, dubs: [ar, bn, es, fr, hi, id, pt, ru] }, { id: rrJG90wzjqw, seconds: 1101 }]
   - slug: model-manager
     icon: server-cog
     videos: [{ id: CMAFDfxLQLc, seconds: 453 }]

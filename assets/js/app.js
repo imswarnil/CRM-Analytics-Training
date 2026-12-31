@@ -126,17 +126,11 @@
         events: {
           onReady: () => {
             ready = true
+            player.unMute()
             player.setPlaybackRate(speed)
             player.playVideo()
-            // Some browsers only start a new page's video without sound.
-            setTimeout(() => {
-              if (![YT.PlayerState.PLAYING, YT.PlayerState.BUFFERING, YT.PlayerState.PAUSED].includes(player.getPlayerState())) {
-                player.mute()
-                player.playVideo()
-                $('[data-unmute]').hidden = false
-              }
-            }, 2500)
-            setTimeout(reveal, 6000)
+            // Always with sound. A browser that does not allow that yet shows YouTube's play button instead.
+            setTimeout(reveal, 4000)
           },
           onApiChange: captions,
           onError: () => { location.href = link },
@@ -225,7 +219,6 @@
     const full = $('[data-full]')
     if (stage.requestFullscreen) full.addEventListener('click', () => { document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen() })
     else full.hidden = true
-    $('[data-unmute]').addEventListener('click', e => { player.unMute(); e.currentTarget.hidden = true })
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })
     $('[data-toggle]').addEventListener('click', toggle)
     $('[data-back]').addEventListener('click', () => jump(-10))
@@ -340,6 +333,10 @@
   const local = ['localhost', '127.0.0.1'].includes(location.hostname)
   if (promos.length && !local) {
     const request = p => {
+      if (p.dataset.fit === 'rest') {
+        if (p.clientHeight < 200) return p.parentElement.classList.add('is-empty')
+        p.dataset.fit = Math.min(p.clientHeight, 600)
+      }
       const ins = document.createElement('ins')
       ins.className = 'adsbygoogle'
       const size = p.dataset.fit ? [Math.min(p.clientWidth, 300), p.dataset.fit] : p.dataset.size?.split('x')

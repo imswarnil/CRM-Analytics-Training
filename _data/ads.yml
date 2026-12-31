@@ -8,4 +8,7 @@ multiplex: { slot: "6808134701", format: autorelaxed, height: 280 }
 small: { slot: "9619442326", width: 300, height: 250 }
 # As wide as the column at the side: 160 to 300 pixels.
 sky: { slot: "3487917390", fit: true, height: 600 }
+# What is left beside the video under the first skyscraper. Hidden when that is too low for an ad.
+sky_rest: { slot: "7663977887", fit: true, rest: true, height: 0 }
+side: { slot: "9619442326", fit: true, height: 250 }
 sky_low: { slot: "9488965956", fit: true, height: 600 }

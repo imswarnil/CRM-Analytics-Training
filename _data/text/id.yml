@@ -65,7 +65,6 @@ ui:
   player_settings: "Audio, teks, dan kualitas"
   full_screen: "Layar penuh"
   dubbed_in: "Video ini juga tersedia dengan audio"
-  unmute: "Nyalakan suara"
   copy: "Salin"
   copied_code: "Tersalin"
   sidebar: "Tampilkan atau sembunyikan isi kursus"
@@ -113,7 +112,7 @@ home:
     - q: "Apakah saya harus bisa coding?"
       a: "Tidak untuk memulai. Dataset, recipe, dan dashboard dibuat dengan klik. Kode baru muncul nanti, di bagian binding dan SAQL."
     - q: "Berapa lama kursus ini?"
-      a: "Seluruh playlist berisi sekitar 17 jam video. Dua bagian pertama sekitar 42 menit."
+      a: "Sekitar 16 jam video dalam 300 pelajaran. Sebagian besar berdurasi dua sampai lima menit, jadi Anda bisa belajar sedikit setiap hari."
 
 sections:
   crm-analytics-basics: { title: "Dasar-dasar CRM Analytics", description: "Istilah dan lapisan yang perlu Anda tahu dulu: dataset, recipe, lens, dashboard, app, dan Einstein Discovery, plus tur produknya." }
