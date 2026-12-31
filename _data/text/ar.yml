@@ -57,7 +57,6 @@ ui:
   interview: "أسئلة المقابلات"
   loading: "جارٍ تحميل الفيديو"
   coming_soon: "قريبًا"
-  mission: "أُنشئ هذا الموقع ليكتشف مزيد من الناس هذه الفيديوهات المجانية."
   notes: "ملاحظات"
   snippets: "مقتطفات الكود"
   read_more: "اقرأ المزيد"
@@ -93,7 +92,6 @@ home:
   about_title: "من أنشأ هذا الموقع"
   about_text: "أنا Swarnil. تعلّمت CRM Analytics من هذه الفيديوهات في بداية مسيرتي المهنية، وأنشأت هذا الموقع ليجدها غيري أيضًا."
   about_cta: "زيارة imswarnil.com"
-  built: "بُني باستخدام Jekyll ومُستضاف على GitHub Pages"
   people_title: "آخرون يمكنك التعلّم منهم"
   people:
     blogger: "مدونة Rikke Hovgaard، وفيها مئات المقالات عن CRM Analytics وEinstein Discovery."

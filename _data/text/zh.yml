@@ -57,7 +57,6 @@ ui:
   interview: "面试题"
   loading: "视频加载中"
   coming_soon: "即将推出"
-  mission: "希望让更多人发现这些免费视频。"
   notes: "笔记"
   snippets: "代码片段"
   read_more: "阅读更多"
@@ -93,7 +92,6 @@ home:
   about_title: "网站作者是谁"
   about_text: "我是 Swarnil。职业生涯刚起步时，我就是通过这些视频学会 CRM Analytics 的，所以建了这个网站，让更多人能找到它们。"
   about_cta: "访问 imswarnil.com"
-  built: "使用 Jekyll 构建，托管在 GitHub Pages"
   people_title: "更多值得关注的老师"
   people:
     blogger: "Rikke Hovgaard 的博客，有数百篇关于 CRM Analytics 和 Einstein Discovery 的文章。"

@@ -57,7 +57,6 @@ ui:
   interview: "Вопросы на собеседовании"
   loading: "Видео загружается"
   coming_soon: "Скоро"
-  mission: "Сайт создан, чтобы больше людей нашли эти бесплатные видео."
   notes: "Конспект"
   snippets: "Фрагменты кода"
   read_more: "Читать дальше"
@@ -93,7 +92,6 @@ home:
   about_title: "Кто сделал этот сайт"
   about_text: "Меня зовут Swarnil. По этим видео я изучал CRM Analytics в самом начале карьеры и сделал этот сайт, чтобы их нашли и другие."
   about_cta: "Перейти на imswarnil.com"
-  built: "Сделано на Jekyll, размещено на GitHub Pages"
   people_title: "У кого ещё поучиться"
   people:
     blogger: "Блог Rikke Hovgaard: сотни статей о CRM Analytics и Einstein Discovery."

@@ -66,12 +66,12 @@ time, output, .badge, .num { font-variant-numeric: tabular-nums; }
 @media (max-width: 22.5rem) { [data-theme-toggle] { display: none; } }
 .offline { padding: .5rem 1rem; background: var(--navy); color: #fff; text-align: center; font-size: .875rem; }
 
+// One thin line, as wide as the bar at the top.
 .foot {
-  margin-top: 4rem; padding-block: 2rem; border-top: 1px solid var(--line); color: var(--ink2); font-size: .875rem;
-  .wrap { width: auto; padding-inline: 1rem; @media (min-width: 64rem) { padding-inline: 1.25rem; } display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; align-items: center; }
-  ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
-  li > *, p a { display: inline-block; padding-block: .5rem; }
-  button { border: 0; background: none; color: var(--link); text-decoration: underline; }
+  display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 2rem; margin-top: 4rem; padding: .125rem 1rem; border-top: 1px solid var(--line); background: var(--card); font-size: .8125rem;
+  p { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+  a, button { display: inline-flex; align-items: center; gap: .375rem; min-height: 2.25rem; padding: 0; border: 0; background: none; color: var(--ink2); font: inherit; text-decoration: none; &:hover { color: var(--link); text-decoration: underline; } &[hidden] { display: none; } }
+  .icon { width: 1rem; height: 1rem; }
 }
 .message { padding-block: 3rem; display: grid; gap: 1.25rem; justify-items: start; }
 

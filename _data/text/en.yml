@@ -57,7 +57,6 @@ ui:
   interview: Interview questions
   loading: Loading the video
   coming_soon: Coming soon
-  mission: Made to help more people find these free videos.
   notes: Notes
   snippets: Snippets
   read_more: Read more
@@ -93,7 +92,6 @@ home:
   about_title: Who made this site
   about_text: "I am Swarnil. I learned CRM Analytics from these videos in the first days of my career, and built this site so that others find them."
   about_cta: Visit imswarnil.com
-  built: Built with Jekyll and hosted on GitHub Pages
   people_title: More people to learn from
   people:
     blogger: "Rikke Hovgaard's blog, with hundreds of articles on CRM Analytics and Einstein Discovery."

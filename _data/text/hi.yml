@@ -57,7 +57,6 @@ ui:
   interview: "इंटरव्यू के सवाल"
   loading: "वीडियो लोड हो रहा है"
   coming_soon: "जल्द आ रहा है"
-  mission: "ताकि ये फ़्री वीडियो ज़्यादा लोगों तक पहुँचें।"
   notes: "नोट्स"
   snippets: "स्निपेट"
   read_more: "और पढ़ें"
@@ -93,7 +92,6 @@ home:
   about_title: "यह साइट किसने बनाई"
   about_text: "मैं Swarnil हूँ। करियर के शुरुआती दिनों में मैंने CRM Analytics इन्हीं वीडियो से सीखा, और यह साइट इसलिए बनाई कि और लोग भी इन तक पहुँचें।"
   about_cta: "imswarnil.com पर जाएँ"
-  built: "Jekyll से बनी और GitHub Pages पर होस्ट की गई"
   people_title: "इनसे भी सीखें"
   people:
     blogger: "Rikke Hovgaard का ब्लॉग, जिसमें CRM Analytics और Einstein Discovery पर सैकड़ों लेख हैं।"

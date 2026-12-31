@@ -55,10 +55,8 @@
 {% else %}<main id="main">
 {{ content }}
 </main>
-{% endif %}<footer class="foot"><div class="wrap">
-<div><p><strong>{{ t.mission }}</strong></p><p>{{ t.video_by }} <a href="{{ site.channel.url }}">{{ site.channel.name }}</a> · {{ t.made_by }} <a href="{{ site.author.url }}">{{ site.author.name }}</a> · {{ page.home.built }}</p></div>
-<ul><li><a href="{{ site.practice_org }}">{{ t.practice }}</a></li><li><a href="{{ site.github }}">{{ t.github }}</a></li><li><a href="{{ page.home_url }}#privacy">{{ t.privacy }}</a></li><li><button type="button" data-install hidden>{{ t.install }}</button></li></ul>
-</div></footer>
+{% endif %}<footer class="foot"><p><a href="{{ site.channel.url }}">{% include icon.html name="youtube" %}{{ t.video_by }} {{ site.channel.name }}</a><a href="{{ site.author.url }}">{% include icon.html name="user" %}{{ t.made_by }} {{ site.author.name }}</a></p>
+<p><a href="{{ site.practice_org }}">{% include icon.html name="key-round" %}{{ t.practice }}</a><a href="{{ site.github }}">{% include icon.html name="github" %}{{ t.github }}</a><a href="{{ page.home_url }}#privacy">{% include icon.html name="shield" %}{{ t.privacy }}</a><button type="button" data-install hidden>{% include icon.html name="download" %}{{ t.install }}</button></p></footer>
 <dialog class="search" data-dialog aria-label="{{ t.search }}"><form method="dialog"><label>{% include icon.html name="search" %}<input type="search" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}" autocomplete="off" enterkeyhint="go"></label><button class="tool" aria-label="{{ t.close }}">{% include icon.html name="close" %}</button></form><ul data-results></ul><p data-none hidden>{{ t.search_empty }}</p></dialog>
 </body>
 </html>

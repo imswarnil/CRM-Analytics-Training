@@ -13,17 +13,17 @@ layout: base
 <div class="ended" hidden data-ended><p role="status">{% include icon.html name="check" %}{{ t.completed }}</p>{% if n %}<strong>{{ n.title }}</strong>{% endif %}<div class="actions">{% if n %}<a class="button primary" href="{{ n.url }}" data-lesson="{{ n.key }}">{% include icon.html name="play" %}{{ t.next }} <span data-count></span></a>{% else %}<a class="button primary" href="{{ page.home_url }}#contents">{{ t.all_lessons }}</a>{% endif %}<button class="button ghost" type="button" data-replay>{% include icon.html name="back" %}{{ t.replay }}</button></div></div>
 </div>
 <div class="bar" data-bar>
-<div class="seek">
-<span class="track"></span>{% for m in l.moments %}{% if m.at > 0 %}<i style="--p:{{ m.at | times: 1.0 | divided_by: l.seconds }}"></i>{% endif %}{% endfor %}
-<input type="range" min="0" max="{{ l.seconds }}" value="0" step="1" aria-label="{{ l.title | escape }}" data-seek>
-<span class="peek" hidden data-peek></span>
-</div>
 <button class="tool" type="button" data-toggle aria-label="{{ t.pause }}" data-tip="{{ t.pause }}" data-key="K">{% include icon.html name="play" %}{% include icon.html name="pause" %}</button>
 <button class="tool" type="button" data-jump="-10" aria-label="{{ t.back10 }}" data-tip="{{ t.back10 }}" data-key="J">{% include icon.html name="back-10" %}</button>
 <button class="tool" type="button" data-jump="10" aria-label="{{ t.forward10 }}" data-tip="{{ t.forward10 }}" data-key="L">{% include icon.html name="forward-10" %}</button>
 {% if n %}<a class="tool roomy" href="{{ n.url }}" data-lesson="{{ n.key }}" aria-label="{{ t.next }}: {{ n.title | escape }}" data-tip="{{ t.next }}: {{ n.title | escape }}">{% include icon.html name="next" %}</a>{% endif %}
 <button class="tool roomy" type="button" data-mute aria-pressed="false" aria-label="{{ t.mute }}" data-tip="{{ t.mute }}" data-key="M">{% include icon.html name="volume" %}{% include icon.html name="volume-off" %}</button>
 <span class="clock"><output data-clock>0:00</output> / <time>{{ l.time }}</time></span>
+<div class="seek">
+<span class="track"></span>{% for m in l.moments %}{% if m.at > 0 %}<i style="--p:{{ m.at | times: 1.0 | divided_by: l.seconds }}"></i>{% endif %}{% endfor %}
+<input type="range" min="0" max="{{ l.seconds }}" value="0" step="1" aria-label="{{ l.title | escape }}" data-seek>
+<span class="peek" hidden data-peek></span>
+</div>
 <span class="tool speed" data-tip="{{ t.speed }}"><select data-speed aria-label="{{ t.speed }}">{% assign speeds = "0.75,1,1.25,1.5,1.75,2" | split: "," %}{% for x in speeds %}<option value="{{ x }}"{% if x == "1" %} selected{% endif %}>{{ x }}×</option>{% endfor %}</select></span>
 <label class="tool auto" data-tip="{{ t.autoplay }}"><input type="checkbox" data-autoplay checked aria-label="{{ t.autoplay }}">{% include icon.html name="list-video" %}</label>
 <button class="tool wide-only" type="button" data-wide aria-label="{{ t.sidebar }}" data-tip="{{ t.sidebar }}">{% include icon.html name="wide" %}</button>
