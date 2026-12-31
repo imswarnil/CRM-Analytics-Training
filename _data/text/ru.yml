@@ -116,37 +116,37 @@ home:
       a: "Около 16 часов видео в 300 уроках. Большинство уроков длится от двух до пяти минут, так что можно учиться понемногу каждый день."
 
 sections:
-  crm-analytics-basics: { title: "Основы CRM Analytics", description: "Главные понятия и уровни: датасеты, рецепты, линзы, дашборды, приложения и Einstein Discovery, а также обзор продукта." }
-  crm-analytics-setup: { title: "Настройка CRM Analytics", description: "Выдайте пользователям нужные лицензии и разрешения, разберитесь с двумя служебными пользователями и проверьте настройки до начала работы." }
-  creating-datasets: { title: "Создание датасетов", description: "Создавайте датасеты из данных Salesforce и файлов CSV и выбирайте нужную детализацию." }
-  lens-and-explorations: { title: "Линзы и исследование данных", description: "Задавайте вопросы датасету с помощью диаграмм, таблиц и фильтров." }
-  designing-dashboards: { title: "Проектирование дашбордов", description: "Продумайте макет, добавьте диаграммы и фильтры и свяжите их между собой." }
-  collaboration: { title: "Совместная работа", description: "Делитесь, комментируйте, подписывайтесь и получайте оповещения, когда показатель меняется." }
+  basics: { title: "Основы", description: "Главные понятия и уровни: датасеты, рецепты, линзы, дашборды, приложения и Einstein Discovery, а также обзор продукта." }
+  setup: { title: "Настройка", description: "Выдайте пользователям нужные лицензии и разрешения, разберитесь с двумя служебными пользователями и проверьте настройки до начала работы." }
+  datasets: { title: "Создание датасетов", description: "Создавайте датасеты из данных Salesforce и файлов CSV и выбирайте нужную детализацию." }
+  explore-data: { title: "Линзы и исследование данных", description: "Задавайте вопросы датасету с помощью диаграмм, таблиц и фильтров." }
+  dashboards: { title: "Проектирование дашбордов", description: "Продумайте макет, добавьте диаграммы и фильтры и свяжите их между собой." }
+  share-dashboards: { title: "Совместная работа", description: "Делитесь, комментируйте, подписывайтесь и получайте оповещения, когда показатель меняется." }
   compare-tables: { title: "Сравнительные таблицы", description: "Сравнивайте столбцы рядом и добавляйте свои формулы." }
   dashboard-actions: { title: "Действия на дашборде", description: "Дайте пользователям открывать и обновлять записи прямо из диаграммы или таблицы." }
-  layouts-mobile-app: { title: "Макеты и мобильное приложение", description: "Настройте для одного дашборда разные макеты: для компьютера и телефона." }
-  embedding-dashboards: { title: "Встраивание дашбордов", description: "Размещайте дашборды на страницах Salesforce с фильтром по открытой записи." }
-  connect-data-sources: { title: "Подключение источников данных", description: "Загружайте данные из других облаков, баз данных и организаций." }
+  mobile: { title: "Макеты и мобильное приложение", description: "Настройте для одного дашборда разные макеты: для компьютера и телефона." }
+  embed-dashboards: { title: "Встраивание дашбордов", description: "Размещайте дашборды на страницах Salesforce с фильтром по открытой записи." }
+  connect-datasets: { title: "Подключение источников данных", description: "Загружайте данные из других облаков, баз данных и организаций." }
   dashboard-pages: { title: "Страницы дашборда", description: "Разделите большой дашборд на страницы с общими фильтрами." }
-  custom-maps-geojson: { title: "Свои карты GeoJSON", description: "Рисуйте на карте свои регионы, например территории продаж." }
-  analytics-apps: { title: "Приложения Analytics", description: "Создавайте готовые приложения из шаблонов и настраивайте их под себя." }
+  custom-maps: { title: "Свои карты GeoJSON", description: "Рисуйте на карте свои регионы, например территории продаж." }
+  apps: { title: "Приложения Analytics", description: "Создавайте готовые приложения из шаблонов и настраивайте их под себя." }
   technical-terms: { title: "Технические термины", description: "Технические термины, которые нужно знать до разделов о данных." }
   data-sync: { title: "Синхронизация данных", description: "Копируйте данные по расписанию и синхронизируйте только изменения." }
-  recipes-data-prep: { title: "Рецепты для подготовки данных", description: "Объединяйте, очищайте, группируйте и преобразуйте данные без кода." }
-  dataflow-editor: { title: "Редактор потоков данных (dataflow)", description: "Читайте и правьте старый инструмент данных, который ещё есть во многих организациях." }
-  multi-value-lookup: { title: "Поиск по нескольким значениям (lookup)", description: "Соединяйте записи, когда одной строке соответствует много других." }
-  dataset-fields-xmd: { title: "Поля датасета и XMD", description: "Меняйте названия, форматы и цвета полей сразу для всего датасета." }
-  dataset-security: { title: "Безопасность датасетов", description: "Решайте, какие строки видит каждый пользователь." }
-  migration-encryption-sdk: { title: "Миграция, шифрование, SDK", description: "Переносите ресурсы между организациями, защищайте данные и используйте SDK." }
-  project-best-practices: { title: "Лучшие практики для проектов", description: "Спланируйте проект, соберите требования и заинтересуйте пользователей." }
+  recipes: { title: "Рецепты для подготовки данных", description: "Объединяйте, очищайте, группируйте и преобразуйте данные без кода." }
+  dataflows: { title: "Редактор потоков данных (dataflow)", description: "Читайте и правьте старый инструмент данных, который ещё есть во многих организациях." }
+  multi-value-fields: { title: "Поиск по нескольким значениям (lookup)", description: "Соединяйте записи, когда одной строке соответствует много других." }
+  xmd: { title: "Поля датасета и XMD", description: "Меняйте названия, форматы и цвета полей сразу для всего датасета." }
+  security: { title: "Безопасность датасетов", description: "Решайте, какие строки видит каждый пользователь." }
+  go-live: { title: "Миграция, шифрование, SDK", description: "Переносите ресурсы между организациями, защищайте данные и используйте SDK." }
+  best-practices: { title: "Лучшие практики для проектов", description: "Спланируйте проект, соберите требования и заинтересуйте пользователей." }
   bindings: { title: "Привязки (bindings)", description: "Пусть одна диаграмма меняет другую с помощью выбора и результатов." }
   saql: { title: "Запросы SAQL", description: "Пишите запросы для того, что нельзя сделать в диаграммах мышкой." }
-  performance-tips: { title: "Советы по производительности", description: "Узнайте, почему дашборд работает медленно, и ускорьте его." }
-  einstein-prediction-builder: { title: "Прогнозы в Einstein Prediction Builder", description: "Прогнозируйте поле объекта Salesforce без кода." }
-  einstein-discovery-intro: { title: "Основы Einstein Discovery", description: "Идеи и примеры применения Einstein Discovery." }
-  einstein-discovery-stories: { title: "Истории Einstein Discovery", description: "Создайте историю, изучите её инсайты и улучшите данные." }
+  performance: { title: "Советы по производительности", description: "Узнайте, почему дашборд работает медленно, и ускорьте его." }
+  prediction-builder: { title: "Прогнозы в Einstein Prediction Builder", description: "Прогнозируйте поле объекта Salesforce без кода." }
+  einstein-discovery: { title: "Основы Einstein Discovery", description: "Идеи и примеры применения Einstein Discovery." }
+  stories: { title: "Истории Einstein Discovery", description: "Создайте историю, изучите её инсайты и улучшите данные." }
   deploy-predictions: { title: "Развёртывание прогнозов", description: "Показывайте прогнозы пользователям в записях Salesforce." }
   model-manager: { title: "Управление моделями в Model Manager", description: "Следите за точностью моделей и обновляйте их." }
-  advanced-einstein-discovery: { title: "Einstein Discovery для продвинутых", description: "Настраивайте модели и работайте с более сложными данными." }
-  story-statistics: { title: "Статистика в основе историй", description: "Что на самом деле означают числа в истории." }
-  einstein-discovery-reports: { title: "Отчёты Einstein Discovery", description: "Быстро получайте инсайты из стандартного отчёта Salesforce." }
+  advanced-models: { title: "Einstein Discovery для продвинутых", description: "Настраивайте модели и работайте с более сложными данными." }
+  statistics: { title: "Статистика в основе историй", description: "Что на самом деле означают числа в истории." }
+  analyze-reports: { title: "Отчёты Einstein Discovery", description: "Быстро получайте инсайты из стандартного отчёта Salesforce." }

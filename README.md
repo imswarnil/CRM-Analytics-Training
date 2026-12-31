@@ -37,40 +37,40 @@ and hard to find, so I built this site to help more people discover them.
 
 | | Section | |
 | --- | --- | --- |
-| 1 | [CRM Analytics basics](https://crm-analytics-training.imswarnil.com/en/crm-analytics-basics/) | 10 lessons |
-| 2 | [CRM Analytics setup](https://crm-analytics-training.imswarnil.com/en/crm-analytics-setup/) | 8 lessons |
-| 3 | [Creating datasets](https://crm-analytics-training.imswarnil.com/en/creating-datasets/) | 17 lessons |
-| 4 | [Lenses and explorations](https://crm-analytics-training.imswarnil.com/en/lens-and-explorations/) | 6 lessons |
-| 5 | [Designing dashboards](https://crm-analytics-training.imswarnil.com/en/designing-dashboards/) | 18 lessons |
-| 6 | [Collaboration](https://crm-analytics-training.imswarnil.com/en/collaboration/) | 9 lessons |
+| 1 | [Basics](https://crm-analytics-training.imswarnil.com/en/basics/) | 10 lessons |
+| 2 | [Setup](https://crm-analytics-training.imswarnil.com/en/setup/) | 8 lessons |
+| 3 | [Creating datasets](https://crm-analytics-training.imswarnil.com/en/datasets/) | 17 lessons |
+| 4 | [Lenses and explorations](https://crm-analytics-training.imswarnil.com/en/explore-data/) | 6 lessons |
+| 5 | [Designing dashboards](https://crm-analytics-training.imswarnil.com/en/dashboards/) | 18 lessons |
+| 6 | [Collaboration](https://crm-analytics-training.imswarnil.com/en/share-dashboards/) | 9 lessons |
 | 7 | [Compare tables](https://crm-analytics-training.imswarnil.com/en/compare-tables/) | 4 lessons |
 | 8 | [Dashboard actions](https://crm-analytics-training.imswarnil.com/en/dashboard-actions/) | 3 lessons |
-| 9 | [Layouts and mobile app](https://crm-analytics-training.imswarnil.com/en/layouts-mobile-app/) | 2 lessons |
-| 10 | [Embedding dashboards](https://crm-analytics-training.imswarnil.com/en/embedding-dashboards/) | 5 lessons |
-| 11 | [Connecting data sources](https://crm-analytics-training.imswarnil.com/en/connect-data-sources/) | 4 lessons |
+| 9 | [Layouts and mobile app](https://crm-analytics-training.imswarnil.com/en/mobile/) | 2 lessons |
+| 10 | [Embedding dashboards](https://crm-analytics-training.imswarnil.com/en/embed-dashboards/) | 5 lessons |
+| 11 | [Connecting data sources](https://crm-analytics-training.imswarnil.com/en/connect-datasets/) | 4 lessons |
 | 12 | [Dashboard pages](https://crm-analytics-training.imswarnil.com/en/dashboard-pages/) | 3 lessons |
-| 13 | [GeoJSON custom maps](https://crm-analytics-training.imswarnil.com/en/custom-maps-geojson/) | 3 lessons |
-| 14 | [Analytics apps](https://crm-analytics-training.imswarnil.com/en/analytics-apps/) | 3 lessons |
+| 13 | [GeoJSON custom maps](https://crm-analytics-training.imswarnil.com/en/custom-maps/) | 3 lessons |
+| 14 | [Analytics apps](https://crm-analytics-training.imswarnil.com/en/apps/) | 3 lessons |
 | 15 | [Technical terms](https://crm-analytics-training.imswarnil.com/en/technical-terms/) | 5 lessons |
 | 16 | [Data sync](https://crm-analytics-training.imswarnil.com/en/data-sync/) | 4 lessons |
-| 17 | [Recipes for data prep](https://crm-analytics-training.imswarnil.com/en/recipes-data-prep/) | 21 lessons |
-| 18 | [Dataflow editor](https://crm-analytics-training.imswarnil.com/en/dataflow-editor/) | 15 lessons |
-| 19 | [Multi-value lookup](https://crm-analytics-training.imswarnil.com/en/multi-value-lookup/) | 4 lessons |
-| 20 | [Dataset fields and XMD](https://crm-analytics-training.imswarnil.com/en/dataset-fields-xmd/) | 2 lessons |
-| 21 | [Dataset security](https://crm-analytics-training.imswarnil.com/en/dataset-security/) | 6 lessons |
-| 22 | [Migration, encryption, SDK](https://crm-analytics-training.imswarnil.com/en/migration-encryption-sdk/) | 4 lessons |
-| 23 | [Project best practices](https://crm-analytics-training.imswarnil.com/en/project-best-practices/) | 4 lessons |
+| 17 | [Recipes for data prep](https://crm-analytics-training.imswarnil.com/en/recipes/) | 21 lessons |
+| 18 | [Dataflow editor](https://crm-analytics-training.imswarnil.com/en/dataflows/) | 15 lessons |
+| 19 | [Multi-value lookup](https://crm-analytics-training.imswarnil.com/en/multi-value-fields/) | 4 lessons |
+| 20 | [Dataset fields and XMD](https://crm-analytics-training.imswarnil.com/en/xmd/) | 2 lessons |
+| 21 | [Dataset security](https://crm-analytics-training.imswarnil.com/en/security/) | 6 lessons |
+| 22 | [Migration, encryption, SDK](https://crm-analytics-training.imswarnil.com/en/go-live/) | 4 lessons |
+| 23 | [Project best practices](https://crm-analytics-training.imswarnil.com/en/best-practices/) | 4 lessons |
 | 24 | [Bindings](https://crm-analytics-training.imswarnil.com/en/bindings/) | 28 lessons |
 | 25 | [SAQL queries](https://crm-analytics-training.imswarnil.com/en/saql/) | 15 lessons |
-| 26 | [Performance tips](https://crm-analytics-training.imswarnil.com/en/performance-tips/) | 3 lessons |
-| 27 | [Einstein Prediction Builder](https://crm-analytics-training.imswarnil.com/en/einstein-prediction-builder/) | 6 lessons |
-| 28 | [Einstein Discovery basics](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-intro/) | 20 lessons |
-| 29 | [Einstein Discovery stories](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-stories/) | 18 lessons |
+| 26 | [Performance tips](https://crm-analytics-training.imswarnil.com/en/performance/) | 3 lessons |
+| 27 | [Einstein Prediction Builder](https://crm-analytics-training.imswarnil.com/en/prediction-builder/) | 6 lessons |
+| 28 | [Einstein Discovery basics](https://crm-analytics-training.imswarnil.com/en/einstein-discovery/) | 20 lessons |
+| 29 | [Einstein Discovery stories](https://crm-analytics-training.imswarnil.com/en/stories/) | 18 lessons |
 | 30 | [Deploying predictions](https://crm-analytics-training.imswarnil.com/en/deploy-predictions/) | 17 lessons |
 | 31 | [Model Manager](https://crm-analytics-training.imswarnil.com/en/model-manager/) | 3 lessons |
-| 32 | [Advanced Einstein Discovery](https://crm-analytics-training.imswarnil.com/en/advanced-einstein-discovery/) | 11 lessons |
-| 33 | [Statistics behind stories](https://crm-analytics-training.imswarnil.com/en/story-statistics/) | 16 lessons |
-| 34 | [Einstein Discovery reports](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-reports/) | 3 lessons |
+| 32 | [Advanced Einstein Discovery](https://crm-analytics-training.imswarnil.com/en/advanced-models/) | 11 lessons |
+| 33 | [Statistics behind stories](https://crm-analytics-training.imswarnil.com/en/statistics/) | 16 lessons |
+| 34 | [Einstein Discovery reports](https://crm-analytics-training.imswarnil.com/en/analyze-reports/) | 3 lessons |
 
 ## Credits
 
@@ -117,11 +117,11 @@ title: "Analytics Integration User: what it does"
 nav: Integration User
 description: One or two sentences that answer the question. Shown on the page and in search results.
 lang: en
-section: crm-analytics-setup
+section: setup
 number: 3
-slug: integration-user
+slug: what-the-integration-user-does
 icon: plug
-permalink: /en/crm-analytics-setup/integration-user/
+permalink: /en/setup/what-the-integration-user-does/
 video: 0UrasqsdHXU
 start: 124
 end: 233

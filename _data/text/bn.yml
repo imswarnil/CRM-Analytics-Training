@@ -116,37 +116,37 @@ home:
       a: "৩০০টি পাঠে প্রায় ১৬ ঘণ্টার ভিডিও। বেশির ভাগ পাঠ দুই থেকে পাঁচ মিনিটের, তাই প্রতিদিন একটু একটু করে শেখা যায়।"
 
 sections:
-  crm-analytics-basics: { title: CRM Analytics-এর বেসিক, description: "শুরুতেই যেসব শব্দ ও স্তর জানা দরকার: ডেটাসেট, রেসিপি, লেন্স, ড্যাশবোর্ড, অ্যাপ ও Einstein Discovery, সঙ্গে প্রোডাক্টের ট্যুর।" }
-  crm-analytics-setup: { title: CRM Analytics সেটআপ, description: "ইউজারদের সঠিক লাইসেন্স ও পারমিশন দিন, দুটি বিশেষ ইউজারকে চিনুন এবং কাজ শুরুর আগে সেটিংস দেখে নিন।" }
-  creating-datasets: { title: ডেটাসেট তৈরি, description: "Salesforce ডেটা ও CSV ফাইল থেকে ডেটাসেট বানান এবং সঠিক গ্রেইন বেছে নিন।" }
-  lens-and-explorations: { title: লেন্স ও এক্সপ্লোরেশন, description: "চার্ট, টেবিল ও ফিল্টার দিয়ে ডেটাসেটকে প্রশ্ন করুন।" }
-  designing-dashboards: { title: ড্যাশবোর্ড ডিজাইন, description: "লেআউট পরিকল্পনা করুন, চার্ট ও ফিল্টার যোগ করুন এবং একসঙ্গে কাজ করান।" }
-  collaboration: { title: একসঙ্গে কাজ (কোলাবোরেশন), description: "শেয়ার, কমেন্ট ও সাবস্ক্রাইব করুন, আর সংখ্যা বদলালে অ্যালার্ট পান।" }
+  basics: { title: "বেসিক", description: "শুরুতেই যেসব শব্দ ও স্তর জানা দরকার: ডেটাসেট, রেসিপি, লেন্স, ড্যাশবোর্ড, অ্যাপ ও Einstein Discovery, সঙ্গে প্রোডাক্টের ট্যুর।" }
+  setup: { title: "সেটআপ", description: "ইউজারদের সঠিক লাইসেন্স ও পারমিশন দিন, দুটি বিশেষ ইউজারকে চিনুন এবং কাজ শুরুর আগে সেটিংস দেখে নিন।" }
+  datasets: { title: ডেটাসেট তৈরি, description: "Salesforce ডেটা ও CSV ফাইল থেকে ডেটাসেট বানান এবং সঠিক গ্রেইন বেছে নিন।" }
+  explore-data: { title: লেন্স ও এক্সপ্লোরেশন, description: "চার্ট, টেবিল ও ফিল্টার দিয়ে ডেটাসেটকে প্রশ্ন করুন।" }
+  dashboards: { title: ড্যাশবোর্ড ডিজাইন, description: "লেআউট পরিকল্পনা করুন, চার্ট ও ফিল্টার যোগ করুন এবং একসঙ্গে কাজ করান।" }
+  share-dashboards: { title: একসঙ্গে কাজ (কোলাবোরেশন), description: "শেয়ার, কমেন্ট ও সাবস্ক্রাইব করুন, আর সংখ্যা বদলালে অ্যালার্ট পান।" }
   compare-tables: { title: কম্পেয়ার টেবিল, description: "কলামগুলো পাশাপাশি তুলনা করুন এবং নিজের ফর্মুলা যোগ করুন।" }
   dashboard-actions: { title: ড্যাশবোর্ড অ্যাকশন, description: "চার্ট বা টেবিল থেকেই ইউজারকে রেকর্ড খুলতে বা আপডেট করতে দিন।" }
-  layouts-mobile-app: { title: লেআউট ও মোবাইল অ্যাপ, description: "একই ড্যাশবোর্ডে ডেস্কটপ ও ফোনের জন্য আলাদা লেআউট দিন।" }
-  embedding-dashboards: { title: ড্যাশবোর্ড এমবেড করা, description: "Salesforce পেজে ড্যাশবোর্ড বসান, খোলা রেকর্ড অনুযায়ী ফিল্টার করে।" }
-  connect-data-sources: { title: ডেটা সোর্স কানেক্ট করা, description: "অন্য ক্লাউড, ডেটাবেস ও অর্গ থেকে ডেটা আনুন।" }
+  mobile: { title: লেআউট ও মোবাইল অ্যাপ, description: "একই ড্যাশবোর্ডে ডেস্কটপ ও ফোনের জন্য আলাদা লেআউট দিন।" }
+  embed-dashboards: { title: ড্যাশবোর্ড এমবেড করা, description: "Salesforce পেজে ড্যাশবোর্ড বসান, খোলা রেকর্ড অনুযায়ী ফিল্টার করে।" }
+  connect-datasets: { title: ডেটা সোর্স কানেক্ট করা, description: "অন্য ক্লাউড, ডেটাবেস ও অর্গ থেকে ডেটা আনুন।" }
   dashboard-pages: { title: ড্যাশবোর্ড পেজ, description: "বড় ড্যাশবোর্ডকে এমন পেজে ভাগ করুন যেগুলো একই ফিল্টার ব্যবহার করে।" }
-  custom-maps-geojson: { title: "GeoJSON কাস্টম ম্যাপ", description: "ম্যাপে নিজের এলাকা আঁকুন, যেমন সেলস টেরিটরি।" }
-  analytics-apps: { title: অ্যানালিটিক্স অ্যাপ, description: "টেমপ্লেট থেকে তৈরি অ্যাপ বানান এবং নিজের মতো বদলে নিন।" }
+  custom-maps: { title: "GeoJSON কাস্টম ম্যাপ", description: "ম্যাপে নিজের এলাকা আঁকুন, যেমন সেলস টেরিটরি।" }
+  apps: { title: অ্যানালিটিক্স অ্যাপ, description: "টেমপ্লেট থেকে তৈরি অ্যাপ বানান এবং নিজের মতো বদলে নিন।" }
   technical-terms: { title: টেকনিক্যাল শব্দ, description: "ডেটার সেকশনগুলোর আগে যেসব টেকনিক্যাল শব্দ জানা দরকার।" }
   data-sync: { title: ডেটা সিঙ্ক, description: "ডেটা কপির সময়সূচি ঠিক করুন এবং শুধু বদলানো অংশ সিঙ্ক করুন।" }
-  recipes-data-prep: { title: ডেটা প্রস্তুতিতে রেসিপি, description: "কোড ছাড়াই ডেটা জোড়া দিন, পরিষ্কার করুন, গ্রুপ করুন ও সাজান।" }
-  dataflow-editor: { title: ডেটাফ্লো এডিটর, description: "অনেক অর্গে এখনো চলে এমন পুরোনো ডেটা টুলটি পড়তে ও এডিট করতে শিখুন।" }
-  multi-value-lookup: { title: মাল্টি-ভ্যালু লুকআপ, description: "একটি রো অনেক রেকর্ডের সঙ্গে মিললে সেগুলো জোড়া দিন।" }
-  dataset-fields-xmd: { title: ডেটাসেট ফিল্ড ও XMD, description: "পুরো ডেটাসেটের ফিল্ডের নাম, ফরম্যাট ও রং বদলান।" }
-  dataset-security: { title: ডেটাসেট সিকিউরিটি, description: "কোন ইউজার কোন রো দেখবে তা ঠিক করুন।" }
-  migration-encryption-sdk: { title: "মাইগ্রেশন, এনক্রিপশন, SDK", description: "এক অর্গ থেকে অন্য অর্গে অ্যাসেট নিন, ডেটা সুরক্ষিত রাখুন ও SDK ব্যবহার করুন।" }
-  project-best-practices: { title: প্রজেক্টের বেস্ট প্র্যাকটিস, description: "প্রজেক্ট পরিকল্পনা করুন, চাহিদা জেনে নিন এবং ইউজারদের আস্থা জিতুন।" }
+  recipes: { title: ডেটা প্রস্তুতিতে রেসিপি, description: "কোড ছাড়াই ডেটা জোড়া দিন, পরিষ্কার করুন, গ্রুপ করুন ও সাজান।" }
+  dataflows: { title: ডেটাফ্লো এডিটর, description: "অনেক অর্গে এখনো চলে এমন পুরোনো ডেটা টুলটি পড়তে ও এডিট করতে শিখুন।" }
+  multi-value-fields: { title: মাল্টি-ভ্যালু লুকআপ, description: "একটি রো অনেক রেকর্ডের সঙ্গে মিললে সেগুলো জোড়া দিন।" }
+  xmd: { title: ডেটাসেট ফিল্ড ও XMD, description: "পুরো ডেটাসেটের ফিল্ডের নাম, ফরম্যাট ও রং বদলান।" }
+  security: { title: ডেটাসেট সিকিউরিটি, description: "কোন ইউজার কোন রো দেখবে তা ঠিক করুন।" }
+  go-live: { title: "মাইগ্রেশন, এনক্রিপশন, SDK", description: "এক অর্গ থেকে অন্য অর্গে অ্যাসেট নিন, ডেটা সুরক্ষিত রাখুন ও SDK ব্যবহার করুন।" }
+  best-practices: { title: প্রজেক্টের বেস্ট প্র্যাকটিস, description: "প্রজেক্ট পরিকল্পনা করুন, চাহিদা জেনে নিন এবং ইউজারদের আস্থা জিতুন।" }
   bindings: { title: বাইন্ডিং, description: "সিলেকশন ও রেজাল্ট দিয়ে এক চার্ট থেকে আরেক চার্ট বদলান।" }
   saql: { title: SAQL কোয়েরি, description: "ক্লিক করে যে চার্ট বানানো যায় না, তার জন্য কোয়েরি লিখুন।" }
-  performance-tips: { title: পারফরম্যান্স টিপস, description: "ড্যাশবোর্ড কেন ধীর তা খুঁজে বের করুন এবং দ্রুত করুন।" }
-  einstein-prediction-builder: { title: Einstein Prediction Builder শিখুন, description: "শুধু ক্লিক করেই Salesforce অবজেক্টের একটি ফিল্ড প্রেডিক্ট করুন।" }
-  einstein-discovery-intro: { title: "Einstein Discovery বেসিক", description: "Einstein Discovery-র মূল ধারণা ও ব্যবহারের ক্ষেত্র।" }
-  einstein-discovery-stories: { title: Einstein Discovery স্টোরি, description: "স্টোরি তৈরি করুন, ইনসাইট পড়ুন এবং ডেটা আরও ভালো করুন।" }
+  performance: { title: পারফরম্যান্স টিপস, description: "ড্যাশবোর্ড কেন ধীর তা খুঁজে বের করুন এবং দ্রুত করুন।" }
+  prediction-builder: { title: Einstein Prediction Builder শিখুন, description: "শুধু ক্লিক করেই Salesforce অবজেক্টের একটি ফিল্ড প্রেডিক্ট করুন।" }
+  einstein-discovery: { title: "Einstein Discovery বেসিক", description: "Einstein Discovery-র মূল ধারণা ও ব্যবহারের ক্ষেত্র।" }
+  stories: { title: Einstein Discovery স্টোরি, description: "স্টোরি তৈরি করুন, ইনসাইট পড়ুন এবং ডেটা আরও ভালো করুন।" }
   deploy-predictions: { title: প্রেডিকশন ডিপ্লয় করা, description: "Salesforce রেকর্ডে ইউজারদের প্রেডিকশন দেখান।" }
   model-manager: { title: Model Manager দিয়ে মডেল সামলানো, description: "মডেল কতটা নির্ভুল তা নজরে রাখুন এবং রিফ্রেশ করুন।" }
-  advanced-einstein-discovery: { title: অ্যাডভান্সড Einstein Discovery, description: "মডেল টিউন করুন এবং কঠিন ডেটা সামলান।" }
-  story-statistics: { title: স্টোরির পেছনের পরিসংখ্যান, description: "স্টোরির পেছনের সংখ্যাগুলোর আসল মানে জানুন।" }
-  einstein-discovery-reports: { title: "Einstein Discovery রিপোর্ট", description: "স্ট্যান্ডার্ড Salesforce রিপোর্ট থেকে দ্রুত ইনসাইট পান।" }
+  advanced-models: { title: অ্যাডভান্সড Einstein Discovery, description: "মডেল টিউন করুন এবং কঠিন ডেটা সামলান।" }
+  statistics: { title: স্টোরির পেছনের পরিসংখ্যান, description: "স্টোরির পেছনের সংখ্যাগুলোর আসল মানে জানুন।" }
+  analyze-reports: { title: "Einstein Discovery রিপোর্ট", description: "স্ট্যান্ডার্ড Salesforce রিপোর্ট থেকে দ্রুত ইনসাইট পান।" }

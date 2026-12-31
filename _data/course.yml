@@ -12,22 +12,22 @@ tracks:
   - { id: ai, from: 27, to: 34 }
 
 sections:
-  - slug: crm-analytics-basics
+  - slug: basics
     icon: book-a
     videos: [{ id: aPwndqsmaGk, seconds: 1898 }]
-  - slug: crm-analytics-setup
+  - slug: setup
     icon: settings
     videos: [{ id: 0UrasqsdHXU, seconds: 645, dubs: [es, fr, hi, id, pt] }]
-  - slug: creating-datasets
+  - slug: datasets
     icon: table-2
     videos: [{ id: -0mp2mUjyVI, seconds: 2609, dubs: [es, fr, hi, id, pt] }, { id: y75FIZalPHU, seconds: 2265, dubs: [es, fr, hi, id, pt] }]
-  - slug: lens-and-explorations
+  - slug: explore-data
     icon: search
     videos: [{ id: G3NLtd5A1VM, seconds: 1002, dubs: [es, fr, hi, id, pt] }]
-  - slug: designing-dashboards
+  - slug: dashboards
     icon: layout-dashboard
     videos: [{ id: pBkGxhKw5p4, seconds: 1549, dubs: [bn, es, fr, hi, id, pt] }, { id: 947dd51bXE4, seconds: 1588, dubs: [ar, bn, es, fr, hi, id, pt, ru] }]
-  - slug: collaboration
+  - slug: share-dashboards
     icon: messages-square
     videos: [{ id: O3VOuWrCsIY, seconds: 1418 }]
   - slug: compare-tables
@@ -36,22 +36,22 @@ sections:
   - slug: dashboard-actions
     icon: mouse-pointer-click
     videos: [{ id: vr5qqwdUbac, seconds: 477, dubs: [es, fr, hi, id, pt] }]
-  - slug: layouts-mobile-app
+  - slug: mobile
     icon: smartphone
     videos: [{ id: xX95CqeAAwY, seconds: 430, dubs: [es, fr, hi, id, pt] }]
-  - slug: embedding-dashboards
+  - slug: embed-dashboards
     icon: app-window
     videos: [{ id: keuwXKOcp1g, seconds: 785, dubs: [es, fr, hi, id, pt] }]
-  - slug: connect-data-sources
+  - slug: connect-datasets
     icon: cable
     videos: [{ id: ohWr_sTvH3c, seconds: 686, dubs: [es, fr, hi, id, pt] }]
   - slug: dashboard-pages
     icon: files
     videos: [{ id: eBN3EyA-wN8, seconds: 337 }]
-  - slug: custom-maps-geojson
+  - slug: custom-maps
     icon: map-pin
     videos: [{ id: vE_KkxSHG7I, seconds: 538, dubs: [es, fr, hi, id, pt] }]
-  - slug: analytics-apps
+  - slug: apps
     icon: package
     videos: [{ id: VpHRUao0AF0, seconds: 389 }]
   - slug: technical-terms
@@ -60,7 +60,7 @@ sections:
   - slug: data-sync
     icon: refresh-cw
     videos: [{ id: Dll-NX8n5ys, seconds: 551, dubs: [es, fr, hi, id, pt] }]
-  - slug: recipes-data-prep
+  - slug: recipes
     icon: chef-hat
     videos:
       - { id: RwAjt3m4uBU, seconds: 1709, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
@@ -68,22 +68,22 @@ sections:
       - { id: ZjndHJc6UHs, seconds: 632, dubs: [es, fr, hi, pt] }
       - { id: r3jIhCy0wcw, seconds: 1028, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
       - { id: 2wrjldh2BIE, seconds: 272 }
-  - slug: dataflow-editor
+  - slug: dataflows
     icon: workflow
     videos: [{ id: fiVVRLc58Yw, seconds: 1777, dubs: [id] }, { id: RMf50gmKnng, seconds: 1747, dubs: [es, fr, id, pt] }]
-  - slug: multi-value-lookup
+  - slug: multi-value-fields
     icon: list-tree
     videos: [{ id: pjW57Q8pi70, seconds: 717, dubs: [es, fr, hi, id, pt] }]
-  - slug: dataset-fields-xmd
+  - slug: xmd
     icon: terminal
     videos: [{ id: JVyC97f0FKE, seconds: 132, dubs: [ar, bn, es, fr, hi, id, pt, ru] }]
-  - slug: dataset-security
+  - slug: security
     icon: shield
     videos: [{ id: bMAmFPI1qLY, seconds: 685, dubs: [es, fr, hi, id, pt] }]
-  - slug: migration-encryption-sdk
+  - slug: go-live
     icon: truck
     videos: [{ id: -_XMAbPTbW4, seconds: 345 }]
-  - slug: project-best-practices
+  - slug: best-practices
     icon: clipboard-check
     videos: [{ id: U0hTmWpG_1g, seconds: 439, dubs: [es, fr, hi, id, pt] }]
   - slug: bindings
@@ -97,19 +97,19 @@ sections:
   - slug: saql
     icon: activity
     videos: [{ id: jBpda8PQX58, seconds: 2021, dubs: [id, pt] }, { id: i0cy9wol9Oo, seconds: 1319, dubs: [ar, bn, es, fr, hi, id, pt, ru] }]
-  - slug: performance-tips
+  - slug: performance
     icon: gauge
     videos: [{ id: 7GnANeEAS60, seconds: 374 }]
-  - slug: einstein-prediction-builder
+  - slug: prediction-builder
     icon: wand-sparkles
     videos: [{ id: xnCiaQRCIX8, seconds: 767, by: Marco Casalaina }]
-  - slug: einstein-discovery-intro
+  - slug: einstein-discovery
     icon: brain
     videos:
       - { id: R1xLX3gdl0Q, seconds: 1618 }
       - { id: 8j8znCSR_SU, seconds: 2102, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
       - { id: ihmdSFf7-6Y, seconds: 1426 }
-  - slug: einstein-discovery-stories
+  - slug: stories
     icon: book-marked
     videos:
       - { id: yys0c9zPyj4, seconds: 1134, dubs: [es, hi, id, pt] }
@@ -121,12 +121,12 @@ sections:
   - slug: model-manager
     icon: server-cog
     videos: [{ id: CMAFDfxLQLc, seconds: 453 }]
-  - slug: advanced-einstein-discovery
+  - slug: advanced-models
     icon: flask-conical
     videos: [{ id: OIrIw3kVJ9c, seconds: 1183, by: "" }, { id: 1vYfxiqKStU, seconds: 473, by: "" }]
-  - slug: story-statistics
+  - slug: statistics
     icon: sigma
     videos: [{ id: HqbInfF2-18, seconds: 1239, by: "" }, { id: o2_2j4X1KQI, seconds: 1250, by: "", dubs: [es, fr, hi, id, pt] }]
-  - slug: einstein-discovery-reports
+  - slug: analyze-reports
     icon: file-chart-column
     videos: [{ id: TAsGCH0nJYM, seconds: 339, by: Bharadwaj }]

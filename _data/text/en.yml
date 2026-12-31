@@ -116,37 +116,37 @@ home:
       a: "About 16 hours of video in 300 lessons. Most lessons take two to five minutes, so you can learn a little every day."
 
 sections:
-  crm-analytics-basics: { title: CRM Analytics basics, description: "The words and layers you need first: datasets, recipes, lenses, dashboards, apps and Einstein Discovery, with a tour of the product." }
-  crm-analytics-setup: { title: CRM Analytics setup, description: "Give users the right license and permissions, understand the two special users, and check the settings before you build." }
-  creating-datasets: { title: Creating datasets, description: "Build datasets from Salesforce data and CSV files, and choose the right grain." }
-  lens-and-explorations: { title: Lenses and explorations, description: "Ask questions of a dataset with charts, tables and filters." }
-  designing-dashboards: { title: Designing dashboards, description: "Plan a layout, add charts and filters, and make them work together." }
-  collaboration: { title: Collaboration, description: "Share, comment, subscribe and get alerts when a number changes." }
+  basics: { title: "Basics", description: "The words and layers you need first: datasets, recipes, lenses, dashboards, apps and Einstein Discovery, with a tour of the product." }
+  setup: { title: "Setup", description: "Give users the right license and permissions, understand the two special users, and check the settings before you build." }
+  datasets: { title: Creating datasets, description: "Build datasets from Salesforce data and CSV files, and choose the right grain." }
+  explore-data: { title: Lenses and explorations, description: "Ask questions of a dataset with charts, tables and filters." }
+  dashboards: { title: Designing dashboards, description: "Plan a layout, add charts and filters, and make them work together." }
+  share-dashboards: { title: Collaboration, description: "Share, comment, subscribe and get alerts when a number changes." }
   compare-tables: { title: Compare tables, description: "Compare columns side by side and add your own formulas." }
   dashboard-actions: { title: Dashboard actions, description: "Let users open or update a record from a chart or table." }
-  layouts-mobile-app: { title: Layouts and mobile app, description: "Give one dashboard different layouts for desktop and phone." }
-  embedding-dashboards: { title: Embedding dashboards, description: "Put dashboards on Salesforce pages, filtered to the open record." }
-  connect-data-sources: { title: Connecting data sources, description: "Bring in data from other clouds, databases and orgs." }
+  mobile: { title: Layouts and mobile app, description: "Give one dashboard different layouts for desktop and phone." }
+  embed-dashboards: { title: Embedding dashboards, description: "Put dashboards on Salesforce pages, filtered to the open record." }
+  connect-datasets: { title: Connecting data sources, description: "Bring in data from other clouds, databases and orgs." }
   dashboard-pages: { title: Dashboard pages, description: "Split a large dashboard into pages that share filters." }
-  custom-maps-geojson: { title: GeoJSON custom maps, description: "Draw your own regions, such as sales territories, on a map." }
-  analytics-apps: { title: Analytics apps, description: "Create ready-made apps from templates and adapt them." }
+  custom-maps: { title: GeoJSON custom maps, description: "Draw your own regions, such as sales territories, on a map." }
+  apps: { title: Analytics apps, description: "Create ready-made apps from templates and adapt them." }
   technical-terms: { title: Technical terms, description: "The technical words to know before the data sections." }
   data-sync: { title: Data sync, description: "Schedule copies of your data and sync only what changed." }
-  recipes-data-prep: { title: Recipes for data prep, description: "Join, clean, group and shape data without code." }
-  dataflow-editor: { title: Dataflow editor, description: "Read and edit the older data tool that many orgs still use." }
-  multi-value-lookup: { title: Multi-value lookup, description: "Join records when one row matches many others." }
-  dataset-fields-xmd: { title: Dataset fields and XMD, description: "Change field names, formats and colours for a whole dataset." }
-  dataset-security: { title: Dataset security, description: "Decide which rows each user can see." }
-  migration-encryption-sdk: { title: "Migration, encryption, SDK", description: "Move assets between orgs, protect data and use the SDK." }
-  project-best-practices: { title: Project best practices, description: "Plan a project, collect requirements and win users over." }
+  recipes: { title: Recipes for data prep, description: "Join, clean, group and shape data without code." }
+  dataflows: { title: Dataflow editor, description: "Read and edit the older data tool that many orgs still use." }
+  multi-value-fields: { title: Multi-value lookup, description: "Join records when one row matches many others." }
+  xmd: { title: Dataset fields and XMD, description: "Change field names, formats and colours for a whole dataset." }
+  security: { title: Dataset security, description: "Decide which rows each user can see." }
+  go-live: { title: "Migration, encryption, SDK", description: "Move assets between orgs, protect data and use the SDK." }
+  best-practices: { title: Project best practices, description: "Plan a project, collect requirements and win users over." }
   bindings: { title: Bindings, description: "Make one chart change another with selections and results." }
   saql: { title: SAQL queries, description: "Write queries for what the charts cannot do by clicks." }
-  performance-tips: { title: Performance tips, description: "Find out why a dashboard is slow and make it fast." }
-  einstein-prediction-builder: { title: Einstein Prediction Builder, description: "Predict a field on a Salesforce object by clicks." }
-  einstein-discovery-intro: { title: Einstein Discovery basics, description: "The ideas and use cases behind Einstein Discovery." }
-  einstein-discovery-stories: { title: Einstein Discovery stories, description: "Create a story, read its insights and improve the data." }
+  performance: { title: Performance tips, description: "Find out why a dashboard is slow and make it fast." }
+  prediction-builder: { title: Einstein Prediction Builder, description: "Predict a field on a Salesforce object by clicks." }
+  einstein-discovery: { title: Einstein Discovery basics, description: "The ideas and use cases behind Einstein Discovery." }
+  stories: { title: Einstein Discovery stories, description: "Create a story, read its insights and improve the data." }
   deploy-predictions: { title: Deploying predictions, description: "Show predictions to users on Salesforce records." }
   model-manager: { title: Model Manager, description: "Watch the accuracy of your models and refresh them." }
-  advanced-einstein-discovery: { title: Advanced Einstein Discovery, description: "Tune models and handle harder data." }
-  story-statistics: { title: Statistics behind stories, description: "What the numbers behind a story really mean." }
-  einstein-discovery-reports: { title: Einstein Discovery reports, description: "Get quick insights from a standard Salesforce report." }
+  advanced-models: { title: Advanced Einstein Discovery, description: "Tune models and handle harder data." }
+  statistics: { title: Statistics behind stories, description: "What the numbers behind a story really mean." }
+  analyze-reports: { title: Einstein Discovery reports, description: "Get quick insights from a standard Salesforce report." }

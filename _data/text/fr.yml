@@ -116,37 +116,37 @@ home:
       a: "Environ 16 heures de vidéo en 300 leçons. La plupart durent de deux à cinq minutes : vous pouvez avancer un peu chaque jour."
 
 sections:
-  crm-analytics-basics: { title: "Les bases de CRM Analytics", description: "Les notions à connaître d'abord : jeux de données, recettes, lentilles, tableaux de bord, applications et Einstein Discovery, avec une visite du produit." }
-  crm-analytics-setup: { title: "Configurer CRM Analytics", description: "Donnez aux utilisateurs la bonne licence et les bonnes autorisations, comprenez les deux utilisateurs spéciaux et vérifiez les paramètres avant de créer." }
-  creating-datasets: { title: "Créer des jeux de données", description: "Créez des jeux de données à partir de Salesforce et de fichiers CSV, avec le bon niveau de détail." }
-  lens-and-explorations: { title: "Lentilles et explorations", description: "Interrogez un jeu de données avec des graphiques, des tableaux et des filtres." }
-  designing-dashboards: { title: "Concevoir des tableaux de bord", description: "Préparez la mise en page, ajoutez graphiques et filtres, et faites-les fonctionner ensemble." }
-  collaboration: { title: "Collaboration", description: "Partagez, commentez, abonnez-vous et recevez une alerte quand un chiffre change." }
+  basics: { title: "Les bases", description: "Les notions à connaître d'abord : jeux de données, recettes, lentilles, tableaux de bord, applications et Einstein Discovery, avec une visite du produit." }
+  setup: { title: "Configuration", description: "Donnez aux utilisateurs la bonne licence et les bonnes autorisations, comprenez les deux utilisateurs spéciaux et vérifiez les paramètres avant de créer." }
+  datasets: { title: "Créer des jeux de données", description: "Créez des jeux de données à partir de Salesforce et de fichiers CSV, avec le bon niveau de détail." }
+  explore-data: { title: "Lentilles et explorations", description: "Interrogez un jeu de données avec des graphiques, des tableaux et des filtres." }
+  dashboards: { title: "Concevoir des tableaux de bord", description: "Préparez la mise en page, ajoutez graphiques et filtres, et faites-les fonctionner ensemble." }
+  share-dashboards: { title: "Collaboration", description: "Partagez, commentez, abonnez-vous et recevez une alerte quand un chiffre change." }
   compare-tables: { title: "Tableaux comparatifs", description: "Comparez des colonnes côte à côte et ajoutez vos propres formules." }
   dashboard-actions: { title: "Actions dans les tableaux de bord", description: "Permettez d'ouvrir ou de modifier un enregistrement depuis un graphique ou un tableau." }
-  layouts-mobile-app: { title: "Mises en page et application mobile", description: "Donnez à un même tableau de bord une mise en page pour ordinateur et une autre pour mobile." }
-  embedding-dashboards: { title: "Intégrer des tableaux de bord", description: "Placez des tableaux de bord dans les pages Salesforce, filtrés sur l'enregistrement ouvert." }
-  connect-data-sources: { title: "Connecter des sources de données", description: "Importez des données d'autres clouds, bases de données et orgs." }
+  mobile: { title: "Mises en page et application mobile", description: "Donnez à un même tableau de bord une mise en page pour ordinateur et une autre pour mobile." }
+  embed-dashboards: { title: "Intégrer des tableaux de bord", description: "Placez des tableaux de bord dans les pages Salesforce, filtrés sur l'enregistrement ouvert." }
+  connect-datasets: { title: "Connecter des sources de données", description: "Importez des données d'autres clouds, bases de données et orgs." }
   dashboard-pages: { title: "Pages de tableau de bord", description: "Divisez un grand tableau de bord en pages qui partagent les mêmes filtres." }
-  custom-maps-geojson: { title: "Cartes GeoJSON sur mesure", description: "Dessinez vos propres régions sur une carte, comme des territoires de vente." }
-  analytics-apps: { title: "Applications Analytics", description: "Créez des applications prêtes à l'emploi à partir de modèles et adaptez-les." }
+  custom-maps: { title: "Cartes GeoJSON sur mesure", description: "Dessinez vos propres régions sur une carte, comme des territoires de vente." }
+  apps: { title: "Applications Analytics", description: "Créez des applications prêtes à l'emploi à partir de modèles et adaptez-les." }
   technical-terms: { title: "Termes techniques", description: "Les mots techniques à connaître avant les sections sur les données." }
   data-sync: { title: "Synchronisation des données", description: "Planifiez la copie de vos données et ne synchronisez que ce qui a changé." }
-  recipes-data-prep: { title: "Préparer les données avec les recettes", description: "Joignez, nettoyez, regroupez et transformez des données sans code." }
-  dataflow-editor: { title: "Éditeur de dataflow", description: "Lisez et modifiez l'ancien outil de données que beaucoup d'orgs utilisent encore." }
-  multi-value-lookup: { title: "Recherche à valeurs multiples (lookup)", description: "Joignez des enregistrements quand une ligne correspond à plusieurs autres." }
-  dataset-fields-xmd: { title: "Champs du jeu de données et XMD", description: "Changez les noms, formats et couleurs des champs pour tout un jeu de données." }
-  dataset-security: { title: "Sécurité des jeux de données", description: "Décidez quelles lignes chaque utilisateur peut voir." }
-  migration-encryption-sdk: { title: "Migration, chiffrement, SDK", description: "Déplacez des éléments entre orgs, protégez les données et utilisez le SDK." }
-  project-best-practices: { title: "Bonnes pratiques de projet", description: "Planifiez un projet, recueillez les besoins et gagnez l'adhésion des utilisateurs." }
+  recipes: { title: "Préparer les données avec les recettes", description: "Joignez, nettoyez, regroupez et transformez des données sans code." }
+  dataflows: { title: "Éditeur de dataflow", description: "Lisez et modifiez l'ancien outil de données que beaucoup d'orgs utilisent encore." }
+  multi-value-fields: { title: "Recherche à valeurs multiples (lookup)", description: "Joignez des enregistrements quand une ligne correspond à plusieurs autres." }
+  xmd: { title: "Champs du jeu de données et XMD", description: "Changez les noms, formats et couleurs des champs pour tout un jeu de données." }
+  security: { title: "Sécurité des jeux de données", description: "Décidez quelles lignes chaque utilisateur peut voir." }
+  go-live: { title: "Migration, chiffrement, SDK", description: "Déplacez des éléments entre orgs, protégez les données et utilisez le SDK." }
+  best-practices: { title: "Bonnes pratiques de projet", description: "Planifiez un projet, recueillez les besoins et gagnez l'adhésion des utilisateurs." }
   bindings: { title: "Bindings dans les tableaux de bord", description: "Faites réagir un graphique à un autre avec des sélections et des résultats." }
   saql: { title: "Requêtes SAQL", description: "Écrivez des requêtes pour ce que les graphiques ne font pas en quelques clics." }
-  performance-tips: { title: "Conseils de performance", description: "Trouvez pourquoi un tableau de bord est lent et rendez-le rapide." }
-  einstein-prediction-builder: { title: "Einstein Prediction Builder", description: "Prédisez un champ d'un objet Salesforce en quelques clics." }
-  einstein-discovery-intro: { title: "Bases d'Einstein Discovery", description: "Les idées et les cas d'usage derrière Einstein Discovery." }
-  einstein-discovery-stories: { title: "Stories Einstein Discovery", description: "Créez une story, lisez ses insights et améliorez les données." }
+  performance: { title: "Conseils de performance", description: "Trouvez pourquoi un tableau de bord est lent et rendez-le rapide." }
+  prediction-builder: { title: "Einstein Prediction Builder", description: "Prédisez un champ d'un objet Salesforce en quelques clics." }
+  einstein-discovery: { title: "Bases d'Einstein Discovery", description: "Les idées et les cas d'usage derrière Einstein Discovery." }
+  stories: { title: "Stories Einstein Discovery", description: "Créez une story, lisez ses insights et améliorez les données." }
   deploy-predictions: { title: "Déployer des prédictions", description: "Affichez des prédictions aux utilisateurs sur les enregistrements Salesforce." }
   model-manager: { title: "Model Manager", description: "Surveillez la précision de vos modèles et actualisez-les." }
-  advanced-einstein-discovery: { title: "Einstein Discovery avancé", description: "Ajustez les modèles et traitez des données plus difficiles." }
-  story-statistics: { title: "Les statistiques derrière les stories", description: "Ce que signifient vraiment les chiffres d'une story." }
-  einstein-discovery-reports: { title: "Discovery dans les rapports", description: "Obtenez des insights rapides à partir d'un rapport Salesforce standard." }
+  advanced-models: { title: "Einstein Discovery avancé", description: "Ajustez les modèles et traitez des données plus difficiles." }
+  statistics: { title: "Les statistiques derrière les stories", description: "Ce que signifient vraiment les chiffres d'une story." }
+  analyze-reports: { title: "Discovery dans les rapports", description: "Obtenez des insights rapides à partir d'un rapport Salesforce standard." }

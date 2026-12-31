@@ -116,37 +116,37 @@ home:
       a: "Unas 16 horas de video en 300 lecciones. La mayoría dura de dos a cinco minutos, así que puedes aprender un poco cada día."
 
 sections:
-  crm-analytics-basics: { title: "Fundamentos de CRM Analytics", description: "Los términos y las capas que necesitas primero: datasets, recetas, lentes, dashboards, apps y Einstein Discovery, con un recorrido por el producto." }
-  crm-analytics-setup: { title: "Configuración de CRM Analytics", description: "Da a los usuarios la licencia y los permisos correctos, conoce los dos usuarios especiales y revisa los ajustes antes de construir." }
-  creating-datasets: { title: "Crear datasets", description: "Crea datasets con datos de Salesforce y archivos CSV, y elige el nivel de detalle correcto." }
-  lens-and-explorations: { title: "Lentes y exploraciones", description: "Hazle preguntas a un dataset con gráficos, tablas y filtros." }
-  designing-dashboards: { title: "Diseño de dashboards", description: "Planea el diseño, agrega gráficos y filtros, y haz que funcionen juntos." }
-  collaboration: { title: "Colaboración", description: "Comparte, comenta, suscríbete y recibe alertas cuando cambie un número." }
+  basics: { title: "Fundamentos", description: "Los términos y las capas que necesitas primero: datasets, recetas, lentes, dashboards, apps y Einstein Discovery, con un recorrido por el producto." }
+  setup: { title: "Configuración", description: "Da a los usuarios la licencia y los permisos correctos, conoce los dos usuarios especiales y revisa los ajustes antes de construir." }
+  datasets: { title: "Crear datasets", description: "Crea datasets con datos de Salesforce y archivos CSV, y elige el nivel de detalle correcto." }
+  explore-data: { title: "Lentes y exploraciones", description: "Hazle preguntas a un dataset con gráficos, tablas y filtros." }
+  dashboards: { title: "Diseño de dashboards", description: "Planea el diseño, agrega gráficos y filtros, y haz que funcionen juntos." }
+  share-dashboards: { title: "Colaboración", description: "Comparte, comenta, suscríbete y recibe alertas cuando cambie un número." }
   compare-tables: { title: "Tablas comparativas", description: "Compara columnas lado a lado y agrega tus propias fórmulas." }
   dashboard-actions: { title: "Acciones en dashboards", description: "Permite abrir o actualizar un registro desde un gráfico o una tabla." }
-  layouts-mobile-app: { title: "Diseños y app móvil", description: "Dale a un mismo dashboard diseños distintos para computadora y teléfono." }
-  embedding-dashboards: { title: "Insertar dashboards", description: "Pon dashboards en páginas de Salesforce, filtrados por el registro abierto." }
-  connect-data-sources: { title: "Conectar fuentes de datos", description: "Trae datos de otras nubes, bases de datos y orgs." }
+  mobile: { title: "Diseños y app móvil", description: "Dale a un mismo dashboard diseños distintos para computadora y teléfono." }
+  embed-dashboards: { title: "Insertar dashboards", description: "Pon dashboards en páginas de Salesforce, filtrados por el registro abierto." }
+  connect-datasets: { title: "Conectar fuentes de datos", description: "Trae datos de otras nubes, bases de datos y orgs." }
   dashboard-pages: { title: "Páginas de dashboards", description: "Divide un dashboard grande en páginas que comparten filtros." }
-  custom-maps-geojson: { title: "Mapas propios con GeoJSON", description: "Dibuja tus propias regiones en un mapa, como los territorios de ventas." }
-  analytics-apps: { title: "Apps de Analytics", description: "Crea apps listas para usar a partir de plantillas y adáptalas." }
+  custom-maps: { title: "Mapas propios con GeoJSON", description: "Dibuja tus propias regiones en un mapa, como los territorios de ventas." }
+  apps: { title: "Apps de Analytics", description: "Crea apps listas para usar a partir de plantillas y adáptalas." }
   technical-terms: { title: "Términos técnicos", description: "Las palabras técnicas que debes conocer antes de las secciones de datos." }
   data-sync: { title: "Sincronización de datos", description: "Programa copias de tus datos y sincroniza solo lo que cambió." }
-  recipes-data-prep: { title: "Recetas para preparar datos", description: "Une, limpia, agrupa y da forma a los datos sin código." }
-  dataflow-editor: { title: "Editor de dataflows", description: "Lee y edita la herramienta de datos anterior que muchas orgs aún usan." }
-  multi-value-lookup: { title: "Búsqueda de varios valores (lookup)", description: "Une registros cuando una fila coincide con muchas otras." }
-  dataset-fields-xmd: { title: "Campos del dataset y XMD", description: "Cambia nombres, formatos y colores de los campos en todo un dataset." }
-  dataset-security: { title: "Seguridad de datasets", description: "Decide qué filas puede ver cada usuario." }
-  migration-encryption-sdk: { title: "Migración, cifrado, SDK", description: "Mueve recursos entre orgs, protege los datos y usa el SDK." }
-  project-best-practices: { title: "Buenas prácticas para proyectos", description: "Planea un proyecto, reúne requisitos y gánate a los usuarios." }
+  recipes: { title: "Recetas para preparar datos", description: "Une, limpia, agrupa y da forma a los datos sin código." }
+  dataflows: { title: "Editor de dataflows", description: "Lee y edita la herramienta de datos anterior que muchas orgs aún usan." }
+  multi-value-fields: { title: "Búsqueda de varios valores (lookup)", description: "Une registros cuando una fila coincide con muchas otras." }
+  xmd: { title: "Campos del dataset y XMD", description: "Cambia nombres, formatos y colores de los campos en todo un dataset." }
+  security: { title: "Seguridad de datasets", description: "Decide qué filas puede ver cada usuario." }
+  go-live: { title: "Migración, cifrado, SDK", description: "Mueve recursos entre orgs, protege los datos y usa el SDK." }
+  best-practices: { title: "Buenas prácticas para proyectos", description: "Planea un proyecto, reúne requisitos y gánate a los usuarios." }
   bindings: { title: "Bindings en dashboards", description: "Haz que un gráfico cambie otro con selecciones y resultados." }
   saql: { title: "Consultas SAQL", description: "Escribe consultas para lo que los gráficos no logran con clics." }
-  performance-tips: { title: "Consejos de rendimiento", description: "Descubre por qué un dashboard es lento y hazlo rápido." }
-  einstein-prediction-builder: { title: "Einstein Prediction Builder", description: "Predice un campo de un objeto de Salesforce con clics." }
-  einstein-discovery-intro: { title: "Bases de Einstein Discovery", description: "Las ideas y los casos de uso detrás de Einstein Discovery." }
-  einstein-discovery-stories: { title: "Historias de Einstein Discovery", description: "Crea una historia, lee sus insights y mejora los datos." }
+  performance: { title: "Consejos de rendimiento", description: "Descubre por qué un dashboard es lento y hazlo rápido." }
+  prediction-builder: { title: "Einstein Prediction Builder", description: "Predice un campo de un objeto de Salesforce con clics." }
+  einstein-discovery: { title: "Bases de Einstein Discovery", description: "Las ideas y los casos de uso detrás de Einstein Discovery." }
+  stories: { title: "Historias de Einstein Discovery", description: "Crea una historia, lee sus insights y mejora los datos." }
   deploy-predictions: { title: "Implementar predicciones", description: "Muestra predicciones a los usuarios en los registros de Salesforce." }
   model-manager: { title: "Model Manager", description: "Vigila la precisión de tus modelos y actualízalos." }
-  advanced-einstein-discovery: { title: "Einstein Discovery avanzado", description: "Ajusta modelos y trabaja con datos más difíciles." }
-  story-statistics: { title: "Estadística detrás de las historias", description: "Qué significan de verdad los números de una historia." }
-  einstein-discovery-reports: { title: "Discovery en informes", description: "Obtén insights rápidos de un informe estándar de Salesforce." }
+  advanced-models: { title: "Einstein Discovery avanzado", description: "Ajusta modelos y trabaja con datos más difíciles." }
+  statistics: { title: "Estadística detrás de las historias", description: "Qué significan de verdad los números de una historia." }
+  analyze-reports: { title: "Discovery en informes", description: "Obtén insights rápidos de un informe estándar de Salesforce." }

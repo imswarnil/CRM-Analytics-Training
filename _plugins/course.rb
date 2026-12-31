@@ -180,8 +180,7 @@ module Course
 
     # The site name only where a search result still shows the whole title.
     def title(text, t)
-      long = "#{text} | #{t["ui"]["site"]}"
-      long.size > 62 ? text : long
+      text.include?("CRM Analytics") ? text : "#{text} | #{t["ui"]["site"]}"
     end
 
     # The language menu. A page that a language does not have leads to its home page.
@@ -360,10 +359,10 @@ module Course
     def redirects
       to = { "/#{@default}/" => "/" }
       @courses[@default].each { |s| to["/#{s["slug"]}/"] = s["url"] if s["open"] }
-      @site.data["moved"].each do |from, slug|
-        section = from.split("/").first
-        number = @data["sections"].index { |s| s["slug"] == section } + 1
-        @langs.each { |l| to["/#{l}/#{from}/"] = "/#{l}/#{section}/#{slug}/" if translated?(l, { "number" => number }) }
+      @site.data["moved"].each do |from, now|
+        number = @data["sections"].index { |s| s["slug"] == now.split("/").first } + 1
+        @langs.each { |l| to["/#{l}/#{from}/"] = "/#{l}/#{now}/" if translated?(l, { "number" => number }) }
+        to["/#{from}/"] ||= "/#{@default}/#{now}/" unless from.include?("/")
       end
       to.each { |from, target| page(from, "layout" => "redirect", "to" => target) }
     end

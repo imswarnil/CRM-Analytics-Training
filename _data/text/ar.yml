@@ -116,37 +116,37 @@ home:
       a: "نحو 16 ساعة من الفيديو في 300 درس. مدة معظم الدروس من دقيقتين إلى خمس دقائق، فيمكنك أن تتعلم قليلًا كل يوم."
 
 sections:
-  crm-analytics-basics: { title: "أساسيات CRM Analytics", description: "المصطلحات والطبقات التي تحتاجها أولًا: مجموعات البيانات والوصفات والعدسات ولوحات المعلومات والتطبيقات وEinstein Discovery، مع جولة في المنتج." }
-  crm-analytics-setup: { title: "إعداد CRM Analytics", description: "امنح المستخدمين الترخيص والأذونات المناسبة، وافهم المستخدمَين الخاصَّين، وراجع الإعدادات قبل أن تبدأ البناء." }
-  creating-datasets: { title: "إنشاء مجموعات البيانات", description: "أنشئ مجموعات بيانات من بيانات Salesforce وملفات CSV، واختر مستوى التفصيل المناسب." }
-  lens-and-explorations: { title: "العدسات واستكشاف البيانات", description: "اطرح أسئلة على مجموعة البيانات باستخدام المخططات والجداول وعوامل التصفية." }
-  designing-dashboards: { title: "تصميم لوحات المعلومات", description: "خطط للتخطيط، وأضف المخططات وعوامل التصفية، واجعلها تعمل معًا." }
-  collaboration: { title: "التعاون والمشاركة", description: "شارك وعلّق واشترك، واستلم تنبيهات عندما يتغير رقم." }
+  basics: { title: "الأساسيات", description: "المصطلحات والطبقات التي تحتاجها أولًا: مجموعات البيانات والوصفات والعدسات ولوحات المعلومات والتطبيقات وEinstein Discovery، مع جولة في المنتج." }
+  setup: { title: "الإعداد", description: "امنح المستخدمين الترخيص والأذونات المناسبة، وافهم المستخدمَين الخاصَّين، وراجع الإعدادات قبل أن تبدأ البناء." }
+  datasets: { title: "إنشاء مجموعات البيانات", description: "أنشئ مجموعات بيانات من بيانات Salesforce وملفات CSV، واختر مستوى التفصيل المناسب." }
+  explore-data: { title: "العدسات واستكشاف البيانات", description: "اطرح أسئلة على مجموعة البيانات باستخدام المخططات والجداول وعوامل التصفية." }
+  dashboards: { title: "تصميم لوحات المعلومات", description: "خطط للتخطيط، وأضف المخططات وعوامل التصفية، واجعلها تعمل معًا." }
+  share-dashboards: { title: "التعاون والمشاركة", description: "شارك وعلّق واشترك، واستلم تنبيهات عندما يتغير رقم." }
   compare-tables: { title: "جداول المقارنة", description: "قارن الأعمدة جنبًا إلى جنب وأضف صيغك الخاصة." }
   dashboard-actions: { title: "إجراءات لوحة المعلومات", description: "دع المستخدمين يفتحون سجلًا أو يحدّثونه من مخطط أو جدول." }
-  layouts-mobile-app: { title: "التخطيطات وتطبيق الجوال", description: "امنح لوحة المعلومات الواحدة تخطيطات مختلفة للكمبيوتر والهاتف." }
-  embedding-dashboards: { title: "تضمين لوحات المعلومات", description: "ضع لوحات المعلومات في صفحات Salesforce مع تصفيتها حسب السجل المفتوح." }
-  connect-data-sources: { title: "ربط مصادر البيانات", description: "اجلب البيانات من سحابات وقواعد بيانات وبيئات Salesforce أخرى." }
+  mobile: { title: "التخطيطات وتطبيق الجوال", description: "امنح لوحة المعلومات الواحدة تخطيطات مختلفة للكمبيوتر والهاتف." }
+  embed-dashboards: { title: "تضمين لوحات المعلومات", description: "ضع لوحات المعلومات في صفحات Salesforce مع تصفيتها حسب السجل المفتوح." }
+  connect-datasets: { title: "ربط مصادر البيانات", description: "اجلب البيانات من سحابات وقواعد بيانات وبيئات Salesforce أخرى." }
   dashboard-pages: { title: "صفحات لوحة المعلومات", description: "قسّم لوحة المعلومات الكبيرة إلى صفحات تشترك في عوامل التصفية." }
-  custom-maps-geojson: { title: "خرائط GeoJSON مخصصة", description: "ارسم مناطقك الخاصة على الخريطة، مثل مناطق المبيعات." }
-  analytics-apps: { title: "تطبيقات التحليلات", description: "أنشئ تطبيقات جاهزة من القوالب وعدّلها حسب حاجتك." }
+  custom-maps: { title: "خرائط GeoJSON مخصصة", description: "ارسم مناطقك الخاصة على الخريطة، مثل مناطق المبيعات." }
+  apps: { title: "تطبيقات التحليلات", description: "أنشئ تطبيقات جاهزة من القوالب وعدّلها حسب حاجتك." }
   technical-terms: { title: "المصطلحات التقنية", description: "المصطلحات التقنية التي تحتاجها قبل أقسام البيانات." }
   data-sync: { title: "مزامنة البيانات", description: "جدوِل نسخ بياناتك وزامن ما تغيّر فقط." }
-  recipes-data-prep: { title: "الوصفات (Recipes) لتحضير البيانات", description: "ادمج البيانات ونظّفها وجمّعها وشكّلها دون كتابة كود." }
-  dataflow-editor: { title: "محرر تدفق البيانات (Dataflow)", description: "اقرأ وعدّل أداة البيانات الأقدم التي ما زالت مؤسسات كثيرة تستخدمها." }
-  multi-value-lookup: { title: "البحث متعدد القيم (Lookup)", description: "اربط السجلات عندما يطابق صف واحد صفوفًا كثيرة." }
-  dataset-fields-xmd: { title: "حقول مجموعة البيانات وXMD", description: "غيّر أسماء الحقول وتنسيقاتها وألوانها لمجموعة البيانات كلها." }
-  dataset-security: { title: "أمان مجموعات البيانات", description: "حدّد الصفوف التي يمكن لكل مستخدم رؤيتها." }
-  migration-encryption-sdk: { title: "الترحيل والتشفير وSDK", description: "انقل العناصر بين البيئات، واحمِ البيانات، واستخدم SDK." }
-  project-best-practices: { title: "أفضل ممارسات المشاريع", description: "خطط للمشروع، واجمع المتطلبات، واكسب ثقة المستخدمين." }
+  recipes: { title: "الوصفات (Recipes) لتحضير البيانات", description: "ادمج البيانات ونظّفها وجمّعها وشكّلها دون كتابة كود." }
+  dataflows: { title: "محرر تدفق البيانات (Dataflow)", description: "اقرأ وعدّل أداة البيانات الأقدم التي ما زالت مؤسسات كثيرة تستخدمها." }
+  multi-value-fields: { title: "البحث متعدد القيم (Lookup)", description: "اربط السجلات عندما يطابق صف واحد صفوفًا كثيرة." }
+  xmd: { title: "حقول مجموعة البيانات وXMD", description: "غيّر أسماء الحقول وتنسيقاتها وألوانها لمجموعة البيانات كلها." }
+  security: { title: "أمان مجموعات البيانات", description: "حدّد الصفوف التي يمكن لكل مستخدم رؤيتها." }
+  go-live: { title: "الترحيل والتشفير وSDK", description: "انقل العناصر بين البيئات، واحمِ البيانات، واستخدم SDK." }
+  best-practices: { title: "أفضل ممارسات المشاريع", description: "خطط للمشروع، واجمع المتطلبات، واكسب ثقة المستخدمين." }
   bindings: { title: "الربط (Bindings)", description: "اجعل مخططًا يغيّر مخططًا آخر عبر التحديدات والنتائج." }
   saql: { title: "استعلامات SAQL", description: "اكتب استعلامات لما لا تستطيع المخططات فعله بالنقر." }
-  performance-tips: { title: "نصائح لتحسين الأداء", description: "اكتشف سبب بطء لوحة المعلومات واجعلها سريعة." }
-  einstein-prediction-builder: { title: "شرح Einstein Prediction Builder", description: "تنبأ بقيمة حقل في كائن Salesforce بالنقر فقط." }
-  einstein-discovery-intro: { title: "أساسيات Einstein Discovery", description: "الأفكار وحالات الاستخدام وراء Einstein Discovery." }
-  einstein-discovery-stories: { title: "قصص Einstein Discovery", description: "أنشئ قصة، واقرأ رؤاها، وحسّن البيانات." }
+  performance: { title: "نصائح لتحسين الأداء", description: "اكتشف سبب بطء لوحة المعلومات واجعلها سريعة." }
+  prediction-builder: { title: "شرح Einstein Prediction Builder", description: "تنبأ بقيمة حقل في كائن Salesforce بالنقر فقط." }
+  einstein-discovery: { title: "أساسيات Einstein Discovery", description: "الأفكار وحالات الاستخدام وراء Einstein Discovery." }
+  stories: { title: "قصص Einstein Discovery", description: "أنشئ قصة، واقرأ رؤاها، وحسّن البيانات." }
   deploy-predictions: { title: "نشر التنبؤات", description: "اعرض التنبؤات للمستخدمين في سجلات Salesforce." }
   model-manager: { title: "إدارة النماذج في Model Manager", description: "راقب دقة نماذجك وحدّثها." }
-  advanced-einstein-discovery: { title: "Einstein Discovery للمتقدمين", description: "اضبط النماذج وتعامل مع بيانات أصعب." }
-  story-statistics: { title: "الإحصاء وراء القصص", description: "ماذا تعني الأرقام وراء القصة فعلًا." }
-  einstein-discovery-reports: { title: "تقارير Einstein Discovery", description: "احصل على رؤى سريعة من تقرير Salesforce قياسي." }
+  advanced-models: { title: "Einstein Discovery للمتقدمين", description: "اضبط النماذج وتعامل مع بيانات أصعب." }
+  statistics: { title: "الإحصاء وراء القصص", description: "ماذا تعني الأرقام وراء القصة فعلًا." }
+  analyze-reports: { title: "تقارير Einstein Discovery", description: "احصل على رؤى سريعة من تقرير Salesforce قياسي." }

@@ -350,7 +350,7 @@
       const ins = document.createElement('ins')
       ins.className = 'adsbygoogle'
       const { fit, height } = p.dataset
-      const size = fit ? [Math.min(p.clientWidth, fit === 'wide' ? 1200 : 300), fit === 'tall' ? Math.min(p.clientHeight, 1200) : height] : p.dataset.size?.split('x')
+      const size = fit ? [fit === 'wide' ? [970, 728, 468].find(w => w <= p.clientWidth) || 320 : Math.min(p.clientWidth, 300), fit === 'tall' ? Math.min(p.clientHeight, 1200) : height] : p.dataset.size?.split('x')
       ins.style.cssText = size ? `display:inline-block;width:${size[0]}px;height:${size[1]}px` : 'display:block'
       Object.assign(ins.dataset, { adClient: p.dataset.client, adSlot: p.dataset.slot })
       if (p.dataset.format) ins.dataset.adFormat = p.dataset.format

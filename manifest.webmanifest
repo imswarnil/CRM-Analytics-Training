@@ -12,7 +12,7 @@
     { "src": "/assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "CRM Analytics basics", "url": "/en/crm-analytics-basics/" },
-    { "name": "CRM Analytics setup", "url": "/en/crm-analytics-setup/" }
+    { "name": "Basics", "url": "/en/basics/" },
+    { "name": "Setup", "url": "/en/setup/" }
   ]
 }

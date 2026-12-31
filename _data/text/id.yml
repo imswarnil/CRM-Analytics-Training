@@ -116,37 +116,37 @@ home:
       a: "Sekitar 16 jam video dalam 300 pelajaran. Sebagian besar berdurasi dua sampai lima menit, jadi Anda bisa belajar sedikit setiap hari."
 
 sections:
-  crm-analytics-basics: { title: "Dasar-dasar CRM Analytics", description: "Istilah dan lapisan yang perlu Anda tahu dulu: dataset, recipe, lens, dashboard, app, dan Einstein Discovery, plus tur produknya." }
-  crm-analytics-setup: { title: "Menyiapkan CRM Analytics", description: "Beri pengguna lisensi dan izin yang tepat, pahami dua pengguna khusus, dan periksa pengaturan sebelum mulai membangun." }
-  creating-datasets: { title: "Membuat dataset", description: "Buat dataset dari data Salesforce dan file CSV, lalu pilih tingkat detail yang tepat." }
-  lens-and-explorations: { title: "Lens dan eksplorasi data", description: "Gali jawaban dari dataset dengan chart, tabel, dan filter." }
-  designing-dashboards: { title: "Mendesain dashboard", description: "Rencanakan layout, tambahkan chart dan filter, dan buat semuanya saling terhubung." }
-  collaboration: { title: "Kolaborasi", description: "Bagikan, beri komentar, berlangganan, dan terima notifikasi saat angka berubah." }
+  basics: { title: "Dasar-dasar", description: "Istilah dan lapisan yang perlu Anda tahu dulu: dataset, recipe, lens, dashboard, app, dan Einstein Discovery, plus tur produknya." }
+  setup: { title: "Persiapan", description: "Beri pengguna lisensi dan izin yang tepat, pahami dua pengguna khusus, dan periksa pengaturan sebelum mulai membangun." }
+  datasets: { title: "Membuat dataset", description: "Buat dataset dari data Salesforce dan file CSV, lalu pilih tingkat detail yang tepat." }
+  explore-data: { title: "Lens dan eksplorasi data", description: "Gali jawaban dari dataset dengan chart, tabel, dan filter." }
+  dashboards: { title: "Mendesain dashboard", description: "Rencanakan layout, tambahkan chart dan filter, dan buat semuanya saling terhubung." }
+  share-dashboards: { title: "Kolaborasi", description: "Bagikan, beri komentar, berlangganan, dan terima notifikasi saat angka berubah." }
   compare-tables: { title: "Tabel perbandingan (compare table)", description: "Bandingkan kolom berdampingan dan tambahkan formula sendiri." }
   dashboard-actions: { title: "Aksi di dashboard", description: "Biarkan pengguna membuka atau memperbarui record dari chart atau tabel." }
-  layouts-mobile-app: { title: "Layout dan aplikasi seluler", description: "Beri satu dashboard layout berbeda untuk desktop dan ponsel." }
-  embedding-dashboards: { title: "Menyematkan dashboard", description: "Pasang dashboard di halaman Salesforce, difilter sesuai record yang terbuka." }
-  connect-data-sources: { title: "Menghubungkan sumber data", description: "Ambil data dari cloud, database, dan org lain." }
+  mobile: { title: "Layout dan aplikasi seluler", description: "Beri satu dashboard layout berbeda untuk desktop dan ponsel." }
+  embed-dashboards: { title: "Menyematkan dashboard", description: "Pasang dashboard di halaman Salesforce, difilter sesuai record yang terbuka." }
+  connect-datasets: { title: "Menghubungkan sumber data", description: "Ambil data dari cloud, database, dan org lain." }
   dashboard-pages: { title: "Halaman dashboard", description: "Bagi dashboard besar menjadi beberapa halaman dengan filter bersama." }
-  custom-maps-geojson: { title: "Peta kustom GeoJSON", description: "Gambar wilayah sendiri di peta, misalnya wilayah penjualan." }
-  analytics-apps: { title: "Aplikasi analitik", description: "Buat aplikasi siap pakai dari template, lalu sesuaikan." }
+  custom-maps: { title: "Peta kustom GeoJSON", description: "Gambar wilayah sendiri di peta, misalnya wilayah penjualan." }
+  apps: { title: "Aplikasi analitik", description: "Buat aplikasi siap pakai dari template, lalu sesuaikan." }
   technical-terms: { title: "Istilah teknis", description: "Istilah teknis yang perlu diketahui sebelum bagian tentang data." }
   data-sync: { title: "Sinkronisasi data (data sync)", description: "Jadwalkan penyalinan data dan sinkronkan hanya yang berubah." }
-  recipes-data-prep: { title: "Recipe untuk menyiapkan data", description: "Gabungkan, bersihkan, kelompokkan, dan olah data tanpa kode." }
-  dataflow-editor: { title: "Editor dataflow", description: "Baca dan edit alat data lama yang masih dipakai banyak org." }
-  multi-value-lookup: { title: "Lookup multinilai", description: "Gabungkan record saat satu baris cocok dengan banyak baris lain." }
-  dataset-fields-xmd: { title: "Field dataset dan XMD", description: "Ubah nama, format, dan warna field untuk seluruh dataset." }
-  dataset-security: { title: "Keamanan dataset", description: "Tentukan baris mana yang bisa dilihat tiap pengguna." }
-  migration-encryption-sdk: { title: "Migrasi, enkripsi, SDK", description: "Pindahkan aset antar-org, lindungi data, dan gunakan SDK." }
-  project-best-practices: { title: "Praktik terbaik proyek", description: "Rencanakan proyek, kumpulkan kebutuhan, dan yakinkan pengguna." }
+  recipes: { title: "Recipe untuk menyiapkan data", description: "Gabungkan, bersihkan, kelompokkan, dan olah data tanpa kode." }
+  dataflows: { title: "Editor dataflow", description: "Baca dan edit alat data lama yang masih dipakai banyak org." }
+  multi-value-fields: { title: "Lookup multinilai", description: "Gabungkan record saat satu baris cocok dengan banyak baris lain." }
+  xmd: { title: "Field dataset dan XMD", description: "Ubah nama, format, dan warna field untuk seluruh dataset." }
+  security: { title: "Keamanan dataset", description: "Tentukan baris mana yang bisa dilihat tiap pengguna." }
+  go-live: { title: "Migrasi, enkripsi, SDK", description: "Pindahkan aset antar-org, lindungi data, dan gunakan SDK." }
+  best-practices: { title: "Praktik terbaik proyek", description: "Rencanakan proyek, kumpulkan kebutuhan, dan yakinkan pengguna." }
   bindings: { title: "Binding di dashboard", description: "Buat satu chart mengubah chart lain lewat pilihan dan hasil query." }
   saql: { title: "Query SAQL", description: "Tulis query untuk hal yang tidak bisa dibuat chart dengan klik." }
-  performance-tips: { title: "Tips meningkatkan performa", description: "Cari tahu mengapa dashboard lambat dan buat jadi cepat." }
-  einstein-prediction-builder: { title: "Belajar Einstein Prediction Builder", description: "Prediksi sebuah field di objek Salesforce cukup dengan klik." }
-  einstein-discovery-intro: { title: "Dasar Einstein Discovery", description: "Gagasan dan contoh penggunaan di balik Einstein Discovery." }
-  einstein-discovery-stories: { title: "Story di Einstein Discovery", description: "Buat story, baca insight-nya, dan perbaiki datanya." }
+  performance: { title: "Tips meningkatkan performa", description: "Cari tahu mengapa dashboard lambat dan buat jadi cepat." }
+  prediction-builder: { title: "Belajar Einstein Prediction Builder", description: "Prediksi sebuah field di objek Salesforce cukup dengan klik." }
+  einstein-discovery: { title: "Dasar Einstein Discovery", description: "Gagasan dan contoh penggunaan di balik Einstein Discovery." }
+  stories: { title: "Story di Einstein Discovery", description: "Buat story, baca insight-nya, dan perbaiki datanya." }
   deploy-predictions: { title: "Men-deploy prediksi", description: "Tampilkan prediksi kepada pengguna di record Salesforce." }
   model-manager: { title: "Mengelola model di Model Manager", description: "Pantau akurasi model Anda dan perbarui." }
-  advanced-einstein-discovery: { title: "Einstein Discovery tingkat lanjut", description: "Sempurnakan model dan tangani data yang lebih sulit." }
-  story-statistics: { title: "Statistik di balik story", description: "Arti sebenarnya dari angka di balik story." }
-  einstein-discovery-reports: { title: "Laporan Einstein Discovery", description: "Dapatkan insight cepat dari laporan standar Salesforce." }
+  advanced-models: { title: "Einstein Discovery tingkat lanjut", description: "Sempurnakan model dan tangani data yang lebih sulit." }
+  statistics: { title: "Statistik di balik story", description: "Arti sebenarnya dari angka di balik story." }
+  analyze-reports: { title: "Laporan Einstein Discovery", description: "Dapatkan insight cepat dari laporan standar Salesforce." }
