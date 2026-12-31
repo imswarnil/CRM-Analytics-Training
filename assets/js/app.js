@@ -39,11 +39,16 @@
   }
   function setDone(slug, on) { on ? done.add(slug) : done.delete(slug); store.set('done', [...done]); paint() }
   paint()
+  // A press on a lesson starts its video on the next page.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-lesson]')
+    if (a && !a.hasAttribute('aria-current')) try { sessionStorage.play = 1 } catch { /* private mode */ }
+  })
   const last = store.get('last')
   const go = $('[data-continue]')
   if (go && last) {
     const row = $(`[data-lesson="${CSS.escape(last)}"]`)
-    if (row) { go.href = row.getAttribute('href') + '#play'; $('span', go).textContent = go.dataset.label }
+    if (row) { go.href = row.getAttribute('href'); go.dataset.lesson = last; $('span', go).textContent = go.dataset.label }
   }
 
   // Player: YouTube loads after the first press, and plays only this lesson's part.
@@ -71,7 +76,8 @@
       const now = marks.filter(m => +m.dataset.at <= s).pop()
       marks.forEach(m => m.classList.toggle('is-now', m === now))
     }
-    const api = () => new Promise((ok, no) => {
+    let script
+    const api = () => script ??= new Promise((ok, no) => {
       if (window.YT?.Player) return ok()
       window.onYouTubeIframeAPIReady = ok
       const s = document.createElement('script')
@@ -96,7 +102,20 @@
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
         playerVars: { autoplay: 1, start: start + from, end, rel: 0, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
         events: {
-          onReady: () => { ready = true; player.setPlaybackRate(speed); player.playVideo(); setTimeout(reveal, 5000) },
+          onReady: () => {
+            ready = true
+            player.setPlaybackRate(speed)
+            player.playVideo()
+            // Some browsers only start a new page's video without sound.
+            setTimeout(() => {
+              if (![YT.PlayerState.PLAYING, YT.PlayerState.BUFFERING, YT.PlayerState.PAUSED].includes(player.getPlayerState())) {
+                player.mute()
+                player.playVideo()
+                $('[data-unmute]').hidden = false
+              }
+            }, 2500)
+            setTimeout(reveal, 6000)
+          },
           onApiChange: captions,
           onError: () => { location.href = link },
           onStateChange: e => {
@@ -137,7 +156,7 @@
       let left = 5
       const count = $('[data-count]')
       count.textContent = `(${left})`
-      countdown = setInterval(() => { count.textContent = `(${--left})`; if (left <= 0) { cancel(); location.href = next + '#play' } }, 1000)
+      countdown = setInterval(() => { count.textContent = `(${--left})`; if (left <= 0) { cancel(); try { sessionStorage.play = 1 } catch { /* private mode */ } location.href = next } }, 1000)
     }
     const toggle = () => {
       if (!ready) return play()
@@ -155,7 +174,12 @@
       if (ready) player.setPlaybackRate(speed)
     })
     segments.forEach(e => e.addEventListener('click', () => play(+e.dataset.from)))
-    $('[data-play]').addEventListener('pointerenter', () => ['https://www.youtube.com', 'https://www.youtube-nocookie.com'].forEach(href => document.head.append(Object.assign(document.createElement('link'), { rel: 'preconnect', href }))), { once: true })
+    // Get the player ready as soon as a hand moves towards it.
+    $('[data-play]').addEventListener('pointerenter', () => {
+      document.head.append(Object.assign(document.createElement('link'), { rel: 'preconnect', href: 'https://www.youtube-nocookie.com' }))
+      api().catch(() => { script = null })
+    }, { once: true })
+    $('[data-unmute]').addEventListener('click', e => { player.unMute(); e.currentTarget.hidden = true })
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })
     $('[data-toggle]').addEventListener('click', toggle)
     $('[data-back]').addEventListener('click', () => jump(-10))
@@ -172,14 +196,19 @@
     auto.checked = store.get('autoplay', true)
     auto.addEventListener('change', () => { store.set('autoplay', auto.checked); if (!auto.checked) cancel() })
     document.addEventListener('keydown', e => {
-      if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, button, a, summary, dialog')) return
+      if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, button, a, summary, dialog, pre')) return
       if (e.key === 'k' || e.key === ' ') { e.preventDefault(); toggle() }
       if (e.key === 'j') jump(-10)
       if (e.key === 'l') jump(10)
     })
     const t = parseInt(new URLSearchParams(location.search).get('t'), 10)
     if (t >= 0 && t < length) play(t)
-    else if (location.hash === '#play') { history.replaceState(null, '', location.pathname); play() }
+    else {
+      let wanted = location.hash === '#play'
+      try { wanted ||= !!sessionStorage.play; delete sessionStorage.play } catch { /* private mode */ }
+      if (location.hash === '#play') history.replaceState(null, '', location.pathname)
+      if (wanted) play()
+    }
   }
 
   // Course tree: show where the reader is
@@ -216,6 +245,13 @@
     select(Math.max(parts.findIndex(p => `#${p.id}` === location.hash), 0))
   }
 
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const label = b.textContent
+    await navigator.clipboard.writeText($('code', b.closest('figure')).textContent)
+    b.textContent = b.dataset.copied
+    setTimeout(() => { b.textContent = label }, 2000)
+  }))
+
   // Search
   const dialog = $('[data-dialog]')
   if (dialog) {
@@ -244,7 +280,7 @@
       index ??= await fetch(`/assets/search/${lang}.json`).then(r => r.json()).catch(() => [])
       find()
     }
-    $('[data-search]').addEventListener('click', open)
+    $$('[data-search], [data-search-open]').forEach(b => b.addEventListener('click', open))
     input.addEventListener('input', () => index && find())
     $('form', dialog).addEventListener('submit', e => { if (e.submitter) return; e.preventDefault(); $('a', list)?.click() })
     input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('a', list)?.click() } })
@@ -291,7 +327,7 @@
     addEventListener('load', async () => {
       await navigator.serviceWorker.register('/sw.js')
       const reg = await navigator.serviceWorker.ready
-      setTimeout(() => reg.active.postMessage({ type: 'save', lang, home }), 3000)
+      setTimeout(() => reg.active.postMessage({ type: 'save', lang, urls: [home, ...$$('.tree .is-here a[data-lesson]').map(a => a.getAttribute('href'))] }), 3000)
     })
   }
   const install = $('[data-install]')

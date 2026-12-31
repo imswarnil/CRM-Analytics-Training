@@ -3,11 +3,13 @@
 require "json"
 require "cgi"
 
-# Lessons are posts: _posts/<lang>/<section>/. Their front matter holds
-# everything. This plugin links them into a course, adds the home and section
+# Lessons are posts: _posts/<lang>/<section>/. The front matter holds the facts
+# and the body holds the notes. A section without a translation stays in English. This plugin links them into a course, adds the home and section
 # pages in every language, and writes JSON-LD, search, sitemap and llms.txt.
 module Course
   class Generator < Jekyll::Generator
+    LANGUAGES = { "saql" => "SAQL", "json" => "JSON", "js" => "JavaScript", "text" => "Text" }.freeze
+
     safe true
     priority :high
 
@@ -20,7 +22,8 @@ module Course
       @text = @langs.to_h { |l| [l, site.data["text"][l] || raise("Missing _data/text/#{l}.yml")] }
       @posts = site.posts.docs.group_by { |d| d.data["lang"] }
       @langs.each { |l| check(l) }
-      @courses = @langs.to_h { |l| [l, sections(l)] }
+      @courses = {}
+      [@default, *(@langs - [@default])].each { |l| @courses[l] = sections(l) }
 
       @langs.each { |lang| build(lang) }
       icons
@@ -31,14 +34,16 @@ module Course
 
     private
 
-    # A build with a missing or different translation stops here, not on the live site.
+    # A section may be missing in a language, but a translated one must match English.
     def check(lang)
       t = @text[lang]
       en = @text[@default]
       wrong = %w[ui home].flat_map { |k| (en[k].keys - (t[k] || {}).keys).map { |x| "text #{k}.#{x}" } }
       @data["sections"].each { |s| wrong << "text sections.#{s["slug"]}" unless t.dig("sections", s["slug"], "title") }
       mine = posts(lang)
-      (posts(@default).keys | mine.keys).each { |k| wrong << "post #{k}" unless posts(@default)[k] == mine[k] }
+      ready = mine.keys.map { |k| k.split("/").first }.uniq
+      english = posts(@default).select { |k, _| ready.include?(k.split("/").first) }
+      (english.keys | mine.keys).each { |k| wrong << "post #{k}" unless english[k] == mine[k] }
       raise "#{lang} is missing or does not match #{@default}: #{wrong.join(", ")}" if wrong.any?
     end
 
@@ -70,24 +75,32 @@ module Course
       @data["sections"].each_with_index.map do |s, i|
         words = t["sections"][s["slug"]]
         path = "/#{lang}/#{s["slug"]}/"
-        docs = @posts[lang].select { |d| d.data["section"] == s["slug"] }.sort_by { |d| d.data["number"] }
+        docs = (@posts[lang] || []).select { |d| d.data["section"] == s["slug"] }.sort_by { |d| d.data["number"] }
         lessons = docs.map do |doc|
           m = doc.data
           count += 1
           {
             "slug" => m["slug"], "number" => m["number"], "position" => count, "url" => "#{path}#{m["slug"]}/",
-            "title" => m["title"], "description" => m["description"], "video" => m["video"],
+            "title" => m["title"], "nav" => m["nav"] || m["title"], "description" => m["description"], "video" => m["video"],
             "start" => m["start"], "end" => m["end"], "seconds" => m["end"] - m["start"], "time" => clock(m["end"] - m["start"]),
             "uploaded" => doc.date.strftime("%F"), "section" => words["title"],
             "icon" => m["icon"], "label" => "#{i + 1}.#{m["number"]}", "questions" => m["questions"],
-            "dubbed" => s["videos"].any? { |v| v["id"] == m["video"] && (v["dubs"] || []).include?(lang) },
+            "key" => "#{s["slug"]}/#{m["slug"]}", "lang" => lang,
+            "by" => s["videos"].find { |v| v["id"] == m["video"] }.fetch("by", @site.config["presenter"]),
+            "dubs" => (s["videos"].find { |v| v["id"] == m["video"] }["dubs"] || []).map { |x| @text[x]["name"] }.join(", "), "snippets" => m["snippets"], "links" => m["links"], "doc" => doc,
             "moments" => moments(m)
           }
+        end
+        # Not translated yet: the English lessons take the place.
+        english = lang != @default && lessons.empty? ? @courses[@default][i]["lessons"] : []
+        if english.any?
+          path = "/#{@default}/#{s["slug"]}/"
+          lessons = english.map { |l| l.merge("position" => count += 1) }
         end
         total = s["videos"].sum { |v| v["seconds"] }
         {
           "slug" => s["slug"], "number" => i + 1, "icon" => s["icon"], "url" => path, "title" => words["title"],
-          "description" => words["description"], "lessons" => lessons, "open" => lessons.any?,
+          "description" => words["description"], "lessons" => lessons, "open" => lessons.any?, "own" => docs.any?,
           "minutes" => (total / 60.0).round,
           "videos" => s["videos"].map do |v|
             v.merge("time" => clock(v["seconds"]), "url" => "https://www.youtube.com/watch?v=#{v["id"]}")
@@ -133,22 +146,26 @@ module Course
 
       open_sections = list.select { |s| s["open"] }
       open_sections.each_with_index do |s, i|
+        next unless s["own"]
+
         page(s["url"], base.merge(
-          "layout" => "section", "title" => "#{s["title"]} | #{t["ui"]["site"]}", "description" => s["description"],
+          "layout" => "section", "title" => title(s["title"], t), "description" => s["description"],
           "section" => s, "next_section" => open_sections[i + 1],
-          "alternates" => alternates { |l| "/#{l}/#{s["slug"]}/" }, "jsonld" => section_ld(lang, s),
+          "alternates" => alternates(s) { |l| "/#{l}/#{s["slug"]}/" }, "jsonld" => section_ld(lang, s),
           "image" => thumb(s["lessons"][0])
         ))
       end
 
       lessons.each_with_index do |l, i|
-        s = list.find { |x| x["lessons"].include?(l) }
-        doc = @posts[lang].find { |d| d.data["section"] == s["slug"] && d.data["slug"] == l["slug"] }
+        next unless l["lang"] == lang
+
+        s = list.find { |x| x["lessons"].any? { |y| y.equal?(l) } }
+        doc = l["doc"]
         doc.data.merge!(base.merge(
-          "layout" => "lesson", "title" => "#{l["title"]} | #{t["ui"]["site"]}", "description" => l["description"],
+          "layout" => "lesson", "title" => title(l["title"], t), "description" => l["description"],
           "lesson" => l, "section" => s,
           "previous_lesson" => i.positive? ? lessons[i - 1] : nil, "next_lesson" => lessons[i + 1],
-          "alternates" => alternates { |x| "/#{x}/#{s["slug"]}/#{l["slug"]}/" },
+          "alternates" => alternates(s) { |x| "/#{x}/#{s["slug"]}/#{l["slug"]}/" },
           "jsonld" => lesson_ld(lang, s, l), "image" => thumb(l)
         ))
       end
@@ -161,8 +178,22 @@ module Course
       raw("/assets/search/#{lang}.json", JSON.generate(index))
     end
 
-    def alternates
-      @langs.map { |l| { "lang" => l, "name" => @text[l]["name"], "dir" => @text[l]["dir"], "glyph" => @text[l]["glyph"], "url" => yield(l) } }
+    # The site name only where a search result still shows the whole title.
+    def title(text, t)
+      long = "#{text} | #{t["ui"]["site"]}"
+      long.size > 62 ? text : long
+    end
+
+    # The language menu. A page that a language does not have leads to its home page.
+    def alternates(section = nil)
+      @langs.map do |l|
+        same = section.nil? || translated?(l, section)
+        { "lang" => l, "name" => @text[l]["name"], "glyph" => @text[l]["glyph"], "same" => same, "url" => same ? yield(l) : home_url(l) }
+      end
+    end
+
+    def translated?(lang, section)
+      @courses[lang][section["number"] - 1]["own"]
     end
 
     def page(url, data)
@@ -170,7 +201,7 @@ module Course
     end
 
     def raw(url, content, data = {})
-      add(url, content, { "layout" => nil, "permalink" => url }.merge(data))
+      add(url, content, { "layout" => nil, "permalink" => url, "render_with_liquid" => false }.merge(data))
     end
 
     def add(path, content, data)
@@ -220,7 +251,7 @@ module Course
 
     # Drawn by bin/thumbnails.
     def thumb(l)
-      "/assets/img/lessons/#{l["slug"]}.png"
+      "/assets/img/lessons/#{l["key"]}.jpg"
     end
 
     # Google's "Education Q&A": one flashcard per question.
@@ -283,6 +314,9 @@ module Course
           "mainEntity" => { "@id" => "#{url}#video" } },
         video(lang, l),
         quiz(lang, l),
+        *(l["snippets"] || []).map do |x|
+          { "@type" => "SoftwareSourceCode", "name" => x["title"], "programmingLanguage" => LANGUAGES[x["lang"]], "text" => x["code"], "isPartOf" => { "@id" => url } }
+        end,
         crumbs([t["ui"]["home"], home_url(lang)], [s["title"], s["url"]], [l["title"], l["url"]])
       )
     end
@@ -297,25 +331,34 @@ module Course
       raw("/assets/icons.svg", %(<svg xmlns="http://www.w3.org/2000/svg">#{list.join}</svg>))
     end
 
-    # /en/ is the home page, and /<section>/ is the English section.
+    # /en/ is the home page, /<section>/ is the English section, and old lesson
+    # addresses lead to the new ones.
     def redirects
       to = { "/#{@default}/" => "/" }
       @courses[@default].each { |s| to["/#{s["slug"]}/"] = s["url"] if s["open"] }
+      @site.data["moved"].each do |from, slug|
+        section = from.split("/").first
+        number = @data["sections"].index { |s| s["slug"] == section } + 1
+        @langs.each { |l| to["/#{l}/#{from}/"] = "/#{l}/#{section}/#{slug}/" if translated?(l, { "number" => number }) }
+      end
       to.each { |from, target| page(from, "layout" => "redirect", "to" => target) }
     end
 
     def sitemap
       e = ->(s) { CGI.escapeHTML(s) }
       sets = [[->(l) { home_url(l) }, nil, nil]]
+      languages = ->(s) { s ? @langs.select { |l| translated?(l, s) } : @langs }
       @courses[@default].select { |s| s["open"] }.each do |s|
         sets << [->(l) { "/#{l}/#{s["slug"]}/" }, nil, s]
         s["lessons"].each { |x| sets << [->(l) { "/#{l}/#{s["slug"]}/#{x["slug"]}/" }, x["slug"], s] }
       end
-      urls = sets.flat_map do |path, slug, _|
-        links = @langs.map { |l| %(<xhtml:link rel="alternate" hreflang="#{l}" href="#{@root}#{path.(l)}"/>) }
+      urls = sets.flat_map do |path, slug, section|
+        mine = languages.(section)
+        links = mine.map { |l| %(<xhtml:link rel="alternate" hreflang="#{l}" href="#{@root}#{path.(l)}"/>) }
         links << %(<xhtml:link rel="alternate" hreflang="x-default" href="#{@root}#{path.(@default)}"/>)
-        @langs.map do |lang|
-          l = slug && @courses[lang].flat_map { |s| s["lessons"] }.find { |x| x["slug"] == slug }
+        links = [] if mine.one?
+        mine.map do |lang|
+          l = slug && @courses[lang][section["number"] - 1]["lessons"].find { |x| x["slug"] == slug }
           vid = l && "<video:video><video:thumbnail_loc>#{@root}#{thumb(l)}</video:thumbnail_loc>" \
                      "<video:title>#{e.(l["title"])}</video:title><video:description>#{e.(l["description"])}</video:description>" \
                      "<video:player_loc>https://www.youtube.com/embed/#{l["video"]}?start=#{l["start"]}&amp;end=#{l["end"]}</video:player_loc>" \
@@ -348,6 +391,8 @@ module Course
           "\n### #{l["title"]}\n\n#{l["description"]}\n\nPage: #{@root}#{l["url"]}\n" \
           "Video: https://www.youtube.com/watch?v=#{l["video"]}&t=#{l["start"]}s (#{l["time"]})\nKey moments:\n" +
             l["moments"].map { |m| "- #{m["time"]} #{m["label"]}" }.join("\n") +
+            "\n\n#{l["doc"].content.strip}" +
+            (l["snippets"] || []).map { |x| "\n\n#{x["title"]}:\n\n```#{x["lang"]}\n#{x["code"].strip}\n```" }.join +
             "\n\n#{t["ui"]["interview"]}:\n\n" + l["questions"].map { |x| "Q: #{x["q"]}\nA: #{x["a"]}" }.join("\n\n") + "\n"
         end.join
       end

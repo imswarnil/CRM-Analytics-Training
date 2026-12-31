@@ -57,14 +57,22 @@ ui:
   loading: "جارٍ تحميل الفيديو"
   coming_soon: "قريبًا"
   mission: "أُنشئ هذا الموقع ليكتشف مزيد من الناس هذه الفيديوهات المجانية."
+  notes: "ملاحظات"
+  snippets: "مقتطفات الكود"
+  read_more: "اقرأ المزيد"
+  audio: "لتغيير اللغة، اضغط رمز الترس في الفيديو، ثم «المقطع الصوتي» أو «الترجمة والشرح»."
+  dubbed_in: "هذا الفيديو متاح أيضًا بصوت مدبلج"
+  unmute: "تشغيل الصوت"
+  copy: "نسخ"
+  copied_code: "تم النسخ"
+  sidebar: "إظهار محتويات الدورة أو إخفاؤها"
 
 home:
   title: "دورة CRM Analytics مجانية: تعلّم Salesforce CRM Analytics"
   description: "دورة CRM Analytics مجانية بفيديوهات قصيرة. تعلّم Salesforce CRM Analytics (سابقًا Tableau CRM وEinstein Analytics) من أول مجموعة بيانات حتى SAQL."
   h1: "دورة Salesforce CRM Analytics مجانية"
-  lead: "تعلّم Salesforce CRM Analytics (CRMA)، المعروف سابقًا باسم Tableau CRM وEinstein Analytics، بدروس فيديو قصيرة. اختر موضوعًا واضغط تشغيل. لا تحتاج إلى حساب."
+  lead: "تعلّم CRMA، المعروف سابقًا باسم Tableau CRM وEinstein Analytics، بدروس فيديو قصيرة."
   contents: "محتويات الدورة"
-  contents_lead: "كل قسم موضوع واحد، وكل درس يجيب عن سؤال واحد. القسمان 1 و2 جاهزان مع أسئلة المقابلات. أما البقية فتُشاهد على YouTube حاليًا."
   tracks:
     start: "ابدأ من هنا"
     data: "خبير البيانات"
@@ -75,10 +83,8 @@ home:
   academy_cta: "اطّلع على ما هو قادم"
   credit_title: "من أعدّ هذه الفيديوهات"
   credit_text: "الفيديوهات من قناة Salesforce Releases على YouTube، ويقدمها Ziad Fayad. يقسمها هذا الموقع إلى دروس قصيرة، وهو غير تابع لشركة Salesforce."
-  how_title: "كيف تعمل الدورة"
-  how_text: "اضغط تشغيل وشاهد الجزء الذي تحتاجه فقط. انتقل إلى إحدى اللحظات المهمة، ثم اختبر نفسك بأسئلة المقابلات."
   about_title: "من أنشأ هذا الموقع"
-  about_text: "أنا Swarnil. أنشأت هذا الموقع ليجد مزيد من الناس هذه الفيديوهات المجانية. مقالاتي ومشاريعي على imswarnil.com."
+  about_text: "أنا Swarnil. تعلّمت CRM Analytics من هذه الفيديوهات في بداية مسيرتي المهنية، وأنشأت هذا الموقع ليجدها غيري أيضًا."
   about_cta: "زيارة imswarnil.com"
   built: "بُني باستخدام Jekyll ومُستضاف على GitHub Pages"
   people_title: "آخرون يمكنك التعلّم منهم"
@@ -114,7 +120,7 @@ sections:
   embedding-dashboards: { title: "تضمين لوحات المعلومات", description: "ضع لوحات المعلومات في صفحات Salesforce مع تصفيتها حسب السجل المفتوح." }
   connect-data-sources: { title: "ربط مصادر البيانات", description: "اجلب البيانات من سحابات وقواعد بيانات وبيئات Salesforce أخرى." }
   dashboard-pages: { title: "صفحات لوحة المعلومات", description: "قسّم لوحة المعلومات الكبيرة إلى صفحات تشترك في عوامل التصفية." }
-  custom-maps-geojson: { title: "خرائط مخصصة باستخدام GeoJSON", description: "ارسم مناطقك الخاصة على الخريطة، مثل مناطق المبيعات." }
+  custom-maps-geojson: { title: "خرائط GeoJSON مخصصة", description: "ارسم مناطقك الخاصة على الخريطة، مثل مناطق المبيعات." }
   analytics-apps: { title: "تطبيقات التحليلات", description: "أنشئ تطبيقات جاهزة من القوالب وعدّلها حسب حاجتك." }
   technical-terms: { title: "المصطلحات التقنية", description: "المصطلحات التقنية التي تحتاجها قبل أقسام البيانات." }
   data-sync: { title: "مزامنة البيانات", description: "جدوِل نسخ بياناتك وزامن ما تغيّر فقط." }
@@ -129,10 +135,10 @@ sections:
   saql: { title: "استعلامات SAQL", description: "اكتب استعلامات لما لا تستطيع المخططات فعله بالنقر." }
   performance-tips: { title: "نصائح لتحسين الأداء", description: "اكتشف سبب بطء لوحة المعلومات واجعلها سريعة." }
   einstein-prediction-builder: { title: "شرح Einstein Prediction Builder", description: "تنبأ بقيمة حقل في كائن Salesforce بالنقر فقط." }
-  einstein-discovery-intro: { title: "مقدمة إلى Einstein Discovery", description: "الأفكار وحالات الاستخدام وراء Einstein Discovery." }
+  einstein-discovery-intro: { title: "أساسيات Einstein Discovery", description: "الأفكار وحالات الاستخدام وراء Einstein Discovery." }
   einstein-discovery-stories: { title: "قصص Einstein Discovery", description: "أنشئ قصة، واقرأ رؤاها، وحسّن البيانات." }
   deploy-predictions: { title: "نشر التنبؤات", description: "اعرض التنبؤات للمستخدمين في سجلات Salesforce." }
   model-manager: { title: "إدارة النماذج في Model Manager", description: "راقب دقة نماذجك وحدّثها." }
   advanced-einstein-discovery: { title: "Einstein Discovery للمتقدمين", description: "اضبط النماذج وتعامل مع بيانات أصعب." }
   story-statistics: { title: "الإحصاء وراء القصص", description: "ماذا تعني الأرقام وراء القصة فعلًا." }
-  einstein-discovery-reports: { title: "Einstein Discovery للتقارير", description: "احصل على رؤى سريعة من تقرير Salesforce قياسي." }
+  einstein-discovery-reports: { title: "تقارير Einstein Discovery", description: "احصل على رؤى سريعة من تقرير Salesforce قياسي." }

@@ -5,6 +5,7 @@ lang: id
 section: crm-analytics-basics
 number: 5
 slug: lens-dashboard-app
+nav: "Lens, dashboard, app"
 icon: layers
 permalink: /id/crm-analytics-basics/lens-dashboard-app/
 video: "aPwndqsmaGk"
@@ -23,3 +24,12 @@ questions:
   - q: "Bagaimana mengatur siapa yang bisa membuka dashboard?"
     a: "Bagikan app tempat dashboard itu berada dengan akses Viewer, Editor, atau Manager. Row-level security di dataset lalu menentukan baris yang dilihat tiap orang."
 ---
+Tiga istilah dari lapisan desain ini muncul setiap hari.
+
+**Lens** adalah tampilan cepat sebuah dataset. Anda punya data baru dan ingin tahu berapa barisnya, field apa saja yang ada, dan apa isinya. Lens juga bisa dibuka dari chart di dashboard untuk menjawab satu pertanyaan tambahan Anda.
+
+**Dashboard** mengumpulkan beberapa angka dan chart untuk satu kebutuhan bisnis. Inilah yang akan dibuka sebagian besar pengguna.
+
+**App** bekerja seperti folder. Isinya dashboard, lens, dataset, dan story, dan app menentukan siapa yang bisa mengaksesnya. Sebuah perusahaan bisa punya satu app untuk penjualan, satu untuk HR, dan satu untuk keuangan, masing-masing dibagikan ke kelompok berbeda.
+
+Rencanakan app sebelum membuat banyak hal. Akses diberikan pada app, bukan pada tiap dashboard di dalamnya. Kalau konten penjualan dan HR ada di app yang sama, semua orang yang punya akses ke app itu bisa membuka keduanya.

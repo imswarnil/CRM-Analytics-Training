@@ -4,7 +4,6 @@ dir: ltr
 glyph: Ñ
 
 ui:
-  dubbed: "Este video tiene doblaje al español: abre el engranaje del reproductor y elige Pista de audio."
   site: CRM Analytics Training
   skip: Ir al contenido
   search: Buscar
@@ -58,14 +57,22 @@ ui:
   loading: "Cargando el video"
   coming_soon: "Próximamente"
   mission: "Creado para que más personas encuentren estos videos gratis."
+  notes: "Notas"
+  snippets: "Ejemplos de código"
+  read_more: "Leer más"
+  audio: "Para cambiar el idioma, haz clic en el engranaje del video y luego en Pista de audio o Subtítulos."
+  dubbed_in: "Este video también tiene audio en"
+  unmute: "Activar el sonido"
+  copy: "Copiar"
+  copied_code: "Copiado"
+  sidebar: "Mostrar u ocultar el contenido del curso"
 
 home:
   title: "Curso CRM Analytics gratis: aprende Salesforce CRM Analytics"
   description: "Curso gratis de CRM Analytics en videos cortos. Aprende Salesforce CRM Analytics (CRMA, antes Tableau CRM y Einstein Analytics), del primer dataset a SAQL."
   h1: Curso gratis de Salesforce CRM Analytics
-  lead: "Aprende Salesforce CRM Analytics (CRMA), antes Tableau CRM y Einstein Analytics, con lecciones cortas en video. Elige un tema y dale play. No necesitas cuenta."
+  lead: "Aprende CRMA, antes Tableau CRM y Einstein Analytics, con lecciones cortas en video."
   contents: Contenido del curso
-  contents_lead: "Cada sección es un tema y cada lección responde una pregunta. Las secciones 1 y 2 están listas, con preguntas de entrevista. Las demás se ven en YouTube por ahora."
   tracks:
     start: Empieza aquí
     data: Experto en datos
@@ -76,10 +83,8 @@ home:
   academy_cta: "Ver lo que viene"
   credit_title: Quién hizo estos videos
   credit_text: Los videos son del canal Salesforce Releases en YouTube y los presenta Ziad Fayad. Este sitio los divide en lecciones cortas y no está afiliado a Salesforce.
-  how_title: "Cómo funciona"
-  how_text: "Dale play y mira solo la parte que necesitas. Salta a un momento clave y luego ponte a prueba con las preguntas de entrevista."
   about_title: "Quién hizo este sitio"
-  about_text: "Soy Swarnil. Creé este sitio para que más personas encuentren estos videos gratis. Mis artículos y proyectos están en imswarnil.com."
+  about_text: "Soy Swarnil. Aprendí CRM Analytics con estos videos al inicio de mi carrera y creé este sitio para que más personas los encuentren."
   about_cta: "Visitar imswarnil.com"
   built: "Hecho con Jekyll y alojado en GitHub Pages"
   people_title: "Más personas de quienes aprender"
@@ -115,7 +120,7 @@ sections:
   embedding-dashboards: { title: "Insertar dashboards", description: "Pon dashboards en páginas de Salesforce, filtrados por el registro abierto." }
   connect-data-sources: { title: "Conectar fuentes de datos", description: "Trae datos de otras nubes, bases de datos y orgs." }
   dashboard-pages: { title: "Páginas de dashboards", description: "Divide un dashboard grande en páginas que comparten filtros." }
-  custom-maps-geojson: { title: "Mapas personalizados con GeoJSON", description: "Dibuja tus propias regiones en un mapa, como los territorios de ventas." }
+  custom-maps-geojson: { title: "Mapas propios con GeoJSON", description: "Dibuja tus propias regiones en un mapa, como los territorios de ventas." }
   analytics-apps: { title: "Apps de Analytics", description: "Crea apps listas para usar a partir de plantillas y adáptalas." }
   technical-terms: { title: "Términos técnicos", description: "Las palabras técnicas que debes conocer antes de las secciones de datos." }
   data-sync: { title: "Sincronización de datos", description: "Programa copias de tus datos y sincroniza solo lo que cambió." }
@@ -124,16 +129,16 @@ sections:
   multi-value-lookup: { title: "Búsqueda de varios valores (lookup)", description: "Une registros cuando una fila coincide con muchas otras." }
   dataset-fields-xmd: { title: "Campos del dataset y XMD", description: "Cambia nombres, formatos y colores de los campos en todo un dataset." }
   dataset-security: { title: "Seguridad de datasets", description: "Decide qué filas puede ver cada usuario." }
-  migration-encryption-sdk: { title: "Migración, cifrado y SDK", description: "Mueve recursos entre orgs, protege los datos y usa el SDK." }
+  migration-encryption-sdk: { title: "Migración, cifrado, SDK", description: "Mueve recursos entre orgs, protege los datos y usa el SDK." }
   project-best-practices: { title: "Buenas prácticas para proyectos", description: "Planea un proyecto, reúne requisitos y gánate a los usuarios." }
   bindings: { title: "Bindings en dashboards", description: "Haz que un gráfico cambie otro con selecciones y resultados." }
   saql: { title: "Consultas SAQL", description: "Escribe consultas para lo que los gráficos no logran con clics." }
   performance-tips: { title: "Consejos de rendimiento", description: "Descubre por qué un dashboard es lento y hazlo rápido." }
   einstein-prediction-builder: { title: "Einstein Prediction Builder", description: "Predice un campo de un objeto de Salesforce con clics." }
-  einstein-discovery-intro: { title: "Introducción a Einstein Discovery", description: "Las ideas y los casos de uso detrás de Einstein Discovery." }
+  einstein-discovery-intro: { title: "Bases de Einstein Discovery", description: "Las ideas y los casos de uso detrás de Einstein Discovery." }
   einstein-discovery-stories: { title: "Historias de Einstein Discovery", description: "Crea una historia, lee sus insights y mejora los datos." }
   deploy-predictions: { title: "Implementar predicciones", description: "Muestra predicciones a los usuarios en los registros de Salesforce." }
   model-manager: { title: "Model Manager", description: "Vigila la precisión de tus modelos y actualízalos." }
   advanced-einstein-discovery: { title: "Einstein Discovery avanzado", description: "Ajusta modelos y trabaja con datos más difíciles." }
   story-statistics: { title: "Estadística detrás de las historias", description: "Qué significan de verdad los números de una historia." }
-  einstein-discovery-reports: { title: "Einstein Discovery para informes", description: "Obtén insights rápidos de un informe estándar de Salesforce." }
+  einstein-discovery-reports: { title: "Discovery en informes", description: "Obtén insights rápidos de un informe estándar de Salesforce." }

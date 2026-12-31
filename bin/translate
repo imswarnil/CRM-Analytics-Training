@@ -30,14 +30,15 @@ ARGV.each do |lang|
     to = from.sub("_posts/en/", "_posts/#{lang}/")
     next if File.exist?(to)
 
-    post = YAML.safe_load(File.read(from).split(/^---$/)[1])
+    _, front, notes = File.read(from).split(/^---$/, 3)
+    post = YAML.safe_load(front)
     questions = post["questions"].flat_map { |x| [x["q"], x["a"]] }
-    title, description, *rest = translate.call([post["title"], post["description"], *questions, *post["moments"].map { |m| m["label"] }], lang)
+    title, description, nav, notes, *rest = translate.call([post["title"], post["description"], post["nav"], notes.strip, *questions, *post["moments"].map { |m| m["label"] }], lang)
     questions = rest.shift(questions.size).each_slice(2).map { |q, a| { "q" => q, "a" => a } }
-    post.merge!("title" => title, "description" => description, "lang" => lang, "permalink" => post["permalink"].sub("/en/", "/#{lang}/"), "questions" => questions)
+    post.merge!("title" => title, "nav" => nav, "description" => description, "lang" => lang, "permalink" => post["permalink"].sub("/en/", "/#{lang}/"), "questions" => questions)
     post["moments"].zip(rest) { |m, label| m["label"] = label }
     FileUtils.mkdir_p(File.dirname(to))
-    File.write(to, "#{YAML.dump(post, line_width: -1)}---\n")
+    File.write(to, "#{YAML.dump(post, line_width: -1)}---\n#{notes}\n")
     puts "wrote #{to}"
   end
 end

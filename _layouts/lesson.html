@@ -2,10 +2,8 @@
 layout: base
 ---
 {% assign t = page.t %}{% assign s = page.section %}{% assign l = page.lesson %}{% assign n = page.next_lesson %}
-<div class="wrap shell">
-<div class="center">
 <div class="stage">
-<div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.slug }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
+<div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.key }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
 <a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s"><span class="art">{% include icon.html name=l.icon %}</span><span class="kicker">{{ l.label }} · {{ s.title }}</span><strong>{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
 <p class="loading" role="status" hidden data-loading>{{ t.loading }}</p>
 </div>
@@ -13,30 +11,34 @@ layout: base
 <div class="bar" data-bar>
 <button class="tool" type="button" data-toggle aria-label="{{ t.pause }}">{% include icon.html name="play" %}{% include icon.html name="pause" %}</button>
 <button class="tool" type="button" data-back aria-label="{{ t.back10 }}">{% include icon.html name="back" %}</button>
+<button class="button primary unmute" type="button" hidden data-unmute>{% include icon.html name="volume" %}{{ t.unmute }}</button>
 <input type="range" min="0" max="{{ l.seconds }}" value="0" step="1" aria-label="{{ l.title }}" data-seek>
 <output data-clock>0:00 / {{ l.time }}</output>
 <button class="tool text" type="button" data-speed data-label="{{ t.speed }}" aria-label="{{ t.speed }} 1×">1×</button>
-<button class="tool wide-only" type="button" data-wide aria-label="{{ t.wide }}">{% include icon.html name="wide" %}</button>
+<button class="tool wide-only" type="button" data-wide aria-label="{{ t.sidebar }}">{% include icon.html name="wide" %}</button>
 </div>
 </div>
+<div class="cols">
 <div class="about">
 <nav class="crumbs"><a href="{{ page.home_url }}">{{ t.home }}</a><a href="{{ s.url }}">{{ s.title }}</a><span>{{ t.lesson }} {{ l.number }} {{ t.of }} {{ s.lessons.size }}</span></nav>
 <h1>{{ l.title }}</h1>
 <p class="lead">{{ l.description }}</p>
-<div class="actions"><button class="button" type="button" data-done aria-pressed="false" data-on="{{ t.done }}" data-off="{{ t.mark_done }}">{% include icon.html name="check" %}<span>{{ t.mark_done }}</span></button><button class="button" type="button" data-share data-copied="{{ t.copied }}">{% include icon.html name="link" %}<span>{{ t.share }}</span></button><label class="button auto"><input type="checkbox" data-autoplay checked>{{ t.autoplay }}</label></div>
-{% if l.dubbed and t.dubbed %}<p class="hint">{% include icon.html name="volume" %}{{ t.dubbed }}</p>{% endif %}
+<div class="actions">{% include channel.html by=l.by %}<a class="button" href="{{ site.practice_org }}">{% include icon.html name="key-round" %}{{ t.practice }}</a><button class="button" type="button" data-done aria-pressed="false" data-on="{{ t.done }}" data-off="{{ t.mark_done }}">{% include icon.html name="check" %}<span>{{ t.mark_done }}</span></button><button class="button" type="button" data-share data-copied="{{ t.copied }}">{% include icon.html name="link" %}<span>{{ t.share }}</span></button><label class="button auto"><input type="checkbox" data-autoplay checked>{{ t.autoplay }}</label></div>
+<p class="hint">{% include icon.html name="volume" %}<span>{{ t.audio }}{% if l.dubs != "" %} {{ t.dubbed_in }}: <bdi>{{ l.dubs }}</bdi>.{% endif %}</span></p>
 <div class="tabs" data-tabs>
-<section id="moments" data-icon="list-video"><h2>{% include icon.html name="list-video" %}{{ t.key_moments }}</h2>
+<section id="moments"><h2>{% include icon.html name="list-video" %}{{ t.key_moments }}</h2>
 <ol class="timeline">{% for m in l.moments %}<li><a href="{{ l.url }}?t={{ m.at }}" data-at="{{ m.at }}"><time>{{ m.time }}<span> – {{ m.until }}</span></time><strong>{{ m.label }}</strong><span class="length">{{ m.length }}</span></a></li>{% endfor %}</ol></section>
+<section id="notes" class="notes"><h2>{% include icon.html name="notes" %}{{ t.notes }}</h2>
+{{ content }}
+{% if l.links %}<h3>{{ t.read_more }}</h3><ul class="links">{% for x in l.links %}<li><a href="{{ x.url }}" rel="noopener">{% include icon.html name="out" %}{{ x.title }}</a></li>{% endfor %}</ul>{% endif %}</section>
 <section id="interview"><h2>{% include icon.html name="mic" %}{{ t.interview }}</h2>{% include questions.html list=l.questions %}</section>
-<section id="video"><h2>{% include icon.html name="youtube" %}{{ t.about_video }}</h2><p>{{ t.video_by }} <a href="{{ site.channel.url }}">{{ site.channel.name }}</a> ({{ site.presenter }})</p><p>{{ t.recorded }}</p><p class="actions"><a class="button" href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s">{% include icon.html name="youtube" %}{{ t.on_youtube }}</a><a class="button" href="{{ site.practice_org }}">{% include icon.html name="key-round" %}{{ t.practice }}</a></p></section>
+{% if l.snippets %}<section id="snippets"><h2>{% include icon.html name="braces" %}{{ t.snippets }}</h2>{% for x in l.snippets %}<figure class="code"><figcaption>{{ x.title }}<button class="tool text" type="button" data-copy data-copied="{{ t.copied_code }}">{{ t.copy }}</button></figcaption><pre tabindex="0" dir="ltr"><code translate="no">{{ x.code | strip | escape }}</code></pre></figure>{% endfor %}</section>
+{% endif %}<section id="video"><h2>{% include icon.html name="youtube" %}{{ t.about_video }}</h2><p>{{ t.video_by }} <a href="{{ site.channel.url }}">{{ site.channel.name }}</a>{% if l.by != "" %} ({{ l.by }}){% endif %}. {{ t.recorded }}</p><p><a class="button" href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s">{% include icon.html name="youtube" %}{{ t.on_youtube }}</a></p></section>
 </div>
 {% include promo.html unit="article" %}
-<nav class="pager">{% if page.previous_lesson %}<a href="{{ page.previous_lesson.url }}"><small>{{ t.previous }}</small><strong>{{ page.previous_lesson.title }}</strong></a>{% endif %}{% if n %}<a class="to-next" href="{{ n.url }}#play"><small>{{ t.next }} <span data-count></span></small><strong>{{ n.title }}</strong></a>{% endif %}</nav>
+<nav class="pager">{% if page.previous_lesson %}<a href="{{ page.previous_lesson.url }}" data-lesson="{{ page.previous_lesson.key }}"><small>{{ t.previous }}</small><strong>{{ page.previous_lesson.title }}</strong></a>{% endif %}{% if n %}<a class="to-next" href="{{ n.url }}" data-lesson="{{ n.key }}"><small>{{ t.next }} <span data-count></span></small><strong>{{ n.title }}</strong></a>{% endif %}</nav>
 {% include academy.html %}
 {% include promo.html unit="multiplex" %}
 </div>
-</div>
-{% include tree.html %}
 {% include rail.html %}
 </div>

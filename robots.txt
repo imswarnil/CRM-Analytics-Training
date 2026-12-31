@@ -1,7 +1,9 @@
 ---
 ---
 # Everyone may crawl this site, search engines and AI assistants included.
+# A short guide for assistants: {{ site.url }}/llms.txt
 User-agent: *
 Allow: /
+Disallow: /assets/search/
 
 Sitemap: {{ site.url }}/sitemap.xml

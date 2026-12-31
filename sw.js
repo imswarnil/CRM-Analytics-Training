@@ -23,16 +23,10 @@ self.addEventListener('fetch', e => {
   }
 })
 
-// The page asks once per version: keep every page of the reader's language.
+// The page sends the lessons of its section, so they are there without a connection.
 self.addEventListener('message', e => {
   if (e.data.type !== 'save') return
-  e.waitUntil(caches.open(CACHE).then(async c => {
-    const index = '/assets/search/' + e.data.lang + '.json'
-    if (await c.match(index)) return
-    const res = await fetch(index)
-    if (!res.ok) return
-    const urls = (await res.clone().json()).map(x => x.u).filter(u => u.startsWith('/'))
-    await Promise.allSettled([e.data.home, ...urls].map(u => c.add(u)))
-    await c.put(index, res)
-  }))
+  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(
+    ['/assets/search/' + e.data.lang + '.json', ...e.data.urls].map(async u => (await c.match(u)) || c.add(u))
+  )))
 })

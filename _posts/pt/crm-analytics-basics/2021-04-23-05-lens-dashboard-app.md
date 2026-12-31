@@ -5,6 +5,7 @@ lang: pt
 section: crm-analytics-basics
 number: 5
 slug: lens-dashboard-app
+nav: "Lente, dashboard e app"
 icon: layers
 permalink: /pt/crm-analytics-basics/lens-dashboard-app/
 video: "aPwndqsmaGk"
@@ -23,3 +24,12 @@ questions:
   - q: "Como você controla quem pode abrir um dashboard?"
     a: "Compartilhe o app em que ele está, com acesso Viewer, Editor ou Manager. Depois, a segurança em nível de linha do dataset define quais linhas cada pessoa vê."
 ---
+Três palavras da camada de design aparecem todos os dias.
+
+Uma **lente** é uma olhada rápida em um dataset. Você tem dados novos e quer saber quantas linhas há, quais campos existem e que valores eles têm. Também dá para abrir uma lente a partir de um gráfico do dashboard e fazer mais uma pergunta.
+
+Um **dashboard** reúne vários números e gráficos para um objetivo de negócio. É o que a maioria dos seus usuários vai abrir.
+
+Um **app** funciona como uma pasta. Ele guarda dashboards, lentes, datasets e histórias, e define quem pode chegar até eles. Uma empresa pode ter um app para vendas, um para RH e um para finanças, cada um compartilhado com um grupo diferente.
+
+Planeje os apps antes de construir muita coisa. O acesso é dado no app, não em cada dashboard dentro dele. Se o conteúdo de vendas e o de RH ficam no mesmo app, todos com acesso a esse app podem abrir os dois.

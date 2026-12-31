@@ -57,14 +57,22 @@ ui:
   loading: "ভিডিও লোড হচ্ছে"
   coming_soon: "শিগগিরই আসছে"
   mission: "এই ফ্রি ভিডিওগুলো আরও বেশি মানুষের কাছে পৌঁছে দিতে তৈরি।"
+  notes: "নোট"
+  snippets: "স্নিপেট"
+  read_more: "আরও পড়ুন"
+  audio: "ভাষা বদলাতে ভিডিওর গিয়ার আইকনে চাপুন, তারপর \"অডিও ট্র্যাক\" বা \"ক্যাপশন\" বেছে নিন।"
+  dubbed_in: "এই ভিডিওর অডিও এসব ভাষাতেও আছে"
+  unmute: "শব্দ চালু করুন"
+  copy: "কপি করুন"
+  copied_code: "কপি হয়েছে"
+  sidebar: "কোর্সের সূচি দেখান বা লুকান"
 
 home:
   title: "ফ্রি CRM Analytics ট্রেনিং: Salesforce CRM Analytics শিখুন"
   description: "ছোট ভিডিওতে ফ্রি CRM Analytics ট্রেনিং। Salesforce CRM Analytics (CRMA, আগের নাম Tableau CRM ও Einstein Analytics) শিখুন, প্রথম ডেটাসেট থেকে SAQL পর্যন্ত।"
   h1: ফ্রি Salesforce CRM Analytics ট্রেনিং
-  lead: "ছোট ছোট ভিডিও লেসনে Salesforce CRM Analytics (CRMA) শিখুন, যার আগের নাম Tableau CRM ও Einstein Analytics। টপিক বেছে নিয়ে প্লে চাপুন। অ্যাকাউন্ট লাগবে না।"
+  lead: "ছোট ভিডিও পাঠে CRMA শিখুন, যার আগের নাম Tableau CRM ও Einstein Analytics।"
   contents: কোর্সের সূচি
-  contents_lead: "প্রতিটি সেকশনে একটি টপিক, আর প্রতিটি লেসনে একটি প্রশ্নের উত্তর। সেকশন ১ ও ২ ইন্টারভিউ প্রশ্নসহ তৈরি। বাকিগুলো আপাতত YouTube-এ চলে।"
   tracks:
     start: এখান থেকে শুরু করুন
     data: ডেটা এক্সপার্ট
@@ -75,10 +83,8 @@ home:
   academy_cta: "কী আসছে দেখুন"
   credit_title: ভিডিওগুলো কারা বানিয়েছেন
   credit_text: ভিডিওগুলো YouTube চ্যানেল Salesforce Releases-এর, উপস্থাপনায় Ziad Fayad। এই সাইট সেগুলোকে ছোট লেসনে ভাগ করে এবং Salesforce-এর সঙ্গে যুক্ত নয়।
-  how_title: "যেভাবে কাজ করে"
-  how_text: "প্লে চাপুন, শুধু দরকারি অংশটুকু দেখুন। সরাসরি গুরুত্বপূর্ণ অংশে যান, তারপর ইন্টারভিউ প্রশ্ন দিয়ে নিজেকে যাচাই করুন।"
   about_title: "সাইটটি কে বানিয়েছেন"
-  about_text: "আমি Swarnil। এই ফ্রি ভিডিওগুলো যেন আরও বেশি মানুষ খুঁজে পান, সেজন্যই সাইটটি বানিয়েছি। আমার নিজের লেখা ও প্রজেক্ট আছে imswarnil.com-এ।"
+  about_text: "আমি Swarnil। কর্মজীবনের শুরুর দিনগুলোতে এই ভিডিওগুলো থেকেই CRM Analytics শিখেছি, আর আরও মানুষ যাতে এগুলো খুঁজে পান তাই এই সাইটটি বানিয়েছি।"
   about_cta: "imswarnil.com দেখুন"
   built: "Jekyll দিয়ে তৈরি, GitHub Pages-এ হোস্ট করা"
   people_title: "আরও যাঁদের কাছে শিখতে পারেন"
@@ -114,7 +120,7 @@ sections:
   embedding-dashboards: { title: ড্যাশবোর্ড এমবেড করা, description: "Salesforce পেজে ড্যাশবোর্ড বসান, খোলা রেকর্ড অনুযায়ী ফিল্টার করে।" }
   connect-data-sources: { title: ডেটা সোর্স কানেক্ট করা, description: "অন্য ক্লাউড, ডেটাবেস ও অর্গ থেকে ডেটা আনুন।" }
   dashboard-pages: { title: ড্যাশবোর্ড পেজ, description: "বড় ড্যাশবোর্ডকে এমন পেজে ভাগ করুন যেগুলো একই ফিল্টার ব্যবহার করে।" }
-  custom-maps-geojson: { title: GeoJSON দিয়ে কাস্টম ম্যাপ, description: "ম্যাপে নিজের এলাকা আঁকুন, যেমন সেলস টেরিটরি।" }
+  custom-maps-geojson: { title: "GeoJSON কাস্টম ম্যাপ", description: "ম্যাপে নিজের এলাকা আঁকুন, যেমন সেলস টেরিটরি।" }
   analytics-apps: { title: অ্যানালিটিক্স অ্যাপ, description: "টেমপ্লেট থেকে তৈরি অ্যাপ বানান এবং নিজের মতো বদলে নিন।" }
   technical-terms: { title: টেকনিক্যাল শব্দ, description: "ডেটার সেকশনগুলোর আগে যেসব টেকনিক্যাল শব্দ জানা দরকার।" }
   data-sync: { title: ডেটা সিঙ্ক, description: "ডেটা কপির সময়সূচি ঠিক করুন এবং শুধু বদলানো অংশ সিঙ্ক করুন।" }
@@ -123,16 +129,16 @@ sections:
   multi-value-lookup: { title: মাল্টি-ভ্যালু লুকআপ, description: "একটি রো অনেক রেকর্ডের সঙ্গে মিললে সেগুলো জোড়া দিন।" }
   dataset-fields-xmd: { title: ডেটাসেট ফিল্ড ও XMD, description: "পুরো ডেটাসেটের ফিল্ডের নাম, ফরম্যাট ও রং বদলান।" }
   dataset-security: { title: ডেটাসেট সিকিউরিটি, description: "কোন ইউজার কোন রো দেখবে তা ঠিক করুন।" }
-  migration-encryption-sdk: { title: "মাইগ্রেশন, এনক্রিপশন ও SDK", description: "এক অর্গ থেকে অন্য অর্গে অ্যাসেট নিন, ডেটা সুরক্ষিত রাখুন ও SDK ব্যবহার করুন।" }
+  migration-encryption-sdk: { title: "মাইগ্রেশন, এনক্রিপশন, SDK", description: "এক অর্গ থেকে অন্য অর্গে অ্যাসেট নিন, ডেটা সুরক্ষিত রাখুন ও SDK ব্যবহার করুন।" }
   project-best-practices: { title: প্রজেক্টের বেস্ট প্র্যাকটিস, description: "প্রজেক্ট পরিকল্পনা করুন, চাহিদা জেনে নিন এবং ইউজারদের আস্থা জিতুন।" }
   bindings: { title: বাইন্ডিং, description: "সিলেকশন ও রেজাল্ট দিয়ে এক চার্ট থেকে আরেক চার্ট বদলান।" }
   saql: { title: SAQL কোয়েরি, description: "ক্লিক করে যে চার্ট বানানো যায় না, তার জন্য কোয়েরি লিখুন।" }
   performance-tips: { title: পারফরম্যান্স টিপস, description: "ড্যাশবোর্ড কেন ধীর তা খুঁজে বের করুন এবং দ্রুত করুন।" }
   einstein-prediction-builder: { title: Einstein Prediction Builder শিখুন, description: "শুধু ক্লিক করেই Salesforce অবজেক্টের একটি ফিল্ড প্রেডিক্ট করুন।" }
-  einstein-discovery-intro: { title: Einstein Discovery পরিচিতি, description: "Einstein Discovery-র মূল ধারণা ও ব্যবহারের ক্ষেত্র।" }
+  einstein-discovery-intro: { title: "Einstein Discovery বেসিক", description: "Einstein Discovery-র মূল ধারণা ও ব্যবহারের ক্ষেত্র।" }
   einstein-discovery-stories: { title: Einstein Discovery স্টোরি, description: "স্টোরি তৈরি করুন, ইনসাইট পড়ুন এবং ডেটা আরও ভালো করুন।" }
   deploy-predictions: { title: প্রেডিকশন ডিপ্লয় করা, description: "Salesforce রেকর্ডে ইউজারদের প্রেডিকশন দেখান।" }
   model-manager: { title: Model Manager দিয়ে মডেল সামলানো, description: "মডেল কতটা নির্ভুল তা নজরে রাখুন এবং রিফ্রেশ করুন।" }
   advanced-einstein-discovery: { title: অ্যাডভান্সড Einstein Discovery, description: "মডেল টিউন করুন এবং কঠিন ডেটা সামলান।" }
   story-statistics: { title: স্টোরির পেছনের পরিসংখ্যান, description: "স্টোরির পেছনের সংখ্যাগুলোর আসল মানে জানুন।" }
-  einstein-discovery-reports: { title: রিপোর্টের জন্য Einstein Discovery, description: "স্ট্যান্ডার্ড Salesforce রিপোর্ট থেকে দ্রুত ইনসাইট পান।" }
+  einstein-discovery-reports: { title: "Einstein Discovery রিপোর্ট", description: "স্ট্যান্ডার্ড Salesforce রিপোর্ট থেকে দ্রুত ইনসাইট পান।" }

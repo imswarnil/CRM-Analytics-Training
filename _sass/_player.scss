@@ -10,17 +10,19 @@
 .hero .poster { border: 1px solid rgb(255 255 255 / .2); }
 
 .art {
-  position: absolute; inset-inline-end: 7%; top: 12%; display: grid; place-items: center; width: 26%; aspect-ratio: 1; border-radius: 50%; background: rgb(1 118 211 / .35);
+  position: absolute; inset-inline-end: 7%; top: 12%; display: grid; place-items: center; width: min(26%, 16rem); aspect-ratio: 1; border-radius: 50%; background: rgb(1 118 211 / .35);
   .icon { width: 52%; height: 52%; stroke-width: 1.5; }
 }
 @media (max-width: 63.99rem) {
-  .stage { position: sticky; top: 3.5rem; z-index: 4; margin-inline: -1rem; background: var(--card); border-bottom: 1px solid var(--line); .poster, .player { border-radius: 0; } .bar { border: 0; border-radius: 0; } }
+  .stage { position: sticky; top: 3.5rem; z-index: 4; background: var(--card); border-bottom: 1px solid var(--line); .bar { border: 0; } }
 }
 // A phone on its side has no height to give to a sticky video.
 @media (max-height: 30rem) { .stage { position: static; } }
-.player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px 16px 0 0; overflow: hidden; background: #000; .poster { border-radius: 0; position: absolute; inset: 0; z-index: 1; } iframe { display: block; width: 100%; height: 100%; border: 0; } }
+// As wide as the pane. On low screens YouTube adds bars at the sides instead.
+.player { position: relative; aspect-ratio: 16 / 9; width: 100%; max-height: calc(100dvh - 8rem); min-height: 12rem; overflow: hidden; background: #000; @media (min-width: 64rem) { max-height: max(20rem, calc(100dvh - 16rem)); } .poster { border-radius: 0; position: absolute; inset: 0; z-index: 1; aspect-ratio: auto; padding: clamp(1rem, 3%, 2rem); } iframe { display: block; width: 100%; height: 100%; border: 0; } }
+.unmute { min-height: 2.25rem; padding-block: .25rem; margin-inline: .25rem .5rem; white-space: nowrap; }
 .bar {
-  display: flex; align-items: center; gap: .25rem; padding: .25rem .5rem; background: var(--card); border: 1px solid var(--line); border-top: 0; border-radius: 0 0 16px 16px; direction: ltr;
+  display: flex; align-items: center; gap: .25rem; padding: .25rem .5rem; background: var(--card); border-bottom: 1px solid var(--line); direction: ltr;
   output { min-width: 6.25rem; text-align: center; font-size: .875rem; color: var(--ink2); }
   .text { font-weight: 600; font-size: .875rem; }
   [data-toggle] .icon:last-child, &.is-playing [data-toggle] .icon:first-child { display: none; }
@@ -28,14 +30,14 @@
   @media (max-width: 63.99rem) { .wide-only { display: none; } }
 }
 .bar input[type="range"] { flex: 1; min-width: 3rem; height: 2.75rem; margin: 0; accent-color: var(--signal); }
-.segments { display: flex; gap: 3px; direction: ltr; background: var(--card); border-inline: 1px solid var(--line); li { position: relative; flex: 1 1 0; height: 1rem; cursor: pointer; } li::before, i { content: ""; position: absolute; inset: 5px 0; border-radius: 3px; background: var(--line); } i { right: auto; width: calc(var(--done, 0) * 100%); background: var(--signal); } li:hover::before { background: var(--sky); } }
+.segments { display: flex; gap: 3px; direction: ltr; background: var(--card); li { position: relative; flex: 1 1 0; height: 1rem; cursor: pointer; } li::before, i { content: ""; position: absolute; inset: 5px 0; border-radius: 3px; background: var(--line); } i { right: auto; width: calc(var(--done, 0) * 100%); background: var(--signal); } li:hover::before { background: var(--sky); } }
 .player.is-loading .poster { pointer-events: none; .go .icon { display: none; } .go::after { content: ""; width: 50%; aspect-ratio: 1; border: 4px solid rgb(255 255 255 / .35); border-top-color: #fff; border-radius: 50%; animation: turn .8s linear infinite; } time { display: none; } }
 .loading { position: absolute; inset-inline: 0; top: 62%; z-index: 2; color: #fff; text-align: center; font-weight: 600; pointer-events: none; }
 .player.is-loading .poster strong { visibility: hidden; }
 @keyframes turn { to { transform: rotate(1turn); } }
 @media (prefers-reduced-motion: reduce) { .player.is-loading .go::after { animation-duration: 3s; } }
 
-.about { padding-top: .75rem; h1 { margin-block: .25rem .625rem; } .actions { margin-top: 1.25rem; } }
+.about { h1 { margin-block: .25rem .625rem; } .actions { margin-top: 1.25rem; } }
 .auto { font-weight: 500; cursor: pointer; input { width: 1.125rem; height: 1.125rem; accent-color: var(--signal); } }
 .hint { display: flex; gap: .625rem; align-items: start; margin-top: 1rem; color: var(--ink2); font-size: .9375rem; .icon { margin-top: .2rem; color: var(--link); } }
 .tabs {
@@ -54,3 +56,12 @@
   @media (max-width: 30rem) { a { grid-template-columns: 1fr auto; padding-inline: .625rem; } strong { grid-row: 2; grid-column: 1 / -1; } }
 }
 @media (max-width: 30rem) { .bar output { min-width: 5.5rem; } .bar { gap: 0; } }
+
+.channel { font-weight: 600; img { border-radius: 50%; margin-inline-start: -.375rem; } }
+.notes { p, ol, ul { max-width: 65ch; margin-bottom: .875rem; } h3 { margin-block: 1.25rem .5rem; font-size: 1.0625rem; } ol { padding-inline-start: 1.5rem; list-style: decimal; } ul:not(.links) { padding-inline-start: 1.25rem; list-style: disc; } li { margin-bottom: .375rem; } code { padding: .0625rem .3125rem; border-radius: 4px; background: var(--tint); font-size: .9em; } }
+.links a { display: inline-flex; align-items: center; gap: .5rem; padding-block: .375rem; }
+.code {
+  margin: 0 0 1.25rem; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card);
+  figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-inline-start: 1rem; border-bottom: 1px solid var(--line); font-weight: 600; font-size: .9375rem; .tool { padding-inline: 1rem; font-weight: 600; font-size: .875rem; } }
+  pre { margin: 0; padding: 1rem; overflow-x: auto; font: .875rem/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; tab-size: 2; }
+}

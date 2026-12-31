@@ -1,0 +1,187 @@
+// Home page. Every class starts with h-. The custom elements are plain
+// elements of the page: assets/js/home.js only adds behaviour to them.
+// Backgrounds may run from edge to edge; the content keeps to one centred column.
+.h-wrap { width: min(100% - clamp(2rem, 7vw, 5rem), 72rem); margin-inline: auto; }
+lesson-poster, course-tracks, section-card { display: block; min-width: 0; }
+
+// One colour per track.
+.h-t-start { --track: var(--link); }
+.h-t-data { --track: var(--teal); }
+.h-t-design { --track: var(--violet); }
+.h-t-ai { --track: var(--pink); }
+
+// --- Hero -------------------------------------------------------------------
+.h-hero {
+  background: var(--deep) radial-gradient(56rem 30rem at 100% 0, rgb(1 118 211 / .42), transparent 70%); color: #fff;
+  [dir="rtl"] & { background-image: radial-gradient(56rem 30rem at 0 0, rgb(1 118 211 / .42), transparent 70%); }
+  :focus-visible { outline-color: #fff; }
+  .h-wrap {
+    display: grid; gap: 2.5rem clamp(2.5rem, 6vw, 5rem); align-items: center; padding-block: clamp(2.5rem, 7vw, 5.5rem);
+    @media (min-width: 60rem) { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }
+  }
+}
+.h-intro {
+  display: grid; gap: 1.25rem; justify-items: start; min-width: 0;
+  h1 { font-size: clamp(2.125rem, 1.2rem + 3.4vw, 3.25rem); line-height: 1.08; letter-spacing: -.03em; }
+  p { max-width: 34rem; color: #cfe4fb; font-size: clamp(1.0625rem, 1rem + .35vw, 1.1875rem); line-height: 1.55; text-wrap: pretty; }
+}
+:is(:lang(hi), :lang(bn), :lang(ar), :lang(zh)) .h-intro h1 { line-height: 1.35; letter-spacing: 0; }
+.h-go { display: flex; flex-wrap: wrap; gap: .75rem; width: 100%; margin-top: .75rem; }
+.h-start { min-height: 3.25rem; padding-inline: 1.25rem 1.5rem; border-radius: 10px; font-size: 1rem; }
+// The top bar shows its own wide search field from 48rem on; below that this one takes its place.
+.h-find {
+  flex: 1 1 14rem; display: flex; align-items: center; gap: .625rem; min-width: 0; min-height: 3.25rem; padding-inline: 1rem; border: 1px solid rgb(255 255 255 / .36);
+  border-radius: 10px; background: rgb(0 15 38 / .45); color: #cfe4fb; text-align: start;
+  &:hover { border-color: #7cbeff; }
+  span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  @media (min-width: 48rem) { display: none; }
+}
+
+// The picture: records flow into a dataset and come out as a dashboard, in a
+// player whose bar is cut into the lessons of the first section.
+.h-poster {
+  display: block; border: 1px solid rgb(255 255 255 / .16); border-radius: 20px; overflow: hidden; background: rgb(0 15 38 / .55); color: #fff; text-decoration: none;
+  &:hover .h-play { transform: scale(1.08); }
+}
+.h-scene {
+  display: block; width: 100%; height: auto; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+  .frame { fill: rgb(255 255 255 / .05); stroke: rgb(255 255 255 / .22); stroke-width: 1.5; }
+  .w { stroke: #fff; stroke-width: 6; }
+  .q { stroke: #7cbeff; opacity: .4; }
+  .flow { stroke: #7cbeff; opacity: .75; }
+  .set { stroke: #3cc9bf; path:first-child { fill: rgb(60 201 191 / .14); } ellipse { fill: rgb(60 201 191 / .28); } }
+  .ring { stroke: rgb(255 255 255 / .16); stroke-width: 6; }
+  .arc { stroke: #b78bf5; stroke-width: 6; }
+  .line { stroke: rgb(255 255 255 / .3); stroke-width: 1.5; }
+  .bar { fill: #1b96ff; transform-box: fill-box; transform-origin: 50% 100%; }
+  .trend { stroke: #ff85ad; circle { fill: #ff85ad; stroke: none; } }
+  // It builds itself once, from the records to the chart.
+  [style] { animation: h-in .5s cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: calc(var(--d) * 70ms); }
+  .bar { animation-name: h-rise; }
+}
+@keyframes h-in { from { opacity: 0; transform: translateY(6px); } }
+@keyframes h-rise { from { transform: scaleY(0); } }
+.h-clips {
+  display: flex; gap: 3px; padding-inline: 1.25rem; direction: ltr;
+  i { flex: 1 1 0; min-width: 2px; height: 4px; border-radius: 2px; background: rgb(255 255 255 / .24); }
+  .is-on { background: #fff; }
+}
+.h-now {
+  display: flex; align-items: center; gap: .875rem; padding: .875rem 1.25rem 1.125rem;
+  time { color: #cfe4fb; font-size: .9375rem; font-weight: 600; }
+}
+.h-play {
+  flex: none; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: #fff; color: var(--navy); transition: transform .2s;
+  .icon { width: 1.125rem; height: 1.125rem; margin-inline-start: .125rem; }
+}
+.h-what {
+  flex: 1; display: grid; min-width: 0;
+  small { color: #b0d7ff; font-size: .8125rem; line-height: 1.4; }
+  strong { overflow: hidden; font-size: 1.125rem; font-weight: 700; line-height: 1.35; white-space: nowrap; text-overflow: ellipsis; }
+  small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+}
+
+// --- Course -----------------------------------------------------------------
+.h-course { padding-top: clamp(3rem, 7vw, 5.5rem); }
+.h-top {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem;
+  ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+  a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; color: var(--ink2); font-size: .9375rem; font-weight: 600; text-decoration: none; &:hover { color: var(--ink); } }
+  i { width: .625rem; height: .625rem; border-radius: 50%; background: var(--track); }
+}
+// A track: its drawing and name stay in view on the left while its sections pass on the right.
+.h-track {
+  display: grid; gap: 1.5rem 3rem; padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  > header { display: flex; align-items: center; gap: 1.25rem; }
+  h3 { font-size: clamp(1.375rem, 1.2rem + .8vw, 1.75rem); }
+  > header p { margin-top: .25rem; color: var(--ink2); font-size: .9375rem; }
+  @media (min-width: 60rem) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start;
+    > header { position: sticky; top: 5.5rem; display: grid; gap: 1.5rem; }
+  }
+}
+// Drawings: thin lines in the colour of the track, on the colours of the theme.
+.h-art {
+  flex: none; display: block; width: clamp(6.5rem, 26vw, 9rem); height: auto; overflow: visible; fill: none; stroke: var(--track); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+  @media (min-width: 60rem) { width: min(100%, 15rem); }
+  .p { fill: var(--card); }
+  .t { fill: color-mix(in srgb, var(--track) 16%, transparent); }
+  .d { fill: var(--track); stroke: none; }
+  .n { stroke: none; }
+  .w { stroke: var(--ink); stroke-width: 4.5; opacity: .8; }
+  .q { stroke: var(--ink2); opacity: .4; }
+  .hand { fill: var(--card); stroke: var(--ink); stroke-width: 2; }
+}
+.h-list { border-top: 1px solid var(--line); > * { border-bottom: 1px solid var(--line); } }
+.h-list summary, .h-wait { display: flex; align-items: center; gap: 1rem; min-height: 4.25rem; padding-block: .625rem; }
+.h-list summary {
+  cursor: pointer; list-style: none; &::-webkit-details-marker { display: none; }
+  &:hover h4 { color: var(--track); }
+  > .icon { color: var(--ink2); transition: transform .2s; }
+}
+.h-list h4 {
+  flex: 1; display: flex; gap: .75rem; min-width: 0; font-size: 1.0625rem; font-weight: 600; line-height: 1.35; letter-spacing: -.01em;
+  b { flex: none; min-width: 1.375rem; color: var(--ink2); font-weight: 500; font-variant-numeric: tabular-nums; }
+}
+:is(:lang(hi), :lang(bn), :lang(ar), :lang(zh)) .h-list h4 { line-height: 1.5; letter-spacing: 0; }
+.h-ico {
+  flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: color-mix(in srgb, var(--track) 11%, transparent); color: var(--track);
+  .icon { width: 1.375rem; height: 1.375rem; stroke-width: 1.75; }
+}
+// Written by app.js: lessons watched in this section.
+.h-prog { color: var(--teal); font-size: .875rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.h-list details[open] > summary > .icon { transform: rotate(180deg); }
+// The section of the lesson that the start button leads to.
+section-card[current] .h-ico { background: var(--track); color: var(--card); }
+.h-in {
+  padding: 0 0 1.75rem; animation: h-open .25s ease-out;
+  @media (min-width: 40rem) { padding-inline-start: 3.75rem; }
+  > p { max-width: 62ch; color: var(--ink2); }
+  ol { margin-block: .875rem; columns: 2 15rem; column-gap: 2.5rem; }
+  li { break-inside: avoid; }
+  li a {
+    display: flex; align-items: center; gap: .75rem; min-height: 2.75rem; padding: .25rem .625rem; margin-inline: -.625rem; border-radius: 8px; color: var(--ink); font-size: .9375rem; line-height: 1.35; text-decoration: none;
+    &:hover { background: var(--tint); }
+    b { flex: none; min-width: 2.25rem; color: var(--track); font-size: .8125rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+    time { color: var(--ink2); font-size: .8125rem; }
+    .icon { display: none; width: 1rem; height: 1rem; color: var(--teal); stroke-width: 3; }
+    &.is-done { .icon { display: block; } span { color: var(--ink2); } }
+    &.is-here span { font-weight: 700; }
+  }
+  .h-meta { font-size: .875rem; a { display: inline-flex; align-items: center; gap: .25rem; min-height: 2rem; font-weight: 600; white-space: nowrap; .icon { width: 1rem; height: 1rem; } } }
+}
+@keyframes h-open { from { opacity: 0; transform: translateY(-.375rem); } }
+// A section whose lessons are not cut yet: its videos on YouTube.
+.h-wait {
+  flex-wrap: wrap; row-gap: 0;
+  p { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  a { display: inline-flex; align-items: center; gap: .375rem; min-height: 2.75rem; font-size: .875rem; font-weight: 600; text-decoration: none; font-variant-numeric: tabular-nums; &:hover { text-decoration: underline; } }
+  a .icon { width: 1rem; height: 1rem; }
+}
+.h-course .promo { margin-block: clamp(2.5rem, 6vw, 4.5rem) 0; }
+
+// --- The rest: questions, credits, people, privacy --------------------------
+.h-more { margin-top: clamp(3rem, 7vw, 5.5rem); > .academy { margin-block: clamp(1.5rem, 4vw, 3rem); } }
+.h-split {
+  display: grid; gap: 1rem 3rem; padding-block: clamp(2rem, 5vw, 3.5rem);
+  @media (min-width: 60rem) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+  h2 { font-size: clamp(1.375rem, 1.2rem + .8vw, 1.75rem); }
+  > div > p { max-width: 62ch; color: var(--ink2); }
+  .actions { margin-top: 1.25rem; }
+}
+.h-people {
+  border-top: 1px solid var(--line);
+  a {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .125rem 1rem; align-items: center; padding-block: 1rem; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none;
+    &:hover strong { color: var(--link); text-decoration: underline; }
+  }
+  strong { font-weight: 600; }
+  span { grid-column: 1; color: var(--ink2); font-size: .9375rem; line-height: 1.5; }
+  .icon { grid-area: 1 / 2 / span 2; color: var(--ink2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .h-scene [style], .h-in { animation: none; }
+  .h-play, .h-list summary > .icon { transition: none; }
+}

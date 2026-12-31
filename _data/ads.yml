@@ -8,3 +8,4 @@ taller: { slot: "2712169578", width: 300, height: 1050 }
 vertical: { slot: "3487917390", format: vertical, height: 600 }
 article: { slot: "6501428979", format: fluid, layout: in-article, height: 180 }
 multiplex: { slot: "6808134701", format: autorelaxed, height: 280 }
+small: { slot: "9619442326", width: 300, height: 250 }

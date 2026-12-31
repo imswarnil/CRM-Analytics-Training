@@ -4,7 +4,6 @@ dir: ltr
 glyph: अ
 
 ui:
-  dubbed: "इस वीडियो में हिन्दी ऑडियो है: प्लेयर का गियर खोलें और ऑडियो ट्रैक चुनें।"
   site: CRM Analytics Training
   skip: सीधे कंटेंट पर जाएँ
   search: खोजें
@@ -58,14 +57,22 @@ ui:
   loading: "वीडियो लोड हो रहा है"
   coming_soon: "जल्द आ रहा है"
   mission: "ताकि ये फ़्री वीडियो ज़्यादा लोगों तक पहुँचें।"
+  notes: "नोट्स"
+  snippets: "स्निपेट"
+  read_more: "और पढ़ें"
+  audio: "भाषा बदलने के लिए वीडियो पर गियर आइकन दबाएँ, फिर \"ऑडियो ट्रैक\" या \"कैप्शन\" चुनें।"
+  dubbed_in: "इस वीडियो का ऑडियो इन भाषाओं में भी है"
+  unmute: "आवाज़ चालू करें"
+  copy: "कॉपी करें"
+  copied_code: "कॉपी हो गया"
+  sidebar: "कोर्स की सूची दिखाएँ या छिपाएँ"
 
 home:
   title: "फ़्री CRM Analytics ट्रेनिंग: Salesforce CRM Analytics सीखें"
   description: "छोटे वीडियो में फ़्री CRM Analytics ट्रेनिंग। Salesforce CRM Analytics (CRMA, पहले Tableau CRM और Einstein Analytics) सीखें, पहले डेटासेट से SAQL तक।"
   h1: फ़्री Salesforce CRM Analytics ट्रेनिंग
-  lead: "छोटे वीडियो लेसन से Salesforce CRM Analytics (CRMA) सीखें, जिसका नाम पहले Tableau CRM और Einstein Analytics था। टॉपिक चुनें और प्ले दबाएँ। अकाउंट की ज़रूरत नहीं।"
+  lead: "छोटे वीडियो पाठों से CRMA सीखें, जिसे पहले Tableau CRM और Einstein Analytics कहते थे।"
   contents: कोर्स की सूची
-  contents_lead: "हर सेक्शन में एक टॉपिक है और हर लेसन एक सवाल का जवाब देता है। सेक्शन 1 और 2 इंटरव्यू के सवालों के साथ तैयार हैं। बाकी अभी YouTube पर चलते हैं।"
   tracks:
     start: यहाँ से शुरू करें
     data: डेटा एक्सपर्ट
@@ -76,10 +83,8 @@ home:
   academy_cta: "देखें क्या आने वाला है"
   credit_title: ये वीडियो किसने बनाए
   credit_text: ये वीडियो YouTube चैनल Salesforce Releases के हैं और इन्हें Ziad Fayad ने पेश किया है। यह साइट इन्हें छोटे लेसन में बाँटती है और Salesforce से जुड़ी नहीं है।
-  how_title: "यह कैसे काम करता है"
-  how_text: "प्ले दबाएँ और सिर्फ़ अपने काम का हिस्सा देखें। सीधे किसी ज़रूरी हिस्से पर जाएँ, फिर इंटरव्यू के सवालों से खुद को परखें।"
   about_title: "यह साइट किसने बनाई"
-  about_text: "मैं Swarnil हूँ। मैंने यह साइट इसलिए बनाई ताकि ये फ़्री वीडियो ज़्यादा लोगों को मिलें। मेरे अपने लेख और प्रोजेक्ट imswarnil.com पर हैं।"
+  about_text: "मैं Swarnil हूँ। करियर के शुरुआती दिनों में मैंने CRM Analytics इन्हीं वीडियो से सीखा, और यह साइट इसलिए बनाई कि और लोग भी इन तक पहुँचें।"
   about_cta: "imswarnil.com पर जाएँ"
   built: "Jekyll से बनी और GitHub Pages पर होस्ट की गई"
   people_title: "इनसे भी सीखें"
@@ -115,7 +120,7 @@ sections:
   embedding-dashboards: { title: डैशबोर्ड एम्बेड करना, description: "डैशबोर्ड को Salesforce पेज पर लगाएँ, खुले रिकॉर्ड के हिसाब से फ़िल्टर करके।" }
   connect-data-sources: { title: डेटा सोर्स कनेक्ट करना, description: "दूसरे क्लाउड, डेटाबेस और ऑर्ग से डेटा लाएँ।" }
   dashboard-pages: { title: डैशबोर्ड पेज, description: "बड़े डैशबोर्ड को ऐसे पेज में बाँटें जिनके फ़िल्टर साझा हों।" }
-  custom-maps-geojson: { title: GeoJSON से कस्टम मैप, description: "मैप पर अपने इलाके बनाएँ, जैसे सेल्स टेरिटरी।" }
+  custom-maps-geojson: { title: "GeoJSON कस्टम मैप", description: "मैप पर अपने इलाके बनाएँ, जैसे सेल्स टेरिटरी।" }
   analytics-apps: { title: एनालिटिक्स ऐप, description: "टेम्पलेट से तैयार ऐप बनाएँ और उन्हें अपने हिसाब से बदलें।" }
   technical-terms: { title: टेक्निकल शब्द, description: "डेटा वाले सेक्शन से पहले जानने लायक टेक्निकल शब्द।" }
   data-sync: { title: डेटा सिंक, description: "डेटा की कॉपी शेड्यूल करें और सिर्फ़ बदला हुआ डेटा सिंक करें।" }
@@ -124,16 +129,16 @@ sections:
   multi-value-lookup: { title: मल्टी-वैल्यू लुकअप, description: "जब एक रो कई रिकॉर्ड से मेल खाए, तब उन्हें जोड़ना सीखें।" }
   dataset-fields-xmd: { title: डेटासेट फ़ील्ड और XMD, description: "पूरे डेटासेट के फ़ील्ड के नाम, फ़ॉर्मेट और रंग बदलें।" }
   dataset-security: { title: डेटासेट सिक्योरिटी, description: "तय करें कि हर यूज़र को कौन सी रो दिखें।" }
-  migration-encryption-sdk: { title: "माइग्रेशन, एन्क्रिप्शन और SDK", description: "एसेट एक ऑर्ग से दूसरे में ले जाएँ, डेटा सुरक्षित रखें और SDK इस्तेमाल करें।" }
+  migration-encryption-sdk: { title: "माइग्रेशन, एन्क्रिप्शन, SDK", description: "एसेट एक ऑर्ग से दूसरे में ले जाएँ, डेटा सुरक्षित रखें और SDK इस्तेमाल करें।" }
   project-best-practices: { title: प्रोजेक्ट की बेस्ट प्रैक्टिस, description: "प्रोजेक्ट की योजना बनाएँ, ज़रूरतें इकट्ठा करें और यूज़र का भरोसा जीतें।" }
   bindings: { title: बाइंडिंग, description: "सेलेक्शन और रिज़ल्ट से एक चार्ट के ज़रिए दूसरा चार्ट बदलें।" }
   saql: { title: SAQL क्वेरी, description: "जो चार्ट क्लिक से नहीं बनता, उसके लिए क्वेरी लिखें।" }
   performance-tips: { title: परफ़ॉर्मेंस टिप्स, description: "पता करें कि डैशबोर्ड धीमा क्यों है और उसे तेज़ बनाएँ।" }
   einstein-prediction-builder: { title: Einstein Prediction Builder सीखें, description: "Salesforce ऑब्जेक्ट के फ़ील्ड का प्रेडिक्शन सिर्फ़ क्लिक से करें।" }
-  einstein-discovery-intro: { title: Einstein Discovery का परिचय, description: "Einstein Discovery के पीछे के आइडिया और उसके इस्तेमाल।" }
+  einstein-discovery-intro: { title: "Einstein Discovery बेसिक", description: "Einstein Discovery के पीछे के आइडिया और उसके इस्तेमाल।" }
   einstein-discovery-stories: { title: Einstein Discovery स्टोरी, description: "स्टोरी बनाएँ, उसकी इनसाइट पढ़ें और डेटा बेहतर करें।" }
   deploy-predictions: { title: प्रेडिक्शन डिप्लॉय करना, description: "Salesforce रिकॉर्ड पर यूज़र को प्रेडिक्शन दिखाएँ।" }
   model-manager: { title: Model Manager से मॉडल सँभालना, description: "अपने मॉडल की सटीकता पर नज़र रखें और उन्हें रिफ़्रेश करें।" }
   advanced-einstein-discovery: { title: एडवांस्ड Einstein Discovery, description: "मॉडल ट्यून करें और मुश्किल डेटा सँभालें।" }
   story-statistics: { title: स्टोरी के पीछे के आँकड़े, description: "स्टोरी के पीछे के नंबरों का असली मतलब समझें।" }
-  einstein-discovery-reports: { title: रिपोर्ट के लिए Einstein Discovery, description: "स्टैंडर्ड Salesforce रिपोर्ट से झटपट इनसाइट पाएँ।" }
+  einstein-discovery-reports: { title: "Einstein Discovery रिपोर्ट", description: "स्टैंडर्ड Salesforce रिपोर्ट से झटपट इनसाइट पाएँ।" }

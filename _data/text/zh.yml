@@ -57,14 +57,22 @@ ui:
   loading: "视频加载中"
   coming_soon: "即将推出"
   mission: "希望让更多人发现这些免费视频。"
+  notes: "笔记"
+  snippets: "代码片段"
+  read_more: "阅读更多"
+  audio: "要切换语言，请点击视频上的齿轮图标，然后选择“音轨”或“字幕”。"
+  dubbed_in: "本视频还提供以下语言的音频"
+  unmute: "打开声音"
+  copy: "复制"
+  copied_code: "已复制"
+  sidebar: "显示或隐藏课程目录"
 
 home:
   title: "免费 CRM Analytics 培训：学习 Salesforce CRM Analytics"
   description: "免费 CRM Analytics 培训短视频。学习 Salesforce CRM Analytics（简称 CRMA，原名 Tableau CRM 和 Einstein Analytics），从第一个数据集到 SAQL。"
   h1: 免费 Salesforce CRM Analytics 培训课程
-  lead: "通过短视频学习 Salesforce CRM Analytics（CRMA），原名 Tableau CRM 和 Einstein Analytics。选个主题，点击播放即可，无需账号。"
+  lead: "用简短的视频课学习 CRMA（原名 Tableau CRM 和 Einstein Analytics）。"
   contents: 课程目录
-  contents_lead: "每个章节讲一个主题，每节课回答一个问题。第 1、2 章已经上线，并附有面试题。其他章节目前在 YouTube 上播放。"
   tracks:
     start: 从这里开始
     data: 数据专家
@@ -75,10 +83,8 @@ home:
   academy_cta: "看看即将推出什么"
   credit_title: 视频作者是谁
   credit_text: 视频来自 YouTube 频道 Salesforce Releases，由 Ziad Fayad 讲解。本站将视频拆分成短课，与 Salesforce 公司没有关联。
-  how_title: "如何使用"
-  how_text: "点击播放，只看您需要的部分。可以直接跳到重点片段，再用面试题检验自己。"
   about_title: "网站作者是谁"
-  about_text: "我是 Swarnil。做这个网站，是想让更多人发现这些免费视频。我自己的文章和项目在 imswarnil.com。"
+  about_text: "我是 Swarnil。职业生涯刚起步时，我就是通过这些视频学会 CRM Analytics 的，所以建了这个网站，让更多人能找到它们。"
   about_cta: "访问 imswarnil.com"
   built: "使用 Jekyll 构建，托管在 GitHub Pages"
   people_title: "更多值得关注的老师"
@@ -114,7 +120,7 @@ sections:
   embedding-dashboards: { title: 嵌入仪表板, description: "把仪表板放到 Salesforce 页面上，并按当前记录筛选。" }
   connect-data-sources: { title: 连接数据源, description: "从其他云、数据库和组织导入数据。" }
   dashboard-pages: { title: 仪表板页面, description: "把大型仪表板拆成多个页面，并共用筛选器。" }
-  custom-maps-geojson: { title: 用 GeoJSON 自定义地图, description: "在地图上绘制自己的区域，例如销售区域。" }
+  custom-maps-geojson: { title: "GeoJSON 自定义地图", description: "在地图上绘制自己的区域，例如销售区域。" }
   analytics-apps: { title: Analytics 应用程序, description: "用模板创建现成的应用程序，再按需要调整。" }
   technical-terms: { title: 技术术语, description: "学习数据章节之前需要了解的技术词汇。" }
   data-sync: { title: 数据同步, description: "定时复制数据，并且只同步有变化的部分。" }
@@ -123,16 +129,16 @@ sections:
   multi-value-lookup: { title: 多值查找, description: "当一行匹配多条记录时，如何进行关联。" }
   dataset-fields-xmd: { title: 数据集字段与 XMD, description: "为整个数据集修改字段名称、格式和颜色。" }
   dataset-security: { title: 数据集安全, description: "决定每个用户能看到哪些行。" }
-  migration-encryption-sdk: { title: 迁移、加密与 SDK, description: "在组织之间迁移资产、保护数据并使用 SDK。" }
+  migration-encryption-sdk: { title: "迁移、加密、SDK", description: "在组织之间迁移资产、保护数据并使用 SDK。" }
   project-best-practices: { title: 项目最佳实践, description: "规划项目、收集需求，并赢得用户支持。" }
   bindings: { title: 绑定, description: "通过选择和查询结果，让一个图表改变另一个图表。" }
   saql: { title: SAQL 查询, description: "点击操作做不到的图表，用查询语句来实现。" }
   performance-tips: { title: 性能优化技巧, description: "找出仪表板变慢的原因，并让它快起来。" }
   einstein-prediction-builder: { title: Einstein Prediction Builder 预测生成器, description: "通过点击预测 Salesforce 对象上的字段。" }
-  einstein-discovery-intro: { title: Einstein Discovery 入门, description: "了解 Einstein Discovery 背后的思路和使用场景。" }
+  einstein-discovery-intro: { title: "Einstein Discovery 基础", description: "了解 Einstein Discovery 背后的思路和使用场景。" }
   einstein-discovery-stories: { title: Einstein Discovery 故事, description: "创建故事，解读洞察，并改进数据。" }
   deploy-predictions: { title: 部署预测, description: "在 Salesforce 记录上向用户展示预测。" }
   model-manager: { title: Model Manager 模型管理, description: "监控模型的准确度，并及时刷新模型。" }
   advanced-einstein-discovery: { title: Einstein Discovery 进阶, description: "调优模型，处理更复杂的数据。" }
   story-statistics: { title: 故事背后的统计学, description: "弄懂故事背后那些数字的真正含义。" }
-  einstein-discovery-reports: { title: 在报表中使用 Einstein Discovery, description: "从标准 Salesforce 报表中快速获得洞察。" }
+  einstein-discovery-reports: { title: "Einstein Discovery 报表", description: "从标准 Salesforce 报表中快速获得洞察。" }

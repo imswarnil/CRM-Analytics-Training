@@ -1,41 +1,49 @@
 ---
 layout: base
 ---
-{% assign t = page.t %}{% assign h = page.home %}
-<section class="hero"><div class="wrap">
-<div>
+{% assign t = page.t %}{% assign h = page.home %}{% assign first = page.first %}{% assign lead = page.sections | where: "title", first.section | first %}
+<section class="h-hero"><div class="h-wrap">
+<div class="h-intro">
 <h1>{{ h.h1 }}</h1>
-<p class="lead">{{ h.lead }}</p>
-<div class="actions"><a class="button light" href="{{ page.first.url }}#play" data-continue data-label="{{ t.continue }}">{% include icon.html name="play" %}<span>{{ t.start }}</span></a><a class="button ghost" href="#contents">{{ t.all_lessons }}</a></div>
-<p class="facts">{{ page.sections.size }} {{ t.sections }} · {{ page.course_lessons }} {{ t.lessons }} · {{ t.video_by }} {{ site.channel.name }}</p>
+<p>{{ h.lead }}</p>
+<div class="h-go"><a class="button light h-start" href="{{ first.url }}" data-lesson="{{ first.key }}" data-continue data-label="{{ t.continue }}"{% if first.lang != page.lang %} hreflang="{{ first.lang }}"{% endif %}>{% include icon.html name="play" %}<span>{{ t.start }}</span></a><button class="h-find" type="button" data-search-open aria-label="{{ t.search }}">{% include icon.html name="search" %}<span>{{ t.search_placeholder }}</span></button></div>
 </div>
-<a class="poster" href="{{ page.first.url }}#play"><span class="art">{% include icon.html name=page.first.icon %}</span><span class="kicker">{{ t.lesson }} {{ page.first.label }}</span><strong>{{ page.first.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ page.first.time }}</time></a>
+<lesson-poster><a class="h-poster" href="{{ first.url }}" data-lesson="{{ first.key }}" tabindex="-1" aria-hidden="true">
+<svg class="h-scene" viewBox="0 0 640 300"><rect class="frame" x="36" y="66" width="156" height="168" rx="16"/><g style="--d:1"><circle fill="#1b96ff" cx="62" cy="96" r="7"/><path class="w" d="M84 96h52"/><path class="w q" d="M150 96h22"/></g><g style="--d:2"><circle fill="#3cc9bf" cx="62" cy="132" r="7"/><path class="w" d="M84 132h38"/><path class="w q" d="M136 132h36"/></g><g style="--d:3"><circle fill="#b78bf5" cx="62" cy="168" r="7"/><path class="w" d="M84 168h46"/><path class="w q" d="M144 168h28"/></g><g style="--d:4"><circle fill="#ff85ad" cx="62" cy="204" r="7"/><path class="w" d="M84 204h32"/><path class="w q" d="M130 204h42"/></g><path class="flow" style="--d:6" d="M192 96c44 0 44 42 84 42M192 132c38 0 46 14 84 14M192 168c38 0 46-14 84-14M192 204c44 0 44-42 84-42"/><g class="set" style="--d:8"><path d="M276 112v76a46 15 0 0 0 92 0v-76"/><ellipse cx="322" cy="112" rx="46" ry="15"/><path d="M276 138a46 15 0 0 0 92 0M276 164a46 15 0 0 0 92 0"/></g><path class="flow" style="--d:10" d="M380 150h30m-8-8 8 8-8 8"/><g style="--d:11"><rect class="frame" x="424" y="58" width="180" height="184" rx="16"/><path class="w" d="M444 84h44"/><path class="w q" d="M444 102h26"/><circle class="ring" cx="572" cy="88" r="13"/><circle class="arc" cx="572" cy="88" r="13" stroke-dasharray="56 82" transform="rotate(-90 572 88)"/><path class="line" d="M444 222h140"/></g><rect class="bar" style="--d:13" x="448" y="188" width="16" height="34" rx="3"/><rect class="bar" style="--d:14" x="475" y="170" width="16" height="52" rx="3"/><rect class="bar" style="--d:15" x="502" y="178" width="16" height="44" rx="3"/><rect class="bar" style="--d:16" x="529" y="152" width="16" height="70" rx="3"/><rect class="bar" style="--d:17" x="556" y="134" width="16" height="88" rx="3"/><g class="trend" style="--d:20"><path d="m456 172 27-18 27 8 27-26 27-18"/><circle cx="456" cy="172" r="3.5"/><circle cx="483" cy="154" r="3.5"/><circle cx="510" cy="162" r="3.5"/><circle cx="537" cy="136" r="3.5"/><circle cx="564" cy="118" r="3.5"/></g></svg>
+<span class="h-clips">{% for l in lead.lessons %}<i{% if forloop.first %} class="is-on"{% endif %} style="flex-grow:{{ l.seconds }}"></i>{% endfor %}</span>
+<span class="h-now"><span class="h-play">{% include icon.html name="play" %}</span><span class="h-what"><small>{{ first.section }}</small><strong>{{ first.nav }}</strong></span><time>{{ first.time }}</time></span>
+</a></lesson-poster>
 </div></section>
-<div class="wrap">
-<section class="block how"><h2>{{ h.how_title }}</h2><p class="lead">{{ h.how_text }}</p></section>
-{% include promo.html unit="leaderboard" class="small-only" %}
-<section id="contents" class="block">
-<h2>{{ h.contents }}</h2>
-<p class="lead">{{ h.contents_lead }}</p>
-{% for track in page.tracks %}<h3 class="track track-{{ track.id }}">{{ track.title }}</h3>
-{% for s in track.sections %}{% if s.open %}<article class="unit" id="{{ s.slug }}">
-<header><span class="badge">{% include icon.html name=s.icon %}</span><div><h4><a href="{{ s.url }}">{{ s.number }}. {{ s.title }}</a></h4><p>{{ s.description }}</p></div><span class="meta"><span data-progress="{{ s.slug }}"></span>{{ s.lessons.size }} {{ t.lessons }} · {{ s.minutes }} {{ t.min }}</span></header>
-<ol>{% for l in s.lessons %}{% include lesson-row.html l=l %}{% endfor %}</ol>
-</article>
-{% endif %}{% endfor %}<ul class="later">
-{% for s in track.sections %}{% unless s.open %}<li id="{{ s.slug }}"><span class="badge">{% include icon.html name=s.icon %}</span><div><h4>{{ s.number }}. {{ s.title }}</h4><p>{{ s.description }}</p><p class="links">{% for v in s.videos %}<a href="{{ v.url }}" aria-label="{{ s.title }}, {{ v.time }}, {{ t.on_youtube }}">{% include icon.html name="youtube" %}{{ v.time }}</a>{% endfor %}</p></div></li>
-{% endunless %}{% endfor %}</ul>
-{% if track.id == "start" %}{% include promo.html unit="article" %}{% elsif track.id == "design" %}{% include promo.html unit="horizontal" %}{% endif %}
-{% endfor %}</section>
-{% include academy.html %}
-<section class="split" id="faq"><h2>{{ t.faq }}</h2><div>{% include questions.html list=h.faq %}</div></section>
-<section class="split" id="people"><h2>{{ h.people_title }}</h2><ul class="people">
-<li><a href="https://www.salesforceblogger.com/">{% include icon.html name="book-open" %}<strong>Salesforce Blogger</strong><span>{{ h.people.blogger }}</span></a></li>
-<li><a href="https://www.youtube.com/@letsplaysalesforce">{% include icon.html name="youtube" %}<strong>Let’s Play Salesforce</strong><span>{{ h.people.play }}</span></a></li>
-<li><a href="https://marktossell.com/">{% include icon.html name="book-open" %}<strong>A Most Unlikely Trailblazer</strong><span>{{ h.people.tossell }}</span></a></li>
+<section class="h-course h-wrap" id="contents">
+<header class="h-top"><h2>{{ h.contents }}</h2>
+<nav aria-label="{{ h.contents }}"><ul>{% for track in page.tracks %}<li><a class="h-t-{{ track.id }}" href="#track-{{ track.id }}"><i></i>{{ track.title }}</a></li>{% endfor %}</ul></nav></header>
+<course-tracks>
+{% for track in page.tracks %}<section class="h-track h-t-{{ track.id }}" id="track-{{ track.id }}" aria-labelledby="track-{{ track.id }}-name">
+<header><svg class="h-art" viewBox="0 0 240 160" aria-hidden="true">{% case track.id %}{% when "start" %}<rect class="p" x="14" y="30" width="96" height="100" rx="12"/><circle class="d" cx="34" cy="56" r="4.5"/><path class="w" d="M48 56h28"/><path class="w q" d="M88 56h6"/><circle class="d" cx="34" cy="80" r="4.5"/><path class="w" d="M48 80h20"/><path class="w q" d="M80 80h14"/><circle class="d" cx="34" cy="104" r="4.5"/><path class="w" d="M48 104h32"/><path class="w q" d="M92 104h2"/><path d="M121 80h18m-7-7 7 7-7 7"/><rect class="p" x="150" y="30" width="76" height="100" rx="12"/><path class="q" d="M164 114h48"/><rect class="d" x="166" y="88" width="11" height="26" rx="2.5"/><rect class="d" x="182.5" y="70" width="11" height="44" rx="2.5"/><rect class="d" x="199" y="50" width="11" height="64" rx="2.5"/>{% when "data" %}<rect class="p" x="14" y="16" width="46" height="34" rx="7"/><path class="q" d="M14 28h46M30 28v22"/><path class="p" d="M18 64h22l12 12v22a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V68a4 4 0 0 1 4-4z"/><path d="M40 64v12h12"/><path class="p" d="M14 118v20a23 8 0 0 0 46 0v-20"/><ellipse class="p" cx="37" cy="118" rx="23" ry="8"/><path d="M60 33c32 0 28 47 50 47M52 83h58M60 128c32 0 28-48 50-48"/><circle class="t" cx="122" cy="80" r="12"/><circle class="d" cx="122" cy="80" r="4"/><path d="M134 80h22m-7-7 7 7-7 7"/><path class="t" d="M166 46v68a30 11 0 0 0 60 0V46"/><ellipse class="t" cx="196" cy="46" rx="30" ry="11"/><path d="M166 70a30 11 0 0 0 60 0M166 94a30 11 0 0 0 60 0"/>{% when "design" %}<rect class="p" x="14" y="14" width="212" height="132" rx="14"/><rect class="t n" x="28" y="28" width="60" height="42" rx="7"/><path class="w" d="M40 44h26"/><path class="w q" d="M40 56h16"/><rect class="t n" x="98" y="28" width="60" height="42" rx="7"/><circle class="q" cx="128" cy="49" r="10" stroke-width="5"/><circle cx="128" cy="49" r="10" stroke-width="5" stroke-dasharray="40 63" transform="rotate(-90 128 49)"/><rect x="168" y="28" width="44" height="42" rx="7" stroke-dasharray="3 6"/><rect class="t n" x="28" y="80" width="184" height="52" rx="7"/><rect class="d" x="42" y="110" width="12" height="12" rx="2.5"/><rect class="d" x="66" y="100" width="12" height="22" rx="2.5"/><rect class="d" x="90" y="106" width="12" height="16" rx="2.5"/><rect class="d" x="114" y="94" width="12" height="28" rx="2.5"/><rect class="d" x="138" y="102" width="12" height="20" rx="2.5"/><rect class="d" x="162" y="90" width="12" height="32" rx="2.5"/><rect class="d" x="186" y="96" width="12" height="26" rx="2.5"/><path class="hand" d="M196 52v24l6-6 5 11 5-2-5-11h8z"/>{% when "ai" %}<path class="q" d="M24 20v116h200M142 30v106" /><path class="t n" d="m142 76 66-48v36z"/><circle class="d" cx="44" cy="114" r="4.5"/><circle class="d" cx="62" cy="118" r="4.5"/><circle class="d" cx="80" cy="98" r="4.5"/><circle class="d" cx="98" cy="102" r="4.5"/><circle class="d" cx="116" cy="82" r="4.5"/><circle class="d" cx="132" cy="86" r="4.5"/><path d="m36 124 106-48"/><path d="m142 76 58-26" stroke-dasharray="2 8"/><circle class="p" cx="208" cy="46" r="8"/><circle class="d" cx="208" cy="46" r="3"/><path class="d" d="M222 6q1.8 9.2 11 11-9.2 1.8-11 11-1.8-9.2-11-11 9.2-1.8 11-11z"/>{% endcase %}</svg><div><h3 id="track-{{ track.id }}-name">{{ track.title }}</h3><p>{{ track.sections.size }} {{ t.sections }}</p></div></header>
+<div class="h-list">
+{% for s in track.sections %}{% if s.open %}<section-card><details id="{{ s.slug }}">
+<summary><span class="h-ico">{% include icon.html name=s.icon %}</span><h4><b>{{ s.number }}</b>{{ s.title }}</h4><span class="h-prog" data-progress="{{ s.slug }}"></span>{% include icon.html name="chevron-down" %}</summary>
+<div class="h-in"><p>{{ s.description }}</p>
+<ol>{% for l in s.lessons %}<li><a href="{{ l.url }}" data-lesson="{{ l.key }}"{% if l.lang != page.lang %} hreflang="{{ l.lang }}"{% endif %}><b>{{ l.label }}</b><span title="{{ l.title | escape }}">{{ l.nav }}</span><time>{{ l.time }}</time>{% include icon.html name="check" %}</a></li>
+{% endfor %}</ol>
+<p class="h-meta">{{ s.lessons.size }} {{ t.lessons }} · {{ s.minutes }} {{ t.min }} · <a href="{{ s.url }}#interview" aria-label="{{ t.interview }}: {{ s.title }}"{% unless s.own %} hreflang="en"{% endunless %}>{{ t.interview }}{% include icon.html name="arrow" %}</a></p></div>
+</details></section-card>
+{% else %}<div class="h-wait" id="{{ s.slug }}"><span class="h-ico">{% include icon.html name=s.icon %}</span><h4><b>{{ s.number }}</b>{{ s.title }}</h4><p>{% for v in s.videos %}<a href="{{ v.url }}" aria-label="{{ s.title }}, {{ v.time }}, {{ t.on_youtube }}">{% include icon.html name="youtube" %}{{ v.time }}</a>{% endfor %}</p></div>
+{% endif %}{% endfor %}</div>
+</section>
+{% if track.id == "start" or track.id == "design" %}{% include promo.html unit="horizontal" %}{% endif %}
+{% endfor %}</course-tracks>
+</section>
+<div class="h-wrap h-more">
+<section class="h-split" id="faq"><h2>{{ t.faq }}</h2><div>{% include questions.html list=h.faq %}</div></section>
+<section class="h-split" id="credits"><h2>{{ h.credit_title }}</h2><div><p>{{ h.credit_text }}</p><p class="actions">{% include channel.html by=site.presenter %}<a class="button" href="https://www.youtube.com/playlist?list={{ site.data.course.playlist }}">{% include icon.html name="list-video" %}{{ t.on_youtube }}</a></p></div></section>
+<section class="h-split" id="about"><h2>{{ h.about_title }}</h2><div><p>{{ h.about_text }}</p><p class="actions"><a class="button" href="{{ site.author.url }}">{{ h.about_cta }}{% include icon.html name="arrow" %}</a></p></div></section>
+<section class="h-split" id="people"><h2>{{ h.people_title }}</h2><ul class="h-people">
+<li><a href="https://www.salesforceblogger.com/"><strong>Salesforce Blogger</strong><span>{{ h.people.blogger }}</span>{% include icon.html name="out" %}</a></li>
+<li><a href="https://www.youtube.com/@letsplaysalesforce"><strong>Let’s Play Salesforce</strong><span>{{ h.people.play }}</span>{% include icon.html name="out" %}</a></li>
+<li><a href="https://marktossell.com/"><strong>A Most Unlikely Trailblazer</strong><span>{{ h.people.tossell }}</span>{% include icon.html name="out" %}</a></li>
 </ul></section>
-<section class="split" id="credits"><h2>{{ h.credit_title }}</h2><div><p>{{ h.credit_text }}</p><p>{{ t.recorded }}</p><p><a class="button" href="https://www.youtube.com/playlist?list={{ site.data.course.playlist }}">{% include icon.html name="youtube" %}{{ t.on_youtube }}</a></p></div></section>
-<section class="split" id="about"><h2>{{ h.about_title }}</h2><div><p>{{ h.about_text }}</p><p class="actions"><a class="button primary" href="{{ site.author.url }}">{{ h.about_cta }}{% include icon.html name="arrow" %}</a><a class="button" href="{{ site.github }}">{% include icon.html name="github" %}{{ h.built }}</a></p></div></section>
-<section class="split" id="privacy"><h2>{{ t.privacy }}</h2><div><p>{{ h.privacy_text }}</p><p><a href="{{ site.privacy }}">{{ site.privacy | remove: "https://" }}</a></p></div></section>
+{% include academy.html %}
+<section class="h-split" id="privacy"><h2>{{ t.privacy }}</h2><div><p>{{ h.privacy_text }} <a href="{{ site.privacy }}">{{ site.privacy | remove: "https://" }}</a></p></div></section>
 {% include promo.html unit="multiplex" %}
 </div>

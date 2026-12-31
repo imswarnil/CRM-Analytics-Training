@@ -9,29 +9,74 @@
 
 ![A lesson: the video, its key moments and the list of lessons](.github/images/lesson.png)
 
-Learn CRM Analytics (CRMA), the product that used to be called Tableau CRM and Einstein Analytics.
-The course follows a [54-video YouTube playlist](https://www.youtube.com/playlist?list=PLjJeA2SstEtKn5baTEiZ1Lo7er2cOk61z)
+Learn Salesforce CRM Analytics (CRMA), the product that used to be called Tableau CRM and Einstein Analytics.
+The course follows a [YouTube playlist of 17 hours](https://www.youtube.com/playlist?list=PLjJeA2SstEtKn5baTEiZ1Lo7er2cOk61z)
 and cuts each long video into lessons of a few minutes, one question per lesson.
 
-- **34 sections** in learning order, from first terms to Einstein Discovery
-- **10 languages:** English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, Bahasa Indonesia
-- **Interview questions** with short answers for every lesson
-- **A player for lessons:** key moments, speed, wide view, automatic next lesson, progress kept in your browser
-- **Works offline:** installable, with pages saved for later (videos need a connection)
-- **No account**
+I learned from these videos in the first days of my career. They are still some of the best material on the product,
+and hard to find, so I built this site to help more people discover them.
 
-## Status
+![The home page](.github/images/home.png)
 
-| Section | Lessons |
-| --- | --- |
-| 1. CRM Analytics basics | 10 |
-| 2. CRM Analytics setup | 8 |
-| 3 to 34 | Listed on the home page with their YouTube videos |
+## What you get
+
+- **34 sections, 161 lessons** in learning order, from first terms to Einstein Discovery
+- **Notes** for every lesson, for people who would rather read
+- **Interview questions** with short answers
+- **Snippets** of SAQL, bindings and JSON where they help
+- **A player for lessons:** key moments, speed, translated captions, automatic next lesson, progress kept in your browser
+- **10 languages** for the site: English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, Bahasa Indonesia.
+  Sections 1 and 2 are fully translated; the others are in English for now
+- **Works offline:** installable, with the pages of your section saved (videos need a connection)
+- **Free, no account**
+
+## Course
+
+| | Section | |
+| --- | --- | --- |
+| 1 | [CRM Analytics basics](https://crm-analytics-training.imswarnil.com/en/crm-analytics-basics/) | 10 lessons |
+| 2 | [CRM Analytics setup](https://crm-analytics-training.imswarnil.com/en/crm-analytics-setup/) | 8 lessons |
+| 3 | [Creating datasets](https://crm-analytics-training.imswarnil.com/en/creating-datasets/) | 17 lessons |
+| 4 | [Lenses and explorations](https://crm-analytics-training.imswarnil.com/en/lens-and-explorations/) | 6 lessons |
+| 5 | Designing dashboards | Coming next |
+| 6 | [Collaboration](https://crm-analytics-training.imswarnil.com/en/collaboration/) | 9 lessons |
+| 7 | [Compare tables](https://crm-analytics-training.imswarnil.com/en/compare-tables/) | 4 lessons |
+| 8 | [Dashboard actions](https://crm-analytics-training.imswarnil.com/en/dashboard-actions/) | 3 lessons |
+| 9 | [Layouts and mobile app](https://crm-analytics-training.imswarnil.com/en/layouts-mobile-app/) | 2 lessons |
+| 10 | [Embedding dashboards](https://crm-analytics-training.imswarnil.com/en/embedding-dashboards/) | 5 lessons |
+| 11 | [Connecting data sources](https://crm-analytics-training.imswarnil.com/en/connect-data-sources/) | 4 lessons |
+| 12 | [Dashboard pages](https://crm-analytics-training.imswarnil.com/en/dashboard-pages/) | 3 lessons |
+| 13 | [GeoJSON custom maps](https://crm-analytics-training.imswarnil.com/en/custom-maps-geojson/) | 3 lessons |
+| 14 | [Analytics apps](https://crm-analytics-training.imswarnil.com/en/analytics-apps/) | 3 lessons |
+| 15 | [Technical terms](https://crm-analytics-training.imswarnil.com/en/technical-terms/) | 5 lessons |
+| 16 | [Data sync](https://crm-analytics-training.imswarnil.com/en/data-sync/) | 4 lessons |
+| 17 | Recipes for data prep | Coming next |
+| 18 | [Dataflow editor](https://crm-analytics-training.imswarnil.com/en/dataflow-editor/) | 15 lessons |
+| 19 | [Multi-value lookup](https://crm-analytics-training.imswarnil.com/en/multi-value-lookup/) | 4 lessons |
+| 20 | Dataset fields and XMD | Coming next |
+| 21 | [Dataset security](https://crm-analytics-training.imswarnil.com/en/dataset-security/) | 6 lessons |
+| 22 | [Migration, encryption, SDK](https://crm-analytics-training.imswarnil.com/en/migration-encryption-sdk/) | 4 lessons |
+| 23 | [Project best practices](https://crm-analytics-training.imswarnil.com/en/project-best-practices/) | 4 lessons |
+| 24 | Bindings | Coming next |
+| 25 | SAQL queries | Coming next |
+| 26 | [Performance tips](https://crm-analytics-training.imswarnil.com/en/performance-tips/) | 3 lessons |
+| 27 | [Einstein Prediction Builder](https://crm-analytics-training.imswarnil.com/en/einstein-prediction-builder/) | 6 lessons |
+| 28 | Einstein Discovery basics | Coming next |
+| 29 | Einstein Discovery stories | Coming next |
+| 30 | Deploying predictions | Coming next |
+| 31 | [Model Manager](https://crm-analytics-training.imswarnil.com/en/model-manager/) | 3 lessons |
+| 32 | [Advanced Einstein Discovery](https://crm-analytics-training.imswarnil.com/en/advanced-einstein-discovery/) | 11 lessons |
+| 33 | [Statistics behind stories](https://crm-analytics-training.imswarnil.com/en/story-statistics/) | 16 lessons |
+| 34 | [Einstein Discovery reports](https://crm-analytics-training.imswarnil.com/en/einstein-discovery-reports/) | 3 lessons |
 
 ## Credits
 
-The videos are by [Salesforce Releases](https://www.youtube.com/@SalesforceReleases) on YouTube, presented by Ziad Fayad.
-They play from YouTube and are not copied here. This project is not affiliated with Salesforce.
+The videos are by [Salesforce Releases](https://www.youtube.com/@SalesforceReleases) on YouTube, most of them presented by Ziad Fayad.
+They play from YouTube and are not copied here. The notes are summaries in our own words.
+This project is not affiliated with Salesforce.
+
+More people to learn from: [Salesforce Blogger](https://www.salesforceblogger.com/) by Rikke Hovgaard,
+[Let's Play Salesforce](https://www.youtube.com/@letsplaysalesforce) by Pete Lyons and [Mark Tossell](https://marktossell.com/).
 
 ## Run it
 
@@ -44,18 +89,19 @@ bundle exec jekyll serve
 
 ## How it is built
 
-[Jekyll](https://jekyllrb.com) with Sass, one small script and no framework. GitHub Actions builds it and GitHub Pages serves it.
+[Jekyll](https://jekyllrb.com) with Sass, a little JavaScript and no framework. GitHub Actions builds it and GitHub Pages serves it.
 
 | Path | What |
 | --- | --- |
-| `_posts/<language>/<section>/` | The lessons. Everything is in the front matter |
+| `_posts/<language>/<section>/` | The lessons. Facts in the front matter, notes in the body |
 | `_data/course.yml` | The 34 sections and their videos |
 | `_data/text/<language>.yml` | Interface, home page and section titles |
 | `_data/ads.yml` | Ad units |
+| `_data/moved.yml` | Old lesson addresses and where they lead now |
 | `_plugins/course.rb` | Home and section pages, JSON-LD, search, sitemap, `llms.txt` |
-| `_icons/` | [Lucide](https://lucide.dev) icons, built into one file |
-| `bin/thumbnails` | Draws the lesson pictures for search and link previews (needs `rsvg-convert` and the Figtree font) |
 | `_layouts`, `_includes`, `_sass`, `assets` | The pages |
+| `_icons/` | [Lucide](https://lucide.dev) icons, built into one file |
+| `bin/thumbnails` | Draws the lesson pictures (needs `rsvg-convert`, macOS and the Figtree font) |
 | `bin/translate` | Drafts missing translations with [LibreTranslate](https://libretranslate.com) |
 
 ### Add a lesson
@@ -64,38 +110,50 @@ Create a post in `_posts/en/<section>/`. Times are seconds in the video.
 
 ```yaml
 ---
-title: What is Salesforce CRM Analytics?
+title: "Analytics Integration User: what it does"
+nav: Integration User
 description: One or two sentences that answer the question. Shown on the page and in search results.
 lang: en
-section: crm-analytics-basics
-number: 2
-slug: what-is-crm-analytics
-icon: lightbulb
-permalink: /en/crm-analytics-basics/what-is-crm-analytics/
-video: aPwndqsmaGk
-start: 306
-end: 515
+section: crm-analytics-setup
+number: 3
+slug: integration-user
+icon: plug
+permalink: /en/crm-analytics-setup/integration-user/
+video: 0UrasqsdHXU
+start: 124
+end: 233
 moments:
-  - at: 311
-    label: What the product is for
+  - at: 124
+    label: Who reads your Salesforce data
 questions:
-  - q: How is CRM Analytics different from Salesforce reports?
-    a: Reports query live records. CRM Analytics works on datasets.
+  - q: Data sync fails because it cannot read a field. What is the likely cause?
+    a: The Integration User has no read access to that field.
+snippets: # optional
+  - title: Show only my own records
+    lang: text # saql, json, js or text
+    code: "'OwnerId' == \"$User.Id\""
+links: # optional
+  - title: "Trailhead: a page on the same topic"
+    url: https://trailhead.salesforce.com/
 ---
+The notes, in Markdown.
 ```
 
-`icon` names a file in `_icons/`. Run `bin/thumbnails` to draw the picture. A section opens as soon as it has a lesson.
-Every language must have the same lessons, or the build stops and names what is missing. To draft the others:
+`icon` names a file in `_icons/`. Run `bin/thumbnails` to draw the picture.
+A section without a translation shows its English lessons. A translated section must have the same lessons and times as English,
+or the build stops and names what is missing. To draft a translation:
 
 ```bash
-LIBRETRANSLATE_URL=http://localhost:5000 bin/translate zh hi es ar fr bn pt ru id
+LIBRETRANSLATE_URL=http://localhost:5000 bin/translate hi es
 ```
 
 A machine writes those drafts, so read them before you publish.
 
+Found a mistake? [Open an issue](https://github.com/imswarnil/CRM-Analytics-Training/issues) or send a pull request.
+
 ## Go further
 
-[CRM Analytics Academy](https://crmanalytics.imswarnil.com) is planned as the next step, with advanced, hands-on projects. Until then its address leads here.
+CRM Analytics Academy, with advanced, hands-on projects, is planned as the next step. My other work is on [imswarnil.com](https://imswarnil.com).
 
 ## Licence
 

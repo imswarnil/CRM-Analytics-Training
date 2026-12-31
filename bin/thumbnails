@@ -1,20 +1,24 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Draws assets/img/lessons/<slug>.png for every English lesson: the picture
-# used by search engines and link previews. Needs rsvg-convert and Figtree.
+# Draws assets/img/lessons/<section>/<slug>.jpg for every English lesson that has
+# none: the picture used by search engines and link previews. Needs rsvg-convert,
+# sips (macOS) and the Figtree font. Delete a picture to draw it again.
 
 require "cgi"
 require "fileutils"
 require "open3"
+require "tmpdir"
 require "yaml"
 
 Dir.chdir(File.expand_path("..", __dir__))
-FileUtils.mkdir_p("assets/img/lessons")
 titles = YAML.load_file("_data/text/en.yml")["sections"]
 
 Dir["_posts/en/**/*.md"].sort.each do |file|
   post = YAML.safe_load(File.read(file).split(/^---$/)[1])
+  to = "assets/img/lessons/#{post["section"]}/#{post["slug"]}.jpg"
+  next if File.exist?(to)
+
   lines = post["title"].split.each_with_object([+""]) { |w, all| (all.last + w).size > 17 ? all << +"#{w} " : all.last << "#{w} " }
   y = 610 - (lines.size - 1) * 92
   text = lines.each_with_index.map { |l, i| %(<text x="80" y="#{y + i * 92}">#{CGI.escapeHTML(l.strip)}</text>) }.join
@@ -29,6 +33,10 @@ Dir["_posts/en/**/*.md"].sort.each do |file|
       <text x="1200" y="655" text-anchor="end" fill="#fff" font-size="34" font-weight="600">#{format("%d:%02d", length / 60, length % 60)}</text>
     </svg>
   SVG
-  _, err, ok = Open3.capture3("rsvg-convert", "-o", "assets/img/lessons/#{post["slug"]}.png", stdin_data: svg)
-  abort "#{file}: #{err}" unless ok.success?
+  FileUtils.mkdir_p(File.dirname(to))
+  Dir.mktmpdir do |dir|
+    _, err, ok = Open3.capture3("rsvg-convert", "-o", "#{dir}/a.png", stdin_data: svg)
+    abort "#{file}: #{err}" unless ok.success?
+    system("sips", "-s", "format", "jpeg", "-s", "formatOptions", "70", "#{dir}/a.png", "--out", to, out: File::NULL) or abort file
+  end
 end

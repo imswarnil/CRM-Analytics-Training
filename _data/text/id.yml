@@ -4,7 +4,6 @@ dir: ltr
 glyph: Id
 
 ui:
-  dubbed: "Video ini punya sulih suara Indonesia: buka ikon gerigi di pemutar, lalu pilih Trek audio."
   site: "CRM Analytics Training"
   skip: "Langsung ke konten"
   search: "Cari"
@@ -58,14 +57,22 @@ ui:
   loading: "Memuat video"
   coming_soon: "Segera hadir"
   mission: "Dibuat agar lebih banyak orang menemukan video gratis ini."
+  notes: "Catatan"
+  snippets: "Cuplikan kode"
+  read_more: "Baca selengkapnya"
+  audio: "Untuk mengganti bahasa, tekan ikon roda gigi di video, lalu Trek Audio atau Teks."
+  dubbed_in: "Video ini juga tersedia dengan audio"
+  unmute: "Nyalakan suara"
+  copy: "Salin"
+  copied_code: "Tersalin"
+  sidebar: "Tampilkan atau sembunyikan isi kursus"
 
 home:
   title: "Kursus CRM Analytics Gratis: Belajar Salesforce CRM Analytics"
   description: "Kursus CRM Analytics gratis lewat video singkat. Belajar Salesforce CRM Analytics (dulu Tableau CRM dan Einstein Analytics) dari dataset pertama sampai SAQL."
   h1: "Kursus Salesforce CRM Analytics gratis"
-  lead: "Belajar Salesforce CRM Analytics (CRMA), dulu Tableau CRM dan Einstein Analytics, lewat video singkat. Pilih topik, lalu tekan putar. Tidak perlu akun."
+  lead: "Pelajari CRMA, dulu bernama Tableau CRM dan Einstein Analytics, lewat video pelajaran singkat."
   contents: "Isi kursus"
-  contents_lead: "Tiap bagian membahas satu topik dan tiap pelajaran menjawab satu pertanyaan. Bagian 1 dan 2 sudah siap, lengkap dengan pertanyaan interview. Sisanya untuk sementara diputar di YouTube."
   tracks:
     start: "Mulai di sini"
     data: "Ahli data"
@@ -76,10 +83,8 @@ home:
   academy_cta: "Lihat yang akan datang"
   credit_title: "Siapa pembuat video ini"
   credit_text: "Video dibuat oleh channel YouTube Salesforce Releases dan dibawakan oleh Ziad Fayad. Situs ini membaginya menjadi pelajaran singkat dan tidak berafiliasi dengan Salesforce."
-  how_title: "Cara kerjanya"
-  how_text: "Tekan putar dan tonton hanya bagian yang Anda perlukan. Lompat ke momen penting, lalu uji diri dengan pertanyaan interview."
   about_title: "Siapa pembuat situs ini"
-  about_text: "Saya Swarnil. Saya membuat situs ini agar lebih banyak orang menemukan video gratis ini. Artikel dan proyek saya ada di imswarnil.com."
+  about_text: "Saya Swarnil. Saya belajar CRM Analytics dari video ini di awal karier, lalu membuat situs ini agar orang lain juga menemukannya."
   about_cta: "Kunjungi imswarnil.com"
   built: "Dibuat dengan Jekyll dan di-host di GitHub Pages"
   people_title: "Tempat belajar lainnya"
@@ -115,7 +120,7 @@ sections:
   embedding-dashboards: { title: "Menyematkan dashboard", description: "Pasang dashboard di halaman Salesforce, difilter sesuai record yang terbuka." }
   connect-data-sources: { title: "Menghubungkan sumber data", description: "Ambil data dari cloud, database, dan org lain." }
   dashboard-pages: { title: "Halaman dashboard", description: "Bagi dashboard besar menjadi beberapa halaman dengan filter bersama." }
-  custom-maps-geojson: { title: "Peta kustom dengan GeoJSON", description: "Gambar wilayah sendiri di peta, misalnya wilayah penjualan." }
+  custom-maps-geojson: { title: "Peta kustom GeoJSON", description: "Gambar wilayah sendiri di peta, misalnya wilayah penjualan." }
   analytics-apps: { title: "Aplikasi analitik", description: "Buat aplikasi siap pakai dari template, lalu sesuaikan." }
   technical-terms: { title: "Istilah teknis", description: "Istilah teknis yang perlu diketahui sebelum bagian tentang data." }
   data-sync: { title: "Sinkronisasi data (data sync)", description: "Jadwalkan penyalinan data dan sinkronkan hanya yang berubah." }
@@ -124,16 +129,16 @@ sections:
   multi-value-lookup: { title: "Lookup multinilai", description: "Gabungkan record saat satu baris cocok dengan banyak baris lain." }
   dataset-fields-xmd: { title: "Field dataset dan XMD", description: "Ubah nama, format, dan warna field untuk seluruh dataset." }
   dataset-security: { title: "Keamanan dataset", description: "Tentukan baris mana yang bisa dilihat tiap pengguna." }
-  migration-encryption-sdk: { title: "Migrasi, enkripsi, dan SDK", description: "Pindahkan aset antar-org, lindungi data, dan gunakan SDK." }
+  migration-encryption-sdk: { title: "Migrasi, enkripsi, SDK", description: "Pindahkan aset antar-org, lindungi data, dan gunakan SDK." }
   project-best-practices: { title: "Praktik terbaik proyek", description: "Rencanakan proyek, kumpulkan kebutuhan, dan yakinkan pengguna." }
   bindings: { title: "Binding di dashboard", description: "Buat satu chart mengubah chart lain lewat pilihan dan hasil query." }
   saql: { title: "Query SAQL", description: "Tulis query untuk hal yang tidak bisa dibuat chart dengan klik." }
   performance-tips: { title: "Tips meningkatkan performa", description: "Cari tahu mengapa dashboard lambat dan buat jadi cepat." }
   einstein-prediction-builder: { title: "Belajar Einstein Prediction Builder", description: "Prediksi sebuah field di objek Salesforce cukup dengan klik." }
-  einstein-discovery-intro: { title: "Pengenalan Einstein Discovery", description: "Gagasan dan contoh penggunaan di balik Einstein Discovery." }
+  einstein-discovery-intro: { title: "Dasar Einstein Discovery", description: "Gagasan dan contoh penggunaan di balik Einstein Discovery." }
   einstein-discovery-stories: { title: "Story di Einstein Discovery", description: "Buat story, baca insight-nya, dan perbaiki datanya." }
   deploy-predictions: { title: "Men-deploy prediksi", description: "Tampilkan prediksi kepada pengguna di record Salesforce." }
   model-manager: { title: "Mengelola model di Model Manager", description: "Pantau akurasi model Anda dan perbarui." }
   advanced-einstein-discovery: { title: "Einstein Discovery tingkat lanjut", description: "Sempurnakan model dan tangani data yang lebih sulit." }
   story-statistics: { title: "Statistik di balik story", description: "Arti sebenarnya dari angka di balik story." }
-  einstein-discovery-reports: { title: "Einstein Discovery untuk laporan", description: "Dapatkan insight cepat dari laporan standar Salesforce." }
+  einstein-discovery-reports: { title: "Laporan Einstein Discovery", description: "Dapatkan insight cepat dari laporan standar Salesforce." }

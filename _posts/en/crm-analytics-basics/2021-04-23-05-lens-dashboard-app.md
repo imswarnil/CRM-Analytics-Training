@@ -5,6 +5,7 @@ lang: en
 section: crm-analytics-basics
 number: 5
 slug: lens-dashboard-app
+nav: "Lens, dashboard, app"
 icon: layers
 permalink: /en/crm-analytics-basics/lens-dashboard-app/
 video: "aPwndqsmaGk"
@@ -23,3 +24,12 @@ questions:
   - q: "How do you control who can open a dashboard?"
     a: "Share the app that holds it, with Viewer, Editor or Manager access. Row-level security on the dataset then decides which rows each person sees."
 ---
+Three words from the design layer come up every day.
+
+A **lens** is a quick look at a dataset. You have new data and want to know how many rows there are, which fields exist and what values they hold. You can also open a lens from a dashboard chart to ask one more question of your own.
+
+A **dashboard** puts several numbers and charts together for one business purpose. It is what most of your users will open.
+
+An **app** works like a folder. It holds dashboards, lenses, datasets and stories, and it decides who can reach them. A company might have one app for sales, one for HR and one for finance, each shared with a different group.
+
+Plan the apps before you build much. Access is given on the app, not on each dashboard inside it. If sales and HR content sit in the same app, everyone with access to that app can open both.

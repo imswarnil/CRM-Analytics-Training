@@ -57,14 +57,22 @@ ui:
   loading: Loading the video
   coming_soon: Coming soon
   mission: Made to help more people find these free videos.
+  notes: Notes
+  snippets: Snippets
+  read_more: Read more
+  audio: "To change the language, press the gear on the video, then Audio track or Captions."
+  dubbed_in: "This video also has audio in"
+  unmute: Turn the sound on
+  copy: Copy
+  copied_code: Copied
+  sidebar: Show or hide the course contents
 
 home:
   title: "CRM Analytics Training Free: Learn Salesforce CRM Analytics"
   description: "Free CRM Analytics training in short videos. Learn Salesforce CRM Analytics (CRMA, formerly Tableau CRM and Einstein Analytics) from first dataset to SAQL."
   h1: Free Salesforce CRM Analytics training
-  lead: Learn Salesforce CRM Analytics (CRMA), formerly Tableau CRM and Einstein Analytics, in short video lessons. Pick a topic and press play. No account needed.
+  lead: Learn CRMA, formerly Tableau CRM and Einstein Analytics, in short video lessons.
   contents: Course contents
-  contents_lead: Each section is one topic and each lesson answers one question. Sections 1 and 2 are ready, with interview questions. The others play on YouTube for now.
   tracks:
     start: Start here
     data: Data expert
@@ -74,11 +82,9 @@ home:
   academy_text: "The next step after this course: advanced, hands-on projects. I plan to build it later."
   academy_cta: See what is coming
   credit_title: Who made these videos
-  credit_text: The videos are by the Salesforce Releases channel on YouTube, presented by Ziad Fayad. This site splits them into short lessons and is not affiliated with Salesforce.
-  how_title: How it works
-  how_text: "Press play and watch only the part you need. Jump to a key moment, then test yourself with the interview questions."
+  credit_text: The videos are by Salesforce Releases on YouTube, presented by Ziad Fayad. This site cuts them into short lessons and is not affiliated with Salesforce.
   about_title: Who made this site
-  about_text: "I am Swarnil. I built this site to help more people find these free videos. My own articles and projects are on imswarnil.com."
+  about_text: "I am Swarnil. I learned CRM Analytics from these videos in the first days of my career, and built this site so that others find them."
   about_cta: Visit imswarnil.com
   built: Built with Jekyll and hosted on GitHub Pages
   people_title: More people to learn from
@@ -114,7 +120,7 @@ sections:
   embedding-dashboards: { title: Embedding dashboards, description: "Put dashboards on Salesforce pages, filtered to the open record." }
   connect-data-sources: { title: Connecting data sources, description: "Bring in data from other clouds, databases and orgs." }
   dashboard-pages: { title: Dashboard pages, description: "Split a large dashboard into pages that share filters." }
-  custom-maps-geojson: { title: Custom maps with GeoJSON, description: "Draw your own regions, such as sales territories, on a map." }
+  custom-maps-geojson: { title: GeoJSON custom maps, description: "Draw your own regions, such as sales territories, on a map." }
   analytics-apps: { title: Analytics apps, description: "Create ready-made apps from templates and adapt them." }
   technical-terms: { title: Technical terms, description: "The technical words to know before the data sections." }
   data-sync: { title: Data sync, description: "Schedule copies of your data and sync only what changed." }
@@ -123,16 +129,16 @@ sections:
   multi-value-lookup: { title: Multi-value lookup, description: "Join records when one row matches many others." }
   dataset-fields-xmd: { title: Dataset fields and XMD, description: "Change field names, formats and colours for a whole dataset." }
   dataset-security: { title: Dataset security, description: "Decide which rows each user can see." }
-  migration-encryption-sdk: { title: "Migration, encryption and SDK", description: "Move assets between orgs, protect data and use the SDK." }
+  migration-encryption-sdk: { title: "Migration, encryption, SDK", description: "Move assets between orgs, protect data and use the SDK." }
   project-best-practices: { title: Project best practices, description: "Plan a project, collect requirements and win users over." }
   bindings: { title: Bindings, description: "Make one chart change another with selections and results." }
   saql: { title: SAQL queries, description: "Write queries for what the charts cannot do by clicks." }
   performance-tips: { title: Performance tips, description: "Find out why a dashboard is slow and make it fast." }
   einstein-prediction-builder: { title: Einstein Prediction Builder, description: "Predict a field on a Salesforce object by clicks." }
-  einstein-discovery-intro: { title: Introduction to Einstein Discovery, description: "The ideas and use cases behind Einstein Discovery." }
+  einstein-discovery-intro: { title: Einstein Discovery basics, description: "The ideas and use cases behind Einstein Discovery." }
   einstein-discovery-stories: { title: Einstein Discovery stories, description: "Create a story, read its insights and improve the data." }
   deploy-predictions: { title: Deploying predictions, description: "Show predictions to users on Salesforce records." }
   model-manager: { title: Model Manager, description: "Watch the accuracy of your models and refresh them." }
   advanced-einstein-discovery: { title: Advanced Einstein Discovery, description: "Tune models and handle harder data." }
   story-statistics: { title: Statistics behind stories, description: "What the numbers behind a story really mean." }
-  einstein-discovery-reports: { title: Einstein Discovery for reports, description: "Get quick insights from a standard Salesforce report." }
+  einstein-discovery-reports: { title: Einstein Discovery reports, description: "Get quick insights from a standard Salesforce report." }
