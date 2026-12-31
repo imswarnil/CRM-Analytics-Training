@@ -20,14 +20,17 @@ and hard to find, so I built this site to help more people discover them.
 
 ## What you get
 
-- **34 sections, 181 lessons** in learning order, from first terms to Einstein Discovery
+- **34 sections, 222 lessons** in learning order, from first terms to Einstein Discovery
 - **Notes** for every lesson, for people who would rather read
 - **Interview questions** with short answers
 - **Snippets** of SAQL, bindings and JSON where they help
-- **A player for lessons:** key moments, speed, translated captions, automatic next lesson, progress kept in your browser
+- **A player for lessons:** the timeline shows only this lesson, from 0:00 to its end, cut into its key moments. When it ends, the lesson is marked as done and the next one starts by itself. Speed, full screen, audio track and captions are one press away
+- **Share and Ask AI:** send a lesson to a friend, or open it in ChatGPT, Claude or Perplexity with a ready question
 - **10 languages** for the site: English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, Bahasa Indonesia.
   Sections 1 and 2 are fully translated; the others are in English for now
 - **Works offline:** installable, with the pages of your section saved (videos need a connection)
+- **Fast:** static pages, one small script, and YouTube loads only when you press play
+- **Structured data:** `Course`, `Syllabus`, `LearningResource`, `VideoObject` with key moments, `Quiz` and `FAQPage`, plus [`llms.txt`](https://crm-analytics-training.imswarnil.com/llms.txt)
 - **Free, no account**
 
 ## Course
@@ -38,7 +41,7 @@ and hard to find, so I built this site to help more people discover them.
 | 2 | [CRM Analytics setup](https://crm-analytics-training.imswarnil.com/en/crm-analytics-setup/) | 8 lessons |
 | 3 | [Creating datasets](https://crm-analytics-training.imswarnil.com/en/creating-datasets/) | 17 lessons |
 | 4 | [Lenses and explorations](https://crm-analytics-training.imswarnil.com/en/lens-and-explorations/) | 6 lessons |
-| 5 | Designing dashboards | Coming next |
+| 5 | [Designing dashboards](https://crm-analytics-training.imswarnil.com/en/designing-dashboards/) | 18 lessons |
 | 6 | [Collaboration](https://crm-analytics-training.imswarnil.com/en/collaboration/) | 9 lessons |
 | 7 | [Compare tables](https://crm-analytics-training.imswarnil.com/en/compare-tables/) | 4 lessons |
 | 8 | [Dashboard actions](https://crm-analytics-training.imswarnil.com/en/dashboard-actions/) | 3 lessons |
@@ -50,10 +53,10 @@ and hard to find, so I built this site to help more people discover them.
 | 14 | [Analytics apps](https://crm-analytics-training.imswarnil.com/en/analytics-apps/) | 3 lessons |
 | 15 | [Technical terms](https://crm-analytics-training.imswarnil.com/en/technical-terms/) | 5 lessons |
 | 16 | [Data sync](https://crm-analytics-training.imswarnil.com/en/data-sync/) | 4 lessons |
-| 17 | Recipes for data prep | Coming next |
+| 17 | [Recipes for data prep](https://crm-analytics-training.imswarnil.com/en/recipes-data-prep/) | 21 lessons |
 | 18 | [Dataflow editor](https://crm-analytics-training.imswarnil.com/en/dataflow-editor/) | 15 lessons |
 | 19 | [Multi-value lookup](https://crm-analytics-training.imswarnil.com/en/multi-value-lookup/) | 4 lessons |
-| 20 | Dataset fields and XMD | Coming next |
+| 20 | [Dataset fields and XMD](https://crm-analytics-training.imswarnil.com/en/dataset-fields-xmd/) | 2 lessons |
 | 21 | [Dataset security](https://crm-analytics-training.imswarnil.com/en/dataset-security/) | 6 lessons |
 | 22 | [Migration, encryption, SDK](https://crm-analytics-training.imswarnil.com/en/migration-encryption-sdk/) | 4 lessons |
 | 23 | [Project best practices](https://crm-analytics-training.imswarnil.com/en/project-best-practices/) | 4 lessons |

@@ -8,15 +8,19 @@ layout: base
 <div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.key }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
 <a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s"><span class="art">{% include icon.html name=l.icon %}</span><span class="kicker">{{ l.label }} · {{ s.title }}</span><strong>{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
 <p class="loading" role="status" hidden data-loading>{{ t.loading }}</p>
+<div class="ended" hidden data-ended><p role="status">{% include icon.html name="check" %}{{ t.completed }}</p>{% if n %}<strong>{{ n.title }}</strong>{% endif %}<div class="actions">{% if n %}<a class="button primary" href="{{ n.url }}" data-lesson="{{ n.key }}">{% include icon.html name="play" %}{{ t.next }} <span data-count></span></a>{% else %}<a class="button primary" href="{{ page.home_url }}#contents">{{ t.all_lessons }}</a>{% endif %}<button class="button ghost" type="button" data-replay>{% include icon.html name="back" %}{{ t.replay }}</button></div></div>
 </div>
 <ol class="segments" aria-hidden="true">{% if l.moments[0].at > 0 %}<li style="flex-grow:{{ l.moments[0].at }}" data-from="0" data-to="{{ l.moments[0].at }}"><i></i></li>{% endif %}{% for m in l.moments %}<li style="flex-grow:{{ m.seconds }}" data-from="{{ m.at }}" data-to="{{ m.end }}" title="{{ m.time }} {{ m.label | escape }}"><i></i></li>{% endfor %}</ol>
 <div class="bar" data-bar>
 <button class="tool" type="button" data-toggle aria-label="{{ t.pause }}">{% include icon.html name="play" %}{% include icon.html name="pause" %}</button>
 <button class="tool" type="button" data-back aria-label="{{ t.back10 }}">{% include icon.html name="back" %}</button>
 <button class="button primary unmute" type="button" hidden data-unmute>{% include icon.html name="volume" %}{{ t.unmute }}</button>
+<output data-clock>0:00</output>
 <input type="range" min="0" max="{{ l.seconds }}" value="0" step="1" aria-label="{{ l.title }}" data-seek>
-<output data-clock>0:00 / {{ l.time }}</output>
+<time>{{ l.time }}</time>
 <button class="tool text" type="button" data-speed data-label="{{ t.speed }}" aria-label="{{ t.speed }} 1×">1×</button>
+<button class="tool" type="button" data-gear aria-pressed="false" aria-label="{{ t.player_settings }}" title="{{ t.player_settings }}">{% include icon.html name="settings-2" %}</button>
+<button class="tool" type="button" data-full aria-label="{{ t.full_screen }}" title="{{ t.full_screen }}">{% include icon.html name="maximize" %}</button>
 <button class="tool wide-only" type="button" data-wide aria-label="{{ t.sidebar }}">{% include icon.html name="wide" %}</button>
 </div>
 </div>
@@ -37,7 +41,7 @@ layout: base
 {% endif %}<section id="ad"><h2>{% include icon.html name="megaphone" %}{{ t.ad_tab }}</h2>{% include promo.html unit="square" %}<p><a href="{{ page.academy_url }}">{{ page.home.academy_title }}</a>: {{ page.home.academy_text }}</p></section>
 </div>
 {% include promo.html unit="article" %}
-<nav class="pager">{% if page.previous_lesson %}<a href="{{ page.previous_lesson.url }}" data-lesson="{{ page.previous_lesson.key }}"><small>{{ t.previous }}</small><strong>{{ page.previous_lesson.title }}</strong></a>{% endif %}{% if n %}<a class="to-next" href="{{ n.url }}" data-lesson="{{ n.key }}"><small>{{ t.next }} <span data-count></span></small><strong>{{ n.title }}</strong></a>{% endif %}</nav>
+<nav class="pager">{% if page.previous_lesson %}<a href="{{ page.previous_lesson.url }}" data-lesson="{{ page.previous_lesson.key }}"><small>{{ t.previous }}</small><strong>{{ page.previous_lesson.title }}</strong></a>{% endif %}{% if n %}<a class="to-next" href="{{ n.url }}" data-lesson="{{ n.key }}"><small>{{ t.next }}</small><strong>{{ n.title }}</strong></a>{% endif %}</nav>
 {% include academy.html %}
 {% include promo.html unit="multiplex" %}
 </div>

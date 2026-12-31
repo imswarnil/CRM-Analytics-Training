@@ -59,7 +59,11 @@ ui:
   notes: Notes
   snippets: Snippets
   read_more: Read more
-  audio: "To change the language, press the gear on the video, then Audio track or Captions."
+  audio: "To change the language, press the settings button below the video. YouTube's own gear then shows on the video: choose Audio track or Captions."
+  completed: "Lesson completed"
+  replay: "Watch again"
+  player_settings: "Audio, captions and quality"
+  full_screen: "Full screen"
   dubbed_in: "This video also has audio in"
   unmute: Turn the sound on
   copy: Copy

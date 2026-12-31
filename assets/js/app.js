@@ -54,10 +54,10 @@
   }
   function setDone(slug, on) { on ? done.add(slug) : done.delete(slug); store.set('done', [...done]); paint() }
   paint()
-  // A press on a lesson starts its video on the next page.
+  // A press on any link to a lesson starts its video on the next page.
   document.addEventListener('click', e => {
-    const a = e.target.closest('a[data-lesson]')
-    if (a && !a.hasAttribute('aria-current')) try { sessionStorage.play = 1 } catch { /* private mode */ }
+    const a = e.target.closest('a[href]')
+    if (a && a.origin === location.origin && a.pathname.split('/').length === 5 && !a.hasAttribute('aria-current')) try { sessionStorage.play = 1 } catch { /* private mode */ }
   })
   const last = store.get('last')
   const go = $('[data-continue]')
@@ -67,6 +67,8 @@
   }
 
   // Player: YouTube loads after the first press, and plays only this lesson's part.
+  // Its own timeline shows the whole video, so it stays hidden: the bar below shows this lesson from 0:00 to its end.
+  // The settings button brings YouTube's controls back, for the audio track, captions and quality.
   const box = $('[data-player]')
   if (box) {
     const { video, slug, next } = box.dataset
@@ -79,13 +81,17 @@
     const auto = $('[data-autoplay]')
     const speeds = [1, 1.25, 1.5, 1.75, 2, 0.75]
     let speed = store.get('speed', 1)
-    let player, ready, loading, timer, finished = false, dragging = false
+    let player, ready, loading, timer, finished = false, dragging = false, controls = 0
     const time = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
     const at = () => Math.min(Math.max(player.getCurrentTime() - start, 0), length)
     const segments = $$('.segments li')
+    const link = $('[data-play]').href
+    const ended = $('[data-ended]')
     const show = s => {
       segments.forEach(e => e.style.setProperty('--done', Math.min(Math.max((s - e.dataset.from) / (e.dataset.to - e.dataset.from), 0), 1)))
-      clock.textContent = `${time(s)} / ${time(length)}`
+      clock.textContent = time(s)
+      seek.setAttribute('aria-valuetext', `${time(s)} / ${time(length)}`)
+      seek.style.setProperty('--at', s / length)
       if (!dragging) seek.value = s
       const marks = $$('[data-at]')
       const now = marks.filter(m => +m.dataset.at <= s).pop()
@@ -101,13 +107,14 @@
       document.head.append(s)
     })
     async function play(from = 0) {
+      ended.hidden = true
+      box.classList.remove('is-ended')
       if (ready) { cancel(); finished = false; player.seekTo(start + from, true); player.playVideo(); return }
-      if (loading) return
+      if (loading || !navigator.onLine) return
       loading = true
       store.set('last', slug)
-      const link = $('[data-play]').href
       box.classList.add('is-loading')
-      $('[data-loading]').hidden = false
+      if ($('[data-loading]')) $('[data-loading]').hidden = false
       try { await api() } catch { location.href = link; return }
       const holder = document.createElement('div')
       box.prepend(holder)
@@ -115,7 +122,7 @@
       const reveal = () => { box.classList.remove('is-loading'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
       player = new YT.Player(holder, {
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
-        playerVars: { autoplay: 1, start: start + from, end, rel: 0, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
+        playerVars: { autoplay: 1, controls, disablekb: controls ? 0 : 1, start: Math.floor(start + from), end, rel: 0, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
         events: {
           onReady: () => {
             ready = true
@@ -140,6 +147,7 @@
             if (on) {
               reveal()
               cancel()
+              ahead()
               if (at() < length - 1.5) finished = false
               timer = setInterval(() => { show(at()); if (player.getCurrentTime() >= end) finish() }, 250)
             }
@@ -158,6 +166,9 @@
       translated = true
       player.setOption('captions', 'track', { languageCode: 'en', translationLanguage: to })
     }
+    // The page of the next lesson is fetched while this one plays.
+    let fetched = !next
+    const ahead = () => { if (fetched) return; fetched = true; document.head.append(Object.assign(document.createElement('link'), { rel: 'prefetch', href: next })) }
     let countdown
     const cancel = () => { clearInterval(countdown); const c = $('[data-count]'); if (c) c.textContent = '' }
     function finish() {
@@ -167,6 +178,8 @@
       player.pauseVideo()
       show(length)
       setDone(slug, true)
+      box.classList.add('is-ended')
+      ended.hidden = false
       if (!next || !auto.checked) return
       let left = 5
       const count = $('[data-count]')
@@ -194,11 +207,29 @@
       document.head.append(Object.assign(document.createElement('link'), { rel: 'preconnect', href: 'https://www.youtube-nocookie.com' }))
       api().catch(() => { script = null })
     }, { once: true })
+    $('[data-replay]').addEventListener('click', () => play(0))
+    const gear = $('[data-gear]')
+    gear.addEventListener('click', () => {
+      controls = controls ? 0 : 1
+      gear.setAttribute('aria-pressed', !!controls)
+      if (!ready) return play()
+      const s = finished ? 0 : at()
+      clearInterval(timer)
+      cancel()
+      player.destroy()
+      box.firstElementChild.matches('[data-play], [data-loading], [data-ended]') || box.firstElementChild.remove()
+      ready = loading = finished = false
+      play(s)
+    })
+    const stage = box.parentElement
+    const full = $('[data-full]')
+    if (stage.requestFullscreen) full.addEventListener('click', () => { document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen() })
+    else full.hidden = true
     $('[data-unmute]').addEventListener('click', e => { player.unMute(); e.currentTarget.hidden = true })
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })
     $('[data-toggle]').addEventListener('click', toggle)
     $('[data-back]').addEventListener('click', () => jump(-10))
-    seek.addEventListener('input', () => { dragging = true; clock.textContent = `${time(+seek.value)} / ${time(length)}` })
+    seek.addEventListener('input', () => { dragging = true; clock.textContent = time(+seek.value) })
     seek.addEventListener('change', () => { dragging = false; play(Math.min(+seek.value, length - 1)) })
     $$('[data-at]').forEach(a => a.addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play(+a.dataset.at) } }))
     $('[data-wide]').addEventListener('click', () => { const on = root.classList.toggle('is-wide'); try { localStorage.wide = on ? '1' : '0' } catch { /* private mode */ } })
@@ -215,6 +246,7 @@
       if (e.key === 'k' || e.key === ' ') { e.preventDefault(); toggle() }
       if (e.key === 'j') jump(-10)
       if (e.key === 'l') jump(10)
+      if (e.key === 'f') full.click()
     })
     const t = parseInt(new URLSearchParams(location.search).get('t'), 10)
     if (t >= 0 && t < length) play(t)

@@ -26,7 +26,7 @@ sections:
     videos: [{ id: G3NLtd5A1VM, seconds: 1002, dubs: [es, fr, hi, id, pt] }]
   - slug: designing-dashboards
     icon: layout-dashboard
-    videos: [{ id: pBkGxhKw5p4, seconds: 1549, dubs: [bn, es, fr, hi, id, pt] }, { id: 947dd51bXE4, seconds: 1588 }]
+    videos: [{ id: pBkGxhKw5p4, seconds: 1549, dubs: [bn, es, fr, hi, id, pt] }, { id: 947dd51bXE4, seconds: 1588, dubs: [ar, bn, es, fr, hi, id, pt, ru] }]
   - slug: collaboration
     icon: messages-square
     videos: [{ id: O3VOuWrCsIY, seconds: 1418 }]
@@ -63,10 +63,10 @@ sections:
   - slug: recipes-data-prep
     icon: chef-hat
     videos:
-      - { id: RwAjt3m4uBU, seconds: 1709 }
-      - { id: spvKiA4n-w4, seconds: 1142 }
+      - { id: RwAjt3m4uBU, seconds: 1709, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
+      - { id: spvKiA4n-w4, seconds: 1142, dubs: [es, fr, hi, id] }
       - { id: ZjndHJc6UHs, seconds: 632, dubs: [es, fr, hi, pt] }
-      - { id: r3jIhCy0wcw, seconds: 1028 }
+      - { id: r3jIhCy0wcw, seconds: 1028, dubs: [ar, bn, es, fr, hi, id, pt, ru] }
       - { id: 2wrjldh2BIE, seconds: 272 }
   - slug: dataflow-editor
     icon: workflow
@@ -76,7 +76,7 @@ sections:
     videos: [{ id: pjW57Q8pi70, seconds: 717, dubs: [es, fr, hi, id, pt] }]
   - slug: dataset-fields-xmd
     icon: terminal
-    videos: [{ id: JVyC97f0FKE, seconds: 132 }]
+    videos: [{ id: JVyC97f0FKE, seconds: 132, dubs: [ar, bn, es, fr, hi, id, pt, ru] }]
   - slug: dataset-security
     icon: shield
     videos: [{ id: bMAmFPI1qLY, seconds: 685, dubs: [es, fr, hi, id, pt] }]

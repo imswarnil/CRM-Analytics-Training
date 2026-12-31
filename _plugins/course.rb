@@ -241,7 +241,7 @@ module Course
         "description" => l["description"], "inLanguage" => "en", "uploadDate" => "#{l["uploaded"]}T00:00:00Z",
         "duration" => iso(l["seconds"]), "thumbnailUrl" => [@root + thumb(l), "https://i.ytimg.com/vi/#{l["video"]}/maxresdefault.jpg"],
         "embedUrl" => "https://www.youtube.com/embed/#{l["video"]}?start=#{l["start"]}&end=#{l["end"]}",
-        "url" => @root + l["url"], "isAccessibleForFree" => true, "author" => channel, "creator" => channel,
+        "url" => @root + l["url"], "isAccessibleForFree" => true, "author" => (l["by"].to_s.empty? ? channel : teacher(l["by"])), "publisher" => channel,
         "hasPart" => l["moments"].map do |m|
           { "@type" => "Clip", "name" => m["label"], "startOffset" => m["at"], "endOffset" => m["end"],
             "url" => "#{@root}#{l["url"]}?t=#{m["at"]}" }
@@ -263,29 +263,51 @@ module Course
         end }
     end
 
-    def item_list(lessons)
-      { "@type" => "ItemList", "numberOfItems" => lessons.size, "itemListElement" => lessons.each_with_index.map do |l, i|
-        { "@type" => "ListItem", "position" => i + 1, "name" => l["title"], "url" => @root + l["url"] }
-      end }
+    # Who runs this site, as an organization with a founder.
+    def academy
+      { "@type" => "Organization", "@id" => "#{@root}/#organization", "name" => @site.config["title"], "url" => "#{@root}/",
+        "logo" => "#{@root}/assets/img/apple-touch-icon.png", "sameAs" => [@site.config["github"]], "founder" => person }
+    end
+
+    def teacher(name)
+      { "@type" => "Person", "name" => name, "description" => "Presenter at #{@site.config["channel"]["name"]}", "url" => @site.config["channel"]["url"] }
+    end
+
+    def lesson_part(t, l, full = false)
+      { "@type" => "LearningResource", "learningResourceType" => "Video lesson", "name" => "#{t["ui"]["lesson"]} #{l["label"]}: #{l["title"]}",
+        "description" => (l["description"] if full), "position" => l["number"], "url" => @root + l["url"], "timeRequired" => iso(l["seconds"]) }.compact
+    end
+
+    def syllabus(t, s, full = false)
+      { "@type" => "Syllabus", "@id" => "#{@root}#{s["url"]}#syllabus", "name" => "#{t["ui"]["section"]} #{s["number"]}: #{s["title"]}", "description" => s["description"],
+        "position" => s["number"], "url" => @root + s["url"], "timeRequired" => iso(s["lessons"].sum { |l| l["seconds"] }),
+        "hasPart" => s["lessons"].map { |l| lesson_part(t, l, full) } }
+    end
+
+    def course(lang)
+      t = @text[lang]
+      { "@type" => "Course", "@id" => "#{@root}#{home_url(lang)}#course", "name" => t["home"]["h1"], "url" => @root + home_url(lang),
+        "description" => t["home"]["description"], "provider" => academy.slice("@type", "@id", "name", "url") }
     end
 
     def home_ld(lang, list, lessons)
       t = @text[lang]
-      seconds = list.sum { |s| s["videos"].sum { |v| v["seconds"] } }
-      url = @root + home_url(lang)
+      ready = list.select { |s| s["open"] }
+      seconds = lessons.sum { |l| l["seconds"] }
       graph(
         { "@type" => "WebSite", "@id" => "#{@root}/#website", "name" => t["ui"]["site"], "url" => "#{@root}/",
-          "inLanguage" => @langs, "publisher" => { "@id" => "#{@root}/#author" } },
-        person,
-        { "@type" => "Course", "@id" => "#{url}#course", "name" => t["home"]["h1"], "url" => url,
-          "description" => t["home"]["description"], "inLanguage" => lang, "isAccessibleForFree" => true,
-          "provider" => { "@id" => "#{@root}/#author" }, "image" => "#{@root}/assets/img/og.png",
-          "about" => ["Salesforce CRM Analytics", "Tableau CRM", "Einstein Analytics"],
-          "teaches" => list.map { |s| s["title"] }, "availableLanguage" => @langs,
-          "offers" => { "@type" => "Offer", "category" => "Free", "price" => 0, "priceCurrency" => "USD" },
-          "hasCourseInstance" => { "@type" => "CourseInstance", "courseMode" => "Online", "courseWorkload" => iso((seconds / 3600.0).round * 3600) },
-          "hasPart" => list.select { |s| s["open"] }.map { |s| { "@type" => "LearningResource", "name" => s["title"], "url" => @root + s["url"] } } },
-        item_list(lessons),
+          "inLanguage" => @langs, "publisher" => { "@id" => "#{@root}/#organization" } },
+        academy,
+        course(lang).merge(
+          "inLanguage" => lang, "availableLanguage" => @langs, "isAccessibleForFree" => true, "image" => "#{@root}/assets/img/og.png",
+          "educationalLevel" => "Beginner to Intermediate", "about" => ["Salesforce CRM Analytics", "Tableau CRM", "Einstein Analytics"],
+          "teaches" => list.map { |s| s["title"] },
+          "offers" => { "@type" => "Offer", "category" => "Free", "price" => "0", "priceCurrency" => "USD",
+                        "availability" => "https://schema.org/InStock", "url" => @root + home_url(lang) },
+          "hasCourseInstance" => { "@type" => "CourseInstance", "courseMode" => "Online", "courseWorkload" => iso((seconds / 1800.0).round * 1800),
+                                   "instructor" => teacher(@site.config["presenter"]) },
+          "syllabusSections" => ready.map { |s| syllabus(t, s) }
+        ),
         { "@type" => "FAQPage", "inLanguage" => lang, "mainEntity" => t["home"]["faq"].map do |f|
           { "@type" => "Question", "name" => f["q"], "acceptedAnswer" => { "@type" => "Answer", "text" => f["a"] } }
         end }
@@ -295,9 +317,7 @@ module Course
     def section_ld(lang, s)
       t = @text[lang]
       graph(
-        { "@type" => "CollectionPage", "@id" => @root + s["url"], "url" => @root + s["url"], "name" => s["title"],
-          "description" => s["description"], "inLanguage" => lang, "isPartOf" => { "@id" => "#{@root}/#website" },
-          "mainEntity" => item_list(s["lessons"]) },
+        syllabus(t, s, true).merge("inLanguage" => lang, "isAccessibleForFree" => true, "isPartOf" => course(lang)),
         crumbs([t["ui"]["home"], home_url(lang)], [s["title"], s["url"]])
       )
     end
@@ -307,11 +327,10 @@ module Course
       url = @root + l["url"]
       graph(
         { "@type" => %w[WebPage LearningResource], "@id" => url, "url" => url, "name" => l["title"],
-          "description" => l["description"], "inLanguage" => lang, "learningResourceType" => "Video lesson",
-          "timeRequired" => iso(l["seconds"]), "isAccessibleForFree" => true, "teaches" => l["title"],
-          "isPartOf" => { "@type" => "Course", "@id" => "#{@root}#{home_url(lang)}#course", "name" => t["home"]["h1"],
-                          "description" => t["home"]["description"], "provider" => person },
-          "mainEntity" => { "@id" => "#{url}#video" } },
+          "description" => l["description"], "abstract" => plain(l["doc"].content), "inLanguage" => lang, "learningResourceType" => "Video lesson",
+          "educationalLevel" => "Beginner", "timeRequired" => iso(l["seconds"]), "position" => l["number"], "isAccessibleForFree" => true, "teaches" => l["title"],
+          "isPartOf" => [course(lang), { "@type" => "Syllabus", "@id" => "#{@root}#{s["url"]}#syllabus", "name" => s["title"], "url" => @root + s["url"] }],
+          "video" => { "@id" => "#{url}#video" }, "mainEntity" => { "@id" => "#{url}#video" } },
         video(lang, l),
         quiz(lang, l),
         *(l["snippets"] || []).map do |x|
@@ -319,6 +338,11 @@ module Course
         end,
         crumbs([t["ui"]["home"], home_url(lang)], [s["title"], s["url"]], [l["title"], l["url"]])
       )
+    end
+
+    # The notes without Markdown.
+    def plain(text)
+      text.gsub(/^```.*?^```/m, "").gsub(/\[([^\]]+)\]\([^)]+\)/, '\1').gsub(/^\s*(?:[-*]|\d+\.|\#+|>)\s+/, "").gsub(/\*\*|`/, "").gsub(/\s+/, " ").strip
     end
 
     # --- Other files --------------------------------------------------------
