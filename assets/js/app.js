@@ -105,7 +105,7 @@
     async function play(from = 0) {
       ended.hidden = true
       box.classList.remove('is-ended')
-      if (ready) { cancel(); finished = false; player.seekTo(start + from, true); player.playVideo(); return }
+      if (ready) { cancel(); finished = false; player.seekTo(start + from, true); if (player.getPlayerState() !== YT.PlayerState.PLAYING) player.playVideo(); return }
       if (loading || !navigator.onLine) return
       loading = true
       store.set('last', slug)
@@ -115,7 +115,14 @@
       const holder = document.createElement('div')
       box.prepend(holder)
       // The poster stays until the picture moves, or until YouTube waits for a press.
-      const reveal = () => { box.classList.remove('is-loading'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
+      const reveal = () => { box.classList.remove('is-loading', 'is-intro'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
+      // YouTube shows its buttons for three seconds. The title of the lesson stays that long, the sound plays.
+      const intro = () => {
+        if (!box.classList.contains('is-loading')) return
+        box.classList.replace('is-loading', 'is-intro')
+        $('[data-loading]', box)?.remove()
+        setTimeout(reveal, 3200)
+      }
       player = new YT.Player(holder, {
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
         playerVars: { autoplay: 1, controls: 0, disablekb: 1, start: Math.floor(start + from), rel: 0, iv_load_policy: 3, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
@@ -128,7 +135,7 @@
             player.seekTo(start + from, true)
             player.playVideo()
             // Always with sound. A browser that does not allow that yet shows YouTube's play button instead.
-            setTimeout(reveal, 4000)
+            setTimeout(() => { if (box.classList.contains('is-loading')) reveal() }, 4000)
           },
           onApiChange: () => { lang === 'en' ? player.setOption('captions', 'track', {}) : captions() },
           onError: () => { location.href = link },
@@ -139,7 +146,7 @@
             if (on) box.classList.add('is-ours')
             clearInterval(timer)
             if (on) {
-              reveal()
+              intro()
               cancel()
               ahead()
               if (at() < length - 1.5) finished = false
