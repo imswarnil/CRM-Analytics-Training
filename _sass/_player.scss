@@ -50,7 +50,7 @@
   &::after { content: attr(data-tip); left: 50%; max-width: 15rem; transform: translateX(-50%); white-space: normal; text-align: center; visibility: hidden; opacity: 0; }
   &[data-key]::after { content: attr(data-tip) " (" attr(data-key) ")"; }
   &:is([data-toggle], [data-jump="-10"])::after { left: 0; transform: none; }
-  &:is([data-gear], [data-full], [data-wide])::after { left: auto; right: 0; transform: none; }
+  &:is([data-full], [data-wide])::after { left: auto; right: 0; transform: none; }
   &:focus-visible::after, &:has(:focus-visible)::after { visibility: visible; opacity: 1; }
   @media (hover: hover) { &:hover::after { visibility: visible; opacity: 1; transition: opacity .12s .25s; } }
 }

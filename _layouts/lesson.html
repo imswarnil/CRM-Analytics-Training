@@ -26,7 +26,6 @@ layout: base
 <span class="clock"><output data-clock>0:00</output> / <time>{{ l.time }}</time></span>
 <span class="tool speed" data-tip="{{ t.speed }}"><select data-speed aria-label="{{ t.speed }}">{% assign speeds = "0.75,1,1.25,1.5,1.75,2" | split: "," %}{% for x in speeds %}<option value="{{ x }}"{% if x == "1" %} selected{% endif %}>{{ x }}×</option>{% endfor %}</select></span>
 <label class="tool auto" data-tip="{{ t.autoplay }}"><input type="checkbox" data-autoplay checked aria-label="{{ t.autoplay }}">{% include icon.html name="list-video" %}</label>
-<button class="tool" type="button" data-gear aria-pressed="false" aria-label="{{ t.player_settings }}" data-tip="{{ t.player_settings }}">{% include icon.html name="settings-2" %}</button>
 <button class="tool wide-only" type="button" data-wide aria-label="{{ t.sidebar }}" data-tip="{{ t.sidebar }}">{% include icon.html name="wide" %}</button>
 <button class="tool" type="button" data-full aria-label="{{ t.full_screen }}" data-tip="{{ t.full_screen }}" data-key="F">{% include icon.html name="maximize" %}</button>
 </div>

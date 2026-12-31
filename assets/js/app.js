@@ -68,7 +68,6 @@
 
   // Player: YouTube loads after the first press, and plays only this lesson's part.
   // Its own timeline shows the whole video, so it stays hidden: the bar below shows this lesson from 0:00 to its end.
-  // The settings button brings YouTube's controls back, for the audio track, captions and quality.
   const box = $('[data-player]')
   if (box) {
     const { video, slug, next } = box.dataset
@@ -81,7 +80,7 @@
     const auto = $('[data-autoplay]')
     const speeds = [0.75, 1, 1.25, 1.5, 1.75, 2]
     let speed = store.get('speed', 1)
-    let player, ready, loading, timer, finished = false, dragging = false, controls = 0, muted = false
+    let player, ready, loading, timer, finished = false, dragging = false, muted = false
     const time = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
     const at = () => Math.min(Math.max(player.getCurrentTime() - start, 0), length)
     const link = $('[data-play]').href
@@ -119,7 +118,7 @@
       const reveal = () => { box.classList.remove('is-loading'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
       player = new YT.Player(holder, {
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
-        playerVars: { autoplay: 1, controls, disablekb: controls ? 0 : 1, start: Math.floor(start + from), end, rel: 0, iv_load_policy: 3, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
+        playerVars: { autoplay: 1, controls: 0, disablekb: 1, start: Math.floor(start + from), end, rel: 0, iv_load_policy: 3, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
         events: {
           onReady: () => {
             ready = true
@@ -215,19 +214,6 @@
       api().catch(() => { script = null })
     }, { once: true })
     $('[data-replay]').addEventListener('click', () => play(0))
-    const gear = $('[data-gear]')
-    gear.addEventListener('click', () => {
-      controls = controls ? 0 : 1
-      gear.setAttribute('aria-pressed', !!controls)
-      if (!ready) return play()
-      const s = finished ? 0 : at()
-      clearInterval(timer)
-      cancel()
-      player.destroy()
-      box.firstElementChild.matches('[data-play], [data-loading], [data-ended]') || box.firstElementChild.remove()
-      ready = loading = finished = false
-      play(s)
-    })
     const stage = box.parentElement
     const full = $('[data-full]')
     if (stage.requestFullscreen) full.addEventListener('click', () => { document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen() })

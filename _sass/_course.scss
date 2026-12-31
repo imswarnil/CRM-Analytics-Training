@@ -75,6 +75,8 @@
 }
 .top-banner, .last-banner { text-align: center; }
 .top-banner { margin: 0; padding: .75rem 0 1rem; @media (max-width: 47.99rem) { display: none; } }
+// Without an ad, only a gap stays between the top bar and the page.
+@media (min-width: 64rem) { .top-banner.is-empty { display: block; height: 1.5rem; padding: 0; > * { display: none; } } }
 .small-only { @media (min-width: 48rem) { display: none; } }
 .crumbs { display: flex; flex-wrap: wrap; font-size: .875rem; color: var(--ink2); a { padding-block: .375rem; min-width: 1.75rem; } span { padding-block: .375rem; } > * + *::before { content: "/"; display: inline-block; margin-inline: .5rem; color: var(--ink2); } }
 .head { display: flex; flex-wrap: wrap; align-items: start; gap: 1.25rem; margin-block: .75rem 1.5rem; > div { flex: 1 1 18rem; display: grid; gap: .5rem; } }
