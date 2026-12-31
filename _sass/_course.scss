@@ -60,7 +60,7 @@
   &.is-empty { display: none; }
 }
 .page { padding-top: 1rem; }
-.crumbs { display: flex; flex-wrap: wrap; font-size: .875rem; color: var(--ink2); a { padding-block: .375rem; } span { padding-block: .375rem; } > * + *::before { content: "/"; display: inline-block; margin-inline: .5rem; color: var(--ink2); } }
+.crumbs { display: flex; flex-wrap: wrap; font-size: .875rem; color: var(--ink2); a { padding-block: .375rem; min-width: 1.75rem; } span { padding-block: .375rem; } > * + *::before { content: "/"; display: inline-block; margin-inline: .5rem; color: var(--ink2); } }
 .head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.25rem; margin-block: .75rem 1.5rem; > div { display: grid; gap: .5rem; } }
 .cols { display: grid; gap: 2rem; > * { min-width: 0; } @media (min-width: 64rem) { grid-template-columns: 1fr 18.75rem; } .side .promo { margin-top: 0; } }
 .next, .pager a {

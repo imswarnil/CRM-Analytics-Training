@@ -5,14 +5,14 @@ layout: base
 <div class="wrap page watch">
 <div class="stage">
 <div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.slug }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
-<a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s" aria-label="{{ t.play }}: {{ l.title }}"><span class="kicker">{{ s.title }}</span><strong aria-hidden="true">{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
+<a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s"><span class="kicker">{{ s.title }}</span><strong>{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
 </div>
 <div class="bar" data-bar>
 <button class="tool" type="button" data-toggle aria-label="{{ t.pause }}">{% include icon.html name="play" %}{% include icon.html name="pause" %}</button>
 <button class="tool" type="button" data-back aria-label="{{ t.back10 }}">{% include icon.html name="back" %}</button>
 <div class="track-line"><input type="range" min="0" max="{{ l.seconds }}" value="0" step="1" aria-label="{{ l.title }}" data-seek><span class="ticks">{% for m in l.moments %}{% if m.at > 0 %}<i style="inset-inline-start:{{ m.at | times: 100.0 | divided_by: l.seconds }}%"></i>{% endif %}{% endfor %}</span></div>
 <output data-clock>0:00 / {{ l.time }}</output>
-<button class="tool text" type="button" data-speed aria-label="{{ t.speed }}">1×</button>
+<button class="tool text" type="button" data-speed data-label="{{ t.speed }}" aria-label="{{ t.speed }} 1×">1×</button>
 <button class="tool wide-only" type="button" data-wide aria-label="{{ t.wide }}">{% include icon.html name="wide" %}</button>
 </div>
 </div>

@@ -126,11 +126,12 @@
     }
     const jump = by => ready && play(Math.min(Math.max(at() + by, 0), length - 1))
     const rate = $('[data-speed]')
-    rate.textContent = `${speed}×`
+    const label = () => { rate.textContent = `${speed}×`; rate.setAttribute('aria-label', `${rate.dataset.label} ${speed}×`) }
+    label()
     rate.addEventListener('click', () => {
       speed = speeds[(speeds.indexOf(speed) + 1) % speeds.length]
       store.set('speed', speed)
-      rate.textContent = `${speed}×`
+      label()
       if (ready) player.setPlaybackRate(speed)
     })
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })

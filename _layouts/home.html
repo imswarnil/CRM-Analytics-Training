@@ -9,7 +9,7 @@ layout: base
 <div class="actions"><a class="button light" href="{{ page.first.url }}#play" data-continue data-label="{{ t.continue }}">{% include icon.html name="play" %}<span>{{ t.start }}</span></a><a class="button ghost" href="#contents">{{ t.all_lessons }}</a></div>
 <p class="facts">{{ page.sections.size }} {{ t.sections }} · {{ page.course_lessons }} {{ t.lessons }}</p>
 </div>
-<a class="poster" href="{{ page.first.url }}#play" aria-label="{{ t.play }}: {{ page.first.title }}"><span class="kicker">{{ t.lesson }} 1</span><strong>{{ page.first.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ page.first.time }}</time></a>
+<a class="poster" href="{{ page.first.url }}#play"><span class="kicker">{{ t.lesson }} 1</span><strong>{{ page.first.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ page.first.time }}</time></a>
 </div></section>
 <div class="wrap">
 {% include promo.html unit="leaderboard" %}
@@ -22,7 +22,7 @@ layout: base
 <ol>{% for l in s.lessons %}{% include lesson-row.html l=l %}{% endfor %}</ol>
 </article>
 {% endif %}{% endfor %}<ul class="later">
-{% for s in track.sections %}{% unless s.open %}<li id="{{ s.slug }}"><span class="badge">{{ s.number }}</span><div><h4>{{ s.title }}</h4><p>{% for v in s.videos %}<a href="{{ v.url }}" aria-label="{{ t.on_youtube }}: {{ s.title }} {{ forloop.index }}">{% include icon.html name="youtube" %}{{ v.time }}</a>{% endfor %}</p></div></li>
+{% for s in track.sections %}{% unless s.open %}<li id="{{ s.slug }}"><span class="badge">{{ s.number }}</span><div><h4>{{ s.title }}</h4><p>{% for v in s.videos %}<a href="{{ v.url }}" aria-label="{{ s.title }}, {{ v.time }}, {{ t.on_youtube }}">{% include icon.html name="youtube" %}{{ v.time }}</a>{% endfor %}</p></div></li>
 {% endunless %}{% endfor %}</ul>
 {% if track.id == "start" %}{% include promo.html unit="article" %}{% elsif track.id == "design" %}{% include promo.html unit="horizontal" %}{% endif %}
 {% endfor %}</section>

@@ -68,7 +68,7 @@ time, output, .badge, .num { font-variant-numeric: tabular-nums; }
   margin-top: 4rem; padding-block: 2rem; border-top: 1px solid var(--line); color: var(--ink2); font-size: .875rem;
   .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; align-items: center; }
   ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
-  li > * { display: inline-block; padding-block: .5rem; }
+  li > *, p a { display: inline-block; padding-block: .5rem; }
   button { border: 0; background: none; color: var(--link); text-decoration: underline; }
 }
 .message { padding-block: 3rem; display: grid; gap: 1.25rem; justify-items: start; }

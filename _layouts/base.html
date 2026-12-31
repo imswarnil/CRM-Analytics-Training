@@ -33,8 +33,8 @@
 <a class="skip" href="#main">{{ t.skip }}</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="{{ page.home_url }}"><img src="/assets/img/icon.svg" width="26" height="26" alt=""><span>CRM Analytics <b>Training</b></span></a>
-<button class="find" type="button" data-search>{% include icon.html name="search" %}<span>{{ t.search }}</span><kbd>/</kbd></button>
-{% if page.alternates %}<details class="menu"><summary aria-label="{{ t.language }}">{% include icon.html name="globe" %}<span>{{ page.lang | upcase }}</span></summary><ul>
+<button class="find" type="button" data-search aria-label="{{ t.search }}">{% include icon.html name="search" %}<span>{{ t.search }}</span><kbd>/</kbd></button>
+{% if page.alternates %}<details class="menu"><summary aria-label="{{ t.language }}: {{ page.lang | upcase }}">{% include icon.html name="globe" %}<span>{{ page.lang | upcase }}</span></summary><ul>
 {% for a in page.alternates %}<li><a href="{{ a.url }}" lang="{{ a.lang }}" dir="{{ a.dir }}" hreflang="{{ a.lang }}"{% if a.lang == page.lang %} aria-current="true"{% endif %}>{{ a.name }}</a></li>
 {% endfor %}</ul></details>{% endif %}
 <button class="tool" type="button" data-theme-toggle aria-label="{{ t.theme }}">{% include icon.html name="theme" %}</button>
