@@ -224,7 +224,6 @@
     seek.addEventListener('input', () => { dragging = true; clock.textContent = time(+seek.value); bar.style.setProperty('--at', seek.value / length) })
     seek.addEventListener('change', () => { dragging = false; play(Math.min(+seek.value, length - 1)) })
     $$('[data-at]').forEach(a => a.addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play(+a.dataset.at) } }))
-    $('[data-wide]').addEventListener('click', () => { const on = root.classList.toggle('is-wide'); try { localStorage.wide = on ? '1' : '0' } catch { /* private mode */ } })
     $('[data-done]').addEventListener('click', () => setDone(slug, !done.has(slug)))
     $('[data-share]').addEventListener('click', async e => {
       const b = e.currentTarget
@@ -253,7 +252,19 @@
 
   // Course tree: show where the reader is
   const here = $('.tree [aria-current], .tree .is-here')
-  if (here) { const tree = $('[data-tree]'); tree.scrollTop = here.offsetTop - tree.clientHeight / 3 }
+  const toHere = () => { if (here) { const tree = $('[data-tree]'); tree.scrollTop = here.offsetTop - tree.clientHeight / 3 } }
+  toHere()
+  const side = $('[data-side]')
+  if (side) {
+    const state = () => side.setAttribute('aria-expanded', !root.classList.contains('is-wide'))
+    state()
+    side.addEventListener('click', () => {
+      const closed = root.classList.toggle('is-wide')
+      try { localStorage.wide = closed ? '1' : '0' } catch { /* private mode */ }
+      state()
+      if (!closed) toHere()
+    })
+  }
 
   // Tabs: without this script the parts simply follow each other
   const tabs = $('[data-tabs]')
@@ -329,7 +340,7 @@
   }
 
   // Promotions: asked for when they come near the screen, hidden when empty.
-  const promos = $$('[data-promo]').filter(p => p.offsetParent || p.closest('[role="tabpanel"]'))
+  const promos = $$('[data-promo]').filter(p => p.offsetParent || p.closest('[role="tabpanel"], .tree'))
   const local = ['localhost', '127.0.0.1'].includes(location.hostname)
   if (promos.length && !local) {
     const request = p => {

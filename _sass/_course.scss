@@ -103,7 +103,7 @@
 }
 
 // Lesson and section pages: the course tree at the side, the lesson in the pane.
-.frame { @media (min-width: 64rem) { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); @media (min-width: 80rem) { grid-template-columns: 20rem minmax(0, 1fr); } .is-wide &:has(.stage) { grid-template-columns: minmax(0, 1fr); .tree { display: none; } } } @media (max-width: 63.99rem) { display: flex; flex-direction: column-reverse; } }
+.frame { @media (min-width: 64rem) { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); @media (min-width: 80rem) { grid-template-columns: 20rem minmax(0, 1fr); } .is-wide & { grid-template-columns: 3.25rem minmax(0, 1fr); } } @media (max-width: 63.99rem) { display: flex; flex-direction: column-reverse; } }
 .pane { min-width: 0; padding-bottom: 2.5rem; @media (min-width: 64rem) { padding-inline: 1.25rem; } @media (min-width: 90rem) { padding-inline: 2rem; } }
 .frame + .foot { margin-top: 0; }
 // Everything beside the course tree is one area in two parts: 80% page, 20% advertising.
@@ -111,6 +111,8 @@
   @media (max-width: 63.99rem) { padding-inline: 1rem; }
   @media (min-width: 64rem) { display: grid; grid-template-columns: minmax(0, 4fr) minmax(10rem, 1fr); gap: 1.25rem; > * { min-width: 0; } }
   @media (min-width: 90rem) { gap: 1.75rem; }
+  // With the course contents closed there is room for the widest side ad, and the video keeps its controls on the screen.
+  .is-wide & { @media (min-width: 80rem) { grid-template-columns: minmax(0, max(46rem, (100dvh - 15.75rem) * 16 / 9)) 18.75rem; justify-content: center; } }
 }
 .lesson .split-row, .lesson .main { @media (max-width: 63.99rem) { display: contents; } }
 .lesson { @media (max-width: 63.99rem) { padding-inline: 1rem; } }
@@ -129,7 +131,10 @@
   @media (min-width: 64rem) { position: sticky; top: 3.5rem; height: calc(100dvh - 3.5rem); overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; }
   @media (max-width: 63.99rem) { margin-top: 2.5rem; border-block: 1px solid var(--line); }
   header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; height: 3rem; padding-inline: 1rem; background: var(--card); border-bottom: 1px solid var(--line); span { color: var(--ink2); font-size: .875rem; } }
-  h2 { font-size: 1rem; }
+  h2 { font-size: 1rem; margin-inline-end: auto; }
+  [data-side] { margin-inline: .5rem -.5rem; .icon { [dir="rtl"] & { transform: scaleX(-1); } } @media (max-width: 63.99rem) { display: none; } }
+  // Closed: a narrow strip with only the button that opens it again.
+  .is-wide & { @media (min-width: 64rem) { overflow: hidden; > :not(header), header > :not(button) { display: none; } header { justify-content: center; padding: 0; border: 0; } [data-side] { margin: 0; } } }
   .group { padding: 1rem 1rem .375rem; color: var(--ink2); font-size: .8125rem; font-weight: 600; }
   summary { display: flex; align-items: center; gap: .625rem; min-height: 2.75rem; padding-inline: 1rem; cursor: pointer; list-style: none; font-weight: 500; font-size: .90625rem; &::-webkit-details-marker { display: none; } &:hover { background: var(--tint); } > span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } b { color: var(--ink2); font-weight: 600; } .icon { color: var(--link); } .icon-chevron-down { width: 1rem; color: var(--ink2); } }
   details[open] > summary .icon-chevron-down { transform: rotate(180deg); }

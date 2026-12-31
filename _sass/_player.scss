@@ -29,7 +29,6 @@
   [aria-pressed="true"] { color: var(--link); }
   [data-toggle] .icon:last-child, &.is-playing [data-toggle] .icon:first-child, [data-mute] .icon:last-child, [data-mute][aria-pressed="true"] .icon:first-child { display: none; }
   &.is-playing [data-toggle] .icon:last-child, [data-mute][aria-pressed="true"] .icon:last-child { display: block; }
-  @media (max-width: 63.99rem) { .wide-only { display: none; } }
 }
 // One line for the lesson. Small notches show where a key moment starts.
 .seek {
@@ -50,7 +49,7 @@
   &::after { content: attr(data-tip); left: 50%; max-width: 15rem; transform: translateX(-50%); white-space: normal; text-align: center; visibility: hidden; opacity: 0; }
   &[data-key]::after { content: attr(data-tip) " (" attr(data-key) ")"; }
   &:is([data-toggle], [data-jump="-10"])::after { left: 0; transform: none; }
-  &:is([data-full], [data-wide])::after { left: auto; right: 0; transform: none; }
+  &[data-full]::after { left: auto; right: 0; transform: none; }
   &:focus-visible::after, &:has(:focus-visible)::after { visibility: visible; opacity: 1; }
   @media (hover: hover) { &:hover::after { visibility: visible; opacity: 1; transition: opacity .12s .25s; } }
 }
