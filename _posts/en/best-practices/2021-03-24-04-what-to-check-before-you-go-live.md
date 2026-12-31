@@ -37,5 +37,3 @@ Go through this list before you share a dashboard.
 - **Unused queries.** In edit mode, open the list of queries and look at the unused ones. Deleting a chart does not always delete its query.
 - **Save often.** The editor runs in a browser, and a closed tab loses your work. Write a short note for each version.
 - **Phone layout last.** Finish the desktop first, then arrange the phone and check it on a real one.
-
-A custom map or shape is worth the time when it shows something your users recognize, such as their own store.

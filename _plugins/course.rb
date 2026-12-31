@@ -361,7 +361,8 @@ module Course
       @courses[@default].each { |s| to["/#{s["slug"]}/"] = s["url"] if s["open"] }
       @site.data["moved"].each do |from, now|
         number = @data["sections"].index { |s| s["slug"] == now.split("/").first } + 1
-        @langs.each { |l| to["/#{l}/#{from}/"] = "/#{l}/#{now}/" if translated?(l, { "number" => number }) }
+        # Only the first two sections had other languages when the addresses changed.
+        (number < 3 ? @langs : [@default]).each { |l| to["/#{l}/#{from}/"] = "/#{l}/#{now}/" if translated?(l, { "number" => number }) }
         to["/#{from}/"] ||= "/#{@default}/#{now}/" unless from.include?("/")
       end
       to.each { |from, target| page(from, "layout" => "redirect", "to" => target) }

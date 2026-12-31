@@ -27,7 +27,7 @@ and hard to find, so I built this site to help more people discover them.
 - **A player for lessons:** the timeline shows only this lesson, from 0:00 to its end, with small marks where a key moment starts. Every button says what it does, and most have a key. When it ends, the lesson is marked as done and the next one starts by itself. Speed, sound and full screen are one press away
 - **Share and Ask AI:** send a lesson to a friend, or open it in ChatGPT, Claude or Perplexity with a ready question
 - **10 languages** for the site: English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, Bahasa Indonesia.
-  Sections 1 and 2 are fully translated; the others are in English for now
+  Every lesson is translated: 300 lessons in each language. Found a mistake? Open an issue
 - **Works offline:** installable, with the pages of your section saved (videos need a connection)
 - **Fast:** static pages, one small script, and YouTube loads only when you press play
 - **Structured data:** `Course`, `Syllabus`, `LearningResource`, `VideoObject` with key moments, `Quiz` and `FAQPage`, plus [`llms.txt`](https://crm-analytics-training.imswarnil.com/llms.txt)
