@@ -228,6 +228,8 @@
     }, { once: true })
     $('[data-replay]').addEventListener('click', () => play(0))
     const stage = box.parentElement
+    // On a phone the video scrolls away with the page: a key moment brings it back.
+    const toVideo = () => { if (box.getBoundingClientRect().top < 56) stage.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }
     const full = $('[data-full]')
     if (stage.requestFullscreen) full.addEventListener('click', () => { document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen() })
     else full.hidden = true
@@ -237,7 +239,7 @@
     $$('[data-jump]').forEach(b => b.addEventListener('click', () => jump(+b.dataset.jump)))
     seek.addEventListener('input', () => { dragging = true; clock.textContent = time(+seek.value); bar.style.setProperty('--at', seek.value / length) })
     seek.addEventListener('change', () => { dragging = false; play(Math.min(+seek.value, length - 1)) })
-    $$('[data-at]').forEach(a => a.addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play(+a.dataset.at) } }))
+    $$('[data-at]').forEach(a => a.addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play(+a.dataset.at); toVideo() } }))
     $('[data-done]').addEventListener('click', () => setDone(slug, !done.has(slug)))
     $('[data-share]').addEventListener('click', async e => {
       const b = e.currentTarget

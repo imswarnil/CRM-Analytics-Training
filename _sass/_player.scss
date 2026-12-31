@@ -20,9 +20,7 @@
   iframe { display: block; width: 100%; height: 100%; border: 0; }
 }
 @media (min-width: 64rem) { .stage + .about { padding-top: .5rem; } }
-@media (max-width: 63.99rem) { .stage { position: sticky; top: 3.5rem; z-index: 4; margin-inline: -1rem; background: var(--card); border-bottom: 1px solid var(--line); .player { border-radius: 0; } } }
-// A phone on its side has no height to give to a sticky video.
-@media (max-height: 30rem) { .stage { position: static; } }
+@media (max-width: 63.99rem) { .stage { margin-inline: -1rem; background: var(--card); border-bottom: 1px solid var(--line); .player { border-radius: 0; } } }
 .bar {
   position: relative; z-index: 3; display: flex; align-items: center; gap: 0; padding-block: .25rem; direction: ltr; .tool { min-width: 2.5rem; height: 2.5rem; .icon { width: 1.25rem; height: 1.25rem; } }
   .clock { margin-inline: .375rem .5rem; font-size: .875rem; color: var(--ink2); font-variant-numeric: tabular-nums; white-space: nowrap; output { color: var(--ink); font-weight: 600; } }
@@ -102,7 +100,9 @@
   time { color: var(--link); font-weight: 700; span { font-weight: 500; } } strong { font-weight: 600; } .length { color: var(--ink2); font-size: .875rem; font-variant-numeric: tabular-nums; }
   @media (max-width: 30rem) { a { grid-template-columns: 1fr auto; padding-inline: .625rem; } strong { grid-row: 2; grid-column: 1 / -1; } }
 }
-@media (max-width: 40rem) { .bar { flex-wrap: wrap; padding: 0 .25rem .25rem; .roomy { display: none; } .tool { min-width: 2.5rem; padding-inline: .25rem; } .clock { margin-inline: .25rem auto; } .seek { order: -1; flex: 0 0 100%; height: 1.5rem; i { background: var(--card); } } } }
+@media (max-width: 40rem) { .poster .go { inset-block-end: 26%; } .bar { [data-tip]::after { display: none; } .speed select { padding-inline: .25rem; } flex-wrap: wrap; padding: 0 .25rem .25rem; .roomy { display: none; } .tool { min-width: 2.5rem; padding-inline: .25rem; } .clock { margin-inline: .25rem auto; } .seek { order: -1; flex: 0 0 100%; height: 1.5rem; i { background: var(--card); } } } }
+
+@media (max-width: 23rem) { .bar .tool { min-width: 2.25rem; } .player .poster strong { font-size: 1rem; } }
 
 .channel { font-weight: 600; img { border-radius: 50%; margin-inline-start: -.375rem; } }
 .notes { p, ol, ul { max-width: 65ch; margin-bottom: .875rem; } h3 { margin-block: 1.25rem .5rem; font-size: 1.0625rem; } ol { padding-inline-start: 1.5rem; list-style: decimal; } ul:not(.links) { padding-inline-start: 1.25rem; list-style: disc; } li { margin-bottom: .375rem; } code { padding: .0625rem .3125rem; border-radius: 4px; background: var(--tint); font-size: .9em; } }
@@ -122,6 +122,8 @@
   .panel::before { content: ""; position: absolute; inset: -.5rem 0 auto; height: .5rem; }
   // This one opens upwards, so that it never covers the buttons below it.
   &[data-hover] .panel { top: auto; bottom: calc(100% + .375rem); &::before { inset: auto 0 -.5rem; } }
+  // On a phone the panel is as wide as the row of buttons.
+  @media (max-width: 40rem) { .cta & { position: static; } .cta & .panel { inset-inline: 0; top: auto; bottom: auto; margin-top: .375rem; width: auto; max-width: none; } }
   ul { position: static; width: auto; padding: 0; border: 0; box-shadow: none; background: none; }
   li button { display: flex; align-items: center; gap: .625rem; width: 100%; padding: .375rem .5rem; border: 0; border-radius: 8px; background: none; color: var(--ink); font: inherit; text-align: start; &:hover { background: var(--tint); } }
   li > * { min-height: 2.5rem; font-size: .9375rem; }

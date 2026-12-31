@@ -1,5 +1,7 @@
 *, ::before, ::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+// Closed menus and button tips near the edge must not widen the page.
+main { overflow-x: clip; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1rem/1.6 var(--font); overflow-wrap: break-word; }
 h1, h2, h3, h4, p, ul, ol { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
