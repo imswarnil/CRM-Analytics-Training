@@ -1,121 +1,138 @@
-name: العربية
+name: "العربية"
 locale: ar_AR
 dir: rtl
+glyph: ع
 
 ui:
-  site: CRM Analytics Training
-  skip: انتقل إلى المحتوى
-  search: بحث
-  search_placeholder: ابحث في الدروس والأقسام
-  search_empty: لا يوجد درس مطابق. جرّب كلمة أقصر.
-  language: اللغة
-  theme: التبديل بين الوضع الفاتح والداكن
-  menu: محتويات الدورة
-  home: الرئيسية
-  close: إغلاق
-  section: القسم
-  sections: قسم
-  lesson: الدرس
-  lessons: درس
-  min: د
-  start: ابدأ الدرس 1
-  continue: تابع من حيث توقفت
-  all_lessons: عرض كل الدروس
-  play: تشغيل الدرس
-  key_moments: أهم اللحظات
-  previous: الدرس السابق
-  next: الدرس التالي
-  next_section: القسم التالي
-  autoplay: تشغيل الدرس التالي تلقائيًا
-  speed: السرعة
-  back10: رجوع 10 ثوانٍ
-  pause: تشغيل أو إيقاف مؤقت
-  wide: مشغّل عريض
-  share: نسخ الرابط
-  copied: تم نسخ الرابط
-  done: مكتمل
-  mark_done: وضع علامة مكتمل
-  watched: تمت المشاهدة
-  of: من
-  soon: الدروس قريبًا
-  on_youtube: شاهد على YouTube
-  video_by: الفيديو من
-  recorded: سُجّل عام 2021 حين كان اسم CRM Analytics هو Tableau CRM. قد تختلف الأسماء والشاشات في مؤسستك (org).
-  ad: إعلان
-  offline: أنت غير متصل بالإنترنت. الصفحات المحفوظة تعمل، لكن الفيديو يحتاج إلى اتصال.
-  install: تثبيت التطبيق
-  not_found: هذه الصفحة غير موجودة
-  not_found_text: قد يكون العنوان قديمًا أو مكتوبًا بشكل خاطئ. تجد كل الدروس في الصفحة الرئيسية.
-  practice: بيئة تدريب مجانية
-  github: الكود المصدري على GitHub
-  privacy: الخصوصية
-  made_by: الموقع من إعداد
-  faq: أسئلة وأجوبة
+  site: "CRM Analytics Training"
+  skip: "انتقل إلى المحتوى"
+  search: "بحث"
+  search_placeholder: "ابحث في الدروس والأقسام"
+  search_empty: "لا يوجد درس مطابق. جرّب كلمة أقصر."
+  language: "اللغة"
+  theme: "التبديل بين الوضع الفاتح والداكن"
+  menu: "محتويات الدورة"
+  home: "الرئيسية"
+  close: "إغلاق"
+  section: "القسم"
+  sections: "قسم"
+  lesson: "الدرس"
+  lessons: "درس"
+  min: "د"
+  start: "ابدأ الدرس 1"
+  continue: "تابع من حيث توقفت"
+  all_lessons: "عرض كل الدروس"
+  play: "تشغيل الدرس"
+  key_moments: "أهم اللحظات"
+  previous: "الدرس السابق"
+  next: "الدرس التالي"
+  next_section: "القسم التالي"
+  autoplay: "تشغيل الدرس التالي تلقائيًا"
+  speed: "السرعة"
+  back10: "رجوع 10 ثوانٍ"
+  pause: "تشغيل أو إيقاف مؤقت"
+  wide: "مشغّل عريض"
+  share: "نسخ الرابط"
+  copied: "تم نسخ الرابط"
+  done: "مكتمل"
+  mark_done: "وضع علامة مكتمل"
+  watched: "تمت المشاهدة"
+  of: "من"
+  soon: "الدروس قريبًا"
+  on_youtube: "شاهد على YouTube"
+  video_by: "الفيديو من"
+  recorded: "سُجّل عام 2021 حين كان اسم CRM Analytics هو Tableau CRM. قد تختلف الأسماء والشاشات في مؤسستك (org)."
+  ad: "إعلان"
+  offline: "أنت غير متصل بالإنترنت. الصفحات المحفوظة تعمل، لكن الفيديو يحتاج إلى اتصال."
+  install: "تثبيت التطبيق"
+  not_found: "هذه الصفحة غير موجودة"
+  not_found_text: "قد يكون العنوان قديمًا أو مكتوبًا بشكل خاطئ. تجد كل الدروس في الصفحة الرئيسية."
+  practice: "بيئة تدريب مجانية"
+  github: "الكود المصدري على GitHub"
+  privacy: "الخصوصية"
+  made_by: "الموقع من إعداد"
+  faq: "أسئلة وأجوبة"
+  interview: "أسئلة المقابلات"
+  about_video: "عن هذا الفيديو"
+  loading: "جارٍ تحميل الفيديو"
+  coming_soon: "قريبًا"
+  mission: "أُنشئ هذا الموقع ليكتشف مزيد من الناس هذه الفيديوهات المجانية."
 
 home:
-  title: "دورة Salesforce CRM Analytics مجانية بالفيديو"
-  description: "تعلّم Salesforce CRM Analytics مجانًا بدروس فيديو قصيرة في 34 قسمًا: مجموعات البيانات والوصفات ولوحات المعلومات وSAQL وEinstein Discovery. بلا تسجيل."
-  h1: دورة Salesforce CRM Analytics مجانية
-  lead: تعلّم CRM Analytics (سابقًا Tableau CRM وEinstein Analytics) بدروس فيديو قصيرة. اختر موضوعًا واضغط تشغيل. لا تحتاج إلى حساب.
-  contents: محتويات الدورة
-  contents_lead: 34 قسمًا بترتيب التعلّم. القسمان الأولان متاحان الآن، والبقية تُشاهد على YouTube إلى أن تجهز دروسها.
+  title: "دورة CRM Analytics مجانية: تعلّم Salesforce CRM Analytics"
+  description: "دورة CRM Analytics مجانية بفيديوهات قصيرة. تعلّم Salesforce CRM Analytics (سابقًا Tableau CRM وEinstein Analytics) من أول مجموعة بيانات حتى SAQL."
+  h1: "دورة Salesforce CRM Analytics مجانية"
+  lead: "تعلّم Salesforce CRM Analytics (CRMA)، المعروف سابقًا باسم Tableau CRM وEinstein Analytics، بدروس فيديو قصيرة. اختر موضوعًا واضغط تشغيل. لا تحتاج إلى حساب."
+  contents: "محتويات الدورة"
+  contents_lead: "كل قسم موضوع واحد، وكل درس يجيب عن سؤال واحد. القسمان 1 و2 جاهزان مع أسئلة المقابلات. أما البقية فتُشاهد على YouTube حاليًا."
   tracks:
-    start: ابدأ من هنا
-    data: خبير البيانات
-    design: مصمم لوحات المعلومات
-    ai: Einstein Discovery
-  academy_title: هل تريد المزيد؟ انضم إلى CRM Analytics Academy
-  academy_text: تقدّم أكثر مع دروس عملية وبيانات نموذجية ومشاريع كاملة. مجانًا أيضًا.
-  academy_cta: زيارة الأكاديمية
-  credit_title: من أعدّ هذه الفيديوهات
-  credit_text: الفيديوهات من قناة Salesforce Releases على YouTube، ويقدمها Ziad Fayad. يقسمها هذا الموقع إلى دروس قصيرة، وهو غير تابع لشركة Salesforce.
-  privacy_text: لا توجد حسابات في هذا الموقع، ويبقى تقدمك محفوظًا في متصفحك. يعرض Google AdSense الإعلانات وقد يستخدم ملفات تعريف الارتباط، ولا يُحمَّل YouTube إلا بعد الضغط على تشغيل.
+    start: "ابدأ من هنا"
+    data: "خبير البيانات"
+    design: "مصمم لوحات المعلومات"
+    ai: "Einstein Discovery"
+  academy_title: "CRM Analytics Academy"
+  academy_text: "الخطوة التالية بعد هذه الدورة: مشاريع عملية متقدمة. أخطط لبنائها لاحقًا."
+  academy_cta: "اطّلع على ما هو قادم"
+  credit_title: "من أعدّ هذه الفيديوهات"
+  credit_text: "الفيديوهات من قناة Salesforce Releases على YouTube، ويقدمها Ziad Fayad. يقسمها هذا الموقع إلى دروس قصيرة، وهو غير تابع لشركة Salesforce."
+  how_title: "كيف تعمل الدورة"
+  how_text: "اضغط تشغيل وشاهد الجزء الذي تحتاجه فقط. انتقل إلى إحدى اللحظات المهمة، ثم اختبر نفسك بأسئلة المقابلات."
+  about_title: "من أنشأ هذا الموقع"
+  about_text: "أنا Swarnil. أنشأت هذا الموقع ليجد مزيد من الناس هذه الفيديوهات المجانية. مقالاتي ومشاريعي على imswarnil.com."
+  about_cta: "زيارة imswarnil.com"
+  built: "بُني باستخدام Jekyll ومُستضاف على GitHub Pages"
+  people_title: "آخرون يمكنك التعلّم منهم"
+  people:
+    blogger: "مدونة Rikke Hovgaard، وفيها مئات المقالات عن CRM Analytics وEinstein Discovery."
+    play: "يشرح Pete Lyons استخدام CRM Analytics وSAQL خطوة بخطوة على YouTube."
+    tossell: "مدونة Mark Tossell، وفيها أفكار من مهندس تحليلات علّم نفسه بنفسه."
+  privacy_text: "لا توجد حسابات في هذا الموقع، ويبقى تقدمك محفوظًا في متصفحك. يعرض Google AdSense الإعلانات وقد يستخدم ملفات تعريف الارتباط، ولا يُحمَّل YouTube إلا بعد الضغط على تشغيل."
   faq:
-    - q: هل دورة CRM Analytics هذه مجانية؟
-      a: نعم. كل الدروس مجانية وبلا تسجيل. الإعلانات تغطي تكاليف الموقع.
-    - q: ما هو Salesforce CRM Analytics؟
-      a: هو منصة التحليلات داخل Salesforce. يخزّن البيانات في مجموعات بيانات سريعة، ويعرضها في لوحات معلومات تفاعلية، ويضيف التنبؤات عبر Einstein Discovery.
-    - q: هل CRM Analytics هو نفسه Tableau CRM وEinstein Analytics؟
-      a: نعم. بدأ المنتج باسم Wave Analytics، ثم أصبح Einstein Analytics ثم Tableau CRM، واسمه الآن CRM Analytics. تذكر الفيديوهات اسم Tableau CRM لأنها سُجّلت عام 2021.
-    - q: هل أحتاج إلى ترخيص Salesforce للتدريب؟
-      a: لا. سجّل للحصول على بيئة Developer Edition مجانية تتضمن CRM Analytics. الدرس الأول يشرح الطريقة.
-    - q: هل يجب أن أعرف البرمجة؟
-      a: ليس في البداية. تُبنى مجموعات البيانات والوصفات ولوحات المعلومات بالنقر. يظهر الكود لاحقًا في قسمي الربط (Bindings) وSAQL.
-    - q: كم تستغرق الدورة؟
-      a: قائمة التشغيل الكاملة نحو 17 ساعة من الفيديو. ويستغرق القسمان الأولان نحو 42 دقيقة.
+    - q: "هل دورة CRM Analytics هذه مجانية؟"
+      a: "نعم. كل الدروس مجانية وبلا تسجيل. الإعلانات تغطي تكاليف الموقع."
+    - q: "ما هو Salesforce CRM Analytics؟"
+      a: "هو منصة التحليلات داخل Salesforce. يخزّن البيانات في مجموعات بيانات سريعة، ويعرضها في لوحات معلومات تفاعلية، ويضيف التنبؤات عبر Einstein Discovery."
+    - q: "هل هذه أيضًا دورة Tableau CRM ودورة Einstein Analytics؟"
+      a: "نعم. هذه أسماء قديمة للمنتج نفسه. بدأ باسم Wave Analytics، ثم أصبح Einstein Analytics ثم Tableau CRM، واسمه الآن CRM Analytics أو CRMA اختصارًا. تذكر الفيديوهات اسم Tableau CRM لأنها سُجّلت عام 2021."
+    - q: "هل أحتاج إلى ترخيص Salesforce للتدريب؟"
+      a: "لا. سجّل للحصول على بيئة Developer Edition مجانية تتضمن CRM Analytics. الدرس الأول يشرح الطريقة."
+    - q: "هل يجب أن أعرف البرمجة؟"
+      a: "ليس في البداية. تُبنى مجموعات البيانات والوصفات ولوحات المعلومات بالنقر. يظهر الكود لاحقًا في قسمي الربط (Bindings) وSAQL."
+    - q: "كم تستغرق الدورة؟"
+      a: "قائمة التشغيل الكاملة نحو 17 ساعة من الفيديو. ويستغرق القسمان الأولان نحو 42 دقيقة."
 
 sections:
   crm-analytics-basics: { title: "أساسيات CRM Analytics", description: "المصطلحات والطبقات التي تحتاجها أولًا: مجموعات البيانات والوصفات والعدسات ولوحات المعلومات والتطبيقات وEinstein Discovery، مع جولة في المنتج." }
   crm-analytics-setup: { title: "إعداد CRM Analytics", description: "امنح المستخدمين الترخيص والأذونات المناسبة، وافهم المستخدمَين الخاصَّين، وراجع الإعدادات قبل أن تبدأ البناء." }
-  creating-datasets: { title: "إنشاء مجموعات البيانات" }
-  lens-and-explorations: { title: "العدسات واستكشاف البيانات" }
-  designing-dashboards: { title: "تصميم لوحات المعلومات" }
-  collaboration: { title: "التعاون والمشاركة" }
-  compare-tables: { title: "جداول المقارنة" }
-  dashboard-actions: { title: "إجراءات لوحة المعلومات" }
-  layouts-mobile-app: { title: "التخطيطات وتطبيق الجوال" }
-  embedding-dashboards: { title: "تضمين لوحات المعلومات" }
-  connect-data-sources: { title: "ربط مصادر البيانات" }
-  dashboard-pages: { title: "صفحات لوحة المعلومات" }
-  custom-maps-geojson: { title: "خرائط مخصصة باستخدام GeoJSON" }
-  analytics-apps: { title: "تطبيقات التحليلات" }
-  technical-terms: { title: "المصطلحات التقنية" }
-  data-sync: { title: "مزامنة البيانات" }
-  recipes-data-prep: { title: "الوصفات (Recipes) لتحضير البيانات" }
-  dataflow-editor: { title: "محرر تدفق البيانات (Dataflow)" }
-  multi-value-lookup: { title: "البحث متعدد القيم (Lookup)" }
-  dataset-fields-xmd: { title: "حقول مجموعة البيانات وXMD" }
-  dataset-security: { title: "أمان مجموعات البيانات" }
-  migration-encryption-sdk: { title: "الترحيل والتشفير وSDK" }
-  project-best-practices: { title: "أفضل ممارسات المشاريع" }
-  bindings: { title: "الربط (Bindings)" }
-  saql: { title: "استعلامات SAQL" }
-  performance-tips: { title: "نصائح لتحسين الأداء" }
-  einstein-prediction-builder: { title: "شرح Einstein Prediction Builder" }
-  einstein-discovery-intro: { title: "مقدمة إلى Einstein Discovery" }
-  einstein-discovery-stories: { title: "قصص Einstein Discovery" }
-  deploy-predictions: { title: "نشر التنبؤات" }
-  model-manager: { title: "إدارة النماذج في Model Manager" }
-  advanced-einstein-discovery: { title: "Einstein Discovery للمتقدمين" }
-  story-statistics: { title: "الإحصاء وراء القصص" }
-  einstein-discovery-reports: { title: "Einstein Discovery للتقارير" }
+  creating-datasets: { title: "إنشاء مجموعات البيانات", description: "أنشئ مجموعات بيانات من بيانات Salesforce وملفات CSV، واختر مستوى التفصيل المناسب." }
+  lens-and-explorations: { title: "العدسات واستكشاف البيانات", description: "اطرح أسئلة على مجموعة البيانات باستخدام المخططات والجداول وعوامل التصفية." }
+  designing-dashboards: { title: "تصميم لوحات المعلومات", description: "خطط للتخطيط، وأضف المخططات وعوامل التصفية، واجعلها تعمل معًا." }
+  collaboration: { title: "التعاون والمشاركة", description: "شارك وعلّق واشترك، واستلم تنبيهات عندما يتغير رقم." }
+  compare-tables: { title: "جداول المقارنة", description: "قارن الأعمدة جنبًا إلى جنب وأضف صيغك الخاصة." }
+  dashboard-actions: { title: "إجراءات لوحة المعلومات", description: "دع المستخدمين يفتحون سجلًا أو يحدّثونه من مخطط أو جدول." }
+  layouts-mobile-app: { title: "التخطيطات وتطبيق الجوال", description: "امنح لوحة المعلومات الواحدة تخطيطات مختلفة للكمبيوتر والهاتف." }
+  embedding-dashboards: { title: "تضمين لوحات المعلومات", description: "ضع لوحات المعلومات في صفحات Salesforce مع تصفيتها حسب السجل المفتوح." }
+  connect-data-sources: { title: "ربط مصادر البيانات", description: "اجلب البيانات من سحابات وقواعد بيانات وبيئات Salesforce أخرى." }
+  dashboard-pages: { title: "صفحات لوحة المعلومات", description: "قسّم لوحة المعلومات الكبيرة إلى صفحات تشترك في عوامل التصفية." }
+  custom-maps-geojson: { title: "خرائط مخصصة باستخدام GeoJSON", description: "ارسم مناطقك الخاصة على الخريطة، مثل مناطق المبيعات." }
+  analytics-apps: { title: "تطبيقات التحليلات", description: "أنشئ تطبيقات جاهزة من القوالب وعدّلها حسب حاجتك." }
+  technical-terms: { title: "المصطلحات التقنية", description: "المصطلحات التقنية التي تحتاجها قبل أقسام البيانات." }
+  data-sync: { title: "مزامنة البيانات", description: "جدوِل نسخ بياناتك وزامن ما تغيّر فقط." }
+  recipes-data-prep: { title: "الوصفات (Recipes) لتحضير البيانات", description: "ادمج البيانات ونظّفها وجمّعها وشكّلها دون كتابة كود." }
+  dataflow-editor: { title: "محرر تدفق البيانات (Dataflow)", description: "اقرأ وعدّل أداة البيانات الأقدم التي ما زالت مؤسسات كثيرة تستخدمها." }
+  multi-value-lookup: { title: "البحث متعدد القيم (Lookup)", description: "اربط السجلات عندما يطابق صف واحد صفوفًا كثيرة." }
+  dataset-fields-xmd: { title: "حقول مجموعة البيانات وXMD", description: "غيّر أسماء الحقول وتنسيقاتها وألوانها لمجموعة البيانات كلها." }
+  dataset-security: { title: "أمان مجموعات البيانات", description: "حدّد الصفوف التي يمكن لكل مستخدم رؤيتها." }
+  migration-encryption-sdk: { title: "الترحيل والتشفير وSDK", description: "انقل العناصر بين البيئات، واحمِ البيانات، واستخدم SDK." }
+  project-best-practices: { title: "أفضل ممارسات المشاريع", description: "خطط للمشروع، واجمع المتطلبات، واكسب ثقة المستخدمين." }
+  bindings: { title: "الربط (Bindings)", description: "اجعل مخططًا يغيّر مخططًا آخر عبر التحديدات والنتائج." }
+  saql: { title: "استعلامات SAQL", description: "اكتب استعلامات لما لا تستطيع المخططات فعله بالنقر." }
+  performance-tips: { title: "نصائح لتحسين الأداء", description: "اكتشف سبب بطء لوحة المعلومات واجعلها سريعة." }
+  einstein-prediction-builder: { title: "شرح Einstein Prediction Builder", description: "تنبأ بقيمة حقل في كائن Salesforce بالنقر فقط." }
+  einstein-discovery-intro: { title: "مقدمة إلى Einstein Discovery", description: "الأفكار وحالات الاستخدام وراء Einstein Discovery." }
+  einstein-discovery-stories: { title: "قصص Einstein Discovery", description: "أنشئ قصة، واقرأ رؤاها، وحسّن البيانات." }
+  deploy-predictions: { title: "نشر التنبؤات", description: "اعرض التنبؤات للمستخدمين في سجلات Salesforce." }
+  model-manager: { title: "إدارة النماذج في Model Manager", description: "راقب دقة نماذجك وحدّثها." }
+  advanced-einstein-discovery: { title: "Einstein Discovery للمتقدمين", description: "اضبط النماذج وتعامل مع بيانات أصعب." }
+  story-statistics: { title: "الإحصاء وراء القصص", description: "ماذا تعني الأرقام وراء القصة فعلًا." }
+  einstein-discovery-reports: { title: "Einstein Discovery للتقارير", description: "احصل على رؤى سريعة من تقرير Salesforce قياسي." }

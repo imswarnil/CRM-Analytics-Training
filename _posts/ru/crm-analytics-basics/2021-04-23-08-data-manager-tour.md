@@ -5,6 +5,7 @@ lang: ru
 section: crm-analytics-basics
 number: 8
 slug: data-manager-tour
+icon: server-cog
 permalink: /ru/crm-analytics-basics/data-manager-tour/
 video: "aPwndqsmaGk"
 start: 1166
@@ -16,4 +17,9 @@ moments:
     label: "Подключённые данные"
   - at: 1286
     label: "Добавьте подключение"
+questions:
+  - q: "Датасет не обновился сегодня утром. Куда смотреть в первую очередь?"
+    a: "Откройте монитор заданий в Data Manager. Найдите синхронизацию, рецепт или поток данных с ошибкой, прочитайте её, устраните причину и запустите снова."
+  - q: "Как добавить новое поле Salesforce в датасет?"
+    a: "Проверьте, что Integration User может читать поле. Добавьте его в синхронизируемый объект, запустите синхронизацию, затем добавьте поле в рецепт и запустите рецепт."
 ---

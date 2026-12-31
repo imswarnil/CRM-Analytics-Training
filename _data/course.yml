@@ -1,6 +1,7 @@
 # The 34 sections in learning order, with their videos. Titles are in
 # _data/text/<lang>.yml. A section opens once it has lessons in _posts; until
-# then the home page links to its videos on YouTube.
+# then the home page links to its videos on YouTube. `dubs` are the languages
+# in which YouTube offers a dubbed sound track.
 playlist: PLjJeA2SstEtKn5baTEiZ1Lo7er2cOk61z
 
 tracks:
@@ -11,38 +12,55 @@ tracks:
 
 sections:
   - slug: crm-analytics-basics
+    icon: book-a
     videos: [{ id: aPwndqsmaGk, seconds: 1898 }]
   - slug: crm-analytics-setup
-    videos: [{ id: 0UrasqsdHXU, seconds: 645 }]
+    icon: settings
+    videos: [{ id: 0UrasqsdHXU, seconds: 645, dubs: [es, fr, hi, id, pt] }]
   - slug: creating-datasets
+    icon: table-2
     videos: [{ id: -0mp2mUjyVI, seconds: 2609 }, { id: y75FIZalPHU, seconds: 2265 }]
   - slug: lens-and-explorations
+    icon: search
     videos: [{ id: G3NLtd5A1VM, seconds: 1002 }]
   - slug: designing-dashboards
+    icon: layout-dashboard
     videos: [{ id: pBkGxhKw5p4, seconds: 1549 }, { id: 947dd51bXE4, seconds: 1588 }]
   - slug: collaboration
+    icon: messages-square
     videos: [{ id: O3VOuWrCsIY, seconds: 1418 }]
   - slug: compare-tables
+    icon: columns-3
     videos: [{ id: N9PnO2TVC1o, seconds: 869 }]
   - slug: dashboard-actions
+    icon: mouse-pointer-click
     videos: [{ id: vr5qqwdUbac, seconds: 477 }]
   - slug: layouts-mobile-app
+    icon: smartphone
     videos: [{ id: xX95CqeAAwY, seconds: 430 }]
   - slug: embedding-dashboards
+    icon: app-window
     videos: [{ id: keuwXKOcp1g, seconds: 785 }]
   - slug: connect-data-sources
+    icon: cable
     videos: [{ id: ohWr_sTvH3c, seconds: 686 }]
   - slug: dashboard-pages
+    icon: files
     videos: [{ id: eBN3EyA-wN8, seconds: 337 }]
   - slug: custom-maps-geojson
+    icon: map-pin
     videos: [{ id: vE_KkxSHG7I, seconds: 538 }]
   - slug: analytics-apps
+    icon: package
     videos: [{ id: VpHRUao0AF0, seconds: 389 }]
   - slug: technical-terms
+    icon: braces
     videos: [{ id: gIba679YfL0, seconds: 512 }]
   - slug: data-sync
+    icon: refresh-cw
     videos: [{ id: Dll-NX8n5ys, seconds: 551 }]
   - slug: recipes-data-prep
+    icon: chef-hat
     videos:
       - { id: RwAjt3m4uBU, seconds: 1709 }
       - { id: spvKiA4n-w4, seconds: 1142 }
@@ -50,18 +68,25 @@ sections:
       - { id: r3jIhCy0wcw, seconds: 1028 }
       - { id: 2wrjldh2BIE, seconds: 272 }
   - slug: dataflow-editor
+    icon: workflow
     videos: [{ id: fiVVRLc58Yw, seconds: 1777 }, { id: RMf50gmKnng, seconds: 1747 }]
   - slug: multi-value-lookup
+    icon: list-tree
     videos: [{ id: pjW57Q8pi70, seconds: 717 }]
   - slug: dataset-fields-xmd
+    icon: terminal
     videos: [{ id: JVyC97f0FKE, seconds: 132 }]
   - slug: dataset-security
+    icon: shield
     videos: [{ id: bMAmFPI1qLY, seconds: 685 }]
   - slug: migration-encryption-sdk
+    icon: truck
     videos: [{ id: -_XMAbPTbW4, seconds: 345 }]
   - slug: project-best-practices
+    icon: clipboard-check
     videos: [{ id: U0hTmWpG_1g, seconds: 439 }]
   - slug: bindings
+    icon: link-2
     videos:
       - { id: vVw8j_tw7KQ, seconds: 1668 }
       - { id: cTMxqvR6Txc, seconds: 1461 }
@@ -69,28 +94,38 @@ sections:
       - { id: _PUHjhqmH9I, seconds: 1151 }
       - { id: -PB3oVmmQy8, seconds: 2015 }
   - slug: saql
+    icon: activity
     videos: [{ id: jBpda8PQX58, seconds: 2021 }, { id: i0cy9wol9Oo, seconds: 1319 }]
   - slug: performance-tips
+    icon: gauge
     videos: [{ id: 7GnANeEAS60, seconds: 374 }]
   - slug: einstein-prediction-builder
+    icon: wand-sparkles
     videos: [{ id: xnCiaQRCIX8, seconds: 767 }]
   - slug: einstein-discovery-intro
+    icon: brain
     videos:
       - { id: R1xLX3gdl0Q, seconds: 1618 }
       - { id: 8j8znCSR_SU, seconds: 2102 }
       - { id: ihmdSFf7-6Y, seconds: 1426 }
   - slug: einstein-discovery-stories
+    icon: book-marked
     videos:
       - { id: yys0c9zPyj4, seconds: 1134 }
       - { id: bUjPTIyI0cA, seconds: 1301 }
       - { id: N1Z7GYS16Ug, seconds: 2215 }
   - slug: deploy-predictions
+    icon: send
     videos: [{ id: yS1hQtdjGr4, seconds: 2474 }, { id: rrJG90wzjqw, seconds: 1101 }]
   - slug: model-manager
+    icon: server-cog
     videos: [{ id: CMAFDfxLQLc, seconds: 453 }]
   - slug: advanced-einstein-discovery
+    icon: flask-conical
     videos: [{ id: OIrIw3kVJ9c, seconds: 1183 }, { id: 1vYfxiqKStU, seconds: 473 }]
   - slug: story-statistics
+    icon: sigma
     videos: [{ id: HqbInfF2-18, seconds: 1239 }, { id: o2_2j4X1KQI, seconds: 1250 }]
   - slug: einstein-discovery-reports
+    icon: file-chart-column
     videos: [{ id: TAsGCH0nJYM, seconds: 339 }]

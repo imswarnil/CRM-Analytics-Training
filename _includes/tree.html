@@ -1,0 +1,6 @@
+{% assign t = page.t %}<nav class="tree" aria-label="{{ t.menu }}" data-tree>
+<header><h2>{{ t.menu }}</h2><span data-total="{{ page.course_lessons }}"></span></header>
+{% for track in page.tracks %}<p class="group">{{ track.title }}</p>
+{% for s in track.sections %}<details{% if s.slug == page.section.slug %} open class="is-here"{% endif %}><summary>{% include icon.html name=s.icon %}<span><b>{{ s.number }}</b> {{ s.title }}</span>{% include icon.html name="chevron-down" %}</summary>
+<ol>{% if s.open %}{% for l in s.lessons %}<li><a href="{{ l.url }}" data-lesson="{{ l.slug }}"{% if l.slug == page.lesson.slug %} aria-current="page"{% endif %}><span class="num"><b>{{ l.label }}</b>{% include icon.html name="check" %}</span><span>{{ l.title }}</span><time>{{ l.time }}</time></a></li>{% endfor %}{% else %}<li class="wait">{{ t.soon }}</li>{% for v in s.videos %}<li><a href="{{ v.url }}"><span class="num">{% include icon.html name="youtube" %}</span><span>{{ t.on_youtube }}</span><time>{{ v.time }}</time></a></li>{% endfor %}{% endif %}</ol></details>
+{% endfor %}{% endfor %}</nav>

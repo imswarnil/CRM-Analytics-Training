@@ -28,6 +28,8 @@
       const n = rows.filter(r => done.has(r.dataset.lesson)).length
       el.textContent = n ? `${n}/${rows.length} ✓ ` : ''
     })
+    const total = $('[data-total]')
+    if (total) total.textContent = `${$$('.tree [data-lesson]').filter(r => done.has(r.dataset.lesson)).length} / ${total.dataset.total}`
     const b = $('[data-done]')
     if (b) {
       const on = done.has($('[data-player]').dataset.slug)
@@ -60,7 +62,9 @@
     let player, ready, loading, timer, finished = false, dragging = false
     const time = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
     const at = () => Math.min(Math.max(player.getCurrentTime() - start, 0), length)
+    const segments = $$('.segments li')
     const show = s => {
+      segments.forEach(e => e.style.setProperty('--done', Math.min(Math.max((s - e.dataset.from) / (e.dataset.to - e.dataset.from), 0), 1)))
       clock.textContent = `${time(s)} / ${time(length)}`
       if (!dragging) seek.value = s
       const marks = $$('[data-at]')
@@ -81,20 +85,26 @@
       loading = true
       store.set('last', slug)
       const link = $('[data-play]').href
+      box.classList.add('is-loading')
+      $('[data-loading]').hidden = false
       try { await api() } catch { location.href = link; return }
       const holder = document.createElement('div')
-      box.replaceChildren(holder)
+      box.prepend(holder)
+      // The poster stays until the picture moves, or until YouTube waits for a press.
+      const reveal = () => { box.classList.remove('is-loading'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
       player = new YT.Player(holder, {
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
         playerVars: { autoplay: 1, start: start + from, end, rel: 0, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
         events: {
-          onReady: () => { ready = true; player.setPlaybackRate(speed); player.playVideo() },
+          onReady: () => { ready = true; player.setPlaybackRate(speed); player.playVideo(); setTimeout(reveal, 5000) },
+          onApiChange: captions,
           onError: () => { location.href = link },
           onStateChange: e => {
             const on = e.data === YT.PlayerState.PLAYING
             bar.classList.toggle('is-playing', on)
             clearInterval(timer)
             if (on) {
+              reveal()
               cancel()
               if (at() < length - 1.5) finished = false
               timer = setInterval(() => { show(at()); if (player.getCurrentTime() >= end) finish() }, 250)
@@ -103,6 +113,16 @@
           }
         }
       })
+    }
+    // Captions in the language of the page, translated by YouTube.
+    let translated = lang === 'en'
+    function captions() {
+      if (translated) return
+      const code = { zh: 'zh-Hans' }[lang] || lang
+      const to = (player.getOption('captions', 'translationLanguages') || []).find(x => x.languageCode === code)
+      if (!to) return
+      translated = true
+      player.setOption('captions', 'track', { languageCode: 'en', translationLanguage: to })
     }
     let countdown
     const cancel = () => { clearInterval(countdown); const c = $('[data-count]'); if (c) c.textContent = '' }
@@ -134,6 +154,8 @@
       label()
       if (ready) player.setPlaybackRate(speed)
     })
+    segments.forEach(e => e.addEventListener('click', () => play(+e.dataset.from)))
+    $('[data-play]').addEventListener('pointerenter', () => ['https://www.youtube.com', 'https://www.youtube-nocookie.com'].forEach(href => document.head.append(Object.assign(document.createElement('link'), { rel: 'preconnect', href }))), { once: true })
     $('[data-play]').addEventListener('click', e => { if (!e.metaKey && !e.ctrlKey) { e.preventDefault(); play() } })
     $('[data-toggle]').addEventListener('click', toggle)
     $('[data-back]').addEventListener('click', () => jump(-10))
@@ -158,6 +180,40 @@
     const t = parseInt(new URLSearchParams(location.search).get('t'), 10)
     if (t >= 0 && t < length) play(t)
     else if (location.hash === '#play') { history.replaceState(null, '', location.pathname); play() }
+  }
+
+  // Course tree: show where the reader is
+  const here = $('.tree [aria-current], .tree .is-here')
+  if (here) { const tree = $('[data-tree]'); tree.scrollTop = here.offsetTop - tree.clientHeight / 3 }
+
+  // Tabs: without this script the parts simply follow each other
+  const tabs = $('[data-tabs]')
+  if (tabs) {
+    const parts = $$('section', tabs)
+    const bar = document.createElement('div')
+    bar.setAttribute('role', 'tablist')
+    const buttons = parts.map(part => {
+      const b = document.createElement('button')
+      b.type = 'button'
+      b.append(...[...$('h2', part).childNodes].map(n => n.cloneNode(true)))
+      Object.entries({ role: 'tab', id: `tab-${part.id}`, 'aria-controls': part.id }).forEach(([k, v]) => b.setAttribute(k, v))
+      part.setAttribute('role', 'tabpanel')
+      part.setAttribute('aria-labelledby', b.id)
+      bar.append(b)
+      return b
+    })
+    const select = i => parts.forEach((part, n) => { part.hidden = n !== i; buttons[n].setAttribute('aria-selected', n === i); buttons[n].tabIndex = n === i ? 0 : -1 })
+    buttons.forEach((b, i) => b.addEventListener('click', () => select(i)))
+    bar.addEventListener('keydown', e => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key]
+      if (!step) return
+      const i = (buttons.indexOf(e.target) + step * (root.dir === 'rtl' ? -1 : 1) + buttons.length) % buttons.length
+      select(i)
+      buttons[i].focus()
+    })
+    tabs.prepend(bar)
+    tabs.classList.add('is-ready')
+    select(Math.max(parts.findIndex(p => `#${p.id}` === location.hash), 0))
   }
 
   // Search
@@ -203,10 +259,12 @@
     const request = p => {
       const ins = document.createElement('ins')
       ins.className = 'adsbygoogle'
-      ins.style.display = 'block'
-      Object.assign(ins.dataset, { adClient: p.dataset.client, adSlot: p.dataset.slot, adFormat: p.dataset.format })
+      const size = p.dataset.size?.split('x')
+      ins.style.cssText = size ? `display:inline-block;width:${size[0]}px;height:${size[1]}px` : 'display:block'
+      Object.assign(ins.dataset, { adClient: p.dataset.client, adSlot: p.dataset.slot })
+      if (p.dataset.format) ins.dataset.adFormat = p.dataset.format
       if (p.dataset.layout) ins.dataset.adLayout = p.dataset.layout
-      if (!['fluid', 'autorelaxed'].includes(p.dataset.format)) ins.dataset.fullWidthResponsive = 'false'
+      if (p.dataset.format === 'horizontal') ins.dataset.fullWidthResponsive = 'false'
       new MutationObserver(() => { if (ins.dataset.adStatus === 'unfilled') p.parentElement.classList.add('is-empty') }).observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] })
       p.append(ins)
       ;(window.adsbygoogle = window.adsbygoogle || []).push({})

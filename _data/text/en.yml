@@ -1,6 +1,7 @@
 name: English
 locale: en_US
 dir: ltr
+glyph: A
 
 ui:
   site: CRM Analytics Training
@@ -51,6 +52,11 @@ ui:
   privacy: Privacy
   made_by: Site made by
   faq: Questions and answers
+  interview: Interview questions
+  about_video: About this video
+  loading: Loading the video
+  coming_soon: Coming soon
+  mission: Made to help more people find these free videos.
 
 home:
   title: "CRM Analytics Training Free: Learn Salesforce CRM Analytics"
@@ -58,17 +64,28 @@ home:
   h1: Free Salesforce CRM Analytics training
   lead: Learn Salesforce CRM Analytics (CRMA), formerly Tableau CRM and Einstein Analytics, in short video lessons. Pick a topic and press play. No account needed.
   contents: Course contents
-  contents_lead: 34 sections, in learning order. Open the first two now. The rest play on YouTube until their lessons are ready.
+  contents_lead: Each section is one topic and each lesson answers one question. Sections 1 and 2 are ready, with interview questions. The others play on YouTube for now.
   tracks:
     start: Start here
     data: Data expert
     design: Dashboard designer
     ai: Einstein Discovery
-  academy_title: Ready for more? Join CRM Analytics Academy
-  academy_text: Go further with hands-on lessons, sample data and full projects. Also free.
-  academy_cta: Visit the Academy
+  academy_title: CRM Analytics Academy
+  academy_text: "The next step after this course: advanced, hands-on projects. I plan to build it later."
+  academy_cta: See what is coming
   credit_title: Who made these videos
   credit_text: The videos are by the Salesforce Releases channel on YouTube, presented by Ziad Fayad. This site splits them into short lessons and is not affiliated with Salesforce.
+  how_title: How it works
+  how_text: "Press play and watch only the part you need. Jump to a key moment, then test yourself with the interview questions."
+  about_title: Who made this site
+  about_text: "I am Swarnil. I built this site to help more people find these free videos. My own articles and projects are on imswarnil.com."
+  about_cta: Visit imswarnil.com
+  built: Built with Jekyll and hosted on GitHub Pages
+  people_title: More people to learn from
+  people:
+    blogger: "Rikke Hovgaard's blog, with hundreds of articles on CRM Analytics and Einstein Discovery."
+    play: "Pete Lyons shows CRM Analytics and SAQL step by step on YouTube."
+    tossell: "Mark Tossell's blog, with ideas from a self-taught analytics engineer."
   privacy_text: This site has no accounts. Your progress stays in your browser. Google AdSense shows ads and may use cookies, and YouTube loads only after you press play.
   faq:
     - q: Is this CRM Analytics training free?
@@ -87,35 +104,35 @@ home:
 sections:
   crm-analytics-basics: { title: CRM Analytics basics, description: "The words and layers you need first: datasets, recipes, lenses, dashboards, apps and Einstein Discovery, with a tour of the product." }
   crm-analytics-setup: { title: CRM Analytics setup, description: "Give users the right license and permissions, understand the two special users, and check the settings before you build." }
-  creating-datasets: { title: Creating datasets }
-  lens-and-explorations: { title: Lenses and explorations }
-  designing-dashboards: { title: Designing dashboards }
-  collaboration: { title: Collaboration }
-  compare-tables: { title: Compare tables }
-  dashboard-actions: { title: Dashboard actions }
-  layouts-mobile-app: { title: Layouts and mobile app }
-  embedding-dashboards: { title: Embedding dashboards }
-  connect-data-sources: { title: Connecting data sources }
-  dashboard-pages: { title: Dashboard pages }
-  custom-maps-geojson: { title: Custom maps with GeoJSON }
-  analytics-apps: { title: Analytics apps }
-  technical-terms: { title: Technical terms }
-  data-sync: { title: Data sync }
-  recipes-data-prep: { title: Recipes for data prep }
-  dataflow-editor: { title: Dataflow editor }
-  multi-value-lookup: { title: Multi-value lookup }
-  dataset-fields-xmd: { title: Dataset fields and XMD }
-  dataset-security: { title: Dataset security }
-  migration-encryption-sdk: { title: "Migration, encryption and SDK" }
-  project-best-practices: { title: Project best practices }
-  bindings: { title: Bindings }
-  saql: { title: SAQL queries }
-  performance-tips: { title: Performance tips }
-  einstein-prediction-builder: { title: Einstein Prediction Builder }
-  einstein-discovery-intro: { title: Introduction to Einstein Discovery }
-  einstein-discovery-stories: { title: Einstein Discovery stories }
-  deploy-predictions: { title: Deploying predictions }
-  model-manager: { title: Model Manager }
-  advanced-einstein-discovery: { title: Advanced Einstein Discovery }
-  story-statistics: { title: Statistics behind stories }
-  einstein-discovery-reports: { title: Einstein Discovery for reports }
+  creating-datasets: { title: Creating datasets, description: "Build datasets from Salesforce data and CSV files, and choose the right grain." }
+  lens-and-explorations: { title: Lenses and explorations, description: "Ask questions of a dataset with charts, tables and filters." }
+  designing-dashboards: { title: Designing dashboards, description: "Plan a layout, add charts and filters, and make them work together." }
+  collaboration: { title: Collaboration, description: "Share, comment, subscribe and get alerts when a number changes." }
+  compare-tables: { title: Compare tables, description: "Compare columns side by side and add your own formulas." }
+  dashboard-actions: { title: Dashboard actions, description: "Let users open or update a record from a chart or table." }
+  layouts-mobile-app: { title: Layouts and mobile app, description: "Give one dashboard different layouts for desktop and phone." }
+  embedding-dashboards: { title: Embedding dashboards, description: "Put dashboards on Salesforce pages, filtered to the open record." }
+  connect-data-sources: { title: Connecting data sources, description: "Bring in data from other clouds, databases and orgs." }
+  dashboard-pages: { title: Dashboard pages, description: "Split a large dashboard into pages that share filters." }
+  custom-maps-geojson: { title: Custom maps with GeoJSON, description: "Draw your own regions, such as sales territories, on a map." }
+  analytics-apps: { title: Analytics apps, description: "Create ready-made apps from templates and adapt them." }
+  technical-terms: { title: Technical terms, description: "The technical words to know before the data sections." }
+  data-sync: { title: Data sync, description: "Schedule copies of your data and sync only what changed." }
+  recipes-data-prep: { title: Recipes for data prep, description: "Join, clean, group and shape data without code." }
+  dataflow-editor: { title: Dataflow editor, description: "Read and edit the older data tool that many orgs still use." }
+  multi-value-lookup: { title: Multi-value lookup, description: "Join records when one row matches many others." }
+  dataset-fields-xmd: { title: Dataset fields and XMD, description: "Change field names, formats and colours for a whole dataset." }
+  dataset-security: { title: Dataset security, description: "Decide which rows each user can see." }
+  migration-encryption-sdk: { title: "Migration, encryption and SDK", description: "Move assets between orgs, protect data and use the SDK." }
+  project-best-practices: { title: Project best practices, description: "Plan a project, collect requirements and win users over." }
+  bindings: { title: Bindings, description: "Make one chart change another with selections and results." }
+  saql: { title: SAQL queries, description: "Write queries for what the charts cannot do by clicks." }
+  performance-tips: { title: Performance tips, description: "Find out why a dashboard is slow and make it fast." }
+  einstein-prediction-builder: { title: Einstein Prediction Builder, description: "Predict a field on a Salesforce object by clicks." }
+  einstein-discovery-intro: { title: Introduction to Einstein Discovery, description: "The ideas and use cases behind Einstein Discovery." }
+  einstein-discovery-stories: { title: Einstein Discovery stories, description: "Create a story, read its insights and improve the data." }
+  deploy-predictions: { title: Deploying predictions, description: "Show predictions to users on Salesforce records." }
+  model-manager: { title: Model Manager, description: "Watch the accuracy of your models and refresh them." }
+  advanced-einstein-discovery: { title: Advanced Einstein Discovery, description: "Tune models and handle harder data." }
+  story-statistics: { title: Statistics behind stories, description: "What the numbers behind a story really mean." }
+  einstein-discovery-reports: { title: Einstein Discovery for reports, description: "Get quick insights from a standard Salesforce report." }

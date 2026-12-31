@@ -5,6 +5,7 @@ lang: bn
 section: crm-analytics-basics
 number: 10
 slug: dashboard-adoption-tips
+icon: rocket
 permalink: /bn/crm-analytics-basics/dashboard-adoption-tips/
 video: "aPwndqsmaGk"
 start: 1504
@@ -16,4 +17,9 @@ moments:
     label: "ইন্টেলিজেন্স ও কোলাবোরেশন"
   - at: 1774
     label: "আরও কোথায় শিখবেন"
+questions:
+  - q: "আপনার বানানো ড্যাশবোর্ড কেউ ব্যবহার করে না। কী করবেন?"
+    a: "ইউজারদের জিজ্ঞেস করুন তাঁদের কোন সিদ্ধান্ত নিতে হয়, আর যা কাজে লাগে না তা সরিয়ে দিন। তারপর যে পেজ তাঁরা এমনিতেই ব্যবহার করেন সেখানে ড্যাশবোর্ড বসান এবং সেখান থেকেই করা যায় এমন একটি অ্যাকশন যোগ করুন।"
+  - q: "Salesforce রেকর্ড পেজে ড্যাশবোর্ড কীভাবে দেখাবেন?"
+    a: "Lightning App Builder-এ CRM Analytics ড্যাশবোর্ড কম্পোনেন্ট যোগ করুন, ড্যাশবোর্ড বেছে নিন এবং ফিল্টার দিন যাতে বর্তমান রেকর্ডের ডেটা দেখায়।"
 ---

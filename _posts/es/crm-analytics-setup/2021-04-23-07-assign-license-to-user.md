@@ -5,6 +5,7 @@ lang: es
 section: crm-analytics-setup
 number: 7
 slug: assign-license-to-user
+icon: user-check
 permalink: /es/crm-analytics-setup/assign-license-to-user/
 video: "0UrasqsdHXU"
 start: 442
@@ -16,4 +17,9 @@ moments:
     label: "Revisa la licencia"
   - at: 487
     label: "Revisa el conjunto de permisos"
+questions:
+  - q: "Un usuario tiene la licencia pero no ve un dashboard. ¿Qué revisas?"
+    a: "Primero el conjunto de permisos, luego si la app está compartida con el usuario y después el predicado de seguridad del dataset, que puede ocultar todas las filas."
+  - q: "¿Cómo darías acceso a 200 usuarios a la vez?"
+    a: "Abre el conjunto de permisos, elige Manage Assignments y selecciona muchos usuarios juntos. Para listas más grandes, carga las asignaciones con Data Loader."
 ---

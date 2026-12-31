@@ -1,0 +1,9 @@
+---
+layout: base
+---
+{% assign t = page.t %}{% assign h = page.home %}
+<section class="hero"><div class="wrap single"><div>
+<p class="soon">{% include icon.html name="calendar" %}{{ t.coming_soon }}</p>
+<h1>{{ h.academy_title }}</h1><p class="lead">{{ h.academy_text }}</p>
+<div class="actions"><a class="button light" href="{{ page.home_url }}#contents">{% include icon.html name="play" %}{{ t.all_lessons }}</a></div>
+</div></div></section>

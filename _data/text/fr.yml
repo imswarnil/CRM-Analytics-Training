@@ -1,8 +1,10 @@
 name: Français
 locale: fr_FR
 dir: ltr
+glyph: Ç
 
 ui:
+  dubbed: "Cette vidéo est doublée en français : ouvrez la roue dentée du lecteur et choisissez Piste audio."
   site: CRM Analytics Training
   skip: Aller au contenu
   search: Rechercher
@@ -51,32 +53,48 @@ ui:
   privacy: Confidentialité
   made_by: Site créé par
   faq: Questions fréquentes
+  interview: "Questions d'entretien"
+  about_video: "À propos de cette vidéo"
+  loading: "Chargement de la vidéo"
+  coming_soon: "Bientôt disponible"
+  mission: "Créé pour aider plus de personnes à trouver ces vidéos gratuites."
 
 home:
-  title: "Formation Salesforce CRM Analytics gratuite en vidéo"
-  description: "Apprenez Salesforce CRM Analytics gratuitement en 34 sections vidéo : jeux de données, recettes, tableaux de bord, bindings, SAQL et Einstein Discovery."
+  title: "Formation CRM Analytics gratuite : Salesforce CRM Analytics"
+  description: "Formation CRM Analytics gratuite en vidéo. Apprenez Salesforce CRM Analytics (CRMA, ex Tableau CRM et Einstein Analytics), du premier jeu de données à SAQL."
   h1: Formation Salesforce CRM Analytics gratuite
-  lead: "Apprenez CRM Analytics (ex Tableau CRM et Einstein Analytics) avec de courtes leçons vidéo. Choisissez un sujet et lancez la lecture. Aucun compte requis."
+  lead: "Apprenez Salesforce CRM Analytics (CRMA), ex Tableau CRM et Einstein Analytics, avec de courtes leçons vidéo. Choisissez un sujet et lancez la lecture. Aucun compte requis."
   contents: Sommaire du cours
-  contents_lead: "34 sections, dans l'ordre d'apprentissage. Les deux premières sont déjà ouvertes. Les autres se regardent sur YouTube en attendant leurs leçons."
+  contents_lead: "Chaque section traite un sujet et chaque leçon répond à une question. Les sections 1 et 2 sont prêtes, avec des questions d'entretien. Les autres se regardent sur YouTube pour l'instant."
   tracks:
     start: Commencer ici
     data: Expert données
     design: Concepteur de tableaux de bord
     ai: Einstein Discovery
-  academy_title: "Envie d'aller plus loin ? Rejoignez CRM Analytics Academy"
-  academy_text: "Continuez avec des leçons pratiques, des données d'exemple et des projets complets. C'est aussi gratuit."
-  academy_cta: "Découvrir l'Academy"
+  academy_title: "CRM Analytics Academy"
+  academy_text: "L'étape suivante après ce cours : des projets avancés et pratiques. Je prévois de la créer plus tard."
+  academy_cta: "Voir ce qui arrive"
   credit_title: Qui a fait ces vidéos
   credit_text: "Les vidéos viennent de la chaîne YouTube Salesforce Releases et sont présentées par Ziad Fayad. Ce site les découpe en courtes leçons et n'est pas affilié à Salesforce."
+  how_title: "Comment ça marche"
+  how_text: "Lancez la lecture et ne regardez que la partie utile. Allez à un moment clé, puis testez-vous avec les questions d'entretien."
+  about_title: "Qui a créé ce site"
+  about_text: "Je suis Swarnil. J'ai créé ce site pour aider plus de personnes à trouver ces vidéos gratuites. Mes articles et projets sont sur imswarnil.com."
+  about_cta: "Visiter imswarnil.com"
+  built: "Créé avec Jekyll et hébergé sur GitHub Pages"
+  people_title: "D'autres personnes à suivre pour apprendre"
+  people:
+    blogger: "Le blog de Rikke Hovgaard, avec des centaines d'articles sur CRM Analytics et Einstein Discovery."
+    play: "Pete Lyons montre CRM Analytics et SAQL pas à pas sur YouTube."
+    tossell: "Le blog de Mark Tossell, avec les idées d'un ingénieur analytique autodidacte."
   privacy_text: "Ce site n'a pas de comptes. Votre progression reste dans votre navigateur. Google AdSense affiche des publicités et peut utiliser des cookies. YouTube ne se charge que lorsque vous lancez la lecture."
   faq:
     - q: "Cette formation CRM Analytics est-elle gratuite ?"
       a: "Oui. Toutes les leçons sont gratuites et sans inscription. La publicité finance le site."
     - q: "Qu'est-ce que Salesforce CRM Analytics ?"
       a: "CRM Analytics est la plateforme d'analyse intégrée à Salesforce. Elle stocke les données dans des jeux de données rapides, les affiche dans des tableaux de bord interactifs et ajoute des prédictions avec Einstein Discovery."
-    - q: "CRM Analytics, Tableau CRM et Einstein Analytics, est-ce la même chose ?"
-      a: "Oui. Le produit s'est d'abord appelé Wave Analytics, puis Einstein Analytics, Tableau CRM et maintenant CRM Analytics. Les vidéos disent Tableau CRM, car elles datent de 2021."
+    - q: "Est-ce aussi une formation Tableau CRM et Einstein Analytics ?"
+      a: "Oui. Ce sont d'anciens noms du même produit. Il s'est d'abord appelé Wave Analytics, puis Einstein Analytics, Tableau CRM et maintenant CRM Analytics, ou CRMA. Les vidéos disent Tableau CRM, car elles datent de 2021."
     - q: "Faut-il une licence Salesforce pour s'entraîner ?"
       a: "Non. Créez une org Developer Edition gratuite avec CRM Analytics inclus. La première leçon montre comment faire."
     - q: "Faut-il savoir coder ?"
@@ -87,35 +105,35 @@ home:
 sections:
   crm-analytics-basics: { title: "Les bases de CRM Analytics", description: "Les notions à connaître d'abord : jeux de données, recettes, lentilles, tableaux de bord, applications et Einstein Discovery, avec une visite du produit." }
   crm-analytics-setup: { title: "Configurer CRM Analytics", description: "Donnez aux utilisateurs la bonne licence et les bonnes autorisations, comprenez les deux utilisateurs spéciaux et vérifiez les paramètres avant de créer." }
-  creating-datasets: { title: "Créer des jeux de données" }
-  lens-and-explorations: { title: "Lentilles et explorations" }
-  designing-dashboards: { title: "Concevoir des tableaux de bord" }
-  collaboration: { title: "Collaboration" }
-  compare-tables: { title: "Tableaux comparatifs" }
-  dashboard-actions: { title: "Actions dans les tableaux de bord" }
-  layouts-mobile-app: { title: "Mises en page et application mobile" }
-  embedding-dashboards: { title: "Intégrer des tableaux de bord" }
-  connect-data-sources: { title: "Connecter des sources de données" }
-  dashboard-pages: { title: "Pages de tableau de bord" }
-  custom-maps-geojson: { title: "Cartes personnalisées avec GeoJSON" }
-  analytics-apps: { title: "Applications Analytics" }
-  technical-terms: { title: "Termes techniques" }
-  data-sync: { title: "Synchronisation des données" }
-  recipes-data-prep: { title: "Préparer les données avec les recettes" }
-  dataflow-editor: { title: "Éditeur de dataflow" }
-  multi-value-lookup: { title: "Recherche à valeurs multiples (lookup)" }
-  dataset-fields-xmd: { title: "Champs du jeu de données et XMD" }
-  dataset-security: { title: "Sécurité des jeux de données" }
-  migration-encryption-sdk: { title: "Migration, chiffrement et SDK" }
-  project-best-practices: { title: "Bonnes pratiques de projet" }
-  bindings: { title: "Bindings dans les tableaux de bord" }
-  saql: { title: "Requêtes SAQL" }
-  performance-tips: { title: "Conseils de performance" }
-  einstein-prediction-builder: { title: "Einstein Prediction Builder" }
-  einstein-discovery-intro: { title: "Introduction à Einstein Discovery" }
-  einstein-discovery-stories: { title: "Stories Einstein Discovery" }
-  deploy-predictions: { title: "Déployer des prédictions" }
-  model-manager: { title: "Model Manager" }
-  advanced-einstein-discovery: { title: "Einstein Discovery avancé" }
-  story-statistics: { title: "Les statistiques derrière les stories" }
-  einstein-discovery-reports: { title: "Einstein Discovery pour les rapports" }
+  creating-datasets: { title: "Créer des jeux de données", description: "Créez des jeux de données à partir de Salesforce et de fichiers CSV, avec le bon niveau de détail." }
+  lens-and-explorations: { title: "Lentilles et explorations", description: "Interrogez un jeu de données avec des graphiques, des tableaux et des filtres." }
+  designing-dashboards: { title: "Concevoir des tableaux de bord", description: "Préparez la mise en page, ajoutez graphiques et filtres, et faites-les fonctionner ensemble." }
+  collaboration: { title: "Collaboration", description: "Partagez, commentez, abonnez-vous et recevez une alerte quand un chiffre change." }
+  compare-tables: { title: "Tableaux comparatifs", description: "Comparez des colonnes côte à côte et ajoutez vos propres formules." }
+  dashboard-actions: { title: "Actions dans les tableaux de bord", description: "Permettez d'ouvrir ou de modifier un enregistrement depuis un graphique ou un tableau." }
+  layouts-mobile-app: { title: "Mises en page et application mobile", description: "Donnez à un même tableau de bord une mise en page pour ordinateur et une autre pour mobile." }
+  embedding-dashboards: { title: "Intégrer des tableaux de bord", description: "Placez des tableaux de bord dans les pages Salesforce, filtrés sur l'enregistrement ouvert." }
+  connect-data-sources: { title: "Connecter des sources de données", description: "Importez des données d'autres clouds, bases de données et orgs." }
+  dashboard-pages: { title: "Pages de tableau de bord", description: "Divisez un grand tableau de bord en pages qui partagent les mêmes filtres." }
+  custom-maps-geojson: { title: "Cartes personnalisées avec GeoJSON", description: "Dessinez vos propres régions sur une carte, comme des territoires de vente." }
+  analytics-apps: { title: "Applications Analytics", description: "Créez des applications prêtes à l'emploi à partir de modèles et adaptez-les." }
+  technical-terms: { title: "Termes techniques", description: "Les mots techniques à connaître avant les sections sur les données." }
+  data-sync: { title: "Synchronisation des données", description: "Planifiez la copie de vos données et ne synchronisez que ce qui a changé." }
+  recipes-data-prep: { title: "Préparer les données avec les recettes", description: "Joignez, nettoyez, regroupez et transformez des données sans code." }
+  dataflow-editor: { title: "Éditeur de dataflow", description: "Lisez et modifiez l'ancien outil de données que beaucoup d'orgs utilisent encore." }
+  multi-value-lookup: { title: "Recherche à valeurs multiples (lookup)", description: "Joignez des enregistrements quand une ligne correspond à plusieurs autres." }
+  dataset-fields-xmd: { title: "Champs du jeu de données et XMD", description: "Changez les noms, formats et couleurs des champs pour tout un jeu de données." }
+  dataset-security: { title: "Sécurité des jeux de données", description: "Décidez quelles lignes chaque utilisateur peut voir." }
+  migration-encryption-sdk: { title: "Migration, chiffrement et SDK", description: "Déplacez des éléments entre orgs, protégez les données et utilisez le SDK." }
+  project-best-practices: { title: "Bonnes pratiques de projet", description: "Planifiez un projet, recueillez les besoins et gagnez l'adhésion des utilisateurs." }
+  bindings: { title: "Bindings dans les tableaux de bord", description: "Faites réagir un graphique à un autre avec des sélections et des résultats." }
+  saql: { title: "Requêtes SAQL", description: "Écrivez des requêtes pour ce que les graphiques ne font pas en quelques clics." }
+  performance-tips: { title: "Conseils de performance", description: "Trouvez pourquoi un tableau de bord est lent et rendez-le rapide." }
+  einstein-prediction-builder: { title: "Einstein Prediction Builder", description: "Prédisez un champ d'un objet Salesforce en quelques clics." }
+  einstein-discovery-intro: { title: "Introduction à Einstein Discovery", description: "Les idées et les cas d'usage derrière Einstein Discovery." }
+  einstein-discovery-stories: { title: "Stories Einstein Discovery", description: "Créez une story, lisez ses insights et améliorez les données." }
+  deploy-predictions: { title: "Déployer des prédictions", description: "Affichez des prédictions aux utilisateurs sur les enregistrements Salesforce." }
+  model-manager: { title: "Model Manager", description: "Surveillez la précision de vos modèles et actualisez-les." }
+  advanced-einstein-discovery: { title: "Einstein Discovery avancé", description: "Ajustez les modèles et traitez des données plus difficiles." }
+  story-statistics: { title: "Les statistiques derrière les stories", description: "Ce que signifient vraiment les chiffres d'une story." }
+  einstein-discovery-reports: { title: "Einstein Discovery pour les rapports", description: "Obtenez des insights rapides à partir d'un rapport Salesforce standard." }

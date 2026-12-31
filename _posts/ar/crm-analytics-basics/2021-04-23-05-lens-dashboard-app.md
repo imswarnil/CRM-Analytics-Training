@@ -5,6 +5,7 @@ lang: ar
 section: crm-analytics-basics
 number: 5
 slug: lens-dashboard-app
+icon: layers
 permalink: /ar/crm-analytics-basics/lens-dashboard-app/
 video: "aPwndqsmaGk"
 start: 791
@@ -16,4 +17,9 @@ moments:
     label: "اجمع العروض في لوحة معلومات"
   - at: 824
     label: "تحكم في الوصول عبر التطبيق"
+questions:
+  - q: "ما الفرق بين العدسة ولوحة المعلومات؟"
+    a: "العدسة تستكشف مجموعة بيانات واحدة في مخطط أو جدول واحد. أما لوحة المعلومات فتجمع مخططات وأرقامًا وعوامل تصفية كثيرة لمجموعة من المستخدمين."
+  - q: "كيف تتحكم في من يمكنه فتح لوحة معلومات؟"
+    a: "شارك التطبيق الذي يحتويها بمستوى وصول Viewer أو Editor أو Manager. ثم يحدد الأمان على مستوى الصف في مجموعة البيانات الصفوف التي يراها كل شخص."
 ---

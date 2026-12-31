@@ -5,6 +5,7 @@ lang: hi
 section: crm-analytics-basics
 number: 4
 slug: datasets-recipes-dataflows
+icon: database
 permalink: /hi/crm-analytics-basics/datasets-recipes-dataflows/
 video: "aPwndqsmaGk"
 start: 662
@@ -16,4 +17,9 @@ moments:
     label: "डेटाफ़्लो और रेसिपी उसे तैयार करते हैं"
   - at: 761
     label: "डेटासेट उसे स्टोर करता है"
+questions:
+  - q: "डेटाफ़्लो और रेसिपी में क्या फ़र्क है?"
+    a: "दोनों डेटा तैयार करते हैं और डेटासेट बनाते हैं। डेटाफ़्लो पुराना टूल है। रेसिपी विज़ुअल है और हर स्टेप पर डेटा का प्रीव्यू दिखाती है, इसलिए नया काम उसी में करें।"
+  - q: "डेटा सिंक क्या है और इसे क्यों इस्तेमाल करें?"
+    a: "डेटा सिंक, रेसिपी चलने से पहले Salesforce ऑब्जेक्ट और बाहर का डेटा CRM Analytics में कॉपी करता है। कई रेसिपी एक ही कॉपी इस्तेमाल कर सकती हैं, और इंक्रीमेंटल सिंक सिर्फ़ बदला हुआ डेटा लाता है।"
 ---

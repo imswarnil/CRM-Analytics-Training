@@ -5,6 +5,7 @@ lang: bn
 section: crm-analytics-setup
 number: 7
 slug: assign-license-to-user
+icon: user-check
 permalink: /bn/crm-analytics-setup/assign-license-to-user/
 video: "0UrasqsdHXU"
 start: 442
@@ -16,4 +17,9 @@ moments:
     label: "লাইসেন্স দেখে নিন"
   - at: 487
     label: "পারমিশন সেট দেখে নিন"
+questions:
+  - q: "ইউজারের লাইসেন্স আছে, কিন্তু ড্যাশবোর্ড দেখতে পাচ্ছেন না। কী কী দেখবেন?"
+    a: "প্রথমে পারমিশন সেট, তারপর অ্যাপটি ইউজারের সঙ্গে শেয়ার করা আছে কি না, তারপর ডেটাসেটের সিকিউরিটি প্রেডিকেট, যা সব রো লুকিয়ে ফেলতে পারে।"
+  - q: "একসঙ্গে ২০০ জন ইউজারকে কীভাবে অ্যাক্সেস দেবেন?"
+    a: "পারমিশন সেট খুলুন, Manage Assignments বেছে নিন এবং একসঙ্গে অনেক ইউজার সিলেক্ট করুন। তালিকা আরও বড় হলে Data Loader দিয়ে অ্যাসাইনমেন্ট লোড করুন।"
 ---

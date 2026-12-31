@@ -5,6 +5,7 @@ lang: pt
 section: crm-analytics-setup
 number: 6
 slug: setup-org-walkthrough
+icon: map
 permalink: /pt/crm-analytics-setup/setup-org-walkthrough/
 video: "0UrasqsdHXU"
 start: 366
@@ -16,4 +17,9 @@ moments:
     label: "Busque Analytics na Configuração"
   - at: 412
     label: "Confira o total de linhas"
+questions:
+  - q: "Onde você vê quantas linhas uma org usa?"
+    a: "Na Configuração, na página Getting Started do Analytics. As linhas dos seus datasets contam para o limite da sua licença."
+  - q: "O que você faz quando uma org chega perto do limite de linhas?"
+    a: "Exclua datasets que ninguém usa, filtre linhas na sincronização e nas receitas, remova o histórico antigo e agrupe linhas onde ninguém precisa do detalhe."
 ---

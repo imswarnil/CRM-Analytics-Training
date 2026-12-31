@@ -5,6 +5,7 @@ lang: hi
 section: crm-analytics-basics
 number: 5
 slug: lens-dashboard-app
+icon: layers
 permalink: /hi/crm-analytics-basics/lens-dashboard-app/
 video: "aPwndqsmaGk"
 start: 791
@@ -16,4 +17,9 @@ moments:
     label: "डैशबोर्ड में कई व्यू जोड़ें"
   - at: 824
     label: "ऐप से एक्सेस कंट्रोल करें"
+questions:
+  - q: "लेंस और डैशबोर्ड में क्या फ़र्क है?"
+    a: "लेंस एक डेटासेट को एक चार्ट या टेबल में एक्सप्लोर करता है। डैशबोर्ड यूज़र के एक ग्रुप के लिए कई चार्ट, नंबर और फ़िल्टर जोड़ता है।"
+  - q: "डैशबोर्ड कौन खोल सकता है, यह कैसे कंट्रोल करते हैं?"
+    a: "जिस ऐप में डैशबोर्ड है, उसे Viewer, Editor या Manager एक्सेस के साथ शेयर करें। फिर डेटासेट की रो-लेवल सिक्योरिटी तय करती है कि किसे कौन सी रो दिखे।"
 ---

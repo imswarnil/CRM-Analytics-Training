@@ -5,6 +5,7 @@ lang: pt
 section: crm-analytics-basics
 number: 6
 slug: einstein-discovery
+icon: sparkles
 permalink: /pt/crm-analytics-basics/einstein-discovery/
 video: "aPwndqsmaGk"
 start: 861
@@ -16,4 +17,9 @@ moments:
     label: "Implante um modelo como previsão"
   - at: 939
     label: "Insights em relatórios padrão"
+questions:
+  - q: "Qual é a diferença entre uma história e uma previsão?"
+    a: "Uma história explica o que influenciou um resultado nos dados do passado. Um modelo implantado usa esses padrões para pontuar registros novos e mostra os principais motivos de cada pontuação."
+  - q: "Que tipos de resultado o Einstein Discovery pode prever?"
+    a: "Um número, como o valor de um negócio. Um de dois resultados, como ganho ou perdido. Ou uma entre várias categorias."
 ---

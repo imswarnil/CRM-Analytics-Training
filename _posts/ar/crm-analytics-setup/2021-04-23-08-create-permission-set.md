@@ -5,6 +5,7 @@ lang: ar
 section: crm-analytics-setup
 number: 8
 slug: create-permission-set
+icon: user-plus
 permalink: /ar/crm-analytics-setup/create-permission-set/
 video: "0UrasqsdHXU"
 start: 518
@@ -16,4 +17,9 @@ moments:
     label: "اختر أذونات النظام"
   - at: 596
     label: "عيّنها للمستخدمين"
+questions:
+  - q: "ما الأذونات التي يحتاجها منشئ لوحات المعلومات؟"
+    a: "Use Analytics، وإنشاء لوحات المعلومات وتعديلها، وإنشاء التطبيقات. أضف إذن تعديل الوصفات وتدفقات البيانات فقط إذا كان يحضّر البيانات أيضًا."
+  - q: "لماذا تنشئ مجموعة أذونات خاصة بدلًا من القياسية؟"
+    a: "قد تمنح المجموعات القياسية أكثر من اللازم أو أقل. أما مجموعتك الخاصة فتمنح ما يحتاجه الدور فقط وتسهل مراجعتها."
 ---

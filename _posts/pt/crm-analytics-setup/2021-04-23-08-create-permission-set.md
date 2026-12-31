@@ -5,6 +5,7 @@ lang: pt
 section: crm-analytics-setup
 number: 8
 slug: create-permission-set
+icon: user-plus
 permalink: /pt/crm-analytics-setup/create-permission-set/
 video: "0UrasqsdHXU"
 start: 518
@@ -16,4 +17,9 @@ moments:
     label: "Escolha as permissões do sistema"
   - at: 596
     label: "Atribua aos usuários"
+questions:
+  - q: "De quais permissões precisa quem cria dashboards?"
+    a: "Use Analytics, criar e editar dashboards e criar apps. Adicione a permissão para editar receitas e dataflows só se a pessoa também preparar dados."
+  - q: "Por que criar seu próprio conjunto de permissões em vez de usar o padrão?"
+    a: "Os conjuntos padrão podem dar demais ou de menos. O seu dá só o que uma função precisa e é fácil de revisar."
 ---

@@ -11,8 +11,6 @@ channel:
   url: https://www.youtube.com/@SalesforceReleases
 presenter: Ziad Fayad
 practice_org: https://trailhead.salesforce.com/promo/orgs/analytics-de
-# The promotion shown on every page. Empty hides it.
-academy: https://crmanalytics.imswarnil.com
 privacy: https://imswarnil.com/privacy/
 
 # Order of the language menu. Each needs _data/text/<code>.yml.
@@ -29,4 +27,4 @@ sass:
 strict_front_matter: true
 liquid:
   error_mode: strict
-exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, bin, vendor]
+exclude: [_icons, README.md, LICENSE, Gemfile, Gemfile.lock, bin, vendor]

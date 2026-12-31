@@ -5,6 +5,7 @@ lang: es
 section: crm-analytics-basics
 number: 2
 slug: what-is-crm-analytics
+icon: lightbulb
 permalink: /es/crm-analytics-basics/what-is-crm-analytics/
 video: "aPwndqsmaGk"
 start: 306
@@ -16,4 +17,9 @@ moments:
     label: "Análisis y predicciones en una sola página"
   - at: 446
     label: "Diferencias con los informes estándar"
+questions:
+  - q: "¿En qué se diferencia CRM Analytics de los informes y dashboards de Salesforce?"
+    a: "Los informes consultan registros de Salesforce en vivo, ideales para listas y totales del día a día. CRM Analytics trabaja con datasets, así que maneja años de historial, datos de fuera de Salesforce y predicciones."
+  - q: "¿Cuándo elegirías un informe estándar?"
+    a: "Cuando se necesitan registros actuales, agrupaciones simples y ningún dato externo. Los informes no requieren otra licencia, y los datos de CRM Analytics son tan recientes como la última sincronización y ejecución de la receta."
 ---

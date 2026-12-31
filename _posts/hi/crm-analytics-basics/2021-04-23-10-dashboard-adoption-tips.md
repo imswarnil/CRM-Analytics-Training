@@ -5,6 +5,7 @@ lang: hi
 section: crm-analytics-basics
 number: 10
 slug: dashboard-adoption-tips
+icon: rocket
 permalink: /hi/crm-analytics-basics/dashboard-adoption-tips/
 video: "aPwndqsmaGk"
 start: 1504
@@ -16,4 +17,9 @@ moments:
     label: "इंटेलिजेंस और कोलैबोरेशन"
   - at: 1774
     label: "आगे कहाँ सीखें"
+questions:
+  - q: "आपका बनाया डैशबोर्ड कोई इस्तेमाल नहीं करता। आप क्या करेंगे?"
+    a: "यूज़र से पूछें कि उन्हें कौन सा फ़ैसला लेना होता है और जो काम का नहीं है उसे हटा दें। फिर डैशबोर्ड उस पेज पर लगाएँ जो वे पहले से खोलते हैं, और उसमें ऐसा एक्शन जोड़ें जो वे वहीं से कर सकें।"
+  - q: "Salesforce रिकॉर्ड पेज पर डैशबोर्ड कैसे दिखाते हैं?"
+    a: "Lightning App Builder में CRM Analytics डैशबोर्ड कंपोनेंट जोड़ें, डैशबोर्ड चुनें और फ़िल्टर लगाएँ ताकि मौजूदा रिकॉर्ड का डेटा दिखे।"
 ---

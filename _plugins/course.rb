@@ -23,6 +23,7 @@ module Course
       @courses = @langs.to_h { |l| [l, sections(l)] }
 
       @langs.each { |lang| build(lang) }
+      icons
       redirects
       sitemap
       llms
@@ -45,7 +46,7 @@ module Course
     def posts(lang)
       (@posts[lang] || []).to_h do |d|
         m = d.data
-        ["#{m["section"]}/#{m["slug"]}", [m.values_at("number", "video", "start", "end"), m["moments"].map { |x| x["at"] }]]
+        ["#{m["section"]}/#{m["slug"]}", [m.values_at("number", "icon", "video", "start", "end"), m["moments"].map { |x| x["at"] }, m["questions"].size]]
       end
     end
 
@@ -78,12 +79,14 @@ module Course
             "title" => m["title"], "description" => m["description"], "video" => m["video"],
             "start" => m["start"], "end" => m["end"], "seconds" => m["end"] - m["start"], "time" => clock(m["end"] - m["start"]),
             "uploaded" => doc.date.strftime("%F"), "section" => words["title"],
-            "moments" => m["moments"].map { |x| { "at" => x["at"] - m["start"], "time" => clock(x["at"] - m["start"]), "label" => x["label"] } }
+            "icon" => m["icon"], "label" => "#{i + 1}.#{m["number"]}", "questions" => m["questions"],
+            "dubbed" => s["videos"].any? { |v| v["id"] == m["video"] && (v["dubs"] || []).include?(lang) },
+            "moments" => moments(m)
           }
         end
         total = s["videos"].sum { |v| v["seconds"] }
         {
-          "slug" => s["slug"], "number" => i + 1, "url" => path, "title" => words["title"],
+          "slug" => s["slug"], "number" => i + 1, "icon" => s["icon"], "url" => path, "title" => words["title"],
           "description" => words["description"], "lessons" => lessons, "open" => lessons.any?,
           "minutes" => (total / 60.0).round,
           "videos" => s["videos"].map do |v|
@@ -93,22 +96,38 @@ module Course
       end
     end
 
+    # Key moments, with where each one stops, in seconds from the start of the lesson.
+    def moments(post)
+      length = post["end"] - post["start"]
+      list = post["moments"].map { |x| [x["at"] - post["start"], x["label"]] }
+      list.each_with_index.map do |(at, label), i|
+        stop = list[i + 1] ? list[i + 1][0] : length
+        { "at" => at, "end" => stop, "seconds" => stop - at, "time" => clock(at), "until" => clock(stop), "length" => clock(stop - at), "label" => label }
+      end
+    end
+
     def build(lang)
       t = @text[lang]
       list = @courses[lang]
       lessons = list.flat_map { |s| s["lessons"] }
       base = {
         "lang" => lang, "t" => t["ui"], "text_dir" => t["dir"], "locale" => t["locale"], "home_url" => home_url(lang),
-        "course_lessons" => lessons.size
+        "course_lessons" => lessons.size, "home" => t["home"], "academy_url" => "/#{lang}/academy/"
       }
       tracks = @data["tracks"].map do |tr|
         { "title" => t["home"]["tracks"][tr["id"]], "id" => tr["id"],
           "sections" => list.select { |s| s["number"].between?(tr["from"], tr["to"]) } }
       end
 
+      base["tracks"] = tracks
+
+      page("/#{lang}/academy/", base.merge(
+        "layout" => "academy", "title" => "#{t["home"]["academy_title"]} | #{t["ui"]["site"]}", "description" => t["home"]["academy_text"],
+        "noindex" => true, "alternates" => alternates { |l| "/#{l}/academy/" }
+      ))
+
       page(home_url(lang), base.merge(
-        "layout" => "home", "title" => t["home"]["title"], "description" => t["home"]["description"],
-        "home" => t["home"], "tracks" => tracks, "sections" => list, "first" => lessons.first,
+        "layout" => "home", "title" => t["home"]["title"], "description" => t["home"]["description"], "sections" => list, "first" => lessons.first,
         "alternates" => alternates { |l| home_url(l) }, "jsonld" => home_ld(lang, list, lessons)
       ))
 
@@ -116,9 +135,9 @@ module Course
       open_sections.each_with_index do |s, i|
         page(s["url"], base.merge(
           "layout" => "section", "title" => "#{s["title"]} | #{t["ui"]["site"]}", "description" => s["description"],
-          "section" => s, "next_section" => open_sections[i + 1], "home" => t["home"],
+          "section" => s, "next_section" => open_sections[i + 1],
           "alternates" => alternates { |l| "/#{l}/#{s["slug"]}/" }, "jsonld" => section_ld(lang, s),
-          "video_image" => s["videos"][0]["id"]
+          "image" => thumb(s["lessons"][0])
         ))
       end
 
@@ -127,10 +146,10 @@ module Course
         doc = @posts[lang].find { |d| d.data["section"] == s["slug"] && d.data["slug"] == l["slug"] }
         doc.data.merge!(base.merge(
           "layout" => "lesson", "title" => "#{l["title"]} | #{t["ui"]["site"]}", "description" => l["description"],
-          "lesson" => l, "section" => s, "open_sections" => open_sections, "home" => t["home"],
+          "lesson" => l, "section" => s,
           "previous_lesson" => i.positive? ? lessons[i - 1] : nil, "next_lesson" => lessons[i + 1],
           "alternates" => alternates { |x| "/#{x}/#{s["slug"]}/#{l["slug"]}/" },
-          "jsonld" => lesson_ld(lang, s, l), "video_image" => l["video"]
+          "jsonld" => lesson_ld(lang, s, l), "image" => thumb(l)
         ))
       end
 
@@ -143,7 +162,7 @@ module Course
     end
 
     def alternates
-      @langs.map { |l| { "lang" => l, "name" => @text[l]["name"], "dir" => @text[l]["dir"], "url" => yield(l) } }
+      @langs.map { |l| { "lang" => l, "name" => @text[l]["name"], "dir" => @text[l]["dir"], "glyph" => @text[l]["glyph"], "url" => yield(l) } }
     end
 
     def page(url, data)
@@ -189,15 +208,28 @@ module Course
       {
         "@type" => "VideoObject", "@id" => "#{@root}#{l["url"]}#video", "name" => l["title"],
         "description" => l["description"], "inLanguage" => "en", "uploadDate" => "#{l["uploaded"]}T00:00:00Z",
-        "duration" => iso(l["seconds"]), "thumbnailUrl" => ["https://i.ytimg.com/vi/#{l["video"]}/maxresdefault.jpg"],
+        "duration" => iso(l["seconds"]), "thumbnailUrl" => [@root + thumb(l), "https://i.ytimg.com/vi/#{l["video"]}/maxresdefault.jpg"],
         "embedUrl" => "https://www.youtube.com/embed/#{l["video"]}?start=#{l["start"]}&end=#{l["end"]}",
-        "url" => @root + l["url"], "isAccessibleForFree" => true, "creator" => channel,
-        "hasPart" => l["moments"].each_with_index.map do |m, i|
-          stop = l["moments"][i + 1] ? l["moments"][i + 1]["at"] : l["seconds"]
-          { "@type" => "Clip", "name" => m["label"], "startOffset" => m["at"], "endOffset" => stop,
+        "url" => @root + l["url"], "isAccessibleForFree" => true, "author" => channel, "creator" => channel,
+        "hasPart" => l["moments"].map do |m|
+          { "@type" => "Clip", "name" => m["label"], "startOffset" => m["at"], "endOffset" => m["end"],
             "url" => "#{@root}#{l["url"]}?t=#{m["at"]}" }
         end
       }
+    end
+
+    # Drawn by bin/thumbnails.
+    def thumb(l)
+      "/assets/img/lessons/#{l["slug"]}.png"
+    end
+
+    # Google's "Education Q&A": one flashcard per question.
+    def quiz(lang, l)
+      { "@type" => "Quiz", "name" => "#{@text[lang]["ui"]["interview"]}: #{l["title"]}", "inLanguage" => lang,
+        "about" => { "@type" => "Thing", "name" => "Salesforce CRM Analytics" }, "educationalLevel" => "beginner",
+        "hasPart" => l["questions"].map do |x|
+          { "@type" => "Question", "eduQuestionType" => "Flashcard", "text" => x["q"], "acceptedAnswer" => { "@type" => "Answer", "text" => x["a"] } }
+        end }
     end
 
     def item_list(lessons)
@@ -250,11 +282,20 @@ module Course
                           "description" => t["home"]["description"], "provider" => person },
           "mainEntity" => { "@id" => "#{url}#video" } },
         video(lang, l),
+        quiz(lang, l),
         crumbs([t["ui"]["home"], home_url(lang)], [s["title"], s["url"]], [l["title"], l["url"]])
       )
     end
 
     # --- Other files --------------------------------------------------------
+
+    # One file with every icon in _icons, so a page only names the ones it shows.
+    def icons
+      list = Dir[File.join(@site.source, "_icons", "*.svg")].sort.map do |f|
+        %(<symbol id="#{File.basename(f, ".svg")}" viewBox="0 0 24 24">#{File.read(f)}</symbol>)
+      end
+      raw("/assets/icons.svg", %(<svg xmlns="http://www.w3.org/2000/svg">#{list.join}</svg>))
+    end
 
     # /en/ is the home page, and /<section>/ is the English section.
     def redirects
@@ -275,7 +316,7 @@ module Course
         links << %(<xhtml:link rel="alternate" hreflang="x-default" href="#{@root}#{path.(@default)}"/>)
         @langs.map do |lang|
           l = slug && @courses[lang].flat_map { |s| s["lessons"] }.find { |x| x["slug"] == slug }
-          vid = l && "<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/#{l["video"]}/maxresdefault.jpg</video:thumbnail_loc>" \
+          vid = l && "<video:video><video:thumbnail_loc>#{@root}#{thumb(l)}</video:thumbnail_loc>" \
                      "<video:title>#{e.(l["title"])}</video:title><video:description>#{e.(l["description"])}</video:description>" \
                      "<video:player_loc>https://www.youtube.com/embed/#{l["video"]}?start=#{l["start"]}&amp;end=#{l["end"]}</video:player_loc>" \
                      "<video:duration>#{l["seconds"]}</video:duration></video:video>"
@@ -306,7 +347,8 @@ module Course
         "\n## #{s["number"]}. #{s["title"]}\n\n#{s["description"]}\n" + s["lessons"].map do |l|
           "\n### #{l["title"]}\n\n#{l["description"]}\n\nPage: #{@root}#{l["url"]}\n" \
           "Video: https://www.youtube.com/watch?v=#{l["video"]}&t=#{l["start"]}s (#{l["time"]})\nKey moments:\n" +
-            l["moments"].map { |m| "- #{m["time"]} #{m["label"]}" }.join("\n") + "\n"
+            l["moments"].map { |m| "- #{m["time"]} #{m["label"]}" }.join("\n") +
+            "\n\n#{t["ui"]["interview"]}:\n\n" + l["questions"].map { |x| "Q: #{x["q"]}\nA: #{x["a"]}" }.join("\n\n") + "\n"
         end.join
       end
       raw("/llms-full.txt", "#{head}#{faq}#{full.join}")

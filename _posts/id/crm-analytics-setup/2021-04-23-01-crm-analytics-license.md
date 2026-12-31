@@ -5,6 +5,7 @@ lang: id
 section: crm-analytics-setup
 number: 1
 slug: crm-analytics-license
+icon: badge-check
 permalink: /id/crm-analytics-setup/crm-analytics-license/
 video: "0UrasqsdHXU"
 start: 0
@@ -16,4 +17,9 @@ moments:
     label: "Pengguna berasal dari Salesforce"
   - at: 43
     label: "Berikan permission set license"
+questions:
+  - q: "Apa yang diperlukan pengguna untuk membuka CRM Analytics?"
+    a: "Pengguna Salesforce yang aktif, permission set license seperti CRM Analytics Plus, permission set dengan izin analitik, dan akses ke sebuah app."
+  - q: "Apa perbedaan permission set license dan permission set?"
+    a: "Lisensi membuat fitur tersedia bagi pengguna. Permission set menentukan apa yang boleh dilakukan dengan fitur itu. Pengguna perlu keduanya."
 ---

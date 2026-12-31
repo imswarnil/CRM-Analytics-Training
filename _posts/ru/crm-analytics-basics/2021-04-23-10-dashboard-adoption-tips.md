@@ -5,6 +5,7 @@ lang: ru
 section: crm-analytics-basics
 number: 10
 slug: dashboard-adoption-tips
+icon: rocket
 permalink: /ru/crm-analytics-basics/dashboard-adoption-tips/
 video: "aPwndqsmaGk"
 start: 1504
@@ -16,4 +17,9 @@ moments:
     label: "Интеллект и совместная работа"
   - at: 1774
     label: "Где узнать больше"
+questions:
+  - q: "Вашим дашбордом никто не пользуется. Что делать?"
+    a: "Спросите пользователей, какое решение им нужно принять, и уберите лишнее. Затем разместите дашборд на странице, где они уже работают, и добавьте действие, которое можно выполнить прямо из него."
+  - q: "Как показать дашборд на странице записи Salesforce?"
+    a: "Добавьте компонент дашборда CRM Analytics в Lightning App Builder, выберите дашборд и задайте фильтр, чтобы он показывал данные текущей записи."
 ---

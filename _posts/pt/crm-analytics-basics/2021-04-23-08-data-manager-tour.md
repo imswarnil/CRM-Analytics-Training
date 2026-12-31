@@ -5,6 +5,7 @@ lang: pt
 section: crm-analytics-basics
 number: 8
 slug: data-manager-tour
+icon: server-cog
 permalink: /pt/crm-analytics-basics/data-manager-tour/
 video: "aPwndqsmaGk"
 start: 1166
@@ -16,4 +17,9 @@ moments:
     label: "Dados conectados"
   - at: 1286
     label: "Adicione uma conexão"
+questions:
+  - q: "Um dataset não foi atualizado hoje de manhã. Onde você olha primeiro?"
+    a: "Abra o monitor de trabalhos no Data Manager. Encontre a sincronização, a receita ou o dataflow que falhou, leia o erro, corrija a causa e execute de novo."
+  - q: "Como você adiciona um campo novo do Salesforce a um dataset?"
+    a: "Confira se o usuário de integração consegue ler o campo. Adicione o campo ao objeto sincronizado, execute a sincronização, depois inclua o campo na receita e execute a receita."
 ---

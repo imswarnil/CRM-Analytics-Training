@@ -5,6 +5,7 @@ lang: pt
 section: crm-analytics-basics
 number: 4
 slug: datasets-recipes-dataflows
+icon: database
 permalink: /pt/crm-analytics-basics/datasets-recipes-dataflows/
 video: "aPwndqsmaGk"
 start: 662
@@ -16,4 +17,9 @@ moments:
     label: "Dataflows e receitas preparam os dados"
   - at: 761
     label: "Os datasets guardam os dados"
+questions:
+  - q: "Qual é a diferença entre um dataflow e uma receita?"
+    a: "Os dois preparam dados e criam datasets. Dataflows são a ferramenta mais antiga. Receitas são visuais e mostram uma prévia dos dados em cada etapa, então use receitas em trabalhos novos."
+  - q: "O que é a sincronização de dados e por que usar?"
+    a: "Ela copia objetos do Salesforce e dados externos para o CRM Analytics antes da execução das receitas. Várias receitas podem usar a mesma cópia, e a sincronização incremental traz só o que mudou."
 ---

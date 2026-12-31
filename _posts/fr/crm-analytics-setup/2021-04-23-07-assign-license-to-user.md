@@ -5,6 +5,7 @@ lang: fr
 section: crm-analytics-setup
 number: 7
 slug: assign-license-to-user
+icon: user-check
 permalink: /fr/crm-analytics-setup/assign-license-to-user/
 video: "0UrasqsdHXU"
 start: 442
@@ -16,4 +17,9 @@ moments:
     label: "Vérifier la licence"
   - at: 487
     label: "Vérifier l'ensemble d'autorisations"
+questions:
+  - q: "Un utilisateur a la licence mais ne voit pas un tableau de bord. Que vérifier ?"
+    a: "D'abord l'ensemble d'autorisations, puis si l'application est partagée avec lui, puis le prédicat de sécurité du jeu de données, qui peut masquer toutes les lignes."
+  - q: "Comment donner l'accès à 200 utilisateurs d'un coup ?"
+    a: "Ouvrez l'ensemble d'autorisations, choisissez Manage Assignments et sélectionnez plusieurs utilisateurs à la fois. Pour de plus longues listes, chargez les attributions avec Data Loader."
 ---

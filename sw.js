@@ -2,7 +2,7 @@
 ---
 // Pages: network first, saved copy when offline. Files in /assets: saved copy first.
 const CACHE = 'training-{{ site.time | date: "%s" }}'
-const SHELL = ['/', '/offline.html', '/assets/css/main.css?v={{ site.time | date: "%s" }}', '/assets/js/app.js?v={{ site.time | date: "%s" }}', '/assets/fonts/figtree.woff2', '/assets/img/icon.svg']
+const SHELL = ['/', '/offline.html', '/assets/css/main.css?v={{ site.time | date: "%s" }}', '/assets/js/app.js?v={{ site.time | date: "%s" }}', '/assets/fonts/figtree.woff2', '/assets/img/icon.svg', '/assets/icons.svg?v={{ site.time | date: "%s" }}']
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())))
 self.addEventListener('activate', e => e.waitUntil(

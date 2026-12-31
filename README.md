@@ -15,6 +15,7 @@ and cuts each long video into lessons of a few minutes, one question per lesson.
 
 - **34 sections** in learning order, from first terms to Einstein Discovery
 - **10 languages:** English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, Bahasa Indonesia
+- **Interview questions** with short answers for every lesson
 - **A player for lessons:** key moments, speed, wide view, automatic next lesson, progress kept in your browser
 - **Works offline:** installable, with pages saved for later (videos need a connection)
 - **No account**
@@ -52,6 +53,8 @@ bundle exec jekyll serve
 | `_data/text/<language>.yml` | Interface, home page and section titles |
 | `_data/ads.yml` | Ad units |
 | `_plugins/course.rb` | Home and section pages, JSON-LD, search, sitemap, `llms.txt` |
+| `_icons/` | [Lucide](https://lucide.dev) icons, built into one file |
+| `bin/thumbnails` | Draws the lesson pictures for search and link previews (needs `rsvg-convert` and the Figtree font) |
 | `_layouts`, `_includes`, `_sass`, `assets` | The pages |
 | `bin/translate` | Drafts missing translations with [LibreTranslate](https://libretranslate.com) |
 
@@ -67,6 +70,7 @@ lang: en
 section: crm-analytics-basics
 number: 2
 slug: what-is-crm-analytics
+icon: lightbulb
 permalink: /en/crm-analytics-basics/what-is-crm-analytics/
 video: aPwndqsmaGk
 start: 306
@@ -74,10 +78,13 @@ end: 515
 moments:
   - at: 311
     label: What the product is for
+questions:
+  - q: How is CRM Analytics different from Salesforce reports?
+    a: Reports query live records. CRM Analytics works on datasets.
 ---
 ```
 
-A section opens as soon as it has a lesson, and needs a `description` in each `_data/text` file.
+`icon` names a file in `_icons/`. Run `bin/thumbnails` to draw the picture. A section opens as soon as it has a lesson.
 Every language must have the same lessons, or the build stops and names what is missing. To draft the others:
 
 ```bash
@@ -88,8 +95,8 @@ A machine writes those drafts, so read them before you publish.
 
 ## Go further
 
-[CRM Analytics Academy](https://crmanalytics.imswarnil.com) has more advanced, hands-on lessons.
+[CRM Analytics Academy](https://crmanalytics.imswarnil.com) is planned as the next step, with advanced, hands-on projects. Until then its address leads here.
 
 ## Licence
 
-[MIT](LICENSE) for the code and lesson texts. The videos belong to their creators.
+[MIT](LICENSE) for the code and lesson texts. The Lucide icons are under the ISC licence. The videos belong to their creators.

@@ -5,6 +5,7 @@ lang: bn
 section: crm-analytics-basics
 number: 4
 slug: datasets-recipes-dataflows
+icon: database
 permalink: /bn/crm-analytics-basics/datasets-recipes-dataflows/
 video: "aPwndqsmaGk"
 start: 662
@@ -16,4 +17,9 @@ moments:
     label: "ডেটাফ্লো ও রেসিপি তা প্রস্তুত করে"
   - at: 761
     label: "ডেটাসেট তা জমা রাখে"
+questions:
+  - q: "ডেটাফ্লো ও রেসিপির মধ্যে পার্থক্য কী?"
+    a: "দুটোই ডেটা প্রস্তুত করে ও ডেটাসেট বানায়। ডেটাফ্লো পুরোনো টুল। রেসিপি ভিজ্যুয়াল এবং প্রতিটি ধাপে ডেটার প্রিভিউ দেখায়, তাই নতুন কাজে রেসিপি ব্যবহার করুন।"
+  - q: "ডেটা সিঙ্ক কী এবং কেন ব্যবহার করবেন?"
+    a: "রেসিপি চলার আগে ডেটা সিঙ্ক Salesforce অবজেক্ট ও বাইরের ডেটা CRM Analytics-এ কপি করে। একই কপি অনেক রেসিপি ব্যবহার করতে পারে, আর ইনক্রিমেন্টাল সিঙ্ক শুধু বদলানো ডেটা আনে।"
 ---

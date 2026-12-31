@@ -5,6 +5,7 @@ lang: bn
 section: crm-analytics-basics
 number: 9
 slug: einstein-discovery-story
+icon: book-open
 permalink: /bn/crm-analytics-basics/einstein-discovery-story/
 video: "aPwndqsmaGk"
 start: 1362
@@ -16,4 +17,9 @@ moments:
     label: "what-if প্রেডিকশন করে দেখুন"
   - at: 1457
     label: "মডেলের মান যাচাই করুন"
+questions:
+  - q: "R² থেকে মডেল সম্পর্কে কী জানা যায়?"
+    a: "কোনো সংখ্যার পরিবর্তনের কতটা মডেল ব্যাখ্যা করতে পারে, ০ থেকে ১ পর্যন্ত। বেশি হলে ভালো, তবে ১-এর খুব কাছে হলে বুঝতে হবে কোনো ফিল্ড হয়তো আগেই উত্তর বলে দিচ্ছে।"
+  - q: "ডেটা লিকেজ কী?"
+    a: "এমন ফিল্ড ব্যবহার করা যা ফলাফল জানার পরেই পূরণ হয়, যেমন ডিল হারানোর কারণ। পরীক্ষায় মডেলকে নির্ভুল মনে হয়, কিন্তু নতুন রেকর্ডে ব্যর্থ হয়, তাই ফিল্ডটি বাদ দিন।"
 ---

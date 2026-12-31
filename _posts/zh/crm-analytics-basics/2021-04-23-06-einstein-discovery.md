@@ -5,6 +5,7 @@ lang: zh
 section: crm-analytics-basics
 number: 6
 slug: einstein-discovery
+icon: sparkles
 permalink: /zh/crm-analytics-basics/einstein-discovery/
 video: "aPwndqsmaGk"
 start: 861
@@ -16,4 +17,9 @@ moments:
     label: "将模型部署为预测"
   - at: 939
     label: "标准报表中的洞察"
+questions:
+  - q: "故事和预测有什么区别？"
+    a: "故事解释过去的数据中是什么影响了结果。部署后的模型利用这些规律为新记录打分，并显示每个分数的主要原因。"
+  - q: "Einstein Discovery 可以预测哪些类型的结果？"
+    a: "可以是一个数字，例如交易金额；可以是两种结果之一，例如赢单或丢单；也可以是多个类别中的一个。"
 ---

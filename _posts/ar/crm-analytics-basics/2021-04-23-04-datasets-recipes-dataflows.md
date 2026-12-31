@@ -5,6 +5,7 @@ lang: ar
 section: crm-analytics-basics
 number: 4
 slug: datasets-recipes-dataflows
+icon: database
 permalink: /ar/crm-analytics-basics/datasets-recipes-dataflows/
 video: "aPwndqsmaGk"
 start: 662
@@ -16,4 +17,9 @@ moments:
     label: "التدفقات والوصفات تحضّرها"
   - at: 761
     label: "مجموعات البيانات تخزّنها"
+questions:
+  - q: "ما الفرق بين تدفق البيانات (dataflow) والوصفة (recipe)؟"
+    a: "كلاهما يحضّر البيانات وينشئ مجموعات بيانات. تدفقات البيانات هي الأداة الأقدم. أما الوصفات فمرئية وتعرض معاينة للبيانات في كل خطوة، فاستخدمها للأعمال الجديدة."
+  - q: "ما هي مزامنة البيانات ولماذا نستخدمها؟"
+    a: "تنسخ المزامنة كائنات Salesforce والبيانات الخارجية إلى CRM Analytics قبل تشغيل الوصفات. يمكن لعدة وصفات أن تشترك في النسخة نفسها، والمزامنة التزايدية تجلب ما تغيّر فقط."
 ---

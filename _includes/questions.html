@@ -1,0 +1,2 @@
+{% for x in include.list %}<details class="question"><summary>{% include icon.html name="circle-help" %}<h3>{{ x.q }}</h3>{% include icon.html name="chevron-down" %}</summary><p>{{ x.a }}</p></details>
+{% endfor %}

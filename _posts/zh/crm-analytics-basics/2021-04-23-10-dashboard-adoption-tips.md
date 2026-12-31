@@ -5,6 +5,7 @@ lang: zh
 section: crm-analytics-basics
 number: 10
 slug: dashboard-adoption-tips
+icon: rocket
 permalink: /zh/crm-analytics-basics/dashboard-adoption-tips/
 video: "aPwndqsmaGk"
 start: 1504
@@ -16,4 +17,9 @@ moments:
     label: "智能与协作"
   - at: 1774
     label: "去哪里继续学习"
+questions:
+  - q: "您做的仪表板没人用，怎么办？"
+    a: "问问用户需要做什么决定，去掉没有帮助的内容。然后把仪表板放到他们平时就在用的页面上，并加入可以直接执行的操作。"
+  - q: "如何在 Salesforce 记录页面上显示仪表板？"
+    a: "在 Lightning App Builder 中添加 CRM Analytics 仪表板组件，选择仪表板，并设置筛选器，让它显示当前记录的数据。"
 ---

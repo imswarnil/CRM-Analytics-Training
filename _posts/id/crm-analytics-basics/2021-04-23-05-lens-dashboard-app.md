@@ -5,6 +5,7 @@ lang: id
 section: crm-analytics-basics
 number: 5
 slug: lens-dashboard-app
+icon: layers
 permalink: /id/crm-analytics-basics/lens-dashboard-app/
 video: "aPwndqsmaGk"
 start: 791
@@ -16,4 +17,9 @@ moments:
     label: "Gabungkan tampilan di dashboard"
   - at: 824
     label: "Atur akses dengan app"
+questions:
+  - q: "Apa perbedaan lens dan dashboard?"
+    a: "Lens menjelajahi satu dataset sebagai satu chart atau tabel. Dashboard menggabungkan banyak chart, angka, dan filter untuk sekelompok pengguna."
+  - q: "Bagaimana mengatur siapa yang bisa membuka dashboard?"
+    a: "Bagikan app tempat dashboard itu berada dengan akses Viewer, Editor, atau Manager. Row-level security di dataset lalu menentukan baris yang dilihat tiap orang."
 ---

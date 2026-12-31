@@ -5,6 +5,7 @@ lang: hi
 section: crm-analytics-basics
 number: 8
 slug: data-manager-tour
+icon: server-cog
 permalink: /hi/crm-analytics-basics/data-manager-tour/
 video: "aPwndqsmaGk"
 start: 1166
@@ -16,4 +17,9 @@ moments:
     label: "कनेक्टेड डेटा"
   - at: 1286
     label: "कनेक्शन जोड़ें"
+questions:
+  - q: "आज सुबह एक डेटासेट अपडेट नहीं हुआ। सबसे पहले कहाँ देखेंगे?"
+    a: "Data Manager में जॉब मॉनिटर खोलें। जो सिंक, रेसिपी या डेटाफ़्लो फ़ेल हुआ उसे ढूँढें, एरर पढ़ें, वजह ठीक करें और दोबारा चलाएँ।"
+  - q: "डेटासेट में नया Salesforce फ़ील्ड कैसे जोड़ते हैं?"
+    a: "जाँचें कि Integration User उस फ़ील्ड को पढ़ सकता है। फ़ील्ड को सिंक वाले ऑब्जेक्ट में जोड़ें, डेटा सिंक चलाएँ, फिर उसे रेसिपी में जोड़कर रेसिपी चलाएँ।"
 ---

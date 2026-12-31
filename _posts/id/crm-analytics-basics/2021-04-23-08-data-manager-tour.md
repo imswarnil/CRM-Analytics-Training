@@ -5,6 +5,7 @@ lang: id
 section: crm-analytics-basics
 number: 8
 slug: data-manager-tour
+icon: server-cog
 permalink: /id/crm-analytics-basics/data-manager-tour/
 video: "aPwndqsmaGk"
 start: 1166
@@ -16,4 +17,9 @@ moments:
     label: "Data terhubung"
   - at: 1286
     label: "Tambahkan koneksi"
+questions:
+  - q: "Sebuah dataset tidak diperbarui pagi ini. Apa yang diperiksa dulu?"
+    a: "Buka monitor job di Data Manager. Temukan sync, recipe, atau dataflow yang gagal, baca error-nya, perbaiki penyebabnya, dan jalankan lagi."
+  - q: "Bagaimana menambahkan field Salesforce baru ke dataset?"
+    a: "Pastikan Integration User bisa membaca field itu. Tambahkan ke objek yang disinkronkan, jalankan data sync, lalu tambahkan field di recipe dan jalankan recipe."
 ---

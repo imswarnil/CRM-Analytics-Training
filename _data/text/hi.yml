@@ -1,8 +1,10 @@
 name: हिन्दी
 locale: hi_IN
 dir: ltr
+glyph: अ
 
 ui:
+  dubbed: "इस वीडियो में हिन्दी ऑडियो है: प्लेयर का गियर खोलें और ऑडियो ट्रैक चुनें।"
   site: CRM Analytics Training
   skip: सीधे कंटेंट पर जाएँ
   search: खोजें
@@ -51,32 +53,48 @@ ui:
   privacy: प्राइवेसी
   made_by: "साइट बनाई है:"
   faq: सवाल और जवाब
+  interview: "इंटरव्यू के सवाल"
+  about_video: "इस वीडियो के बारे में"
+  loading: "वीडियो लोड हो रहा है"
+  coming_soon: "जल्द आ रहा है"
+  mission: "ताकि ये फ़्री वीडियो ज़्यादा लोगों तक पहुँचें।"
 
 home:
-  title: "फ़्री Salesforce CRM Analytics ट्रेनिंग: वीडियो कोर्स"
-  description: "Salesforce CRM Analytics फ़्री में सीखें। 34 सेक्शन में छोटे वीडियो: डेटासेट, रेसिपी, डैशबोर्ड, बाइंडिंग, SAQL और Einstein Discovery। साइन-अप नहीं।"
+  title: "फ़्री CRM Analytics ट्रेनिंग: Salesforce CRM Analytics सीखें"
+  description: "छोटे वीडियो में फ़्री CRM Analytics ट्रेनिंग। Salesforce CRM Analytics (CRMA, पहले Tableau CRM और Einstein Analytics) सीखें, पहले डेटासेट से SAQL तक।"
   h1: फ़्री Salesforce CRM Analytics ट्रेनिंग
-  lead: छोटे वीडियो लेसन से CRM Analytics (पुराना नाम Tableau CRM और Einstein Analytics) सीखें। टॉपिक चुनें और प्ले दबाएँ। अकाउंट की ज़रूरत नहीं।
+  lead: "छोटे वीडियो लेसन से Salesforce CRM Analytics (CRMA) सीखें, जिसका नाम पहले Tableau CRM और Einstein Analytics था। टॉपिक चुनें और प्ले दबाएँ। अकाउंट की ज़रूरत नहीं।"
   contents: कोर्स की सूची
-  contents_lead: 34 सेक्शन, सीखने के क्रम में। पहले दो अभी खोलें। बाकी के लेसन तैयार होने तक वे YouTube पर चलेंगे।
+  contents_lead: "हर सेक्शन में एक टॉपिक है और हर लेसन एक सवाल का जवाब देता है। सेक्शन 1 और 2 इंटरव्यू के सवालों के साथ तैयार हैं। बाकी अभी YouTube पर चलते हैं।"
   tracks:
     start: यहाँ से शुरू करें
     data: डेटा एक्सपर्ट
     design: डैशबोर्ड डिज़ाइनर
     ai: Einstein Discovery
-  academy_title: आगे सीखना है? CRM Analytics Academy से जुड़ें
-  academy_text: हैंड्स-ऑन लेसन, सैंपल डेटा और पूरे प्रोजेक्ट के साथ आगे बढ़ें। यह भी फ़्री है।
-  academy_cta: Academy पर जाएँ
+  academy_title: CRM Analytics Academy
+  academy_text: "इस कोर्स के बाद का अगला कदम: एडवांस्ड, हैंड्स-ऑन प्रोजेक्ट। इसे बाद में बनाने की योजना है।"
+  academy_cta: "देखें क्या आने वाला है"
   credit_title: ये वीडियो किसने बनाए
   credit_text: ये वीडियो YouTube चैनल Salesforce Releases के हैं और इन्हें Ziad Fayad ने पेश किया है। यह साइट इन्हें छोटे लेसन में बाँटती है और Salesforce से जुड़ी नहीं है।
+  how_title: "यह कैसे काम करता है"
+  how_text: "प्ले दबाएँ और सिर्फ़ अपने काम का हिस्सा देखें। सीधे किसी ज़रूरी हिस्से पर जाएँ, फिर इंटरव्यू के सवालों से खुद को परखें।"
+  about_title: "यह साइट किसने बनाई"
+  about_text: "मैं Swarnil हूँ। मैंने यह साइट इसलिए बनाई ताकि ये फ़्री वीडियो ज़्यादा लोगों को मिलें। मेरे अपने लेख और प्रोजेक्ट imswarnil.com पर हैं।"
+  about_cta: "imswarnil.com पर जाएँ"
+  built: "Jekyll से बनी और GitHub Pages पर होस्ट की गई"
+  people_title: "इनसे भी सीखें"
+  people:
+    blogger: "Rikke Hovgaard का ब्लॉग, जिसमें CRM Analytics और Einstein Discovery पर सैकड़ों लेख हैं।"
+    play: "Pete Lyons YouTube पर CRM Analytics और SAQL स्टेप-बाय-स्टेप दिखाते हैं।"
+    tossell: "Mark Tossell का ब्लॉग, जिसमें खुद से सीखे एक एनालिटिक्स इंजीनियर के आइडिया हैं।"
   privacy_text: इस साइट पर कोई अकाउंट नहीं है। आपकी प्रोग्रेस आपके ब्राउज़र में ही रहती है। Google AdSense विज्ञापन दिखाता है और कुकी इस्तेमाल कर सकता है। YouTube तभी लोड होता है जब आप प्ले दबाते हैं।
   faq:
     - q: क्या यह CRM Analytics ट्रेनिंग फ़्री है?
       a: हाँ। हर लेसन फ़्री है और साइन-अप नहीं करना पड़ता। साइट का खर्च विज्ञापनों से चलता है।
     - q: Salesforce CRM Analytics क्या है?
       a: CRM Analytics, Salesforce के अंदर का एनालिटिक्स प्लेटफ़ॉर्म है। यह डेटा को तेज़ डेटासेट में रखता है, इंटरैक्टिव डैशबोर्ड में दिखाता है और Einstein Discovery से प्रेडिक्शन जोड़ता है।
-    - q: क्या CRM Analytics, Tableau CRM और Einstein Analytics एक ही हैं?
-      a: हाँ। शुरुआत में इसका नाम Wave Analytics था, फिर Einstein Analytics, फिर Tableau CRM और अब CRM Analytics है। वीडियो 2021 के हैं, इसलिए उनमें Tableau CRM कहा गया है।
+    - q: "क्या यह Tableau CRM ट्रेनिंग और Einstein Analytics ट्रेनिंग भी है?"
+      a: "हाँ। ये एक ही प्रोडक्ट के पुराने नाम हैं। शुरुआत में इसका नाम Wave Analytics था, फिर Einstein Analytics, फिर Tableau CRM और अब CRM Analytics, यानी छोटे में CRMA। वीडियो 2021 के हैं, इसलिए उनमें Tableau CRM कहा गया है।"
     - q: क्या प्रैक्टिस के लिए Salesforce लाइसेंस चाहिए?
       a: नहीं। फ़्री Developer Edition ऑर्ग के लिए साइन-अप करें, जिसमें CRM Analytics शामिल है। पहले लेसन में तरीका दिखाया गया है।
     - q: क्या कोडिंग आनी चाहिए?
@@ -87,35 +105,35 @@ home:
 sections:
   crm-analytics-basics: { title: CRM Analytics की बेसिक बातें, description: "सबसे पहले ज़रूरी शब्द और लेयर: डेटासेट, रेसिपी, लेंस, डैशबोर्ड, ऐप और Einstein Discovery, साथ में प्रोडक्ट का टूर।" }
   crm-analytics-setup: { title: CRM Analytics सेटअप, description: "यूज़र को सही लाइसेंस और परमिशन दें, दो खास यूज़र को समझें और बनाना शुरू करने से पहले सेटिंग जाँचें।" }
-  creating-datasets: { title: डेटासेट बनाना }
-  lens-and-explorations: { title: लेंस और एक्सप्लोरेशन }
-  designing-dashboards: { title: डैशबोर्ड डिज़ाइन करना }
-  collaboration: { title: मिलकर काम करना (कोलैबोरेशन) }
-  compare-tables: { title: कंपेयर टेबल }
-  dashboard-actions: { title: डैशबोर्ड एक्शन }
-  layouts-mobile-app: { title: लेआउट और मोबाइल ऐप }
-  embedding-dashboards: { title: डैशबोर्ड एम्बेड करना }
-  connect-data-sources: { title: डेटा सोर्स कनेक्ट करना }
-  dashboard-pages: { title: डैशबोर्ड पेज }
-  custom-maps-geojson: { title: GeoJSON से कस्टम मैप }
-  analytics-apps: { title: एनालिटिक्स ऐप }
-  technical-terms: { title: टेक्निकल शब्द }
-  data-sync: { title: डेटा सिंक }
-  recipes-data-prep: { title: डेटा तैयार करने के लिए रेसिपी }
-  dataflow-editor: { title: डेटाफ़्लो एडिटर }
-  multi-value-lookup: { title: मल्टी-वैल्यू लुकअप }
-  dataset-fields-xmd: { title: डेटासेट फ़ील्ड और XMD }
-  dataset-security: { title: डेटासेट सिक्योरिटी }
-  migration-encryption-sdk: { title: "माइग्रेशन, एन्क्रिप्शन और SDK" }
-  project-best-practices: { title: प्रोजेक्ट की बेस्ट प्रैक्टिस }
-  bindings: { title: बाइंडिंग }
-  saql: { title: SAQL क्वेरी }
-  performance-tips: { title: परफ़ॉर्मेंस टिप्स }
-  einstein-prediction-builder: { title: Einstein Prediction Builder सीखें }
-  einstein-discovery-intro: { title: Einstein Discovery का परिचय }
-  einstein-discovery-stories: { title: Einstein Discovery स्टोरी }
-  deploy-predictions: { title: प्रेडिक्शन डिप्लॉय करना }
-  model-manager: { title: Model Manager से मॉडल सँभालना }
-  advanced-einstein-discovery: { title: एडवांस्ड Einstein Discovery }
-  story-statistics: { title: स्टोरी के पीछे के आँकड़े }
-  einstein-discovery-reports: { title: रिपोर्ट के लिए Einstein Discovery }
+  creating-datasets: { title: डेटासेट बनाना, description: "Salesforce डेटा और CSV फ़ाइल से डेटासेट बनाएँ और सही ग्रेन चुनें।" }
+  lens-and-explorations: { title: लेंस और एक्सप्लोरेशन, description: "चार्ट, टेबल और फ़िल्टर से डेटासेट से सवाल पूछें।" }
+  designing-dashboards: { title: डैशबोर्ड डिज़ाइन करना, description: "लेआउट की योजना बनाएँ, चार्ट और फ़िल्टर जोड़ें और उन्हें आपस में जोड़कर चलाएँ।" }
+  collaboration: { title: मिलकर काम करना (कोलैबोरेशन), description: "शेयर करें, कमेंट करें, सब्सक्राइब करें और नंबर बदलने पर अलर्ट पाएँ।" }
+  compare-tables: { title: कंपेयर टेबल, description: "कॉलम की साथ-साथ तुलना करें और अपने फ़ॉर्मूला जोड़ें।" }
+  dashboard-actions: { title: डैशबोर्ड एक्शन, description: "यूज़र को चार्ट या टेबल से ही रिकॉर्ड खोलने या अपडेट करने दें।" }
+  layouts-mobile-app: { title: लेआउट और मोबाइल ऐप, description: "एक ही डैशबोर्ड को डेस्कटॉप और फ़ोन के लिए अलग लेआउट दें।" }
+  embedding-dashboards: { title: डैशबोर्ड एम्बेड करना, description: "डैशबोर्ड को Salesforce पेज पर लगाएँ, खुले रिकॉर्ड के हिसाब से फ़िल्टर करके।" }
+  connect-data-sources: { title: डेटा सोर्स कनेक्ट करना, description: "दूसरे क्लाउड, डेटाबेस और ऑर्ग से डेटा लाएँ।" }
+  dashboard-pages: { title: डैशबोर्ड पेज, description: "बड़े डैशबोर्ड को ऐसे पेज में बाँटें जिनके फ़िल्टर साझा हों।" }
+  custom-maps-geojson: { title: GeoJSON से कस्टम मैप, description: "मैप पर अपने इलाके बनाएँ, जैसे सेल्स टेरिटरी।" }
+  analytics-apps: { title: एनालिटिक्स ऐप, description: "टेम्पलेट से तैयार ऐप बनाएँ और उन्हें अपने हिसाब से बदलें।" }
+  technical-terms: { title: टेक्निकल शब्द, description: "डेटा वाले सेक्शन से पहले जानने लायक टेक्निकल शब्द।" }
+  data-sync: { title: डेटा सिंक, description: "डेटा की कॉपी शेड्यूल करें और सिर्फ़ बदला हुआ डेटा सिंक करें।" }
+  recipes-data-prep: { title: डेटा तैयार करने के लिए रेसिपी, description: "बिना कोड के डेटा जोड़ें, साफ़ करें, ग्रुप करें और सही रूप दें।" }
+  dataflow-editor: { title: डेटाफ़्लो एडिटर, description: "वह पुराना डेटा टूल पढ़ना और बदलना सीखें जो कई ऑर्ग में अब भी चलता है।" }
+  multi-value-lookup: { title: मल्टी-वैल्यू लुकअप, description: "जब एक रो कई रिकॉर्ड से मेल खाए, तब उन्हें जोड़ना सीखें।" }
+  dataset-fields-xmd: { title: डेटासेट फ़ील्ड और XMD, description: "पूरे डेटासेट के फ़ील्ड के नाम, फ़ॉर्मेट और रंग बदलें।" }
+  dataset-security: { title: डेटासेट सिक्योरिटी, description: "तय करें कि हर यूज़र को कौन सी रो दिखें।" }
+  migration-encryption-sdk: { title: "माइग्रेशन, एन्क्रिप्शन और SDK", description: "एसेट एक ऑर्ग से दूसरे में ले जाएँ, डेटा सुरक्षित रखें और SDK इस्तेमाल करें।" }
+  project-best-practices: { title: प्रोजेक्ट की बेस्ट प्रैक्टिस, description: "प्रोजेक्ट की योजना बनाएँ, ज़रूरतें इकट्ठा करें और यूज़र का भरोसा जीतें।" }
+  bindings: { title: बाइंडिंग, description: "सेलेक्शन और रिज़ल्ट से एक चार्ट के ज़रिए दूसरा चार्ट बदलें।" }
+  saql: { title: SAQL क्वेरी, description: "जो चार्ट क्लिक से नहीं बनता, उसके लिए क्वेरी लिखें।" }
+  performance-tips: { title: परफ़ॉर्मेंस टिप्स, description: "पता करें कि डैशबोर्ड धीमा क्यों है और उसे तेज़ बनाएँ।" }
+  einstein-prediction-builder: { title: Einstein Prediction Builder सीखें, description: "Salesforce ऑब्जेक्ट के फ़ील्ड का प्रेडिक्शन सिर्फ़ क्लिक से करें।" }
+  einstein-discovery-intro: { title: Einstein Discovery का परिचय, description: "Einstein Discovery के पीछे के आइडिया और उसके इस्तेमाल।" }
+  einstein-discovery-stories: { title: Einstein Discovery स्टोरी, description: "स्टोरी बनाएँ, उसकी इनसाइट पढ़ें और डेटा बेहतर करें।" }
+  deploy-predictions: { title: प्रेडिक्शन डिप्लॉय करना, description: "Salesforce रिकॉर्ड पर यूज़र को प्रेडिक्शन दिखाएँ।" }
+  model-manager: { title: Model Manager से मॉडल सँभालना, description: "अपने मॉडल की सटीकता पर नज़र रखें और उन्हें रिफ़्रेश करें।" }
+  advanced-einstein-discovery: { title: एडवांस्ड Einstein Discovery, description: "मॉडल ट्यून करें और मुश्किल डेटा सँभालें।" }
+  story-statistics: { title: स्टोरी के पीछे के आँकड़े, description: "स्टोरी के पीछे के नंबरों का असली मतलब समझें।" }
+  einstein-discovery-reports: { title: रिपोर्ट के लिए Einstein Discovery, description: "स्टैंडर्ड Salesforce रिपोर्ट से झटपट इनसाइट पाएँ।" }

@@ -5,6 +5,7 @@ lang: ru
 section: crm-analytics-setup
 number: 2
 slug: crm-analytics-permissions
+icon: shield-check
 permalink: /ru/crm-analytics-setup/crm-analytics-permissions/
 video: "0UrasqsdHXU"
 start: 72
@@ -16,4 +17,9 @@ moments:
     label: "Manage Analytics - разрешение администратора"
   - at: 106
     label: "Наборы поменьше для других ролей"
+questions:
+  - q: "В чём разница между Manage Analytics и Use Analytics?"
+    a: "Manage Analytics предназначено для администраторов и включает задания с данными и настройки. Use Analytics позволяет открывать то, чем с пользователем поделились."
+  - q: "Как настроить доступ для зрителей, разработчиков дашбордов и администраторов?"
+    a: "Создайте по набору разрешений на каждую роль. Зрители пользуются аналитикой, разработчики ещё создают приложения и дашборды, администраторы управляют всем. Давайте каждому только нужный набор."
 ---
