@@ -9,8 +9,8 @@ slug: how-to-upload-a-csv-file
 icon: file-up
 permalink: "/ru/datasets/how-to-upload-a-csv-file/"
 video: "-0mp2mUjyVI"
-start: 398
-end: 699
+start: 398.4
+end: 702.2
 moments:
 - at: 398
   label: Пример файла

@@ -9,12 +9,12 @@ slug: how-widgets-and-queries-work
 icon: layers
 permalink: "/fr/technical-terms/how-widgets-and-queries-work/"
 video: gIba679YfL0
-start: 319
-end: 434
+start: 323.5
+end: 437.7
 moments:
-- at: 319
+- at: 323
   label: Ce qu'il y a derrière un graphique
-- at: 334
+- at: 341
   label: Widget et step
 - at: 374
   label: Aller au jeu de données et revenir

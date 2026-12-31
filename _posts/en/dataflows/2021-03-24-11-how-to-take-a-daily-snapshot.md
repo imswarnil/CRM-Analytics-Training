@@ -1,41 +1,41 @@
 ---
-title: "Snapshot a dataset every day with a dataflow"
-description: "Salesforce shows only today's values. Use a separate scheduled dataflow that appends the daily dataset to a trended one, so you can report on history."
+title: Snapshot a dataset every day with a dataflow
+description: Salesforce shows only today's values. Use a separate scheduled dataflow that appends the daily dataset to a trended one, so you can report on history.
 lang: en
 section: dataflows
 number: 11
 slug: how-to-take-a-daily-snapshot
-nav: "Daily dataset snapshots"
+nav: Daily dataset snapshots
 icon: camera
-permalink: /en/dataflows/how-to-take-a-daily-snapshot/
-video: "RMf50gmKnng"
-start: 579
-end: 926
+permalink: "/en/dataflows/how-to-take-a-daily-snapshot/"
+video: RMf50gmKnng
+start: 579.1
+end: 926.1
 moments:
-  - at: 579
-    label: "The idea and the easier option"
-  - at: 624
-    label: "Why use a separate dataflow"
-  - at: 667
-    label: "First run: copy the dataset once"
-  - at: 771
-    label: "Load the trended dataset"
-  - at: 799
-    label: "Append today's rows to the history"
-  - at: 839
-    label: "Update, schedule, do not run"
-  - at: 909
-    label: "The snapshot template app"
+- at: 579
+  label: The idea and the easier option
+- at: 624
+  label: Why use a separate dataflow
+- at: 667
+  label: 'First run: copy the dataset once'
+- at: 771
+  label: Load the trended dataset
+- at: 799
+  label: Append today's rows to the history
+- at: 839
+  label: Update, schedule, do not run
+- at: 909
+  label: The snapshot template app
 questions:
-  - q: "How would you show how the pipeline looked on the first day of each month?"
-    a: "Save a snapshot of the pipeline on a schedule, with the date on every row, and append it to a history dataset. Then group the chart by snapshot date."
-  - q: "Why should a snapshot dataflow be separate from the main one?"
-    a: "The main dataflow may run many times a day, and each run would add another copy. A separate one runs only as often as you want a snapshot."
-  - q: "What risk do you watch with daily snapshots?"
-    a: "Row count. A dataset of 100,000 rows saved daily becomes more than 36 million rows in a year. Keep only the fields and rows you need, or save weekly."
+- q: How would you show how the pipeline looked on the first day of each month?
+  a: Save a snapshot of the pipeline on a schedule, with the date on every row, and append it to a history dataset. Then group the chart by snapshot date.
+- q: Why should a snapshot dataflow be separate from the main one?
+  a: The main dataflow may run many times a day, and each run would add another copy. A separate one runs only as often as you want a snapshot.
+- q: What risk do you watch with daily snapshots?
+  a: Row count. A dataset of 100,000 rows saved daily becomes more than 36 million rows in a year. Keep only the fields and rows you need, or save weekly.
 links:
-  - title: "Salesforce Ben: dataflow transformations overview"
-    url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
+- title: 'Salesforce Ben: dataflow transformations overview'
+  url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
 ---
 A dataset is replaced on every run, so yesterday is gone. To see a trend, you must save a copy each day.
 

@@ -9,8 +9,8 @@ slug: ways-to-load-data
 icon: waypoints
 permalink: "/es/datasets/ways-to-load-data/"
 video: "-0mp2mUjyVI"
-start: 114
-end: 397
+start: 114.4
+end: 397.6
 moments:
 - at: 114
   label: El panorama completo de los datos

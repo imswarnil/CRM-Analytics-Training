@@ -9,8 +9,8 @@ nav: التصفية حسب السجل
 icon: funnel
 permalink: "/ar/embed-dashboards/how-to-filter-by-record/"
 video: keuwXKOcp1g
-start: 261
-end: 436
+start: 261.2
+end: 436.2
 moments:
 - at: 261
   label: اعرض هذا الحساب فقط

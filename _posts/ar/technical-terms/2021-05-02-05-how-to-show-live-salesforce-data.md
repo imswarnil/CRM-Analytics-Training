@@ -9,10 +9,10 @@ slug: how-to-show-live-salesforce-data
 icon: zap
 permalink: "/ar/technical-terms/how-to-show-live-salesforce-data/"
 video: gIba679YfL0
-start: 434
-end: 506
+start: 437.6
+end: 506.2
 moments:
-- at: 441
+- at: 437
   label: لماذا قد تكون أرقام مجموعة البيانات قديمة
 - at: 456
   label: استعلم من Salesforce مباشرة

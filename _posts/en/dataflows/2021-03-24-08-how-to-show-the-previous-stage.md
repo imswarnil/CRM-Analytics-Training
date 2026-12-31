@@ -1,57 +1,57 @@
 ---
-title: "Show previous stage and amount change"
-description: "Build three computeRelative fields: the previous stage, an up or down status, and the percent change in amount. Then register the dataset and run it."
+title: Show previous stage and amount change
+description: 'Build three computeRelative fields: the previous stage, an up or down status, and the percent change in amount. Then register the dataset and run it.'
 lang: en
 section: dataflows
 number: 8
 slug: how-to-show-the-previous-stage
-nav: "Previous stage and change"
+nav: Previous stage and change
 icon: trending-up
-permalink: /en/dataflows/how-to-show-the-previous-stage/
-video: "fiVVRLc58Yw"
-start: 1515
-end: 1776
+permalink: "/en/dataflows/how-to-show-the-previous-stage/"
+video: fiVVRLc58Yw
+start: 1514.8
+end: 1776.6
 moments:
-  - at: 1518
-    label: "Previous stage from a source field"
-  - at: 1587
-    label: "Up, down or no change with SAQL"
-  - at: 1613
-    label: "Add an arrow icon to the text"
-  - at: 1662
-    label: "Percent change in amount"
-  - at: 1715
-    label: "Register the dataset and run"
+- at: 1514
+  label: Previous stage from a source field
+- at: 1587
+  label: Up, down or no change with SAQL
+- at: 1613
+  label: Add an arrow icon to the text
+- at: 1662
+  label: Percent change in amount
+- at: 1715
+  label: Register the dataset and run
 questions:
-  - q: "When do you use a source field and when a SAQL expression in computeRelative?"
-    a: "Use a source field to copy one value from another row. Use a SAQL expression when you compare or calculate, for example current(Amount) minus previous(Amount)."
-  - q: "How do you write percent change from the previous row?"
-    a: "(current(Amount) - previous(Amount)) / previous(Amount) * 100. Set a default for the first row, which has no previous amount."
+- q: When do you use a source field and when a SAQL expression in computeRelative?
+  a: Use a source field to copy one value from another row. Use a SAQL expression when you compare or calculate, for example current(Amount) minus previous(Amount).
+- q: How do you write percent change from the previous row?
+  a: "(current(Amount) - previous(Amount)) / previous(Amount) * 100. Set a default for the first row, which has no previous amount."
 snippets:
-  - title: "Status and percent change"
-    lang: json
-    code: |
-      [
-        {
-          "name": "ChangeStatus",
-          "label": "Change Status",
-          "expression": {
-            "saqlExpression": "case when current(Amount) > previous(Amount) then \"Up\" when current(Amount) < previous(Amount) then \"Down\" else \"No Change\" end",
-            "type": "Text",
-            "default": "No Change"
-          }
-        },
-        {
-          "name": "AmountChangePct",
-          "label": "Amount Change %",
-          "expression": {
-            "saqlExpression": "(current(Amount) - previous(Amount)) / previous(Amount) * 100",
-            "type": "Numeric",
-            "scale": 2,
-            "default": "0"
-          }
+- title: Status and percent change
+  lang: json
+  code: |
+    [
+      {
+        "name": "ChangeStatus",
+        "label": "Change Status",
+        "expression": {
+          "saqlExpression": "case when current(Amount) > previous(Amount) then \"Up\" when current(Amount) < previous(Amount) then \"Down\" else \"No Change\" end",
+          "type": "Text",
+          "default": "No Change"
         }
-      ]
+      },
+      {
+        "name": "AmountChangePct",
+        "label": "Amount Change %",
+        "expression": {
+          "saqlExpression": "(current(Amount) - previous(Amount)) / previous(Amount) * 100",
+          "type": "Numeric",
+          "scale": 2,
+          "default": "0"
+        }
+      }
+    ]
 ---
 Each field in a computeRelative node is one of two types.
 

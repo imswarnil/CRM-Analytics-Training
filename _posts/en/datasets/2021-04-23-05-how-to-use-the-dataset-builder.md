@@ -1,34 +1,34 @@
 ---
-title: "Dataset builder, step by step"
-nav: "Use the dataset builder"
-description: "Build an opportunity dataset with account and owner details in the dataset builder: choose the dataflow, add relationships and pick the fields."
+title: Dataset builder, step by step
+nav: Use the dataset builder
+description: 'Build an opportunity dataset with account and owner details in the dataset builder: choose the dataflow, add relationships and pick the fields.'
 lang: en
 section: datasets
 number: 5
 slug: how-to-use-the-dataset-builder
 icon: list-plus
-permalink: /en/datasets/how-to-use-the-dataset-builder/
+permalink: "/en/datasets/how-to-use-the-dataset-builder/"
 video: "-0mp2mUjyVI"
-start: 942
-end: 1309
+start: 943.9
+end: 1309.2
 moments:
-  - at: 942
-    label: "Start from Salesforce data"
-  - at: 974
-    label: "Choose the dataflow"
-  - at: 1044
-    label: "Begin with Opportunity"
-  - at: 1075
-    label: "Add Account and Owner"
-  - at: 1113
-    label: "What happens if you start with Account"
-  - at: 1192
-    label: "Pick the fields"
+- at: 943
+  label: Start from Salesforce data
+- at: 974
+  label: Choose the dataflow
+- at: 1044
+  label: Begin with Opportunity
+- at: 1075
+  label: Add Account and Owner
+- at: 1113
+  label: What happens if you start with Account
+- at: 1192
+  label: Pick the fields
 questions:
-  - q: "After you use the dataset builder, where are its steps stored?"
-    a: "In the dataflow you chose at the start, as nodes that extract each object, augment the related fields and register the dataset."
-  - q: "Why does Account not offer Opportunity as a relationship in the dataset builder?"
-    a: "The builder follows lookups from child to parent. Opportunity points to Account, so you can go from Opportunity to Account but not the other way."
+- q: After you use the dataset builder, where are its steps stored?
+  a: In the dataflow you chose at the start, as nodes that extract each object, augment the related fields and register the dataset.
+- q: Why does Account not offer Opportunity as a relationship in the dataset builder?
+  a: The builder follows lookups from child to parent. Opportunity points to Account, so you can go from Opportunity to Account but not the other way.
 ---
 Here is the path to a first opportunity dataset:
 

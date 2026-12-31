@@ -1,39 +1,39 @@
 ---
-title: "Format currency and find API names in a lens"
-nav: "Currency and API names"
-description: "Give a measure a currency symbol through a custom format, apply it to the whole dataset, and see why SAQL still needs the original API names."
+title: Format currency and find API names in a lens
+nav: Currency and API names
+description: Give a measure a currency symbol through a custom format, apply it to the whole dataset, and see why SAQL still needs the original API names.
 lang: en
 section: explore-data
 number: 5
 slug: how-to-format-currency
 icon: euro
-permalink: /en/explore-data/how-to-format-currency/
-video: "G3NLtd5A1VM"
-start: 733
-end: 888
+permalink: "/en/explore-data/how-to-format-currency/"
+video: G3NLtd5A1VM
+start: 736.6
+end: 889.7
 moments:
-  - at: 733
-    label: "Open the number format"
-  - at: 755
-    label: "Type your own symbol"
-  - at: 804
-    label: "Save for everyone"
-  - at: 833
-    label: "Check the result"
-  - at: 861
-    label: "SAQL keeps the API names"
+- at: 736
+  label: Open the number format
+- at: 755
+  label: Type your own symbol
+- at: 804
+  label: Save for everyone
+- at: 833
+  label: Check the result
+- at: 861
+  label: SAQL keeps the API names
 questions:
-  - q: "You renamed a field, but your SAQL query with the new name fails. Why?"
-    a: "The label changed, not the API name. SAQL uses the API name, for example 'AccountId.Name', whatever the label says."
-  - q: "Does a euro format convert the amounts to euros?"
-    a: "No. It only changes how the number is displayed. To convert, calculate the value in the recipe or use converted currency fields from Salesforce."
+- q: You renamed a field, but your SAQL query with the new name fails. Why?
+  a: The label changed, not the API name. SAQL uses the API name, for example 'AccountId.Name', whatever the label says.
+- q: Does a euro format convert the amounts to euros?
+  a: No. It only changes how the number is displayed. To convert, calculate the value in the recipe or use converted currency fields from Salesforce.
 snippets:
-  - title: "Use API names, not labels"
-    lang: saql
-    code: |
-      q = load "Opportunities";
-      q = group q by 'AccountId.Name';
-      q = foreach q generate 'AccountId.Name' as 'AccountId.Name', sum('Amount') as 'sum_Amount';
+- title: Use API names, not labels
+  lang: saql
+  code: |
+    q = load "Opportunities";
+    q = group q by 'AccountId.Name';
+    q = foreach q generate 'AccountId.Name' as 'AccountId.Name', sum('Amount') as 'sum_Amount';
 ---
 An amount without a currency symbol leaves people guessing. Fix it once for the dataset:
 

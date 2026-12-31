@@ -9,10 +9,10 @@ nav: Filtrer avec OR
 icon: split
 permalink: "/fr/saql/how-to-filter-with-or/"
 video: jBpda8PQX58
-start: 667
-end: 775
+start: 671.1
+end: 775.3
 moments:
-- at: 667
+- at: 671
   label: Les filtres sont liés par and
 - at: 694
   label: Ouvrir le mode SAQL

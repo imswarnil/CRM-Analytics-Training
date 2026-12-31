@@ -9,10 +9,10 @@ nav: Dashboard Inspector
 icon: scan-search
 permalink: "/zh/performance/how-to-find-slow-queries/"
 video: 7GnANeEAS60
-start: 271
-end: 371
+start: 270.6
+end: 366.2
 moments:
-- at: 271
+- at: 270
   label: 上传前对大文件排序
 - at: 287
   label: 替换组合键

@@ -1,28 +1,28 @@
 ---
-title: "Analytics Studio tour"
-description: "Open Analytics Studio from the App Launcher and find your apps, dashboards, lenses, datasets, subscriptions and watchlist in one place."
+title: Analytics Studio tour
+description: Open Analytics Studio from the App Launcher and find your apps, dashboards, lenses, datasets, subscriptions and watchlist in one place.
 lang: en
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Analytics Studio tour"
+nav: Analytics Studio tour
 icon: compass
-permalink: /en/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/en/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "Open Analytics Studio"
-  - at: 1084
-    label: "Private and shared apps"
-  - at: 1120
-    label: "Open a dashboard and a lens"
+- at: 988
+  label: Open Analytics Studio
+- at: 1084
+  label: Private and shared apps
+- at: 1120
+  label: Open a dashboard and a lens
 questions:
-  - q: "What is the difference between My Private App and Shared App?"
-    a: "Only you can see My Private App, so use it for drafts. All analytics users can see Shared App. For a real project, create a separate app and share it with the right people."
-  - q: "What is the watchlist for?"
-    a: "It follows the numbers you choose over time, so you can see what changed without opening each dashboard."
+- q: What is the difference between My Private App and Shared App?
+  a: Only you can see My Private App, so use it for drafts. All analytics users can see Shared App. For a real project, create a separate app and share it with the right people.
+- q: What is the watchlist for?
+  a: It follows the numbers you choose over time, so you can see what changed without opening each dashboard.
 ---
 Analytics Studio is where designers spend their time. A new practice org opens on the Setup page, so go to the App Launcher and choose Analytics Studio.
 

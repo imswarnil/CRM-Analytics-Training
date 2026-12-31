@@ -9,8 +9,8 @@ nav: Misturar unidades
 icon: calendar-cog
 permalink: "/pt/saql/how-to-mix-years-and-days-in-a-filter/"
 video: jBpda8PQX58
-start: 1270
-end: 1430
+start: 1270.0
+end: 1430.6
 moments:
 - at: 1270
   label: O que o filtro de data oferece

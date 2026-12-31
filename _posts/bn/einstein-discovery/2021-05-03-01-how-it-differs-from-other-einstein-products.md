@@ -9,10 +9,10 @@ slug: how-it-differs-from-other-einstein-products
 icon: layers
 permalink: "/bn/einstein-discovery/how-it-differs-from-other-einstein-products/"
 video: R1xLX3gdl0Q
-start: 92
-end: 332
+start: 100.1
+end: 331.9
 moments:
-- at: 92
+- at: 100
   label: সবার জন্য প্রেডিকশন
 - at: 145
   label: স্কোর, কারণ ও করণীয়

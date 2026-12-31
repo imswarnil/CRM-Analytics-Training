@@ -1,35 +1,35 @@
 ---
-title: "Dashboard designer: a quick tour"
-nav: "Tour of the designer"
-description: "Where to find widgets, queries, properties and the canvas in the CRM Analytics dashboard designer, and what each part does when you build."
+title: 'Dashboard designer: a quick tour'
+nav: Tour of the designer
+description: Where to find widgets, queries, properties and the canvas in the CRM Analytics dashboard designer, and what each part does when you build.
 lang: en
 section: dashboards
 number: 1
 slug: tour-of-the-dashboard-designer
 icon: panels-top-left
-permalink: /en/dashboards/tour-of-the-dashboard-designer/
-video: "pBkGxhKw5p4"
-start: 38
-end: 153
+permalink: "/en/dashboards/tour-of-the-dashboard-designer/"
+video: pBkGxhKw5p4
+start: 42.7
+end: 155.8
 moments:
-  - at: 38
-    label: "Words you need first"
-  - at: 65
-    label: "Open a blank dashboard"
-  - at: 80
-    label: "The widgets on the left"
-  - at: 105
-    label: "A canvas made of tiles"
-  - at: 117
-    label: "Properties and queries on the right"
+- at: 42
+  label: Words you need first
+- at: 65
+  label: Open a blank dashboard
+- at: 80
+  label: The widgets on the left
+- at: 105
+  label: A canvas made of tiles
+- at: 117
+  label: Properties and queries on the right
 questions:
-  - q: "What are the main parts of the dashboard designer?"
-    a: "The widget toolbar, the canvas in the middle, the properties of whatever is selected, and the list of queries that feed the widgets."
-  - q: "Why does the designer use a grid and not free positions?"
-    a: "Widgets take up cells, so the page can stretch to the width of the screen. You can also make a separate layout for phones."
+- q: What are the main parts of the dashboard designer?
+  a: The widget toolbar, the canvas in the middle, the properties of whatever is selected, and the list of queries that feed the widgets.
+- q: Why does the designer use a grid and not free positions?
+  a: Widgets take up cells, so the page can stretch to the width of the screen. You can also make a separate layout for phones.
 links:
-  - title: "Trailhead: Build Powerful Dashboards Quickly"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_dashboard_designer_basics/wave_build_powerful_dashboards_quickly
+- title: 'Trailhead: Build Powerful Dashboards Quickly'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_dashboard_designer_basics/wave_build_powerful_dashboards_quickly
 ---
 Choose **Create**, then **Dashboard**, and start with a blank one. The screen has four areas.
 

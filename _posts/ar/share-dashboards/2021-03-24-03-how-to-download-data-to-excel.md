@@ -9,8 +9,8 @@ nav: تنزيل البيانات
 icon: download
 permalink: "/ar/share-dashboards/how-to-download-data-to-excel/"
 video: O3VOuWrCsIY
-start: 330
-end: 601
+start: 330.3
+end: 596.4
 moments:
 - at: 330
   label: صورة أو Excel أو CSV من عنصر واحد

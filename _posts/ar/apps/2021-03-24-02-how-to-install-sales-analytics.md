@@ -9,10 +9,10 @@ slug: how-to-install-sales-analytics
 icon: download
 permalink: "/ar/apps/how-to-install-sales-analytics/"
 video: VpHRUao0AF0
-start: 171
-end: 312
+start: 170.7
+end: 311.0
 moments:
-- at: 171
+- at: 170
   label: أنشئ تطبيقًا من قالب
 - at: 212
   label: اقرأ النظرة العامة

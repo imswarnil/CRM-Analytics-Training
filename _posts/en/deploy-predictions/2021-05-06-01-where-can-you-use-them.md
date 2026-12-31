@@ -1,37 +1,37 @@
 ---
-title: "Where can an Einstein Discovery prediction be used?"
-nav: "Three places to use it"
-description: "The path from data to a deployed prediction, and the three places it can go: a Salesforce object, a CRM Analytics dataset, or another system by API."
+title: Where can an Einstein Discovery prediction be used?
+nav: Three places to use it
+description: 'The path from data to a deployed prediction, and the three places it can go: a Salesforce object, a CRM Analytics dataset, or another system by API.'
 lang: en
 section: deploy-predictions
 number: 1
 slug: where-can-you-use-them
 icon: workflow
-permalink: /en/deploy-predictions/where-can-you-use-them/
-video: "yS1hQtdjGr4"
-start: 41
-end: 221
+permalink: "/en/deploy-predictions/where-can-you-use-them/"
+video: yS1hQtdjGr4
+start: 42.9
+end: 221.0
 moments:
-  - at: 53
-    label: "Combine data into one dataset"
-  - at: 105
-    label: "Take a look before you train"
-  - at: 143
-    label: "A prediction is a named holder"
-  - at: 167
-    label: "On a Salesforce record"
-  - at: 181
-    label: "By API or into a dataset"
-  - at: 208
-    label: "More than a score"
+- at: 42
+  label: Combine data into one dataset
+- at: 105
+  label: Take a look before you train
+- at: 143
+  label: A prediction is a named holder
+- at: 167
+  label: On a Salesforce record
+- at: 181
+  label: By API or into a dataset
+- at: 208
+  label: More than a score
 questions:
-  - q: "When would you score a dataset instead of a Salesforce object?"
-    a: "When people need many predictions in one dashboard, when the data is not on a Salesforce object, or when you want to test the model quietly before users see it."
-  - q: "What does a prediction give you besides the score?"
-    a: "The main reasons for the score, and suggested changes to the fields that a user can influence. How much of this you get depends on where you use the prediction."
+- q: When would you score a dataset instead of a Salesforce object?
+  a: When people need many predictions in one dashboard, when the data is not on a Salesforce object, or when you want to test the model quietly before users see it.
+- q: What does a prediction give you besides the score?
+  a: The main reasons for the score, and suggested changes to the fields that a user can influence. How much of this you get depends on where you use the prediction.
 links:
-  - title: "Trailhead: Predict and Improve Outcomes"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/predict-and-improve-outcomes
+- title: 'Trailhead: Predict and Improve Outcomes'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/predict-and-improve-outcomes
 ---
 The work before deployment follows a fixed path. Bring data from Salesforce or elsewhere, combine it into one dataset, look at it in a lens, and train a model. You may end up with several, for example one per region or one for large deals and one for small.
 

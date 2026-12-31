@@ -9,10 +9,10 @@ slug: terms-explained
 icon: book-a
 permalink: "/hi/einstein-discovery/terms-explained/"
 video: 8j8znCSR_SU
-start: 1791
-end: 2098
+start: 1793.9
+end: 2089.6
 moments:
-- at: 1809
+- at: 1793
   label: डेटा तैयारी के शब्द
 - at: 1840
   label: इनपुट, category और feature

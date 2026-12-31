@@ -9,10 +9,10 @@ slug: tour-of-the-dashboard-designer
 icon: panels-top-left
 permalink: "/fr/dashboards/tour-of-the-dashboard-designer/"
 video: pBkGxhKw5p4
-start: 38
-end: 153
+start: 42.7
+end: 155.8
 moments:
-- at: 38
+- at: 42
   label: Les mots à connaître d'abord
 - at: 65
   label: Ouvrir un tableau de bord vide

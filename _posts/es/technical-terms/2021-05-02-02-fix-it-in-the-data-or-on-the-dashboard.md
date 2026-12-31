@@ -9,8 +9,8 @@ slug: fix-it-in-the-data-or-on-the-dashboard
 icon: scale
 permalink: "/es/technical-terms/fix-it-in-the-data-or-on-the-dashboard/"
 video: gIba679YfL0
-start: 138
-end: 219
+start: 138.4
+end: 220.7
 moments:
 - at: 138
   label: Dos lugares para resolver un problema

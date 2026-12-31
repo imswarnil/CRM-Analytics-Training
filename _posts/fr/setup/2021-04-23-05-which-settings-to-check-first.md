@@ -1,28 +1,28 @@
 ---
-title: "Paramètres Analytics dans Salesforce"
-description: "Trouvez les paramètres Analytics dans la Configuration de Salesforce, activez ou désactivez des fonctions et testez les bêtas en sandbox avant la production."
+title: Paramètres Analytics dans Salesforce
+description: Trouvez les paramètres Analytics dans la Configuration de Salesforce, activez ou désactivez des fonctions et testez les bêtas en sandbox avant la production.
 lang: fr
 section: setup
 number: 5
 slug: which-settings-to-check-first
-nav: "Paramètres Analytics"
+nav: Paramètres Analytics
 icon: settings
-permalink: /fr/setup/which-settings-to-check-first/
-video: "0UrasqsdHXU"
-start: 312
-end: 366
+permalink: "/fr/setup/which-settings-to-check-first/"
+video: 0UrasqsdHXU
+start: 315.3
+end: 365.4
 moments:
-  - at: 312
-    label: "Ouvrir les paramètres Analytics"
-  - at: 326
-    label: "Activer ou désactiver des fonctions"
-  - at: 342
-    label: "Essayer les fonctions bêta en sandbox"
+- at: 315
+  label: Ouvrir les paramètres Analytics
+- at: 326
+  label: Activer ou désactiver des fonctions
+- at: 342
+  label: Essayer les fonctions bêta en sandbox
 questions:
-  - q: "Comment activer CRM Analytics dans une org ?"
-    a: "Dans Configuration, cherchez Analytics, ouvrez Getting Started et activez CRM Analytics. Attribuez ensuite les licences et les ensembles d'autorisations aux utilisateurs."
-  - q: "Pourquoi tester d'abord les paramètres Analytics en sandbox ?"
-    a: "Certains paramètres activent des fonctions bêta ou changent le chargement des données. Une sandbox montre l'effet avant que de vrais utilisateurs et tableaux de bord en dépendent."
+- q: Comment activer CRM Analytics dans une org ?
+  a: Dans Configuration, cherchez Analytics, ouvrez Getting Started et activez CRM Analytics. Attribuez ensuite les licences et les ensembles d'autorisations aux utilisateurs.
+- q: Pourquoi tester d'abord les paramètres Analytics en sandbox ?
+  a: Certains paramètres activent des fonctions bêta ou changent le chargement des données. Une sandbox montre l'effet avant que de vrais utilisateurs et tableaux de bord en dépendent.
 ---
 La dernière partie de la première configuration est la page des paramètres. Dans la Configuration de Salesforce, cherchez Analytics et ouvrez Settings. Vous obtenez une liste de fonctions avec des cases à cocher.
 

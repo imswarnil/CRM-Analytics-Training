@@ -1,44 +1,42 @@
 ---
-title: "When do you need SAQL?"
-description: "SAQL is the query language behind every CRM Analytics chart. Build as much as you can in a compare table first and write SAQL only for what is left."
+title: When do you need SAQL?
+description: SAQL is the query language behind every CRM Analytics chart. Build as much as you can in a compare table first and write SAQL only for what is left.
 lang: en
 section: saql
 number: 1
 slug: when-do-you-need-it
-nav: "When to write SAQL"
+nav: When to write SAQL
 icon: lightbulb
-permalink: /en/saql/when-do-you-need-it/
-video: "jBpda8PQX58"
-start: 3
-end: 157
+permalink: "/en/saql/when-do-you-need-it/"
+video: jBpda8PQX58
+start: 3.1
+end: 157.5
 moments:
-  - at: 3
-    label: "What SAQL is"
-  - at: 28
-    label: "Look at the compare table first"
-  - at: 70
-    label: "Running total, rank and change"
-  - at: 125
-    label: "Where the query runs"
-  - at: 155
-    label: "What the letters stand for"
+- at: 3
+  label: What SAQL is
+- at: 28
+  label: Look at the compare table first
+- at: 70
+  label: Running total, rank and change
+- at: 125
+  label: Where the query runs
 questions:
-  - q: "What do you try before you write SAQL?"
-    a: "First a normal chart, then a compare table with its formulas and column filters. If the value belongs to single rows and many dashboards need it, build it in the recipe."
-  - q: "Where does a SAQL query run?"
-    a: "In the CRM Analytics query engine, when the lens or dashboard asks for data. It does not change the dataset."
+- q: What do you try before you write SAQL?
+  a: First a normal chart, then a compare table with its formulas and column filters. If the value belongs to single rows and many dashboards need it, build it in the recipe.
+- q: Where does a SAQL query run?
+  a: In the CRM Analytics query engine, when the lens or dashboard asks for data. It does not change the dataset.
 snippets:
-  - title: "What a simple bar chart is in SAQL"
-    lang: saql
-    code: |
-      q = load "opportunities";
-      q = group q by 'StageName';
-      q = foreach q generate 'StageName' as 'StageName', sum('Amount') as 'sum_Amount';
-      q = order q by 'sum_Amount' desc;
-      q = limit q 2000;
+- title: What a simple bar chart is in SAQL
+  lang: saql
+  code: |
+    q = load "opportunities";
+    q = group q by 'StageName';
+    q = foreach q generate 'StageName' as 'StageName', sum('Amount') as 'sum_Amount';
+    q = order q by 'sum_Amount' desc;
+    q = limit q 2000;
 links:
-  - title: "SAQL guide: write your first query"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-first-query.html
+- title: 'SAQL guide: write your first query'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-first-query.html
 ---
 SAQL is short for Salesforce Analytics Query Language. Every chart you build by clicking becomes SAQL in the background. Writing it yourself means that you change that text.
 

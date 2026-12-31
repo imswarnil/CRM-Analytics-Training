@@ -9,8 +9,8 @@ nav: 分享和打印
 icon: share-2
 permalink: "/zh/share-dashboards/how-to-share-or-print/"
 video: O3VOuWrCsIY
-start: 12
-end: 114
+start: 12.5
+end: 114.2
 moments:
 - at: 12
   label: 这些功能为什么重要

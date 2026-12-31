@@ -1,28 +1,28 @@
 ---
-title: "Permission sets explained"
-description: "Manage Analytics gives full admin power. Smaller permission sets can allow only viewing, downloading data or building dashboards."
+title: Permission sets explained
+description: Manage Analytics gives full admin power. Smaller permission sets can allow only viewing, downloading data or building dashboards.
 lang: en
 section: setup
 number: 2
 slug: permission-sets-explained
-nav: "Permission sets"
+nav: Permission sets
 icon: shield-check
-permalink: /en/setup/permission-sets-explained/
-video: "0UrasqsdHXU"
-start: 72
-end: 124
+permalink: "/en/setup/permission-sets-explained/"
+video: 0UrasqsdHXU
+start: 72.1
+end: 123.9
 moments:
-  - at: 72
-    label: "Permissions decide what users can do"
-  - at: 90
-    label: "Manage Analytics is the admin permission"
-  - at: 106
-    label: "Smaller sets for other roles"
+- at: 72
+  label: Permissions decide what users can do
+- at: 90
+  label: Manage Analytics is the admin permission
+- at: 106
+  label: Smaller sets for other roles
 questions:
-  - q: "What is the difference between Manage Analytics and Use Analytics?"
-    a: "Manage Analytics is for admins and includes data jobs and settings. Use Analytics lets people open what was shared with them."
-  - q: "How would you set up access for viewers, builders and admins?"
-    a: "Create one permission set for each role. Viewers use analytics, builders also create apps and dashboards, and admins manage everything. Give each person only the one they need."
+- q: What is the difference between Manage Analytics and Use Analytics?
+  a: Manage Analytics is for admins and includes data jobs and settings. Use Analytics lets people open what was shared with them.
+- q: How would you set up access for viewers, builders and admins?
+  a: Create one permission set for each role. Viewers use analytics, builders also create apps and dashboards, and admins manage everything. Give each person only the one they need.
 ---
 The license lets a user have the product. The permission set says what they can do in it. You can combine several permissions in one set, or keep a set very small.
 

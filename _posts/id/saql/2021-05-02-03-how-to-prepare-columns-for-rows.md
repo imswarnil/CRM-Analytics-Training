@@ -9,10 +9,10 @@ nav: Dua tahun, dua kolom
 icon: columns-2
 permalink: "/id/saql/how-to-prepare-columns-for-rows/"
 video: jBpda8PQX58
-start: 341
-end: 667
+start: 337.1
+end: 671.4
 moments:
-- at: 341
+- at: 337
   label: Dua measure, tanpa field tahun
 - at: 404
   label: Bentuk yang diinginkan

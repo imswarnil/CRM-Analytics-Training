@@ -9,10 +9,10 @@ slug: what-is-piecewise-regression
 icon: spline
 permalink: "/bn/statistics/what-is-piecewise-regression/"
 video: o2_2j4X1KQI
-start: 1018
-end: 1243
+start: 1020.4
+end: 1238.5
 moments:
-- at: 1018
+- at: 1020
   label: সবকিছু রেখা নয়
 - at: 1051
   label: কাছ থেকে দেখলে সমতল লাগে
@@ -22,7 +22,7 @@ moments:
   label: একটি রেখা কার্ভ ধরে না
 - at: 1130
   label: দুই অংশ, তারপর দশ গ্রুপ
-- at: 1174
+- at: 1186
   label: স্টোরি কেন রিভিউ করতেই হবে
 questions:
 - q: linear মডেল কীভাবে কার্ভ বর্ণনা করতে পারে?

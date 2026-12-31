@@ -1,58 +1,58 @@
 ---
-title: "Upload a GeoJSON map to a chart"
-nav: "Upload the GeoJSON file"
-description: "Add a GeoJSON file as a custom map type in the chart formatting panel, frame the area you need, and fix a missing plus sign or empty shapes."
+title: Upload a GeoJSON map to a chart
+nav: Upload the GeoJSON file
+description: Add a GeoJSON file as a custom map type in the chart formatting panel, frame the area you need, and fix a missing plus sign or empty shapes.
 lang: en
 section: custom-maps
 number: 3
 slug: how-to-upload-a-geojson-map
 icon: upload
-permalink: /en/custom-maps/how-to-upload-a-geojson-map/
-video: "vE_KkxSHG7I"
-start: 265
-end: 528
+permalink: "/en/custom-maps/how-to-upload-a-geojson-map/"
+video: vE_KkxSHG7I
+start: 265.8
+end: 534.2
 moments:
-  - at: 283
-    label: "Group wages by zip code"
-  - at: 298
-    label: "Open the map formatting"
-  - at: 326
-    label: "No plus sign: check permissions"
-  - at: 353
-    label: "The id must match your data"
-  - at: 404
-    label: "Zoom to the area you need"
-  - at: 459
-    label: "The steps again"
+- at: 265
+  label: Group wages by zip code
+- at: 298
+  label: Open the map formatting
+- at: 326
+  label: 'No plus sign: check permissions'
+- at: 353
+  label: The id must match your data
+- at: 404
+  label: Zoom to the area you need
+- at: 459
+  label: The steps again
 questions:
-  - q: "A custom map draws its shapes, but no values appear on them. What do you check?"
-    a: "Check that each feature in the GeoJSON has an id next to its \"type\", not only inside \"properties\", and that the id has the same value as the field you group by."
-  - q: "A user cannot see the button that adds a custom map. Why?"
-    a: "The permission for custom maps is missing from their permission set. Compare it with the permission set of a user who can see the button."
+- q: A custom map draws its shapes, but no values appear on them. What do you check?
+  a: Check that each feature in the GeoJSON has an id next to its "type", not only inside "properties", and that the id has the same value as the field you group by.
+- q: A user cannot see the button that adds a custom map. Why?
+  a: The permission for custom maps is missing from their permission set. Compare it with the permission set of a user who can see the button.
 snippets:
-  - title: "A shape CRM Analytics can match: id at the top level"
-    lang: json
-    code: |
-      {
-        "type": "FeatureCollection",
-        "features": [
-          {
-            "type": "Feature",
-            "id": "90012",
-            "properties": { "name": "90012" },
-            "geometry": {
-              "type": "Polygon",
-              "coordinates": [[
-                [-118.25, 34.05],
-                [-118.23, 34.05],
-                [-118.23, 34.07],
-                [-118.25, 34.07],
-                [-118.25, 34.05]
-              ]]
-            }
+- title: 'A shape CRM Analytics can match: id at the top level'
+  lang: json
+  code: |
+    {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "id": "90012",
+          "properties": { "name": "90012" },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [[
+              [-118.25, 34.05],
+              [-118.23, 34.05],
+              [-118.23, 34.07],
+              [-118.25, 34.07],
+              [-118.25, 34.05]
+            ]]
           }
-        ]
-      }
+        }
+      ]
+    }
 ---
 You can do this in a lens or directly on a dashboard. The steps are the same.
 

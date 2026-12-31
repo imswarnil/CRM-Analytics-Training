@@ -1,28 +1,28 @@
 ---
-title: "Analytics Studio का टूर"
-description: "App Launcher से Analytics Studio खोलें और अपने ऐप, डैशबोर्ड, लेंस, डेटासेट, सब्सक्रिप्शन और वॉचलिस्ट एक ही जगह पाएँ।"
+title: Analytics Studio का टूर
+description: App Launcher से Analytics Studio खोलें और अपने ऐप, डैशबोर्ड, लेंस, डेटासेट, सब्सक्रिप्शन और वॉचलिस्ट एक ही जगह पाएँ।
 lang: hi
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Analytics Studio का टूर"
+nav: Analytics Studio का टूर
 icon: compass
-permalink: /hi/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/hi/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "Analytics Studio खोलें"
-  - at: 1084
-    label: "प्राइवेट और शेयर किए हुए ऐप"
-  - at: 1120
-    label: "डैशबोर्ड और लेंस खोलें"
+- at: 988
+  label: Analytics Studio खोलें
+- at: 1084
+  label: प्राइवेट और शेयर किए हुए ऐप
+- at: 1120
+  label: डैशबोर्ड और लेंस खोलें
 questions:
-  - q: "My Private App और Shared App में क्या फ़र्क है?"
-    a: "My Private App सिर्फ़ आपको दिखता है, इसलिए उसे ड्राफ़्ट के लिए रखें। Shared App सभी एनालिटिक्स यूज़र को दिखता है। असली प्रोजेक्ट के लिए अलग ऐप बनाएँ और सही लोगों के साथ शेयर करें।"
-  - q: "वॉचलिस्ट किस काम आती है?"
-    a: "यह आपके चुने हुए नंबरों पर समय के साथ नज़र रखती है, ताकि हर डैशबोर्ड खोले बिना पता चले कि क्या बदला।"
+- q: My Private App और Shared App में क्या फ़र्क है?
+  a: My Private App सिर्फ़ आपको दिखता है, इसलिए उसे ड्राफ़्ट के लिए रखें। Shared App सभी एनालिटिक्स यूज़र को दिखता है। असली प्रोजेक्ट के लिए अलग ऐप बनाएँ और सही लोगों के साथ शेयर करें।
+- q: वॉचलिस्ट किस काम आती है?
+  a: यह आपके चुने हुए नंबरों पर समय के साथ नज़र रखती है, ताकि हर डैशबोर्ड खोले बिना पता चले कि क्या बदला।
 ---
 डिज़ाइनर का ज़्यादातर समय Analytics Studio में बीतता है। नया प्रैक्टिस ऑर्ग सेटअप पेज पर खुलता है, इसलिए App Launcher में जाकर Analytics Studio चुनें।
 

@@ -9,10 +9,10 @@ slug: precision-and-recall-explained
 icon: target
 permalink: "/id/advanced-models/precision-and-recall-explained/"
 video: 1vYfxiqKStU
-start: 123
-end: 301
+start: 122.6
+end: 303.3
 moments:
-- at: 129
+- at: 122
   label: Tiga metrik untuk difokuskan
 - at: 156
   label: Threshold mengubah skor jadi ya atau tidak

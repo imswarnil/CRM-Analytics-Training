@@ -9,8 +9,8 @@ nav: ফোরকাস্ট
 icon: chart-spline
 permalink: "/bn/saql/how-to-forecast-the-next-six-months/"
 video: i0cy9wol9Oo
-start: 1093
-end: 1312
+start: 1093.1
+end: 1318.2
 moments:
 - at: 1093
   label: কম্পেয়ার টেবিল বা SAQL-এ ফোরকাস্ট

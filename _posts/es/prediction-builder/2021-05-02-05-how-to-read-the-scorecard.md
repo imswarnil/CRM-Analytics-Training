@@ -9,8 +9,8 @@ nav: Crea y lee el scorecard
 icon: list-checks
 permalink: "/es/prediction-builder/how-to-read-the-scorecard/"
 video: xnCiaQRCIX8
-start: 489
-end: 653
+start: 489.2
+end: 650.8
 moments:
 - at: 489
   label: El campo que guarda la puntuación

@@ -1,54 +1,54 @@
 ---
-title: "Query types: aggregateflex, saql, soql"
-description: "The query type decides how you write a binding. Learn to recognise aggregateflex, grain, saql, staticflex and soql steps in the dashboard JSON."
+title: 'Query types: aggregateflex, saql, soql'
+description: The query type decides how you write a binding. Learn to recognise aggregateflex, grain, saql, staticflex and soql steps in the dashboard JSON.
 lang: en
 section: bindings
 number: 2
 slug: query-types-explained
-nav: "Query types"
+nav: Query types
 icon: layers
-permalink: /en/bindings/query-types-explained/
-video: "vVw8j_tw7KQ"
-start: 371
-end: 764
+permalink: "/en/bindings/query-types-explained/"
+video: vVw8j_tw7KQ
+start: 365.5
+end: 768.8
 moments:
-  - at: 371
-    label: "Aggregate flex, the compact form"
-  - at: 444
-    label: "Grain, the old values table"
-  - at: 469
-    label: "SAQL queries"
-  - at: 519
-    label: "Custom queries with your own values"
-  - at: 574
-    label: "Direct queries and Apex"
-  - at: 674
-    label: "Example: read the logged-in user"
+- at: 365
+  label: Aggregate flex, the compact form
+- at: 444
+  label: Grain, the old values table
+- at: 469
+  label: SAQL queries
+- at: 519
+  label: Custom queries with your own values
+- at: 574
+  label: Direct queries and Apex
+- at: 674
+  label: 'Example: read the logged-in user'
 questions:
-  - q: "What is a compact-form query?"
-    a: "It is a query stored as separate JSON properties, such as measures, groups and filters. You get it when you build a chart by clicking, and its usual type is aggregateflex."
-  - q: "When would you use an Apex step?"
-    a: "When neither a dataset nor SOQL can give the data, for example when you must call another API or run complex logic. It needs an Apex REST class and a developer to look after it."
-  - q: "Does a soql step take part in faceting?"
-    a: "No. Its results can still filter other queries, but you have to write that binding yourself."
+- q: What is a compact-form query?
+  a: It is a query stored as separate JSON properties, such as measures, groups and filters. You get it when you build a chart by clicking, and its usual type is aggregateflex.
+- q: When would you use an Apex step?
+  a: When neither a dataset nor SOQL can give the data, for example when you must call another API or run complex logic. It needs an Apex REST class and a developer to look after it.
+- q: Does a soql step take part in faceting?
+  a: No. Its results can still filter other queries, but you have to write that binding yourself.
 snippets:
-  - title: "The same question in compact form"
-    lang: json
-    code: |
-      "Amount_by_Stage_1": {
-        "type": "aggregateflex",
-        "query": {
-          "measures": [["sum", "Amount"]],
-          "groups": ["StageName"]
-        }
+- title: The same question in compact form
+  lang: json
+  code: |
+    "Amount_by_Stage_1": {
+      "type": "aggregateflex",
+      "query": {
+        "measures": [["sum", "Amount"]],
+        "groups": ["StageName"]
       }
-  - title: "And as SAQL"
-    lang: saql
-    code: |
-      q = load "opportunities";
-      q = group q by 'StageName';
-      q = foreach q generate 'StageName' as 'StageName', sum('Amount') as 'sum_Amount';
-      q = limit q 2000;
+    }
+- title: And as SAQL
+  lang: saql
+  code: |
+    q = load "opportunities";
+    q = group q by 'StageName';
+    q = foreach q generate 'StageName' as 'StageName', sum('Amount') as 'sum_Amount';
+    q = limit q 2000;
 ---
 Before you bind a query, look at its type in the JSON. The type tells you what shape the value must have.
 

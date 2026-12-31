@@ -1,42 +1,42 @@
 ---
-title: "Confira o acesso de um usuário"
-description: "Abra um usuário na Configuração e confira duas listas: licenças de conjunto de permissões e conjuntos de permissões atribuídos. Ele precisa dos dois."
+title: Confira o acesso de um usuário
+description: 'Abra um usuário na Configuração e confira duas listas: licenças de conjunto de permissões e conjuntos de permissões atribuídos. Ele precisa dos dois.'
 lang: pt
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "Conferir o acesso"
+nav: Conferir o acesso
 icon: user-check
-permalink: /pt/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/pt/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "Abra o usuário na Configuração"
-  - at: 457
-    label: "Confira a licença"
-  - at: 487
-    label: "Confira o conjunto de permissões"
+- at: 442
+  label: Abra o usuário na Configuração
+- at: 457
+  label: Confira a licença
+- at: 487
+  label: Confira o conjunto de permissões
 questions:
-  - q: "Um usuário tem a licença, mas não vê um dashboard. O que você confere?"
-    a: "Primeiro o conjunto de permissões, depois se o app foi compartilhado com o usuário e, por fim, o predicado de segurança do dataset, que pode ocultar todas as linhas."
-  - q: "Como você daria acesso a 200 usuários de uma vez?"
-    a: "Abra o conjunto de permissões, escolha Manage Assignments e selecione vários usuários juntos. Para listas maiores, carregue as atribuições com o Data Loader."
+- q: Um usuário tem a licença, mas não vê um dashboard. O que você confere?
+  a: Primeiro o conjunto de permissões, depois se o app foi compartilhado com o usuário e, por fim, o predicado de segurança do dataset, que pode ocultar todas as linhas.
+- q: Como você daria acesso a 200 usuários de uma vez?
+  a: Abra o conjunto de permissões, escolha Manage Assignments e selecione vários usuários juntos. Para listas maiores, carregue as atribuições com o Data Loader.
 snippets:
-  - title: "SOQL: quais licenças este usuário tem?"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL: quais conjuntos de permissões este usuário tem?"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: 'SOQL: quais licenças este usuário tem?'
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: 'SOQL: quais conjuntos de permissões este usuário tem?'
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 Quando alguém disser que o Analytics não funciona, comece pelo registro de usuário da pessoa.
 

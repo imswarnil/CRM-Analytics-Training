@@ -9,10 +9,10 @@ slug: why-more-data-helps
 icon: waves
 permalink: "/zh/statistics/why-more-data-helps/"
 video: HqbInfF2-18
-start: 999
-end: 1192
+start: 1001.2
+end: 1192.2
 moments:
-- at: 999
+- at: 1001
   label: 关于检验的常见误解
 - at: 1045
   label: 很多样本的平均值

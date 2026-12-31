@@ -9,10 +9,10 @@ slug: what-is-piecewise-regression
 icon: spline
 permalink: "/fr/statistics/what-is-piecewise-regression/"
 video: o2_2j4X1KQI
-start: 1018
-end: 1243
+start: 1020.4
+end: 1238.5
 moments:
-- at: 1018
+- at: 1020
   label: Tout n'est pas une droite
 - at: 1051
   label: De près, cela paraît plat
@@ -22,7 +22,7 @@ moments:
   label: Une droite rate la courbe
 - at: 1130
   label: Deux parties, puis dix groupes
-- at: 1174
+- at: 1186
   label: Pourquoi relire la story
 questions:
 - q: Comment un modèle linéaire peut-il décrire une courbe ?

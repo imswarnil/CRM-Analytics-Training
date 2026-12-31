@@ -9,10 +9,10 @@ nav: लिंक या बाइंडिंग
 icon: git-branch
 permalink: "/hi/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: जब कनेक्शन काफ़ी नहीं होते
 - at: 528
   label: पूछें कि डैशबोर्ड किस बारे में है

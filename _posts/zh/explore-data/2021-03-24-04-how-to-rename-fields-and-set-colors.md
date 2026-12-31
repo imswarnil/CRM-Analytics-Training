@@ -9,10 +9,10 @@ slug: how-to-rename-fields-and-set-colors
 icon: tags
 permalink: "/zh/explore-data/how-to-rename-fields-and-set-colors/"
 video: G3NLtd5A1VM
-start: 457
-end: 733
+start: 462.8
+end: 736.4
 moments:
-- at: 457
+- at: 462
   label: Fields 面板改什么
 - at: 505
   label: 要做的改动

@@ -9,10 +9,10 @@ nav: لماذا التضمين
 icon: lightbulb
 permalink: "/ar/embed-dashboards/why-embed-in-salesforce/"
 video: keuwXKOcp1g
-start: 4
-end: 142
+start: 3.5
+end: 138.4
 moments:
-- at: 4
+- at: 3
   label: لماذا يهم التضمين
 - at: 26
   label: 'مثال: الخريطة على شاشة الطائرة'

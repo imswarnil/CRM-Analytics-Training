@@ -9,10 +9,10 @@ nav: Diseño para teléfono
 icon: smartphone
 permalink: "/es/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: Por qué los diseños van al final
 - at: 41
   label: Qué muestra un teléfono sin diseño

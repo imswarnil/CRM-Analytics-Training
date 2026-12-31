@@ -9,10 +9,10 @@ slug: what-is-cross-validation
 icon: split
 permalink: "/bn/statistics/what-is-cross-validation/"
 video: o2_2j4X1KQI
-start: 645
-end: 796
+start: 645.9
+end: 795.5
 moments:
-- at: 649
+- at: 645
   label: ট্রেনিং ও টেস্ট ডেটা অদলবদল
 - at: 676
   label: একটি ভাগের দুর্বলতা

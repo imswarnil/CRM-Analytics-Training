@@ -9,10 +9,10 @@ nav: Удалить дубли строк
 icon: copy-x
 permalink: "/ru/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'Цель: одна строка на сделку'
 - at: 58
   label: Добавьте второй узел computeRelative

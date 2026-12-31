@@ -1,42 +1,42 @@
 ---
-title: "यूज़र का एक्सेस जाँचें"
-description: "सेटअप में यूज़र खोलें और दो सूचियाँ देखें, परमिशन सेट लाइसेंस असाइनमेंट और परमिशन सेट असाइनमेंट। यूज़र के पास दोनों होने चाहिए।"
+title: यूज़र का एक्सेस जाँचें
+description: सेटअप में यूज़र खोलें और दो सूचियाँ देखें, परमिशन सेट लाइसेंस असाइनमेंट और परमिशन सेट असाइनमेंट। यूज़र के पास दोनों होने चाहिए।
 lang: hi
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "यूज़र का एक्सेस जाँचें"
+nav: यूज़र का एक्सेस जाँचें
 icon: user-check
-permalink: /hi/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/hi/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "सेटअप में यूज़र खोलें"
-  - at: 457
-    label: "लाइसेंस जाँचें"
-  - at: 487
-    label: "परमिशन सेट जाँचें"
+- at: 442
+  label: सेटअप में यूज़र खोलें
+- at: 457
+  label: लाइसेंस जाँचें
+- at: 487
+  label: परमिशन सेट जाँचें
 questions:
-  - q: "यूज़र के पास लाइसेंस है पर डैशबोर्ड नहीं दिखता। आप क्या जाँचेंगे?"
-    a: "पहले परमिशन सेट, फिर यह कि ऐप यूज़र के साथ शेयर है या नहीं, फिर डेटासेट का सिक्योरिटी प्रेडिकेट, जो सारी रो छिपा सकता है।"
-  - q: "एक साथ 200 यूज़र को एक्सेस कैसे देंगे?"
-    a: "परमिशन सेट खोलें, Manage Assignments चुनें और कई यूज़र एक साथ सेलेक्ट करें। बड़ी लिस्ट के लिए असाइनमेंट Data Loader से लोड करें।"
+- q: यूज़र के पास लाइसेंस है पर डैशबोर्ड नहीं दिखता। आप क्या जाँचेंगे?
+  a: पहले परमिशन सेट, फिर यह कि ऐप यूज़र के साथ शेयर है या नहीं, फिर डेटासेट का सिक्योरिटी प्रेडिकेट, जो सारी रो छिपा सकता है।
+- q: एक साथ 200 यूज़र को एक्सेस कैसे देंगे?
+  a: परमिशन सेट खोलें, Manage Assignments चुनें और कई यूज़र एक साथ सेलेक्ट करें। बड़ी लिस्ट के लिए असाइनमेंट Data Loader से लोड करें।
 snippets:
-  - title: "SOQL: इस यूज़र के पास कौन से लाइसेंस हैं?"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL: इस यूज़र के पास कौन से परमिशन सेट हैं?"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: 'SOQL: इस यूज़र के पास कौन से लाइसेंस हैं?'
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: 'SOQL: इस यूज़र के पास कौन से परमिशन सेट हैं?'
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 जब कोई कहे कि एनालिटिक्स उसके लिए काम नहीं कर रहा, तो उसके यूज़र रिकॉर्ड से शुरू करें।
 

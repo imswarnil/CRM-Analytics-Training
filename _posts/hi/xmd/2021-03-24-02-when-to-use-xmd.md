@@ -9,10 +9,10 @@ slug: when-to-use-xmd
 icon: file-up
 permalink: "/hi/xmd/when-to-use-xmd/"
 video: JVyC97f0FKE
-start: 62
-end: 128
+start: 61.9
+end: 121.9
 moments:
-- at: 62
+- at: 61
   label: फ़ॉर्मेट जिसे अनदेखा किया जाता है
 - at: 82
   label: कंपेयर टेबल जीतती है

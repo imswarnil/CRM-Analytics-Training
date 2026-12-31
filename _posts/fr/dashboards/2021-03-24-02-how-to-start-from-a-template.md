@@ -9,10 +9,10 @@ slug: how-to-start-from-a-template
 icon: layout-template
 permalink: "/fr/dashboards/how-to-start-from-a-template/"
 video: pBkGxhKw5p4
-start: 153
-end: 356
+start: 155.5
+end: 356.8
 moments:
-- at: 153
+- at: 155
   label: Ce qu'est un modèle intelligent
 - at: 199
   label: Prendre le modèle Metrics Trend

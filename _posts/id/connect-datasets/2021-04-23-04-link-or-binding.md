@@ -9,10 +9,10 @@ nav: Link atau binding
 icon: git-branch
 permalink: "/id/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: Saat koneksi tidak cukup
 - at: 528
   label: Tanyakan dashboard ini tentang apa

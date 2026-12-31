@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/ru/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: Больше потоков данных и коннекторов
-- at: 128
+- at: 136
   label: Лимит в 100 объектов
-- at: 154
+- at: 157
   label: Зачем всё равно нужна полная синхронизация
 questions:
 - q: Удалённые сделки всё ещё видны на дашборде, хотя синхронизация идёт каждый час. Почему?

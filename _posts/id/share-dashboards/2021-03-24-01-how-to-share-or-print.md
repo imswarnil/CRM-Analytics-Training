@@ -9,8 +9,8 @@ nav: Bagikan dan cetak
 icon: share-2
 permalink: "/id/share-dashboards/how-to-share-or-print/"
 video: O3VOuWrCsIY
-start: 12
-end: 114
+start: 12.5
+end: 114.2
 moments:
 - at: 12
   label: Mengapa fitur ini penting

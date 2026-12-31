@@ -9,10 +9,10 @@ nav: اشتراكات البريد
 icon: mail
 permalink: "/ar/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: الاشتراكات وروابط التعلم وقائمة المتابعة
 - at: 839
   label: اشترك في أول عنصر

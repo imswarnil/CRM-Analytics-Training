@@ -9,12 +9,12 @@ slug: how-widgets-and-queries-work
 icon: layers
 permalink: "/zh/technical-terms/how-widgets-and-queries-work/"
 video: gIba679YfL0
-start: 319
-end: 434
+start: 323.5
+end: 437.7
 moments:
-- at: 319
+- at: 323
   label: 图表背后是什么
-- at: 334
+- at: 341
   label: 组件与 step
 - at: 374
   label: 到数据集的往返路径

@@ -1,28 +1,28 @@
 ---
-title: "جولة في Data Manager"
-description: "اعرف أين تجد المهام والتدفقات والوصفات ومجموعات البيانات والبيانات المتصلة في Data Manager، وكيف تضيف كائن Salesforce أو اتصالًا خارجيًا."
+title: جولة في Data Manager
+description: اعرف أين تجد المهام والتدفقات والوصفات ومجموعات البيانات والبيانات المتصلة في Data Manager، وكيف تضيف كائن Salesforce أو اتصالًا خارجيًا.
 lang: ar
 section: basics
 number: 8
 slug: tour-of-data-manager
-nav: "جولة Data Manager"
+nav: جولة Data Manager
 icon: server-cog
-permalink: /ar/basics/tour-of-data-manager/
-video: "aPwndqsmaGk"
-start: 1166
-end: 1362
+permalink: "/ar/basics/tour-of-data-manager/"
+video: aPwndqsmaGk
+start: 1168.4
+end: 1362.4
 moments:
-  - at: 1182
-    label: "المهام والتدفقات والوصفات"
-  - at: 1243
-    label: "البيانات المتصلة"
-  - at: 1286
-    label: "أضف اتصالًا"
+- at: 1168
+  label: المهام والتدفقات والوصفات
+- at: 1243
+  label: البيانات المتصلة
+- at: 1286
+  label: أضف اتصالًا
 questions:
-  - q: "لم تُحدَّث مجموعة بيانات هذا الصباح. أين تبحث أولًا؟"
-    a: "افتح مراقب المهام في Data Manager. اعثر على المزامنة أو الوصفة أو تدفق البيانات الذي فشل، واقرأ الخطأ، وأصلح السبب، ثم شغّله من جديد."
-  - q: "كيف تضيف حقل Salesforce جديدًا إلى مجموعة بيانات؟"
-    a: "تأكد من أن Integration User يستطيع قراءة الحقل. أضفه إلى الكائن المتزامن وشغّل المزامنة، ثم أضف الحقل في الوصفة وشغّلها."
+- q: لم تُحدَّث مجموعة بيانات هذا الصباح. أين تبحث أولًا؟
+  a: افتح مراقب المهام في Data Manager. اعثر على المزامنة أو الوصفة أو تدفق البيانات الذي فشل، واقرأ الخطأ، وأصلح السبب، ثم شغّله من جديد.
+- q: كيف تضيف حقل Salesforce جديدًا إلى مجموعة بيانات؟
+  a: تأكد من أن Integration User يستطيع قراءة الحقل. أضفه إلى الكائن المتزامن وشغّل المزامنة، ثم أضف الحقل في الوصفة وشغّلها.
 ---
 Data Manager هو مكان العمل على طبقة البيانات، ويمكنك فتحه من Analytics Studio. أقسامه الرئيسية:
 

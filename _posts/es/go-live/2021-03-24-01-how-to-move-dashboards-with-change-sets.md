@@ -9,10 +9,10 @@ slug: how-to-move-dashboards-with-change-sets
 icon: package-open
 permalink: "/es/go-live/how-to-move-dashboards-with-change-sets/"
 video: "-_XMAbPTbW4"
-start: 13
-end: 121
+start: 15.2
+end: 124.3
 moments:
-- at: 13
+- at: 15
   label: Formas de mover tu trabajo
 - at: 38
   label: Los Id de dataset son distintos

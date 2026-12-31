@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/ru/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: Создайте новый анализ
-- at: 131
+- at: 136
   label: Какие столбцы могут быть целью
-- at: 144
+- at: 156
   label: Средняя доля побед и главные столбцы
 - at: 169
   label: Мелкие сделки идут лучше

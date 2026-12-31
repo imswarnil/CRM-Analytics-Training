@@ -9,10 +9,10 @@ nav: Quita duplicados
 icon: copy-x
 permalink: "/es/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'La meta: una fila por oportunidad'
 - at: 58
   label: Agrega un segundo nodo computeRelative

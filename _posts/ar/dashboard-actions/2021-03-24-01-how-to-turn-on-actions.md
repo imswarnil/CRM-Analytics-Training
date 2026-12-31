@@ -9,10 +9,10 @@ nav: تفعيل الإجراءات
 icon: mouse-pointer-click
 permalink: "/ar/dashboard-actions/how-to-turn-on-actions/"
 video: vr5qqwdUbac
-start: 3
-end: 167
+start: 4.6
+end: 169.6
 moments:
-- at: 3
+- at: 4
   label: ماذا يعطي الإجراء للمستخدم
 - at: 44
   label: أي الحقول تحتاج إلى قائمة

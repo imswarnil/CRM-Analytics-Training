@@ -9,10 +9,10 @@ nav: 仪表板为什么慢
 icon: gauge
 permalink: "/zh/performance/why-is-my-dashboard-slow/"
 video: 7GnANeEAS60
-start: 30
-end: 168
+start: 29.5
+end: 168.2
 moments:
-- at: 30
+- at: 29
   label: 仪表板打开时运行什么
 - at: 67
   label: 网络、电脑和浏览器

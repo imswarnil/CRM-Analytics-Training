@@ -1,40 +1,42 @@
 ---
-title: "Utilisateur de sécurité Analytics : son rôle"
-description: "Il sert aux aperçus de recettes et lit les champs utilisateur des prédicats de sécurité, qui fixent les lignes visibles par chacun. Ne le supprimez jamais."
+title: 'Utilisateur de sécurité Analytics : son rôle'
+description: Il sert aux aperçus de recettes et lit les champs utilisateur des prédicats de sécurité, qui fixent les lignes visibles par chacun. Ne le supprimez jamais.
 lang: fr
 section: setup
 number: 4
 slug: what-the-security-user-does
-nav: "Utilisateur de sécurité"
+nav: Utilisateur de sécurité
 icon: lock
-permalink: /fr/setup/what-the-security-user-does/
-video: "0UrasqsdHXU"
-start: 233
-end: 312
+permalink: "/fr/setup/what-the-security-user-does/"
+video: 0UrasqsdHXU
+start: 233.4
+end: 315.5
 moments:
-  - at: 233
-    label: "Aperçus de recettes"
-  - at: 265
-    label: "Prédicats de sécurité au niveau des lignes"
-  - at: 294
-    label: "Accès aux champs utilisateur personnalisés"
+- at: 233
+  label: Aperçus de recettes
+- at: 265
+  label: Prédicats de sécurité au niveau des lignes
+- at: 294
+  label: Accès aux champs utilisateur personnalisés
 questions:
-  - q: "Qu'est-ce qu'un prédicat de sécurité ?"
-    a: "Un filtre sur un jeu de données qui décide des lignes que chaque utilisateur voit. Par exemple, 'OwnerId' == \"$User.Id\" ne montre à chacun que les enregistrements qui lui appartiennent."
-  - q: "Quelle différence entre l'utilisateur d'intégration et l'utilisateur de sécurité ?"
-    a: "L'utilisateur d'intégration lit les données Salesforce pour les importer dans CRM Analytics. L'utilisateur de sécurité lit les champs de l'objet User pour les prédicats de sécurité."
+- q: Qu'est-ce qu'un prédicat de sécurité ?
+  a: Un filtre sur un jeu de données qui décide des lignes que chaque utilisateur voit. Par exemple, 'OwnerId' == "$User.Id" ne montre à chacun que les enregistrements qui lui appartiennent.
+- q: Quelle différence entre l'utilisateur d'intégration et l'utilisateur de sécurité ?
+  a: L'utilisateur d'intégration lit les données Salesforce pour les importer dans CRM Analytics. L'utilisateur de sécurité lit les champs de l'objet User pour les prédicats de sécurité.
 snippets:
-  - title: "Prédicat de sécurité : afficher seulement mes enregistrements"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id"
-  - title: "Prédicat de sécurité : mes enregistrements ou ceux de ma région"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id" || 'Region' == "$User.Region__c"
+- title: 'Prédicat de sécurité : afficher seulement mes enregistrements'
+  lang: text
+  code: '''OwnerId'' == "$User.Id"
+
+    '
+- title: 'Prédicat de sécurité : mes enregistrements ou ceux de ma région'
+  lang: text
+  code: '''OwnerId'' == "$User.Id" || ''Region'' == "$User.Region__c"
+
+    '
 links:
-  - title: "Trailhead : sécurité des données dans CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead : sécurité des données dans CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 L'utilisateur de sécurité Analytics (Analytics Security User) est le second utilisateur spécial créé par Salesforce. La vidéo lui donne deux rôles.
 

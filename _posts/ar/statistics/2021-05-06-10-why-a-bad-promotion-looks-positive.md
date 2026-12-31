@@ -9,10 +9,10 @@ slug: why-a-bad-promotion-looks-positive
 icon: diff
 permalink: "/ar/statistics/why-a-bad-promotion-looks-positive/"
 video: o2_2j4X1KQI
-start: 156
-end: 280
+start: 157.1
+end: 278.8
 moments:
-- at: 156
+- at: 157
   label: خصومات البريد تعرض +40
 - at: 166
   label: 57% من السنة و9% في نوفمبر

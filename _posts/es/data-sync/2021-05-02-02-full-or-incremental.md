@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/es/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: Más dataflows y conectores
-- at: 128
+- at: 136
   label: El límite de 100 objetos
-- at: 154
+- at: 157
   label: Por qué aún necesitas una sincronización completa
 questions:
 - q: Las oportunidades borradas siguen en un dashboard aunque la sincronización corre cada hora. ¿Por qué?

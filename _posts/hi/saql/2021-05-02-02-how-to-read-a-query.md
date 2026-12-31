@@ -9,11 +9,11 @@ nav: क्वेरी पढ़ें
 icon: list-ordered
 permalink: "/hi/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: SAQL कब ठीक है
+  label: SAQL किस काम का है
 - at: 181
   label: 'load: डेटासेट चुनें'
 - at: 211

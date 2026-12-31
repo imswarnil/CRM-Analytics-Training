@@ -9,10 +9,10 @@ slug: how-to-read-a-multi-select-picklist
 icon: list-checks
 permalink: "/hi/multi-value-fields/how-to-read-a-multi-select-picklist/"
 video: pjW57Q8pi70
-start: 7
-end: 103
+start: 3.5
+end: 101.6
 moments:
-- at: 15
+- at: 3
   label: ऐसे फ़ील्ड कहाँ से आते हैं
 - at: 43
   label: डेटाफ़्लो में फ़ील्ड एडिट करें

@@ -9,10 +9,10 @@ nav: Только пробелы
 icon: filter-x
 permalink: "/ru/saql/how-to-list-accounts-without-opportunities/"
 video: i0cy9wol9Oo
-start: 305
-end: 522
+start: 304.8
+end: 528.9
 moments:
-- at: 305
+- at: 304
   label: Фильтр по is null
 - at: 335
   label: Или фильтр по нулевому счётчику

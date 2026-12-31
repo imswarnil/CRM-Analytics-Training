@@ -9,8 +9,8 @@ slug: how-to-let-some-users-see-all-rows
 icon: scan-eye
 permalink: "/hi/security/how-to-let-some-users-see-all-rows/"
 video: bMAmFPI1qLY
-start: 477
-end: 604
+start: 477.1
+end: 603.8
 moments:
 - at: 477
   label: किसे सब कुछ देखना है

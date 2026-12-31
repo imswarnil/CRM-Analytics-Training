@@ -9,10 +9,10 @@ nav: أضف مجموعة ثانية
 icon: database
 permalink: "/ar/connect-datasets/how-to-use-two-on-one-dashboard/"
 video: ohWr_sTvH3c
-start: 3
-end: 231
+start: 4.3
+end: 231.0
 moments:
-- at: 3
+- at: 4
   label: مجموعة واحدة أفضل، واثنتان قد تحدث
 - at: 28
   label: الحقول المشتركة تجعل ذلك ممكنًا

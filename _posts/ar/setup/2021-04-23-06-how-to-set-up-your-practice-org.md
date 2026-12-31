@@ -1,31 +1,31 @@
 ---
-title: "إعداد بيئة التدريب"
-description: "أنشئ بيئة التدريب، وتحقق منها في نافذة خاصة، ثم افتح صفحة Getting Started في Setup لترى عدد الصفوف وروابط مفيدة."
+title: إعداد بيئة التدريب
+description: أنشئ بيئة التدريب، وتحقق منها في نافذة خاصة، ثم افتح صفحة Getting Started في Setup لترى عدد الصفوف وروابط مفيدة.
 lang: ar
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "جولة في بيئة التدريب"
+nav: جولة في بيئة التدريب
 icon: map
-permalink: /ar/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/ar/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "أنشئ البيئة"
-  - at: 395
-    label: "ابحث عن Analytics في Setup"
-  - at: 412
-    label: "تحقق من إجمالي الصفوف"
+- at: 365
+  label: أنشئ البيئة
+- at: 395
+  label: ابحث عن Analytics في Setup
+- at: 412
+  label: تحقق من إجمالي الصفوف
 questions:
-  - q: "أين ترى عدد الصفوف التي تستخدمها البيئة؟"
-    a: "في Setup، في صفحة Getting Started الخاصة بـ Analytics. تُحتسب صفوف مجموعات بياناتك ضمن حد الترخيص."
-  - q: "ماذا تفعل عندما تقترب البيئة من حد الصفوف؟"
-    a: "احذف مجموعات البيانات التي لا يستخدمها أحد، وصفِّ الصفوف أثناء المزامنة وفي الوصفات، وأزل السجل التاريخي القديم، وجمّع الصفوف حيث لا يحتاج أحد إلى التفاصيل."
+- q: أين ترى عدد الصفوف التي تستخدمها البيئة؟
+  a: في Setup، في صفحة Getting Started الخاصة بـ Analytics. تُحتسب صفوف مجموعات بياناتك ضمن حد الترخيص.
+- q: ماذا تفعل عندما تقترب البيئة من حد الصفوف؟
+  a: احذف مجموعات البيانات التي لا يستخدمها أحد، وصفِّ الصفوف أثناء المزامنة وفي الوصفات، وأزل السجل التاريخي القديم، وجمّع الصفوف حيث لا يحتاج أحد إلى التفاصيل.
 links:
-  - title: "التسجيل في بيئة CRM Analytics Developer Edition"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: التسجيل في بيئة CRM Analytics Developer Edition
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 نرى هنا بيئة التدريب أثناء العمل. أنشئ واحدة من صفحة CRM Analytics Developer Edition. وعندما تصل رسالة التحقق، انسخ الرابط وافتحه في نافذة خاصة. هذا يجنّبك معظم مشكلات كلمة المرور.
 

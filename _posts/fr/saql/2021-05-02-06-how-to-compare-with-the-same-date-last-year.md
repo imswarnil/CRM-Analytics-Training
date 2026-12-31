@@ -9,10 +9,10 @@ nav: Même date l'an dernier
 icon: calendar-check
 permalink: "/fr/saql/how-to-compare-with-the-same-date-last-year/"
 video: jBpda8PQX58
-start: 1095
-end: 1270
+start: 1098.7
+end: 1268.4
 moments:
-- at: 1095
+- at: 1098
   label: La question derrière le filtre
 - at: 1136
   label: Deux colonnes dans un tableau

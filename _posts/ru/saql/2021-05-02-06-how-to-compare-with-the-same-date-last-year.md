@@ -9,10 +9,10 @@ nav: Та же дата год назад
 icon: calendar-check
 permalink: "/ru/saql/how-to-compare-with-the-same-date-last-year/"
 video: jBpda8PQX58
-start: 1095
-end: 1270
+start: 1098.7
+end: 1268.4
 moments:
-- at: 1095
+- at: 1098
   label: Вопрос, стоящий за фильтром
 - at: 1136
   label: Два столбца в таблице сравнения

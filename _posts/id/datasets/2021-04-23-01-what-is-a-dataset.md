@@ -9,10 +9,10 @@ slug: what-is-a-dataset
 icon: table-2
 permalink: "/id/datasets/what-is-a-dataset/"
 video: "-0mp2mUjyVI"
-start: 15
-end: 114
+start: 3.7
+end: 114.4
 moments:
-- at: 15
+- at: 3
   label: Mengapa data disalin lebih dulu
 - at: 46
   label: Objek terkait di satu tempat

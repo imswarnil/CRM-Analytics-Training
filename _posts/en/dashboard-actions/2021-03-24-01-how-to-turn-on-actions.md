@@ -1,32 +1,32 @@
 ---
-title: "Turn on actions for a dataset"
-description: "Actions let users open or update a Salesforce record from a dashboard. You set them once on the dataset, and every lens and dashboard on it can use them."
+title: Turn on actions for a dataset
+description: Actions let users open or update a Salesforce record from a dashboard. You set them once on the dataset, and every lens and dashboard on it can use them.
 lang: en
 section: dashboard-actions
 number: 1
 slug: how-to-turn-on-actions
-nav: "Turn on actions"
+nav: Turn on actions
 icon: mouse-pointer-click
-permalink: /en/dashboard-actions/how-to-turn-on-actions/
-video: "vr5qqwdUbac"
-start: 3
-end: 167
+permalink: "/en/dashboard-actions/how-to-turn-on-actions/"
+video: vr5qqwdUbac
+start: 4.6
+end: 169.6
 moments:
-  - at: 3
-    label: "What an action gives the user"
-  - at: 44
-    label: "Which fields need a menu"
-  - at: 87
-    label: "Find the dataset behind the dashboard"
-  - at: 114
-    label: "What the dataset page shows"
-  - at: 138
-    label: "Open Configure Actions"
+- at: 4
+  label: What an action gives the user
+- at: 44
+  label: Which fields need a menu
+- at: 87
+  label: Find the dataset behind the dashboard
+- at: 114
+  label: What the dataset page shows
+- at: 138
+  label: Open Configure Actions
 questions:
-  - q: "Where do you configure actions, on the dashboard or on the dataset?"
-    a: "On the dataset, for a chosen field. Every lens and dashboard that shows this field from the dataset then has the menu."
-  - q: "What do you need to know before you set up an action?"
-    a: "Which field the user will click, which Salesforce object it should open, and which field in the dataset holds that record's ID."
+- q: Where do you configure actions, on the dashboard or on the dataset?
+  a: On the dataset, for a chosen field. Every lens and dashboard that shows this field from the dataset then has the menu.
+- q: What do you need to know before you set up an action?
+  a: Which field the user will click, which Salesforce object it should open, and which field in the dataset holds that record's ID.
 ---
 A dashboard shows a problem, and the user wants to fix it. Without actions they copy the account name, go to Salesforce and search. With actions, a small menu next to the name opens the record.
 

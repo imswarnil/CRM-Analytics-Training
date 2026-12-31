@@ -9,8 +9,8 @@ nav: बनाएँ, scorecard पढ़ें
 icon: list-checks
 permalink: "/hi/prediction-builder/how-to-read-the-scorecard/"
 video: xnCiaQRCIX8
-start: 489
-end: 653
+start: 489.2
+end: 650.8
 moments:
 - at: 489
   label: स्कोर रखने वाला फ़ील्ड

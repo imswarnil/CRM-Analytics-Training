@@ -1,31 +1,33 @@
 ---
-title: "مجموعات البيانات والوصفات والتدفقات والمزامنة"
-description: "المزامنة تنسخ البيانات، والوصفات وتدفقات البيانات تعيد تشكيلها، ومجموعات البيانات تخزّنها لاستعلامات سريعة. اعرف لماذا تبدأ أي عمل جديد بالوصفات."
+title: مجموعات البيانات والوصفات والتدفقات والمزامنة
+description: المزامنة تنسخ البيانات، والوصفات وتدفقات البيانات تعيد تشكيلها، ومجموعات البيانات تخزّنها لاستعلامات سريعة. اعرف لماذا تبدأ أي عمل جديد بالوصفات.
 lang: ar
 section: basics
 number: 4
 slug: datasets-recipes-and-dataflows-explained
-nav: "البيانات والوصفات"
+nav: البيانات والوصفات
 icon: database
-permalink: /ar/basics/datasets-recipes-and-dataflows-explained/
-video: "aPwndqsmaGk"
-start: 662
-end: 791
+permalink: "/ar/basics/datasets-recipes-and-dataflows-explained/"
+video: aPwndqsmaGk
+start: 662.1
+end: 793.0
 moments:
-  - at: 679
-    label: "المزامنة تُدخل البيانات"
-  - at: 714
-    label: "التدفقات والوصفات تحضّرها"
-  - at: 761
-    label: "مجموعات البيانات تخزّنها"
+- at: 662
+  label: 'طبقة البيانات: التخزين والتحضير'
+- at: 687
+  label: المزامنة تُدخل البيانات
+- at: 726
+  label: التدفقات والوصفات تحضّرها
+- at: 769
+  label: مجموعات البيانات تخزّنها
 questions:
-  - q: "ما الفرق بين تدفق البيانات (dataflow) والوصفة (recipe)؟"
-    a: "كلاهما يحضّر البيانات وينشئ مجموعات بيانات. تدفقات البيانات هي الأداة الأقدم. أما الوصفات فمرئية وتعرض معاينة للبيانات في كل خطوة، فاستخدمها للأعمال الجديدة."
-  - q: "ما هي مزامنة البيانات ولماذا نستخدمها؟"
-    a: "تنسخ المزامنة كائنات Salesforce والبيانات الخارجية إلى CRM Analytics قبل تشغيل الوصفات. يمكن لعدة وصفات أن تشترك في النسخة نفسها، والمزامنة التزايدية تجلب ما تغيّر فقط."
+- q: ما الفرق بين تدفق البيانات (dataflow) والوصفة (recipe)؟
+  a: كلاهما يحضّر البيانات وينشئ مجموعات بيانات. تدفقات البيانات هي الأداة الأقدم. أما الوصفات فمرئية وتعرض معاينة للبيانات في كل خطوة، فاستخدمها للأعمال الجديدة.
+- q: ما هي مزامنة البيانات ولماذا نستخدمها؟
+  a: تنسخ المزامنة كائنات Salesforce والبيانات الخارجية إلى CRM Analytics قبل تشغيل الوصفات. يمكن لعدة وصفات أن تشترك في النسخة نفسها، والمزامنة التزايدية تجلب ما تغيّر فقط.
 links:
-  - title: "Trailhead: تكامل البيانات في CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
+- title: 'Trailhead: تكامل البيانات في CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
 ---
 للمنتج ثلاث طبقات: البيانات والتصميم والذكاء. يتناول هذا الجزء طبقة البيانات، بالترتيب الذي تتحرك به.
 

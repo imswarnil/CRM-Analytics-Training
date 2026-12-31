@@ -9,10 +9,10 @@ nav: Enlace o binding
 icon: git-branch
 permalink: "/es/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: Cuando las conexiones no bastan
 - at: 528
   label: Pregunta de qué trata el dashboard

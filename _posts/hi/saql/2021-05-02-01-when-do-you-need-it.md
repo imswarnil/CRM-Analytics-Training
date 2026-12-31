@@ -9,8 +9,8 @@ nav: SAQL कब लिखें
 icon: lightbulb
 permalink: "/hi/saql/when-do-you-need-it/"
 video: jBpda8PQX58
-start: 3
-end: 157
+start: 3.1
+end: 157.5
 moments:
 - at: 3
   label: SAQL क्या है
@@ -20,8 +20,6 @@ moments:
   label: Running total, rank और change
 - at: 125
   label: क्वेरी कहाँ चलती है
-- at: 155
-  label: अक्षरों का मतलब
 questions:
 - q: SAQL लिखने से पहले क्या आज़माते हैं?
   a: पहले साधारण चार्ट, फिर फ़ॉर्मूलों और कॉलम फ़िल्टर वाली कंपेयर टेबल। वैल्यू अकेली रो की हो और कई डैशबोर्ड को चाहिए, तो उसे रेसिपी में बनाएँ।

@@ -9,16 +9,16 @@ slug: how-to-start-a-project-well
 icon: rocket
 permalink: "/pt/best-practices/how-to-start-a-project-well/"
 video: U0hTmWpG_1g
-start: 6
-end: 104
+start: 4.1
+end: 103.6
 moments:
-- at: 13
+- at: 4
   label: A adoção vem primeiro
 - at: 28
   label: Planeje a velocidade desde o início
-- at: 66
+- at: 67
   label: Use a comunidade
-- at: 73
+- at: 81
   label: Acompanhe as três versões por ano
 questions:
 - q: Um dashboard era rápido na sandbox e é lento na produção. O que a equipe deixou passar?

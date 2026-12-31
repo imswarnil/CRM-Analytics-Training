@@ -1,31 +1,33 @@
 ---
-title: "كيف تقرأ قصة Einstein Discovery"
-description: "افتح قصة جاهزة، واعرف أهم العوامل، وجرّب تنبؤ «ماذا لو»، وتحقق من جودة النموذج باستخدام R² وMAE وRMSE."
+title: كيف تقرأ قصة Einstein Discovery
+description: افتح قصة جاهزة، واعرف أهم العوامل، وجرّب تنبؤ «ماذا لو»، وتحقق من جودة النموذج باستخدام R² وMAE وRMSE.
 lang: ar
 section: basics
 number: 9
 slug: how-to-read-an-einstein-discovery-story
-nav: "اقرأ قصة جاهزة"
+nav: اقرأ قصة جاهزة
 icon: book-open
-permalink: /ar/basics/how-to-read-an-einstein-discovery-story/
-video: "aPwndqsmaGk"
-start: 1362
-end: 1504
+permalink: "/ar/basics/how-to-read-an-einstein-discovery-story/"
+video: aPwndqsmaGk
+start: 1362.6
+end: 1510.7
 moments:
-  - at: 1396
-    label: "اعثر على العامل الأقوى"
-  - at: 1442
-    label: "جرّب تنبؤ «ماذا لو»"
-  - at: 1457
-    label: "تحقق من جودة النموذج"
+- at: 1362
+  label: افتح قصة (story)
+- at: 1406
+  label: اعثر على العامل الأقوى
+- at: 1442
+  label: جرّب تنبؤ «ماذا لو»
+- at: 1457
+  label: تحقق من جودة النموذج
 questions:
-  - q: "ماذا يخبرك R² عن النموذج؟"
-    a: "مقدار ما يفسره النموذج من التغير في رقم ما، من 0 إلى 1. الأعلى أفضل، لكن القيمة القريبة جدًا من 1 قد تعني أن حقلًا ما يكشف الإجابة."
-  - q: "ما هو تسرّب البيانات (data leakage)؟"
-    a: "استخدام حقل لا يُملأ إلا بعد معرفة النتيجة، مثل سبب الخسارة. يبدو النموذج دقيقًا في الاختبار لكنه يفشل مع السجلات الجديدة، لذا استبعد هذا الحقل."
+- q: ماذا يخبرك R² عن النموذج؟
+  a: مقدار ما يفسره النموذج من التغير في رقم ما، من 0 إلى 1. الأعلى أفضل، لكن القيمة القريبة جدًا من 1 قد تعني أن حقلًا ما يكشف الإجابة.
+- q: ما هو تسرّب البيانات (data leakage)؟
+  a: استخدام حقل لا يُملأ إلا بعد معرفة النتيجة، مثل سبب الخسارة. يبدو النموذج دقيقًا في الاختبار لكنه يفشل مع السجلات الجديدة، لذا استبعد هذا الحقل.
 links:
-  - title: "Trailhead: إنشاء نموذج"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
+- title: 'Trailhead: إنشاء نموذج'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
 ---
 تُبنى القصة على مجموعة بيانات واحدة وهدف واحد. الهدف في المثال هو رفع الكمية المباعة يوميًا إلى أقصى حد.
 

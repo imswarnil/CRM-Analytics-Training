@@ -9,10 +9,10 @@ nav: बनाएँ और segment करें
 icon: target
 permalink: "/hi/prediction-builder/how-to-create-a-prediction/"
 video: xnCiaQRCIX8
-start: 126
-end: 223
+start: 125.7
+end: 222.8
 moments:
-- at: 126
+- at: 125
   label: Setup में Prediction Builder खोलें
 - at: 151
   label: नाम दें और ऑब्जेक्ट चुनें

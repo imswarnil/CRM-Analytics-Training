@@ -1,33 +1,35 @@
 ---
-title: "Enam tips agar dashboard benar-benar dipakai"
-description: "Enam kebiasaan agar analitik dipakai: kecerdasan, kolaborasi, aksi, layanan mandiri, penyematan, dan desain jelas. Ditutup dengan tempat belajar lanjutan."
+title: Enam tips agar dashboard benar-benar dipakai
+description: 'Enam kebiasaan agar analitik dipakai: kecerdasan, kolaborasi, aksi, layanan mandiri, penyematan, dan desain jelas, serta mengapa masing-masing penting.'
 lang: id
 section: basics
 number: 10
 slug: how-to-get-people-to-use-dashboards
-nav: "Tips adopsi dashboard"
+nav: Tips adopsi dashboard
 icon: rocket
-permalink: /id/basics/how-to-get-people-to-use-dashboards/
-video: "aPwndqsmaGk"
-start: 1504
-end: 1887
+permalink: "/id/basics/how-to-get-people-to-use-dashboards/"
+video: aPwndqsmaGk
+start: 1511.8
+end: 1772.5
 moments:
-  - at: 1553
-    label: "Enam kebiasaan"
-  - at: 1598
-    label: "Kecerdasan dan kolaborasi"
-  - at: 1774
-    label: "Tempat belajar lebih lanjut"
+- at: 1511
+  label: Aset yang akan Anda buat
+- at: 1560
+  label: Enam kebiasaan
+- at: 1592
+  label: Kecerdasan dan kolaborasi
+- at: 1634
+  label: Aksi dan layanan mandiri
+- at: 1687
+  label: Penyematan dan desain jelas
 questions:
-  - q: "Tidak ada yang memakai dashboard buatan Anda. Apa yang Anda lakukan?"
-    a: "Tanyakan keputusan apa yang perlu diambil pengguna dan hapus yang tidak membantu. Lalu pasang dashboard di halaman yang sudah mereka pakai dan tambahkan aksi yang bisa dilakukan dari sana."
-  - q: "Bagaimana menampilkan dashboard di halaman record Salesforce?"
-    a: "Tambahkan komponen dashboard CRM Analytics di Lightning App Builder, pilih dashboard-nya, dan atur filter agar menampilkan data record yang sedang dibuka."
+- q: Tidak ada yang memakai dashboard buatan Anda. Apa yang Anda lakukan?
+  a: Tanyakan keputusan apa yang perlu diambil pengguna dan hapus yang tidak membantu. Lalu pasang dashboard di halaman yang sudah mereka pakai dan tambahkan aksi yang bisa dilakukan dari sana.
+- q: Bagaimana menampilkan dashboard di halaman record Salesforce?
+  a: Tambahkan komponen dashboard CRM Analytics di Lightning App Builder, pilih dashboard-nya, dan atur filter agar menampilkan data record yang sedang dibuka.
 links:
-  - title: "Salesforce Blogger: tips CRM Analytics"
-    url: https://www.salesforceblogger.com/
-  - title: "Trailhead: tingkatkan desain dashboard Anda"
-    url: https://trailhead.salesforce.com/content/learn/projects/advanced-dashboard-techniques/next-level-dashboards
+- title: 'Trailhead: tingkatkan desain dashboard Anda'
+  url: https://trailhead.salesforce.com/content/learn/projects/advanced-dashboard-techniques/next-level-dashboards
 ---
 Dashboard yang benar pun bisa diabaikan. Enam kebiasaan ini tidak memperbaiki data yang buruk, tetapi membuat orang mau memakai hasil kerja Anda:
 
@@ -39,5 +41,3 @@ Dashboard yang benar pun bisa diabaikan. Enam kebiasaan ini tidak memperbaiki da
 6. **Desain jelas.** Pilih chart yang tepat, gunakan warna dengan hati-hati, dan buang yang tidak perlu.
 
 Kalau hanya bisa memulai dengan satu, sematkan dashboard-nya. Orang memakai apa yang sudah ada di depan mata.
-
-Untuk belajar lebih lanjut, video ini menyarankan bantuan produk, Trailblazer Community, Trailhead, rekaman webinar satu jam, dan situs Salesforce Blogger.

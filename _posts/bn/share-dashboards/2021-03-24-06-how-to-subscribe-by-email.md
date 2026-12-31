@@ -9,10 +9,10 @@ nav: ইমেইল সাবস্ক্রিপশন
 icon: mail
 permalink: "/bn/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: সাবস্ক্রিপশন, লার্নিং লিংক, ওয়াচলিস্ট
 - at: 839
   label: প্রথম উইজেটে সাবস্ক্রাইব করুন

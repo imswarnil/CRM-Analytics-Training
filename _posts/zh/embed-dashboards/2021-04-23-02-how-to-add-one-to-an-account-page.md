@@ -9,10 +9,10 @@ nav: 添加到页面
 icon: app-window
 permalink: "/zh/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 两部分：放置和筛选
 - at: 168
   label: 打开一个客户

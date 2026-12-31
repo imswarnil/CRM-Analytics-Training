@@ -9,10 +9,10 @@ nav: إزالة الصفوف المكررة
 icon: copy-x
 permalink: "/ar/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'الهدف: صف لكل فرصة'
 - at: 58
   label: أضف عقدة computeRelative ثانية

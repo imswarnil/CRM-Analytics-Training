@@ -9,10 +9,10 @@ slug: which-warning-signs-to-check
 icon: bell-ring
 permalink: "/zh/advanced-models/which-warning-signs-to-check/"
 video: OIrIw3kVJ9c
-start: 623
-end: 719
+start: 622.7
+end: 716.2
 moments:
-- at: 623
+- at: 622
   label: 运行耗时长得多
 - at: 661
   label: 首要洞察相同

@@ -9,10 +9,10 @@ nav: দ্বিতীয় ডেটাসেট যোগ করুন
 icon: database
 permalink: "/bn/connect-datasets/how-to-use-two-on-one-dashboard/"
 video: ohWr_sTvH3c
-start: 3
-end: 231
+start: 4.3
+end: 231.0
 moments:
-- at: 3
+- at: 4
   label: একটি ডেটাসেটই সেরা, দুটিও হতে পারে
 - at: 28
   label: কমন ফিল্ড থাকলে তবেই সম্ভব

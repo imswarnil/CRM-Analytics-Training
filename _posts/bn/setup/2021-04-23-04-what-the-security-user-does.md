@@ -1,40 +1,42 @@
 ---
-title: "Analytics Security User-এর কাজ কী"
-description: "Security User রেসিপি প্রিভিউ চালায় এবং সিকিউরিটি প্রেডিকেটের জন্য ইউজার ফিল্ড পড়ে, যা ঠিক করে কে কোন রো দেখবে। এটি কখনো ডিলিট করবেন না।"
+title: Analytics Security User-এর কাজ কী
+description: Security User রেসিপি প্রিভিউ চালায় এবং সিকিউরিটি প্রেডিকেটের জন্য ইউজার ফিল্ড পড়ে, যা ঠিক করে কে কোন রো দেখবে। এটি কখনো ডিলিট করবেন না।
 lang: bn
 section: setup
 number: 4
 slug: what-the-security-user-does
-nav: "Security User"
+nav: Security User
 icon: lock
-permalink: /bn/setup/what-the-security-user-does/
-video: "0UrasqsdHXU"
-start: 233
-end: 312
+permalink: "/bn/setup/what-the-security-user-does/"
+video: 0UrasqsdHXU
+start: 233.4
+end: 315.5
 moments:
-  - at: 233
-    label: "রেসিপি প্রিভিউ"
-  - at: 265
-    label: "রো-লেভেল সিকিউরিটি প্রেডিকেট"
-  - at: 294
-    label: "কাস্টম ইউজার ফিল্ডের অ্যাক্সেস"
+- at: 233
+  label: রেসিপি প্রিভিউ
+- at: 265
+  label: রো-লেভেল সিকিউরিটি প্রেডিকেট
+- at: 294
+  label: কাস্টম ইউজার ফিল্ডের অ্যাক্সেস
 questions:
-  - q: "সিকিউরিটি প্রেডিকেট কী?"
-    a: "ডেটাসেটের একটি ফিল্টার, যা ঠিক করে কোন ইউজার কোন রো দেখবে। যেমন, 'OwnerId' == \"$User.Id\" দিলে প্রত্যেকে শুধু নিজের রেকর্ড দেখেন।"
-  - q: "Integration User ও Security User-এর মধ্যে পার্থক্য কী?"
-    a: "Integration User Salesforce-এর ডেটা পড়ে CRM Analytics-এ আনে। Security User সিকিউরিটি প্রেডিকেটের জন্য User অবজেক্টের ফিল্ড পড়ে।"
+- q: সিকিউরিটি প্রেডিকেট কী?
+  a: ডেটাসেটের একটি ফিল্টার, যা ঠিক করে কোন ইউজার কোন রো দেখবে। যেমন, 'OwnerId' == "$User.Id" দিলে প্রত্যেকে শুধু নিজের রেকর্ড দেখেন।
+- q: Integration User ও Security User-এর মধ্যে পার্থক্য কী?
+  a: Integration User Salesforce-এর ডেটা পড়ে CRM Analytics-এ আনে। Security User সিকিউরিটি প্রেডিকেটের জন্য User অবজেক্টের ফিল্ড পড়ে।
 snippets:
-  - title: "সিকিউরিটি প্রেডিকেট: শুধু আমার নিজের রেকর্ড দেখাও"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id"
-  - title: "সিকিউরিটি প্রেডিকেট: আমার রেকর্ড, অথবা আমার রিজিয়নের রেকর্ড"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id" || 'Region' == "$User.Region__c"
+- title: 'সিকিউরিটি প্রেডিকেট: শুধু আমার নিজের রেকর্ড দেখাও'
+  lang: text
+  code: '''OwnerId'' == "$User.Id"
+
+    '
+- title: 'সিকিউরিটি প্রেডিকেট: আমার রেকর্ড, অথবা আমার রিজিয়নের রেকর্ড'
+  lang: text
+  code: '''OwnerId'' == "$User.Id" || ''Region'' == "$User.Region__c"
+
+    '
 links:
-  - title: "Trailhead: CRM Analytics-এ ডেটা সিকিউরিটি"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: CRM Analytics-এ ডেটা সিকিউরিটি'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 Analytics Security User হলো Salesforce-এর তৈরি দ্বিতীয় বিশেষ ইউজার। ভিডিওতে এর দুটি কাজের কথা বলা হয়েছে।
 

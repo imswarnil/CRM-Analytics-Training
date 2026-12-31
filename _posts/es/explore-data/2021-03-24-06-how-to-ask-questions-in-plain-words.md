@@ -9,10 +9,10 @@ slug: how-to-ask-questions-in-plain-words
 icon: message-circle-question-mark
 permalink: "/es/explore-data/how-to-ask-questions-in-plain-words/"
 video: G3NLtd5A1VM
-start: 888
-end: 996
+start: 890.5
+end: 996.2
 moments:
-- at: 888
+- at: 890
   label: Por qué importan las preguntas escritas
 - at: 919
   label: El ajuste que hay detrás

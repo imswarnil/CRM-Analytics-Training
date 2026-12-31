@@ -1,46 +1,46 @@
 ---
-title: "Accounts without opportunities: match them in SAQL"
-description: "Which accounts have no opportunities? Match accounts and opportunities with a left cogroup. The accounts without a partner show an empty value."
+title: 'Accounts without opportunities: match them in SAQL'
+description: Which accounts have no opportunities? Match accounts and opportunities with a left cogroup. The accounts without a partner show an empty value.
 lang: en
 section: saql
 number: 10
 slug: how-to-match-accounts-and-opportunities
-nav: "Match and see the gaps"
+nav: Match and see the gaps
 icon: unplug
-permalink: /en/saql/how-to-match-accounts-and-opportunities/
-video: "i0cy9wol9Oo"
-start: 1
-end: 305
+permalink: "/en/saql/how-to-match-accounts-and-opportunities/"
+video: i0cy9wol9Oo
+start: 0.8
+end: 305.0
 moments:
-  - at: 1
-    label: "Questions about what is missing"
-  - at: 40
-    label: "Recipe or query?"
-  - at: 77
-    label: "Prepare the two queries"
-  - at: 134
-    label: "Check the dataset and field names"
-  - at: 221
-    label: "Write the left cogroup"
-  - at: 262
-    label: "Read the empty values"
+- at: 0
+  label: Questions about what is missing
+- at: 40
+  label: Recipe or query?
+- at: 77
+  label: Prepare the two queries
+- at: 134
+  label: Check the dataset and field names
+- at: 221
+  label: Write the left cogroup
+- at: 262
+  label: Read the empty values
 questions:
-  - q: "When should you find accounts without opportunities in a recipe and not in SAQL?"
-    a: "When the datasets are very large or many dashboards need the answer. The recipe calculates it once, and the dashboard only filters on a flag."
-  - q: "Why must accounts be on the left side of this cogroup?"
-    a: "A left cogroup keeps every group of the first stream. The accounts are what you want to keep, even when they have no match."
+- q: When should you find accounts without opportunities in a recipe and not in SAQL?
+  a: When the datasets are very large or many dashboards need the answer. The recipe calculates it once, and the dashboard only filters on a flag.
+- q: Why must accounts be on the left side of this cogroup?
+  a: A left cogroup keeps every group of the first stream. The accounts are what you want to keep, even when they have no match.
 snippets:
-  - title: "Every account, with its match"
-    lang: saql
-    code: |
-      acc = load "accounts";
-      opp = load "opportunities";
-      q = cogroup acc by 'Name' left, opp by 'Account.Name';
-      q = foreach q generate acc.'Name' as 'Name', opp.'Account.Name' as 'Opp_Account', count(acc) as 'count';
-      q = limit q 2000;
+- title: Every account, with its match
+  lang: saql
+  code: |
+    acc = load "accounts";
+    opp = load "opportunities";
+    q = cogroup acc by 'Name' left, opp by 'Account.Name';
+    q = foreach q generate acc.'Name' as 'Name', opp.'Account.Name' as 'Opp_Account', count(acc) as 'count';
+    q = limit q 2000;
 links:
-  - title: "SAQL guide: cogroup"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-statement-cogroup.html
+- title: 'SAQL guide: cogroup'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-statement-cogroup.html
 ---
 "Show me all accounts without opportunities" is a common request, and a difficult one, because you ask for records that do not exist. A normal chart on opportunities cannot show them.
 

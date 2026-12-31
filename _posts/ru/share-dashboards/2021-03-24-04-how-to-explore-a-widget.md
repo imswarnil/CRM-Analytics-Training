@@ -9,10 +9,10 @@ nav: Исследовать виджет
 icon: compass
 permalink: "/ru/share-dashboards/how-to-explore-a-widget/"
 video: O3VOuWrCsIY
-start: 606
-end: 712
+start: 607.9
+end: 709.7
 moments:
-- at: 606
+- at: 607
   label: Ответьте на свой вопрос
 - at: 626
   label: Откройте виджет как линзу

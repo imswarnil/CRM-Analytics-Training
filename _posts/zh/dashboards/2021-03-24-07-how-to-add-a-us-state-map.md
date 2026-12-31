@@ -9,10 +9,10 @@ slug: how-to-add-a-us-state-map
 icon: map-pinned
 permalink: "/zh/dashboards/how-to-add-a-us-state-map/"
 video: pBkGxhKw5p4
-start: 1148
-end: 1320
+start: 1150.0
+end: 1318.2
 moments:
-- at: 1148
+- at: 1150
   label: 添加图表的常用方式
 - at: 1184
   label: 一次点击完成两步

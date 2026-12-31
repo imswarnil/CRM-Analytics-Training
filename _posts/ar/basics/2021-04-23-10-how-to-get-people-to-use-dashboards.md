@@ -1,33 +1,35 @@
 ---
-title: "ست نصائح ليستخدم فريقك لوحات المعلومات"
-description: "ست عادات تشجع على استخدام التحليلات: الذكاء والتعاون والإجراءات والخدمة الذاتية والتضمين والتصميم الواضح. وفي الختام مصادر لمواصلة التعلّم."
+title: ست نصائح ليستخدم فريقك لوحات المعلومات
+description: 'ست عادات تشجع على استخدام التحليلات: الذكاء والتعاون والإجراءات والخدمة الذاتية والتضمين والتصميم الواضح، ولماذا تهم كل واحدة منها.'
 lang: ar
 section: basics
 number: 10
 slug: how-to-get-people-to-use-dashboards
-nav: "نصائح لاستخدام اللوحات"
+nav: نصائح لاستخدام اللوحات
 icon: rocket
-permalink: /ar/basics/how-to-get-people-to-use-dashboards/
-video: "aPwndqsmaGk"
-start: 1504
-end: 1887
+permalink: "/ar/basics/how-to-get-people-to-use-dashboards/"
+video: aPwndqsmaGk
+start: 1511.8
+end: 1772.5
 moments:
-  - at: 1553
-    label: "العادات الست"
-  - at: 1598
-    label: "الذكاء والتعاون"
-  - at: 1774
-    label: "أين تتعلم المزيد"
+- at: 1511
+  label: الأصول التي ستنشئها
+- at: 1560
+  label: العادات الست
+- at: 1592
+  label: الذكاء والتعاون
+- at: 1634
+  label: الإجراءات والخدمة الذاتية
+- at: 1687
+  label: التضمين والتصميم الواضح
 questions:
-  - q: "لا أحد يستخدم لوحة المعلومات التي بنيتها. ماذا تفعل؟"
-    a: "اسأل المستخدمين عن القرار الذي يحتاجون إلى اتخاذه، واحذف ما لا يفيد. ثم ضع اللوحة في الصفحة التي يستخدمونها أصلًا وأضف إجراءً يمكنهم تنفيذه منها."
-  - q: "كيف تعرض لوحة معلومات في صفحة سجل Salesforce؟"
-    a: "أضف مكوّن لوحة معلومات CRM Analytics في Lightning App Builder، واختر اللوحة، واضبط عامل تصفية لتعرض بيانات السجل الحالي."
+- q: لا أحد يستخدم لوحة المعلومات التي بنيتها. ماذا تفعل؟
+  a: اسأل المستخدمين عن القرار الذي يحتاجون إلى اتخاذه، واحذف ما لا يفيد. ثم ضع اللوحة في الصفحة التي يستخدمونها أصلًا وأضف إجراءً يمكنهم تنفيذه منها.
+- q: كيف تعرض لوحة معلومات في صفحة سجل Salesforce؟
+  a: أضف مكوّن لوحة معلومات CRM Analytics في Lightning App Builder، واختر اللوحة، واضبط عامل تصفية لتعرض بيانات السجل الحالي.
 links:
-  - title: "Salesforce Blogger: نصائح CRM Analytics"
-    url: https://www.salesforceblogger.com/
-  - title: "Trailhead: حسّن تصميم لوحات المعلومات"
-    url: https://trailhead.salesforce.com/content/learn/projects/advanced-dashboard-techniques/next-level-dashboards
+- title: 'Trailhead: حسّن تصميم لوحات المعلومات'
+  url: https://trailhead.salesforce.com/content/learn/projects/advanced-dashboard-techniques/next-level-dashboards
 ---
 قد تكون لوحة المعلومات صحيحة ومع ذلك يتجاهلها الناس. هذه العادات الست لن تصلح بيانات سيئة، لكنها تجعل الناس يستخدمون ما تبنيه:
 
@@ -39,5 +41,3 @@ links:
 6. **التصميم الواضح.** اختر المخطط المناسب، واستخدم الألوان بعناية، وأزل الزحام.
 
 إذا لم تستطع البدء إلا بواحدة، فابدأ بتضمين اللوحة. الناس يستخدمون ما هو أمامهم.
-
-لمواصلة التعلّم، يشير الفيديو إلى مساعدة المنتج وTrailblazer Community وTrailhead وندوات مسجلة مدة كل منها ساعة وموقع Salesforce Blogger.

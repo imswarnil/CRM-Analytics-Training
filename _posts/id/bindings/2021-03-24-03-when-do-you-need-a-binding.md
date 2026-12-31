@@ -9,10 +9,10 @@ nav: Kapan butuh binding
 icon: git-compare
 permalink: "/id/bindings/when-do-you-need-a-binding/"
 video: vVw8j_tw7KQ
-start: 764
-end: 990
+start: 769.0
+end: 989.9
 moments:
-- at: 764
+- at: 769
   label: Tiga cara menghubungkan widget
 - at: 800
   label: Hubungkan dua dataset

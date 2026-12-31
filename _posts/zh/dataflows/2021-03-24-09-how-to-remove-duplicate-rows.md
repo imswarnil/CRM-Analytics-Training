@@ -9,10 +9,10 @@ nav: 删除重复行
 icon: copy-x
 permalink: "/zh/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 目标：每个商机一行
 - at: 58
   label: 添加第二个 computeRelative 节点

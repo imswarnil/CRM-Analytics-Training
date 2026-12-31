@@ -9,10 +9,10 @@ slug: insights-only-or-with-predictions
 icon: circle-plus
 permalink: "/ru/einstein-discovery/insights-only-or-with-predictions/"
 video: ihmdSFf7-6Y
-start: 350
-end: 521
+start: 340.5
+end: 520.0
 moments:
-- at: 350
+- at: 340
   label: Начните с датасета
 - at: 356
   label: 'Максимизировать Survived: Yes'

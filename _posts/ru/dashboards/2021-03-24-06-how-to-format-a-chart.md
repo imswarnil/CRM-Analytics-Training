@@ -9,10 +9,10 @@ slug: how-to-format-a-chart
 icon: paintbrush
 permalink: "/ru/dashboards/how-to-format-a-chart/"
 video: pBkGxhKw5p4
-start: 1007
-end: 1148
+start: 1006.3
+end: 1150.2
 moments:
-- at: 1007
+- at: 1006
   label: Дайте диаграмме заголовок
 - at: 1025
   label: Уберите заголовок оси и легенду

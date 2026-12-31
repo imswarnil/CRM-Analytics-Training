@@ -1,28 +1,28 @@
 ---
-title: "为用户分配许可证"
-description: "CRM Analytics 用户首先必须是 Salesforce 用户，然后再分配 CRM Analytics Plus 权限集许可证和权限集。"
+title: 为用户分配许可证
+description: CRM Analytics 用户首先必须是 Salesforce 用户，然后再分配 CRM Analytics Plus 权限集许可证和权限集。
 lang: zh
 section: setup
 number: 1
 slug: which-license-do-users-need
-nav: "用户许可证"
+nav: 用户许可证
 icon: badge-check
-permalink: /zh/setup/which-license-do-users-need/
-video: "0UrasqsdHXU"
-start: 0
-end: 72
+permalink: "/zh/setup/which-license-do-users-need/"
+video: 0UrasqsdHXU
+start: 3.2
+end: 72.3
 moments:
-  - at: 14
-    label: "首先要检查什么"
-  - at: 29
-    label: "用户来自 Salesforce"
-  - at: 43
-    label: "分配权限集许可证"
+- at: 3
+  label: 首先要检查什么
+- at: 29
+  label: 用户来自 Salesforce
+- at: 43
+  label: 分配权限集许可证
 questions:
-  - q: "用户需要具备什么才能打开 CRM Analytics？"
-    a: "有效的 Salesforce 用户、权限集许可证（例如 CRM Analytics Plus）、包含 Analytics 权限的权限集，以及某个应用程序的访问权限。"
-  - q: "权限集许可证和权限集有什么区别？"
-    a: "许可证让用户可以使用这些功能，权限集决定用户能用这些功能做什么。用户必须两者都有。"
+- q: 用户需要具备什么才能打开 CRM Analytics？
+  a: 有效的 Salesforce 用户、权限集许可证（例如 CRM Analytics Plus）、包含 Analytics 权限的权限集，以及某个应用程序的访问权限。
+- q: 权限集许可证和权限集有什么区别？
+  a: 许可证让用户可以使用这些功能，权限集决定用户能用这些功能做什么。用户必须两者都有。
 ---
 在培训或项目开始之前，先和 Salesforce 管理员商定大家如何获得访问权限。如果您就是管理员，这是您的第一项工作。
 

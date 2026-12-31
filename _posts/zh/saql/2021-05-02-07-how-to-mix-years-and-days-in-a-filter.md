@@ -9,8 +9,8 @@ nav: 混用日期单位
 icon: calendar-cog
 permalink: "/zh/saql/how-to-mix-years-and-days-in-a-filter/"
 video: jBpda8PQX58
-start: 1270
-end: 1430
+start: 1270.0
+end: 1430.6
 moments:
 - at: 1270
   label: 日期筛选器提供什么

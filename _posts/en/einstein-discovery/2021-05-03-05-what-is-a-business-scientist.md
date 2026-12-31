@@ -1,35 +1,35 @@
 ---
-title: "What is a business scientist? Skills you need"
-nav: "The business scientist"
-description: "You do not need to be a data scientist to use Einstein Discovery. You need business knowledge, data skills and some statistics."
+title: What is a business scientist? Skills you need
+nav: The business scientist
+description: You do not need to be a data scientist to use Einstein Discovery. You need business knowledge, data skills and some statistics.
 lang: en
 section: einstein-discovery
 number: 5
 slug: what-is-a-business-scientist
 icon: user-cog
-permalink: /en/einstein-discovery/what-is-a-business-scientist/
-video: "R1xLX3gdl0Q"
-start: 1150
-end: 1300
+permalink: "/en/einstein-discovery/what-is-a-business-scientist/"
+video: R1xLX3gdl0Q
+start: 1149.7
+end: 1298.2
 moments:
-  - at: 1150
-    label: "Who this person is"
-  - at: 1162
-    label: "Business and data knowledge"
-  - at: 1193
-    label: "A little statistics"
-  - at: 1248
-    label: "Working with data scientists"
-  - at: 1276
-    label: "No code needed"
+- at: 1149
+  label: Who this person is
+- at: 1162
+  label: Business and data knowledge
+- at: 1193
+  label: A little statistics
+- at: 1248
+  label: Working with data scientists
+- at: 1276
+  label: No code needed
 questions:
-  - q: "Do you need a data scientist for an Einstein Discovery project?"
-    a: "Not to build the model. But if your company has one, ask for a review before the model goes live."
-  - q: "Which statistical terms should an Einstein Discovery user know?"
-    a: "At least R squared for numbers, and AUC, the threshold and the confusion matrix for yes or no outcomes. You should be able to tell a good value from a bad one."
+- q: Do you need a data scientist for an Einstein Discovery project?
+  a: Not to build the model. But if your company has one, ask for a review before the model goes live.
+- q: Which statistical terms should an Einstein Discovery user know?
+  a: At least R squared for numbers, and AUC, the threshold and the confusion matrix for yes or no outcomes. You should be able to tell a good value from a bad one.
 links:
-  - title: "Trailhead: Explore Einstein Discovery features"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: Explore Einstein Discovery features'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 A business scientist, also called a citizen data scientist, is a role more than a job title. It can be one analyst or two or three people together. The skills come in three equal parts:
 

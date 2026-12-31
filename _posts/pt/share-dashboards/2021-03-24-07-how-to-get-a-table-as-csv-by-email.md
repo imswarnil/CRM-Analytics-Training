@@ -9,10 +9,10 @@ nav: Tabelas por e-mail
 icon: file-spreadsheet
 permalink: "/pt/share-dashboards/how-to-get-a-table-as-csv-by-email/"
 video: O3VOuWrCsIY
-start: 996
-end: 1143
+start: 1000.4
+end: 1143.8
 moments:
-- at: 996
+- at: 1000
   label: Tabelas funcionam diferente
 - at: 1037
   label: A permissão extra

@@ -9,10 +9,10 @@ slug: what-is-piecewise-regression
 icon: spline
 permalink: "/ar/statistics/what-is-piecewise-regression/"
 video: o2_2j4X1KQI
-start: 1018
-end: 1243
+start: 1020.4
+end: 1238.5
 moments:
-- at: 1018
+- at: 1020
   label: ليس كل شيء خطًا
 - at: 1051
   label: انظر عن قرب فيبدو مستويًا
@@ -22,7 +22,7 @@ moments:
   label: خط واحد يفوّت المنحنى
 - at: 1130
   label: جزآن ثم عشر مجموعات
-- at: 1174
+- at: 1186
   label: لماذا يجب أن تراجع القصة
 questions:
 - q: كيف يمكن لنموذج خطي وصف منحنى؟

@@ -9,8 +9,8 @@ slug: what-a-recipe-can-do
 icon: cooking-pot
 permalink: "/id/recipes/what-a-recipe-can-do/"
 video: RwAjt3m4uBU
-start: 19
-end: 139
+start: 19.2
+end: 139.7
 moments:
 - at: 19
   label: Posisi recipe di lapisan data

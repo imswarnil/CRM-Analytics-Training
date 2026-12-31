@@ -1,33 +1,33 @@
 ---
-title: "Add the Analytics tab and create your first app"
-nav: "Analytics tab and app"
-description: "Put the Analytics tab in a Salesforce app so users find it, then create a blank app to hold your work and control who can open it."
+title: Add the Analytics tab and create your first app
+nav: Analytics tab and app
+description: Put the Analytics tab in a Salesforce app so users find it, then create a blank app to hold your work and control who can open it.
 lang: en
 section: explore-data
 number: 1
 slug: how-to-create-your-first-app
 icon: panel-top
-permalink: /en/explore-data/how-to-create-your-first-app/
-video: "G3NLtd5A1VM"
-start: 17
-end: 174
+permalink: "/en/explore-data/how-to-create-your-first-app/"
+video: G3NLtd5A1VM
+start: 15.9
+end: 171.8
 moments:
-  - at: 17
-    label: "The tab is missing in Sales"
-  - at: 55
-    label: "Add it to the navigation bar"
-  - at: 85
-    label: "Create a blank app"
-  - at: 131
-    label: "Share the app"
+- at: 15
+  label: The tab is missing in Sales
+- at: 55
+  label: Add it to the navigation bar
+- at: 85
+  label: Create a blank app
+- at: 131
+  label: Share the app
 questions:
-  - q: "Users say they cannot find CRM Analytics in Salesforce. What do you check?"
-    a: "Check their license and permission set first. Then add the Analytics tab to the Lightning app they use, or show them Analytics Studio in the App Launcher."
-  - q: "What happens when you share an app with a role?"
-    a: "People in that role can open the dashboards, lenses and datasets in the app with the access level you gave. Row-level security on a dataset still limits which rows they see."
+- q: Users say they cannot find CRM Analytics in Salesforce. What do you check?
+  a: Check their license and permission set first. Then add the Analytics tab to the Lightning app they use, or show them Analytics Studio in the App Launcher.
+- q: What happens when you share an app with a role?
+  a: People in that role can open the dashboards, lenses and datasets in the app with the access level you gave. Row-level security on a dataset still limits which rows they see.
 links:
-  - title: "Trailhead: Create CRM Analytics Apps"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_apps_basics/wave_apps_creating_wave_apps
+- title: 'Trailhead: Create CRM Analytics Apps'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_apps_basics/wave_apps_creating_wave_apps
 ---
 Most users will not search the App Launcher for analytics. Put it where they already work:
 

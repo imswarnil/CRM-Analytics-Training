@@ -9,12 +9,12 @@ slug: how-to-add-a-global-filter
 icon: funnel
 permalink: "/id/dashboards/how-to-add-a-global-filter/"
 video: pBkGxhKw5p4
-start: 583
-end: 832
+start: 583.5
+end: 830.5
 moments:
 - at: 583
   label: Apa fungsi global filter
-- at: 590
+- at: 597
   label: 20 juta baris atau 5 juta
 - at: 645
   label: Tambahkan panel dan field-nya

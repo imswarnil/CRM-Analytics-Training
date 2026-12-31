@@ -1,55 +1,55 @@
 ---
-title: "List accounts with no opportunities in SAQL"
-description: "Filter the matched list on is null, remove the helper column and check the result. Today an anti join gives the same list in fewer lines."
+title: List accounts with no opportunities in SAQL
+description: Filter the matched list on is null, remove the helper column and check the result. Today an anti join gives the same list in fewer lines.
 lang: en
 section: saql
 number: 11
 slug: how-to-list-accounts-without-opportunities
-nav: "Keep only the gaps"
+nav: Keep only the gaps
 icon: filter-x
-permalink: /en/saql/how-to-list-accounts-without-opportunities/
-video: "i0cy9wol9Oo"
-start: 305
-end: 522
+permalink: "/en/saql/how-to-list-accounts-without-opportunities/"
+video: i0cy9wol9Oo
+start: 304.8
+end: 528.9
 moments:
-  - at: 305
-    label: "Filter on is null"
-  - at: 335
-    label: "Or filter on a count of zero"
-  - at: 364
-    label: "Remove the helper column"
-  - at: 414
-    label: "Put it on the dashboard"
-  - at: 444
-    label: "Compare with the other list"
+- at: 304
+  label: Filter on is null
+- at: 335
+  label: Or filter on a count of zero
+- at: 364
+  label: Remove the helper column
+- at: 414
+  label: Put it on the dashboard
+- at: 444
+  label: Compare with the other list
 questions:
-  - q: "What does an anti join do in SAQL?"
-    a: "It returns the rows of the first stream that have no match in the second. A semi join is the opposite and returns only rows that have a match."
-  - q: "Why can the filter on the empty account name not come before foreach?"
-    a: "The null appears only after the two streams are matched and projected. Before that there is no such column to filter."
-  - q: "How do you test for an empty value in SAQL?"
-    a: "With is null and is not null. A comparison with == does not work, because null cannot be compared."
+- q: What does an anti join do in SAQL?
+  a: It returns the rows of the first stream that have no match in the second. A semi join is the opposite and returns only rows that have a match.
+- q: Why can the filter on the empty account name not come before foreach?
+  a: The null appears only after the two streams are matched and projected. Before that there is no such column to filter.
+- q: How do you test for an empty value in SAQL?
+  a: With is null and is not null. A comparison with == does not work, because null cannot be compared.
 snippets:
-  - title: "The way in the video"
-    lang: saql
-    code: |
-      acc = load "accounts";
-      opp = load "opportunities";
-      q = cogroup acc by 'Name' left, opp by 'Account.Name';
-      q = foreach q generate acc.'Name' as 'Name', opp.'Account.Name' as 'Opp_Account', count(acc) as 'count';
-      q = filter q by 'Opp_Account' is null;
-      q = foreach q generate 'Name' as 'Name', 'count' as 'count';
-  - title: "Shorter today: an anti join"
-    lang: saql
-    code: |
-      acc = load "accounts";
-      opp = load "opportunities";
-      q = join acc by ('Id') anti, opp by ('AccountId');
-      q = foreach q generate 'Id' as 'Id', 'Name' as 'Name';
-      q = limit q 2000;
+- title: The way in the video
+  lang: saql
+  code: |
+    acc = load "accounts";
+    opp = load "opportunities";
+    q = cogroup acc by 'Name' left, opp by 'Account.Name';
+    q = foreach q generate acc.'Name' as 'Name', opp.'Account.Name' as 'Opp_Account', count(acc) as 'count';
+    q = filter q by 'Opp_Account' is null;
+    q = foreach q generate 'Name' as 'Name', 'count' as 'count';
+- title: 'Shorter today: an anti join'
+  lang: saql
+  code: |
+    acc = load "accounts";
+    opp = load "opportunities";
+    q = join acc by ('Id') anti, opp by ('AccountId');
+    q = foreach q generate 'Id' as 'Id', 'Name' as 'Name';
+    q = limit q 2000;
 links:
-  - title: "SAQL guide: semi and anti join"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-statement-join-semi-anti.html
+- title: 'SAQL guide: semi and anti join'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-statement-join-semi-anti.html
 ---
 The matched list has a null for each account without opportunities. Two lines finish the job.
 

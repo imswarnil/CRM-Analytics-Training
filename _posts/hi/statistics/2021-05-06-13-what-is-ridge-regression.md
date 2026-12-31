@@ -9,10 +9,10 @@ slug: what-is-ridge-regression
 icon: hammer
 permalink: "/hi/statistics/what-is-ridge-regression/"
 video: o2_2j4X1KQI
-start: 533
-end: 645
+start: 532.9
+end: 646.2
 moments:
-- at: 541
+- at: 532
   label: मज़बूत और कमज़ोर mole
 - at: 554
   label: 'बिना हथौड़े: साधारण regression'

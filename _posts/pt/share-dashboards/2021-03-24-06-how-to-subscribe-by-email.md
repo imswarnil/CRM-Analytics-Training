@@ -9,10 +9,10 @@ nav: Assinaturas por e-mail
 icon: mail
 permalink: "/pt/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: Assinaturas, links de ajuda, watchlist
 - at: 839
   label: Assine seu primeiro widget

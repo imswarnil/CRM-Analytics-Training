@@ -9,10 +9,10 @@ nav: ফোন পেজে
 icon: tablet-smartphone
 permalink: "/bn/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
 video: keuwXKOcp1g
-start: 436
-end: 643
+start: 435.9
+end: 643.6
 moments:
-- at: 436
+- at: 435
   label: ডেস্কটপ ও ফোন আলাদা
 - at: 452
   label: Salesforce অ্যাপ নাকি Analytics অ্যাপ?

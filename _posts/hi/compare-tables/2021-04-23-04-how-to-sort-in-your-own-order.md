@@ -9,10 +9,10 @@ nav: अपना सॉर्ट क्रम
 icon: arrow-down-narrow-wide
 permalink: "/hi/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: स्टेज के क्रम की दिक्कत
 - at: 531
   label: स्टेज से ग्रुप करें और काउंट क्लोन करें

@@ -9,10 +9,10 @@ nav: Datasets mais rápidos
 icon: database-zap
 permalink: "/pt/performance/how-to-make-datasets-faster/"
 video: 7GnANeEAS60
-start: 168
-end: 271
+start: 169.6
+end: 270.8
 moments:
-- at: 168
+- at: 169
   label: A ordem dos grupos em SAQL
 - at: 182
   label: Menos casas decimais

@@ -9,10 +9,10 @@ nav: 合并任务和事件
 icon: list-plus
 permalink: "/zh/dataflows/how-to-combine-tasks-and-events/"
 video: RMf50gmKnng
-start: 426
-end: 579
+start: 427.1
+end: 578.9
 moments:
-- at: 430
+- at: 427
   label: 为什么活动需要两个对象
 - at: 457
   label: 以销售应用为例

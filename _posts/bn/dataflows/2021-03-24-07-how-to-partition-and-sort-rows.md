@@ -9,10 +9,10 @@ nav: Partition ও সর্ট ক্রম
 icon: list-ordered
 permalink: "/bn/dataflows/how-to-partition-and-sort-rows/"
 video: fiVVRLc58Yw
-start: 1308
-end: 1515
+start: 1309.2
+end: 1514.8
 moments:
-- at: 1308
+- at: 1309
   label: রোর ক্রম কেন গুরুত্বপূর্ণ
 - at: 1332
   label: আলাদা ডেটাফ্লো বানান

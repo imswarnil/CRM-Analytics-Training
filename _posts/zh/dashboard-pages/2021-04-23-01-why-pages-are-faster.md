@@ -9,10 +9,10 @@ slug: why-pages-are-faster
 icon: gauge
 permalink: "/zh/dashboard-pages/why-pages-are-faster/"
 video: eBN3EyA-wN8
-start: 4
-end: 93
+start: 4.3
+end: 97.1
 moments:
-- at: 15
+- at: 4
   label: 查询按页面运行
 - at: 44
   label: 显示和隐藏组件

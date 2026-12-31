@@ -9,10 +9,10 @@ slug: how-to-set-up-a-story
 icon: sliders-horizontal
 permalink: "/bn/statistics/how-to-set-up-a-story/"
 video: HqbInfF2-18
-start: 130
-end: 356
+start: 128.1
+end: 355.3
 moments:
-- at: 130
+- at: 128
   label: রিটেল সেলসের উদাহরণ
 - at: 173
   label: স্টোরি বানান ও লক্ষ্য দিন

@@ -1,34 +1,34 @@
 ---
-title: "When one model is not enough: deals and churn"
-nav: "When to split a model"
-description: "Early and late deals have different data, and churn can mean many things. Learn when to build several models instead of one for all records."
+title: 'When one model is not enough: deals and churn'
+nav: When to split a model
+description: Early and late deals have different data, and churn can mean many things. Learn when to build several models instead of one for all records.
 lang: en
 section: einstein-discovery
 number: 9
 slug: when-one-model-is-not-enough
 icon: split
-permalink: /en/einstein-discovery/when-one-model-is-not-enough/
-video: "8j8znCSR_SU"
-start: 397
-end: 766
+permalink: "/en/einstein-discovery/when-one-model-is-not-enough/"
+video: 8j8znCSR_SU
+start: 399.3
+end: 763.1
 moments:
-  - at: 402
-    label: "The simple version of deal scoring"
-  - at: 462
-    label: "Deals are not all equal"
-  - at: 508
-    label: "Three models for three stages"
-  - at: 552
-    label: "Split by amount or account type"
-  - at: 618
-    label: "What does churn mean here?"
-  - at: 723
-    label: "The expert decides"
+- at: 399
+  label: The simple version of deal scoring
+- at: 462
+  label: Deals are not all equal
+- at: 508
+  label: Three models for three stages
+- at: 552
+  label: Split by amount or account type
+- at: 618
+  label: What does churn mean here?
+- at: 723
+  label: The expert decides
 questions:
-  - q: "Why would you build separate models for early and late opportunities?"
-    a: "Late deals have activities, team members and discounts that early deals do not have yet. One model would mix both groups and use fields that are empty for many rows."
-  - q: "What is the risk of splitting data into too many models?"
-    a: "Each model gets fewer rows, and Einstein Discovery needs at least 400 rows with a known outcome. You also have more models to monitor and update."
+- q: Why would you build separate models for early and late opportunities?
+  a: Late deals have activities, team members and discounts that early deals do not have yet. One model would mix both groups and use fields that are empty for many rows.
+- q: What is the risk of splitting data into too many models?
+  a: Each model gets fewer rows, and Einstein Discovery needs at least 400 rows with a known outcome. You also have more models to monitor and update.
 ---
 "Tell me if this deal will close" sounds like one dataset and one model. Look closer.
 

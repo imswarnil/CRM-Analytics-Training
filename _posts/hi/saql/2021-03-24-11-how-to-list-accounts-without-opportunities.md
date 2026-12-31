@@ -9,10 +9,10 @@ nav: सिर्फ़ कमी रखें
 icon: filter-x
 permalink: "/hi/saql/how-to-list-accounts-without-opportunities/"
 video: i0cy9wol9Oo
-start: 305
-end: 522
+start: 304.8
+end: 528.9
 moments:
-- at: 305
+- at: 304
   label: is null पर फ़िल्टर
 - at: 335
   label: या ज़ीरो count पर फ़िल्टर

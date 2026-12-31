@@ -9,10 +9,10 @@ slug: how-to-turn-churn-reasons-into-fields
 icon: smartphone
 permalink: "/zh/einstein-discovery/how-to-turn-churn-reasons-into-fields/"
 video: 8j8znCSR_SU
-start: 766
-end: 1108
+start: 764.4
+end: 1107.6
 moments:
-- at: 766
+- at: 764
   label: 电信公司的流失
 - at: 786
   label: 四类客户

@@ -9,10 +9,10 @@ nav: Когда нужна привязка
 icon: git-compare
 permalink: "/ru/bindings/when-do-you-need-a-binding/"
 video: vVw8j_tw7KQ
-start: 764
-end: 990
+start: 769.0
+end: 989.9
 moments:
-- at: 764
+- at: 769
   label: Три способа связать виджеты
 - at: 800
   label: Связать два датасета

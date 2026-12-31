@@ -9,10 +9,10 @@ nav: En el teléfono
 icon: tablet-smartphone
 permalink: "/es/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
 video: keuwXKOcp1g
-start: 436
-end: 643
+start: 435.9
+end: 643.6
 moments:
-- at: 436
+- at: 435
   label: Escritorio y teléfono van aparte
 - at: 452
   label: "¿App de Salesforce o de Analytics?"

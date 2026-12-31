@@ -32,6 +32,7 @@ ui:
   back10: Back 10 seconds
   forward10: "Forward 10 seconds"
   mute: "Sound on or off"
+  volume: "Volume"
   pause: Play or pause
   wide: Wide player
   share: Copy link
@@ -110,7 +111,7 @@ home:
     - q: Do I need to know how to code?
       a: Not to begin. Datasets, recipes and dashboards are built by clicking. Code appears later, in the bindings and SAQL sections.
     - q: How long does the course take?
-      a: "About 16 hours of video in 300 lessons. Most lessons take two to five minutes, so you can learn a little every day."
+      a: "About 16 hours of video in 308 lessons. Most lessons take two to five minutes, so you can learn a little every day."
 
 sections:
   basics: { title: "Basics", description: "The words and layers you need first: datasets, recipes, lenses, dashboards, apps and Einstein Discovery, with a tour of the product." }

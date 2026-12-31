@@ -9,10 +9,10 @@ slug: how-to-show-and-hide-a-table
 icon: eye
 permalink: "/ru/dashboard-pages/how-to-show-and-hide-a-table/"
 video: eBN3EyA-wN8
-start: 218
-end: 335
+start: 224.1
+end: 336.6
 moments:
-- at: 218
+- at: 224
   label: Освободите место для второй кнопки
 - at: 245
   label: Свяжите Details обратно с Summary
@@ -25,31 +25,17 @@ questions:
   a: Сделайте две страницы, одинаковые во всём, кроме этого виджета, и соедините их виджетами ссылок, ведущими на страницу в макете.
 - q: Как сделать, чтобы картинка на дашборде открывала другую страницу?
   a: Поставьте картинку фоном контейнера и разместите поверх прозрачный виджет ссылки. Пользователь нажимает на ссылку, а видит картинку.
-snippets:
-- title: Виджет ссылки, открывающий другую страницу (JSON дашборда)
-  lang: json
-  code: |
-    "link_1": {
-      "type": "link",
-      "parameters": {
-        "destinationType": "page",
-        "destinationLink": { "name": "details" },
-        "includeState": false,
-        "text": "Show Details",
-        "textAlignment": "center",
-        "textColor": "#44A2F5",
-        "fontSize": 12
-      }
-    }
 links:
 - title: 'Salesforce Developers: пример JSON дашборда'
   url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-json/guide/bi-dbjson-wave-designer.html
 ---
 Теперь есть обе страницы. Не хватает пути между ними.
 
-1. На странице **Summary** выберите виджет ссылки, в качестве назначения укажите **Page in Layout** и выберите **Details**.
-2. Откройте **Details**. Оставьте таблицу и передвиньте виджеты вниз, чтобы освободить место для кнопки.
-3. Добавьте виджет ссылки с текстом "Hide Details" и направьте его на **Summary**.
+Кнопка "Show Details" на **Summary** уже ведёт на **Details**. Теперь постройте путь обратно.
+
+1. Откройте **Details**. Оставьте таблицу и передвиньте виджеты вниз, чтобы освободить место для кнопки.
+2. Добавьте виджет ссылки с текстом "Hide Details".
+3. В качестве назначения укажите **Page in Layout** и выберите **Summary**.
 4. Откройте предпросмотр дашборда и нажмите обе кнопки.
 
 Разместите две кнопки точно в одном и том же месте. Тогда глаз видит одну кнопку, меняющую текст, а таблица будто открывается и закрывается.

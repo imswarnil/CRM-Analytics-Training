@@ -1,37 +1,37 @@
 ---
-title: "Einstein Discovery for Reports: use the Analyze button"
-nav: "Analyze a report"
-description: "Click Analyze on a Salesforce report to see which values appear more or less often than expected, then search and filter the insights."
+title: 'Einstein Discovery for Reports: use the Analyze button'
+nav: Analyze a report
+description: Click Analyze on a Salesforce report to see which values appear more or less often than expected, then search and filter the insights.
 lang: en
 section: analyze-reports
 number: 1
 slug: how-to-use-the-analyze-button
 icon: scan-search
-permalink: /en/analyze-reports/how-to-use-the-analyze-button/
-video: "TAsGCH0nJYM"
-start: 4
-end: 123
+permalink: "/en/analyze-reports/how-to-use-the-analyze-button/"
+video: TAsGCH0nJYM
+start: 4.6
+end: 124.7
 moments:
-  - at: 4
-    label: "What it was called before"
-  - at: 28
-    label: "The Analyze button"
-  - at: 42
-    label: "The occurrence analysis"
-  - at: 79
-    label: "Search for a value"
-  - at: 106
-    label: "Show only negative insights"
+- at: 4
+  label: What it was called before
+- at: 28
+  label: The Analyze button
+- at: 42
+  label: The occurrence analysis
+- at: 79
+  label: Search for a value
+- at: 106
+  label: Show only negative insights
 questions:
-  - q: "What do you need before the Analyze button works on a report?"
-    a: "A CRM Analytics Plus license, the \"Can Run Einstein Discovery for Reports\" permission, and a tabular or summary report with at least 2 columns and 50 rows."
-  - q: "Do you need a dataset to use Einstein Discovery for Reports?"
-    a: "No. It works on the rows of the report itself, so you do not need to sync data or build a recipe first."
-  - q: "What are the size limits for a report you analyze?"
-    a: "Up to 50 columns and 500,000 rows. Leave out ID columns and columns with more than 100 different values."
+- q: What do you need before the Analyze button works on a report?
+  a: A CRM Analytics Plus license, the "Can Run Einstein Discovery for Reports" permission, and a tabular or summary report with at least 2 columns and 50 rows.
+- q: Do you need a dataset to use Einstein Discovery for Reports?
+  a: No. It works on the rows of the report itself, so you do not need to sync data or build a recipe first.
+- q: What are the size limits for a report you analyze?
+  a: Up to 50 columns and 500,000 rows. Leave out ID columns and columns with more than 100 different values.
 links:
-  - title: "Trailhead: Discover New Report Insights"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein_data_insights_quick_look/discover-new-insights
+- title: 'Trailhead: Discover New Report Insights'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein_data_insights_quick_look/discover-new-insights
 ---
 You do not need a dataset to get insights. Einstein Discovery for Reports, once called Einstein Data Insights, works on a normal Salesforce report.
 

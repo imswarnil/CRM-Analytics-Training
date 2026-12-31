@@ -9,10 +9,10 @@ slug: why-more-data-helps
 icon: waves
 permalink: "/es/statistics/why-more-data-helps/"
 video: HqbInfF2-18
-start: 999
-end: 1192
+start: 1001.2
+end: 1192.2
 moments:
-- at: 999
+- at: 1001
   label: Un error común sobre las pruebas
 - at: 1045
   label: Promedios de muchas muestras

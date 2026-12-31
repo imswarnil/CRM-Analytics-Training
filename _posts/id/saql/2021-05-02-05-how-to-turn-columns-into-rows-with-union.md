@@ -9,8 +9,8 @@ nav: Gabung baris dengan union
 icon: rows-3
 permalink: "/id/saql/how-to-turn-columns-into-rows-with-union/"
 video: jBpda8PQX58
-start: 775
-end: 1095
+start: 775.1
+end: 1098.3
 moments:
 - at: 775
   label: Cara query disusun

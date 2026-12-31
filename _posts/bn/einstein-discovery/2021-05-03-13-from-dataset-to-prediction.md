@@ -9,10 +9,10 @@ slug: from-dataset-to-prediction
 icon: workflow
 permalink: "/bn/einstein-discovery/from-dataset-to-prediction/"
 video: 8j8znCSR_SU
-start: 1577
-end: 1791
+start: 1576.6
+end: 1789.7
 moments:
-- at: 1583
+- at: 1576
   label: যে অংশ আগেই জানেন
 - at: 1621
   label: আগে ডেটা এক্সপ্লোর করুন

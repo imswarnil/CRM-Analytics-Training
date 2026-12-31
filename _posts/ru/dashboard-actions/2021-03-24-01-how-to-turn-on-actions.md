@@ -9,10 +9,10 @@ nav: Включить действия
 icon: mouse-pointer-click
 permalink: "/ru/dashboard-actions/how-to-turn-on-actions/"
 video: vr5qqwdUbac
-start: 3
-end: 167
+start: 4.6
+end: 169.6
 moments:
-- at: 3
+- at: 4
   label: Что действие даёт пользователю
 - at: 44
   label: Каким полям нужно меню

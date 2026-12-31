@@ -9,11 +9,11 @@ nav: Membaca query
 icon: list-ordered
 permalink: "/id/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: Kapan SAQL masuk akal
+  label: Untuk apa SAQL
 - at: 181
   label: 'load: pilih dataset'
 - at: 211

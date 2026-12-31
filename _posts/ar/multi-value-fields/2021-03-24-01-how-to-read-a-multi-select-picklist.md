@@ -9,10 +9,10 @@ slug: how-to-read-a-multi-select-picklist
 icon: list-checks
 permalink: "/ar/multi-value-fields/how-to-read-a-multi-select-picklist/"
 video: pjW57Q8pi70
-start: 7
-end: 103
+start: 3.5
+end: 101.6
 moments:
-- at: 15
+- at: 3
   label: من أين تأتي هذه الحقول
 - at: 43
   label: عدّل الحقل في تدفق البيانات

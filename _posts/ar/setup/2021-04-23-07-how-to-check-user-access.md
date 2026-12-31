@@ -1,42 +1,42 @@
 ---
-title: "تحقق من صلاحية وصول المستخدم"
-description: "افتح المستخدم في Setup وراجع قائمتين: تعيينات تراخيص مجموعات الأذونات وتعيينات مجموعات الأذونات. يحتاج المستخدم إلى كلتيهما."
+title: تحقق من صلاحية وصول المستخدم
+description: 'افتح المستخدم في Setup وراجع قائمتين: تعيينات تراخيص مجموعات الأذونات وتعيينات مجموعات الأذونات. يحتاج المستخدم إلى كلتيهما.'
 lang: ar
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "تحقق من وصول المستخدم"
+nav: تحقق من وصول المستخدم
 icon: user-check
-permalink: /ar/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/ar/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "افتح المستخدم في Setup"
-  - at: 457
-    label: "تحقق من الترخيص"
-  - at: 487
-    label: "تحقق من مجموعة الأذونات"
+- at: 442
+  label: افتح المستخدم في Setup
+- at: 457
+  label: تحقق من الترخيص
+- at: 487
+  label: تحقق من مجموعة الأذونات
 questions:
-  - q: "لدى المستخدم الترخيص لكنه لا يرى لوحة معلومات. ماذا تراجع؟"
-    a: "أولًا مجموعة الأذونات، ثم هل التطبيق مشترك مع المستخدم، ثم شرط الأمان في مجموعة البيانات، فقد يخفي كل الصفوف."
-  - q: "كيف تمنح الوصول إلى 200 مستخدم دفعة واحدة؟"
-    a: "افتح مجموعة الأذونات، واختر Manage Assignments، وحدد عدة مستخدمين معًا. وللقوائم الأكبر، حمّل التعيينات باستخدام Data Loader."
+- q: لدى المستخدم الترخيص لكنه لا يرى لوحة معلومات. ماذا تراجع؟
+  a: أولًا مجموعة الأذونات، ثم هل التطبيق مشترك مع المستخدم، ثم شرط الأمان في مجموعة البيانات، فقد يخفي كل الصفوف.
+- q: كيف تمنح الوصول إلى 200 مستخدم دفعة واحدة؟
+  a: افتح مجموعة الأذونات، واختر Manage Assignments، وحدد عدة مستخدمين معًا. وللقوائم الأكبر، حمّل التعيينات باستخدام Data Loader.
 snippets:
-  - title: "SOQL: ما التراخيص التي لدى هذا المستخدم؟"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL: ما مجموعات الأذونات التي لدى هذا المستخدم؟"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: 'SOQL: ما التراخيص التي لدى هذا المستخدم؟'
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: 'SOQL: ما مجموعات الأذونات التي لدى هذا المستخدم؟'
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 عندما يقول أحدهم إن التحليلات لا تعمل لديه، ابدأ بسجل المستخدم الخاص به.
 

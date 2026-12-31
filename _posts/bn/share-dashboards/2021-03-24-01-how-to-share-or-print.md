@@ -9,8 +9,8 @@ nav: শেয়ার ও প্রিন্ট
 icon: share-2
 permalink: "/bn/share-dashboards/how-to-share-or-print/"
 video: O3VOuWrCsIY
-start: 12
-end: 114
+start: 12.5
+end: 114.2
 moments:
 - at: 12
   label: এই ফিচারগুলো কেন জরুরি

@@ -9,10 +9,10 @@ slug: when-to-use-xmd
 icon: file-up
 permalink: "/ru/xmd/when-to-use-xmd/"
 video: JVyC97f0FKE
-start: 62
-end: 128
+start: 61.9
+end: 121.9
 moments:
-- at: 62
+- at: 61
   label: Формат, который игнорируется
 - at: 82
   label: Таблица сравнения главнее

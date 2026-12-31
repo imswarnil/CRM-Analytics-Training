@@ -9,10 +9,10 @@ nav: 自定义排序顺序
 icon: arrow-down-narrow-wide
 permalink: "/zh/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: 阶段顺序的问题
 - at: 531
   label: 按阶段分组并克隆计数

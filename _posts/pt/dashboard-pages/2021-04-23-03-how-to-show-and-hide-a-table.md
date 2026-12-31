@@ -9,10 +9,10 @@ slug: how-to-show-and-hide-a-table
 icon: eye
 permalink: "/pt/dashboard-pages/how-to-show-and-hide-a-table/"
 video: eBN3EyA-wN8
-start: 218
-end: 335
+start: 224.1
+end: 336.6
 moments:
-- at: 218
+- at: 224
   label: Abra espaço para o segundo botão
 - at: 245
   label: Ligue Details de volta a Summary
@@ -21,35 +21,21 @@ moments:
 - at: 300
   label: Faça uma imagem clicável
 questions:
-- q: Como mostrar ou esconder um widget em um dashboard sem escrever código?
+- q: Como você mostra ou esconde um widget em um dashboard sem escrever código?
   a: Faça duas páginas iguais, exceto por esse widget, e ligue-as com widgets de link que vão para uma página do layout.
-- q: Como fazer uma imagem de um dashboard abrir outra página?
+- q: Como você faz uma imagem em um dashboard abrir outra página?
   a: Coloque a imagem como fundo de um contêiner e ponha um widget de link transparente por cima. O usuário clica no link, mas vê a imagem.
-snippets:
-- title: Um widget de link que abre outra página (JSON do dashboard)
-  lang: json
-  code: |
-    "link_1": {
-      "type": "link",
-      "parameters": {
-        "destinationType": "page",
-        "destinationLink": { "name": "details" },
-        "includeState": false,
-        "text": "Show Details",
-        "textAlignment": "center",
-        "textColor": "#44A2F5",
-        "fontSize": 12
-      }
-    }
 links:
 - title: 'Salesforce Developers: exemplo de JSON de dashboard'
   url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-json/guide/bi-dbjson-wave-designer.html
 ---
 As duas páginas já existem. Falta o caminho entre elas.
 
-1. Em **Summary**, selecione o widget de link, escolha **Page in Layout** (página no layout) como destino e selecione **Details**.
-2. Abra **Details**. Mantenha a tabela e desça os widgets para abrir espaço para um botão.
-3. Adicione um widget de link com o texto "Hide Details" e aponte para **Summary**.
+O botão "Show Details" em **Summary** já leva a **Details**. Agora crie o caminho de volta.
+
+1. Abra **Details**. Mantenha a tabela e desça os widgets para abrir espaço para um botão.
+2. Adicione um widget de link com o texto "Hide Details".
+3. Escolha **Page in Layout** como destino e selecione **Summary**.
 4. Veja a prévia do dashboard e aperte os dois botões.
 
 Coloque os dois botões exatamente no mesmo lugar. Assim o olho vê um só botão que muda de texto, e a tabela parece abrir e fechar.

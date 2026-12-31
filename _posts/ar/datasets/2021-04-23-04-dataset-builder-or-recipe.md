@@ -9,10 +9,10 @@ slug: dataset-builder-or-recipe
 icon: git-branch
 permalink: "/ar/datasets/dataset-builder-or-recipe/"
 video: "-0mp2mUjyVI"
-start: 699
-end: 942
+start: 703.6
+end: 943.6
 moments:
-- at: 699
+- at: 703
   label: أداتان لبيانات Salesforce
 - at: 748
   label: ما يستنتجه المنشئ لك

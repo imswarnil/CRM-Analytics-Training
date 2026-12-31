@@ -9,10 +9,10 @@ slug: what-is-piecewise-regression
 icon: spline
 permalink: "/hi/statistics/what-is-piecewise-regression/"
 video: o2_2j4X1KQI
-start: 1018
-end: 1243
+start: 1020.4
+end: 1238.5
 moments:
-- at: 1018
+- at: 1020
   label: सब कुछ लाइन नहीं
 - at: 1051
   label: पास से देखें तो सपाट लगता है
@@ -22,7 +22,7 @@ moments:
   label: एक लाइन curve चूकती है
 - at: 1130
   label: दो हिस्से, फिर दस ग्रुप
-- at: 1174
+- at: 1186
   label: स्टोरी क्यों जाँचनी है
 questions:
 - q: linear मॉडल curve को कैसे बता सकता है?

@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/pt/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: Mais dataflows e conectores
-- at: 128
+- at: 136
   label: O limite de 100 objetos
-- at: 154
+- at: 157
   label: Por que você ainda precisa da completa
 questions:
 - q: Oportunidades apagadas ainda aparecem no dashboard, mesmo com sincronização de hora em hora. Por quê?

@@ -1,35 +1,35 @@
 ---
-title: "What Einstein Discovery is good at, and what it is not"
-nav: "Good fit or bad fit"
-description: "Use Einstein Discovery to raise or lower an outcome. Do not use it for time series, free text, anomaly detection or next best action."
+title: What Einstein Discovery is good at, and what it is not
+nav: Good fit or bad fit
+description: Use Einstein Discovery to raise or lower an outcome. Do not use it for time series, free text, anomaly detection or next best action.
 lang: en
 section: einstein-discovery
 number: 12
 slug: what-it-is-good-at
 icon: thumbs-up
-permalink: /en/einstein-discovery/what-it-is-good-at/
-video: "8j8znCSR_SU"
-start: 1438
-end: 1575
+permalink: "/en/einstein-discovery/what-it-is-good-at/"
+video: 8j8znCSR_SU
+start: 1442.0
+end: 1573.4
 moments:
-  - at: 1440
-    label: "Insights backed by statistics"
-  - at: 1456
-    label: "Share what experts know"
-  - at: 1482
-    label: "A good fit"
-  - at: 1495
-    label: "A bad fit"
-  - at: 1537
-    label: "No text and no time series"
+- at: 1442
+  label: Insights backed by statistics
+- at: 1456
+  label: Share what experts know
+- at: 1482
+  label: A good fit
+- at: 1495
+  label: A bad fit
+- at: 1537
+  label: No text and no time series
 questions:
-  - q: "Can you use Einstein Discovery to forecast next quarter's revenue as a time series?"
-    a: "No. It predicts the outcome of a single record from its fields. For a trend over time, use time series forecasting in a recipe or a dashboard query."
-  - q: "Why is Einstein Discovery weak at finding anomalies?"
-    a: "It learns patterns that many rows share. An anomaly is rare by definition, so there is little for the model to learn from."
+- q: Can you use Einstein Discovery to forecast next quarter's revenue as a time series?
+  a: No. It predicts the outcome of a single record from its fields. For a trend over time, use time series forecasting in a recipe or a dashboard query.
+- q: Why is Einstein Discovery weak at finding anomalies?
+  a: It learns patterns that many rows share. An anomaly is rare by definition, so there is little for the model to learn from.
 links:
-  - title: "Trailhead: Explore Einstein Discovery features"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: Explore Einstein Discovery features'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 Set expectations before the project starts. Einstein Discovery will not surprise you every day. Much of what it finds is already known by the few people who understand the business best. The gain is that the finding is now tested with numbers and that everybody else can use it too.
 

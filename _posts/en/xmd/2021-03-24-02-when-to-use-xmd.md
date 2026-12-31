@@ -1,35 +1,35 @@
 ---
-title: "XMD in practice: compare tables and migration"
-nav: "Formats and moving it"
-description: "Why a format in the XMD may not reach a compare table, and how to take labels, colors and formats along when you move a dataset to another org."
+title: 'XMD in practice: compare tables and migration'
+nav: Formats and moving it
+description: Why a format in the XMD may not reach a compare table, and how to take labels, colors and formats along when you move a dataset to another org.
 lang: en
 section: xmd
 number: 2
 slug: when-to-use-xmd
 icon: file-up
-permalink: /en/xmd/when-to-use-xmd/
-video: "JVyC97f0FKE"
-start: 62
-end: 128
+permalink: "/en/xmd/when-to-use-xmd/"
+video: JVyC97f0FKE
+start: 61.9
+end: 121.9
 moments:
-  - at: 62
-    label: "A format that is ignored"
-  - at: 82
-    label: "The compare table wins"
-  - at: 94
-    label: "Take the file to the new org"
-  - at: 106
-    label: "Check the release notes"
+- at: 61
+  label: A format that is ignored
+- at: 82
+  label: The compare table wins
+- at: 94
+  label: Take the file to the new org
+- at: 106
+  label: Check the release notes
 questions:
-  - q: "You set a percent format in the XMD but the compare table shows something else. Why?"
-    a: "The column in a compare table has a format of its own, and that one is used. Change it in the compare table."
-  - q: "Labels and colors are missing after you deploy a dataset's assets to production. What do you do?"
-    a: "Download the XMD of the source dataset and upload it to the dataset in production, or set it through the API. Check it again after the next dataflow run."
-  - q: "Why can the Metadata API return an empty XMD file?"
-    a: "Because the XMD was changed in the UI or through the REST API. A retrieve returns the content only if the file was last deployed with the Metadata API."
+- q: You set a percent format in the XMD but the compare table shows something else. Why?
+  a: The column in a compare table has a format of its own, and that one is used. Change it in the compare table.
+- q: Labels and colors are missing after you deploy a dataset's assets to production. What do you do?
+  a: Download the XMD of the source dataset and upload it to the dataset in production, or set it through the API. Check it again after the next dataflow run.
+- q: Why can the Metadata API return an empty XMD file?
+  a: Because the XMD was changed in the UI or through the REST API. A retrieve returns the content only if the file was last deployed with the Metadata API.
 links:
-  - title: "Salesforce Developers: packaging considerations for XMD"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-packaging.html
+- title: 'Salesforce Developers: packaging considerations for XMD'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-packaging.html
 ---
 Two cases where the XMD surprises people.
 

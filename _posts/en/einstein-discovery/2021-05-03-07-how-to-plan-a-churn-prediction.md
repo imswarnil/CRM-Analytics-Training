@@ -1,32 +1,32 @@
 ---
-title: "Plan a customer churn prediction, step by step"
-nav: "Example: customer churn"
-description: "Use the six planning questions on customer churn: set the flag, a time window, the row level, the history and the inputs to avoid."
+title: Plan a customer churn prediction, step by step
+nav: 'Example: customer churn'
+description: 'Use the six planning questions on customer churn: set the flag, a time window, the row level, the history and the inputs to avoid.'
 lang: en
 section: einstein-discovery
 number: 7
 slug: how-to-plan-a-churn-prediction
 icon: user-minus
-permalink: /en/einstein-discovery/how-to-plan-a-churn-prediction/
-video: "8j8znCSR_SU"
-start: 4
-end: 127
+permalink: "/en/einstein-discovery/how-to-plan-a-churn-prediction/"
+video: 8j8znCSR_SU
+start: 4.4
+end: 127.6
 moments:
-  - at: 4
-    label: "The problem and the flag"
-  - at: 17
-    label: "Every customer leaves one day"
-  - at: 45
-    label: "Use a time window"
-  - at: 57
-    label: "One row per customer"
-  - at: 82
-    label: "Leave out the churn reason"
+- at: 4
+  label: The problem and the flag
+- at: 17
+  label: Every customer leaves one day
+- at: 45
+  label: Use a time window
+- at: 57
+  label: One row per customer
+- at: 82
+  label: Leave out the churn reason
 questions:
-  - q: "How would you define a churn flag for a prediction?"
-    a: "Tie it to a period, for example \"stopped buying within 12 months\". Then every customer is judged by the same rule."
-  - q: "What is a strong indicator warning in Einstein Discovery?"
-    a: "It says that one input explains almost all of the outcome. Often that field was filled in after the event, so check it and usually remove it."
+- q: How would you define a churn flag for a prediction?
+  a: Tie it to a period, for example "stopped buying within 12 months". Then every customer is judged by the same rule.
+- q: What is a strong indicator warning in Einstein Discovery?
+  a: It says that one input explains almost all of the outcome. Often that field was filled in after the event, so check it and usually remove it.
 ---
 Here are the six planning questions again, now with real answers for a churn project.
 

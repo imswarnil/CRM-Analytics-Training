@@ -9,10 +9,10 @@ nav: Unir tarefas e eventos
 icon: list-plus
 permalink: "/pt/dataflows/how-to-combine-tasks-and-events/"
 video: RMf50gmKnng
-start: 426
-end: 579
+start: 427.1
+end: 578.9
 moments:
-- at: 430
+- at: 427
   label: Por que atividades precisam de dois objetos
 - at: 457
   label: Use o app de vendas como exemplo

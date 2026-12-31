@@ -9,10 +9,10 @@ slug: how-to-read-why-it-happened
 icon: scan-search
 permalink: "/es/advanced-models/how-to-read-why-it-happened/"
 video: OIrIw3kVJ9c
-start: 185
-end: 327
+start: 186.4
+end: 325.4
 moments:
-- at: 194
+- at: 186
   label: 'El primer insight: la región'
 - at: 207
   label: Qué significan las barras grises

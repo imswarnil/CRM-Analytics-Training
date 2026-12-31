@@ -9,10 +9,10 @@ slug: how-to-try-what-if-predictions
 icon: sliders-horizontal
 permalink: "/ar/einstein-discovery/how-to-try-what-if-predictions/"
 video: ihmdSFf7-6Y
-start: 1014
-end: 1249
+start: 1015.9
+end: 1248.0
 moments:
-- at: 1014
+- at: 1015
   label: جرّب راكبًا واحدًا
 - at: 1041
   label: التنبؤ والتحسين

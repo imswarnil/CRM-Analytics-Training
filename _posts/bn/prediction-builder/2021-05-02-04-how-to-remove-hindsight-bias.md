@@ -9,10 +9,10 @@ nav: ফিল্ড ও hindsight বায়াস
 icon: scale
 permalink: "/bn/prediction-builder/how-to-remove-hindsight-bias/"
 video: xnCiaQRCIX8
-start: 391
-end: 489
+start: 391.4
+end: 488.5
 moments:
-- at: 395
+- at: 391
   label: শুরুতে সব ফিল্ড ব্যবহার হয়
 - at: 414
   label: কখন ফিল্ড সরাবেন

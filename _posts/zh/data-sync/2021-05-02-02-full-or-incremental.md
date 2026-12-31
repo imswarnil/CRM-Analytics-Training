@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/zh/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: 更多数据流和连接器
-- at: 128
+- at: 136
   label: 100 个对象的上限
-- at: 154
+- at: 157
   label: 为什么仍然需要完全同步
 questions:
 - q: 同步每小时都运行，已删除的商机却仍显示在仪表板上。为什么？

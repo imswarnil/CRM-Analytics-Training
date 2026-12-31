@@ -1,31 +1,33 @@
 ---
-title: "Cómo obtener una org gratis de CRM Analytics"
-description: "Crea una org Developer Edition gratis de Salesforce con CRM Analytics, elige el idioma y evita el enlace de verificación roto que frena a muchos."
+title: Cómo obtener una org gratis de CRM Analytics
+description: Crea una org Developer Edition gratis de Salesforce con CRM Analytics, elige el idioma y evita el enlace de verificación roto que frena a muchos.
 lang: es
 section: basics
 number: 1
 slug: how-to-get-a-free-practice-org
-nav: "Consigue una org gratis"
+nav: Consigue una org gratis
 icon: key-round
-permalink: /es/basics/how-to-get-a-free-practice-org/
-video: "aPwndqsmaGk"
-start: 19
-end: 306
+permalink: "/es/basics/how-to-get-a-free-practice-org/"
+video: aPwndqsmaGk
+start: 22.7
+end: 301.7
 moments:
-  - at: 101
-    label: "Cómo está ordenado el curso"
-  - at: 147
-    label: "Abre la página de registro de la org gratis"
-  - at: 222
-    label: "Abre el enlace de verificación en una ventana privada"
+- at: 22
+  label: Qué cubre la serie
+- at: 101
+  label: Cómo está ordenado el curso
+- at: 147
+  label: Abre la página de registro de la org gratis
+- at: 222
+  label: Abre el enlace de verificación en una ventana privada
 questions:
-  - q: "¿Cómo practicarías CRM Analytics sin una licencia de empresa?"
-    a: "Regístrate en una org Developer Edition gratis que incluye CRM Analytics. Tiene su propio inicio de sesión y datos de ejemplo, así que nada de lo que hagas afecta a una org real."
-  - q: "¿En qué orden construirías un proyecto de CRM Analytics?"
-    a: "Empieza por los datos: conéctalos, prepáralos en una receta y revisa el dataset. Luego explóralo con una lente, crea el dashboard y deja Einstein Discovery para el final."
+- q: "¿Cómo practicarías CRM Analytics sin una licencia de empresa?"
+  a: Regístrate en una org Developer Edition gratis que incluye CRM Analytics. Tiene su propio inicio de sesión y datos de ejemplo, así que nada de lo que hagas afecta a una org real.
+- q: "¿En qué orden construirías un proyecto de CRM Analytics?"
+  a: 'Empieza por los datos: conéctalos, prepáralos en una receta y revisa el dataset. Luego explóralo con una lente, crea el dashboard y deja Einstein Discovery para el final.'
 links:
-  - title: "Regístrate en una org Developer Edition de CRM Analytics"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Regístrate en una org Developer Edition de CRM Analytics
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Necesitas tu propia org para seguir el curso. Ziad empieza por el orden de los temas: primero los fundamentos, luego el trabajo con datos, los dashboards avanzados y, al final, Einstein Discovery.
 

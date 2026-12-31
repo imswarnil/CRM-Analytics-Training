@@ -9,10 +9,10 @@ slug: what-gray-and-blue-bars-mean
 icon: palette
 permalink: "/zh/statistics/what-gray-and-blue-bars-mean/"
 video: HqbInfF2-18
-start: 775
-end: 906
+start: 774.8
+end: 902.4
 moments:
-- at: 775
+- at: 774
   label: 一个城市对比其他所有
 - at: 802
   label: 旧金山不是运气

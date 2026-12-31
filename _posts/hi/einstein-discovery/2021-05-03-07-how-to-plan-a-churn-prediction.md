@@ -9,8 +9,8 @@ slug: how-to-plan-a-churn-prediction
 icon: user-minus
 permalink: "/hi/einstein-discovery/how-to-plan-a-churn-prediction/"
 video: 8j8znCSR_SU
-start: 4
-end: 127
+start: 4.4
+end: 127.6
 moments:
 - at: 4
   label: समस्या और flag

@@ -9,10 +9,10 @@ nav: Ne contient pas
 icon: ban
 permalink: "/fr/saql/how-to-filter-does-not-contain/"
 video: i0cy9wol9Oo
-start: 522
-end: 665
+start: 529.0
+end: 667.9
 moments:
-- at: 522
+- at: 529
   label: Le filtre qui manque
 - at: 575
   label: Commencer par contains

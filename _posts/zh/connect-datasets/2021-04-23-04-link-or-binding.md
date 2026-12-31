@@ -9,10 +9,10 @@ nav: 链接还是绑定
 icon: git-branch
 permalink: "/zh/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: 当连接不够用时
 - at: 528
   label: 问问仪表板讲什么

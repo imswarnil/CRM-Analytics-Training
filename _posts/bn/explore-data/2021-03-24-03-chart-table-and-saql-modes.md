@@ -9,12 +9,12 @@ slug: chart-table-and-saql-modes
 icon: code-xml
 permalink: "/bn/explore-data/chart-table-and-saql-modes/"
 video: G3NLtd5A1VM
-start: 335
-end: 456
+start: 335.9
+end: 461.7
 moments:
 - at: 335
   label: চার্ট টাইপ বদলান
-- at: 347
+- at: 349
   label: ফরম্যাট ও হিস্ট্রি
 - at: 361
   label: টেবিল মোড

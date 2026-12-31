@@ -9,8 +9,8 @@ nav: Baixar dados
 icon: download
 permalink: "/pt/share-dashboards/how-to-download-data-to-excel/"
 video: O3VOuWrCsIY
-start: 330
-end: 601
+start: 330.3
+end: 596.4
 moments:
 - at: 330
   label: Imagem, Excel ou CSV de um widget

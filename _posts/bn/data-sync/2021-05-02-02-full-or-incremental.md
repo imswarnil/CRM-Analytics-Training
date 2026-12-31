@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/bn/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: আরও ডেটাফ্লো ও কানেক্টর
-- at: 128
+- at: 136
   label: ১০০টি অবজেক্টের সীমা
-- at: 154
+- at: 157
   label: তবু ফুল সিঙ্ক কেন দরকার
 questions:
 - q: প্রতি ঘণ্টায় সিঙ্ক চললেও ডিলিট করা অপরচুনিটি ড্যাশবোর্ডে দেখাচ্ছে। কেন?

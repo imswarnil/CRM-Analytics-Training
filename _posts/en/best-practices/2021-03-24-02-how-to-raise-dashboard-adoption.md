@@ -1,32 +1,32 @@
 ---
-title: "How to get people to use your dashboards"
-nav: "Get people to use it"
-description: "Release early and improve with feedback, switch on actions, and put dashboards on the record pages where people already work every day."
+title: How to get people to use your dashboards
+nav: Get people to use it
+description: Release early and improve with feedback, switch on actions, and put dashboards on the record pages where people already work every day.
 lang: en
 section: best-practices
 number: 2
 slug: how-to-raise-dashboard-adoption
 icon: users
-permalink: /en/best-practices/how-to-raise-dashboard-adoption/
-video: "U0hTmWpG_1g"
-start: 104
-end: 228
+permalink: "/en/best-practices/how-to-raise-dashboard-adoption/"
+video: U0hTmWpG_1g
+start: 103.8
+end: 228.0
 moments:
-  - at: 104
-    label: "Deliver, listen, improve"
-  - at: 113
-    label: "Work with the Salesforce admin"
-  - at: 153
-    label: "Let users act on the data"
-  - at: 165
-    label: "Let users explore"
-  - at: 190
-    label: "Put dashboards on record pages"
+- at: 103
+  label: Deliver, listen, improve
+- at: 117
+  label: Work with the Salesforce admin
+- at: 153
+  label: Let users act on the data
+- at: 165
+  label: Let users explore
+- at: 190
+  label: Put dashboards on record pages
 questions:
-  - q: "Users say the dashboard is good, but few open it. What would you change?"
-    a: "Bring it to them. Embed it on the record or home page they use, filter it to that record, and add actions so they can work from it."
-  - q: "Why should an analytics builder work closely with the Salesforce admin?"
-    a: "The admin knows how objects relate, which fields are really filled in and how the role hierarchy works. Those facts decide the dataset and its security."
+- q: Users say the dashboard is good, but few open it. What would you change?
+  a: Bring it to them. Embed it on the record or home page they use, filter it to that record, and add actions so they can work from it.
+- q: Why should an analytics builder work closely with the Salesforce admin?
+  a: The admin knows how objects relate, which fields are really filled in and how the role hierarchy works. Those facts decide the dataset and its security.
 ---
 People use a dashboard when it saves them time. These habits help.
 

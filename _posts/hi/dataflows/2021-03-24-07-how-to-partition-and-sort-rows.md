@@ -9,10 +9,10 @@ nav: Partition और सॉर्ट क्रम
 icon: list-ordered
 permalink: "/hi/dataflows/how-to-partition-and-sort-rows/"
 video: fiVVRLc58Yw
-start: 1308
-end: 1515
+start: 1309.2
+end: 1514.8
 moments:
-- at: 1308
+- at: 1309
   label: रो का क्रम क्यों मायने रखता है
 - at: 1332
   label: अलग डेटाफ़्लो बनाएँ

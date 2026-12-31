@@ -1,32 +1,32 @@
 ---
-title: "\"What is the difference\": compare two groups in a story"
-nav: "Compare two groups"
-description: "Compare November with December, or a test group with a control group, and see which part of the gap is left once other factors are taken out."
+title: '"What is the difference": compare two groups in a story'
+nav: Compare two groups
+description: Compare November with December, or a test group with a control group, and see which part of the gap is left once other factors are taken out.
 lang: en
 section: statistics
 number: 11
 slug: how-to-compare-two-groups
 icon: scale
-permalink: /en/statistics/how-to-compare-two-groups/
-video: "o2_2j4X1KQI"
-start: 280
-end: 389
+permalink: "/en/statistics/how-to-compare-two-groups/"
+video: o2_2j4X1KQI
+start: 279.9
+end: 389.7
 moments:
-  - at: 280
-    label: "December is lower than November"
-  - at: 292
-    label: "Ask for the difference"
-  - at: 308
-    label: "Coupons and displays explain part"
-  - at: 337
-    label: "Use it for an A/B test"
-  - at: 351
-    label: "The regression behind the chart"
+- at: 279
+  label: December is lower than November
+- at: 292
+  label: Ask for the difference
+- at: 308
+  label: Coupons and displays explain part
+- at: 337
+  label: Use it for an A/B test
+- at: 351
+  label: The regression behind the chart
 questions:
-  - q: "Why not compare the plain averages of a test group and a control group?"
-    a: "If the groups differ in other ways, such as region or product, the plain gap mixes those differences with the effect of the test. A regression separates them, but only for columns you have."
-  - q: "What is the difference between \"why it happened\" and \"what is the difference\"?"
-    a: "The first compares one group with the overall average. The second compares two groups that you choose with each other."
+- q: Why not compare the plain averages of a test group and a control group?
+  a: If the groups differ in other ways, such as region or product, the plain gap mixes those differences with the effect of the test. A regression separates them, but only for columns you have.
+- q: What is the difference between "why it happened" and "what is the difference"?
+  a: The first compares one group with the overall average. The second compares two groups that you choose with each other.
 ---
 November is the best month and December is lower. To see why, ask for the difference between the two months.
 

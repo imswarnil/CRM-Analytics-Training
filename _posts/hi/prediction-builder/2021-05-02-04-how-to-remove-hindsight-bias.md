@@ -9,10 +9,10 @@ nav: फ़ील्ड और hindsight bias
 icon: scale
 permalink: "/hi/prediction-builder/how-to-remove-hindsight-bias/"
 video: xnCiaQRCIX8
-start: 391
-end: 489
+start: 391.4
+end: 488.5
 moments:
-- at: 395
+- at: 391
   label: शुरू में सारे फ़ील्ड इस्तेमाल होते हैं
 - at: 414
   label: फ़ील्ड कब हटाएँ

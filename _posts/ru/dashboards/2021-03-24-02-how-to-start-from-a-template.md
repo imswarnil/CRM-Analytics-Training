@@ -9,10 +9,10 @@ slug: how-to-start-from-a-template
 icon: layout-template
 permalink: "/ru/dashboards/how-to-start-from-a-template/"
 video: pBkGxhKw5p4
-start: 153
-end: 356
+start: 155.5
+end: 356.8
 moments:
-- at: 153
+- at: 155
   label: Что такое умный шаблон
 - at: 199
   label: Выберите шаблон Metrics Trend

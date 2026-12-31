@@ -9,8 +9,8 @@ nav: ضم الصفوف بـ union
 icon: rows-3
 permalink: "/ar/saql/how-to-turn-columns-into-rows-with-union/"
 video: jBpda8PQX58
-start: 775
-end: 1095
+start: 775.1
+end: 1098.3
 moments:
 - at: 775
   label: كيف يُبنى الاستعلام

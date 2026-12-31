@@ -9,8 +9,8 @@ nav: সব ট্রান্সফরমেশন
 icon: shapes
 permalink: "/bn/dataflows/transformations-explained/"
 video: fiVVRLc58Yw
-start: 423
-end: 704
+start: 423.2
+end: 704.7
 moments:
 - at: 423
   label: ডেটাসেট বিল্ডার

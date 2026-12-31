@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/fr/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: Plus de dataflows et connecteurs
-- at: 128
+- at: 136
   label: La limite de 100 objets
-- at: 154
+- at: 157
   label: Pourquoi la synchro complète reste utile
 questions:
 - q: Des opportunités supprimées restent affichées alors que la synchro tourne chaque heure. Pourquoi ?

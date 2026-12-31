@@ -9,10 +9,10 @@ nav: Tipos de consulta
 icon: layers
 permalink: "/es/bindings/query-types-explained/"
 video: vVw8j_tw7KQ
-start: 371
-end: 764
+start: 365.5
+end: 768.8
 moments:
-- at: 371
+- at: 365
   label: Aggregate flex, la forma compacta
 - at: 444
   label: Grain, la antigua tabla de valores

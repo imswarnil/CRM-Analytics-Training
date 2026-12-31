@@ -9,10 +9,10 @@ nav: दिनों में opportunity की उम्र
 icon: calendar-clock
 permalink: "/hi/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: न्यूमेरिक age फ़ील्ड बनाएँ
 - at: 918
   label: daysBetween तारीख़ें कैसे पढ़ता है

@@ -1,31 +1,31 @@
 ---
-title: "Configura tu org de práctica"
-description: "Crea la org de práctica, verifícala en una ventana privada y abre la página de primeros pasos en Configuración para ver tus filas y enlaces útiles."
+title: Configura tu org de práctica
+description: Crea la org de práctica, verifícala en una ventana privada y abre la página de primeros pasos en Configuración para ver tus filas y enlaces útiles.
 lang: es
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "Tu org paso a paso"
+nav: Tu org paso a paso
 icon: map
-permalink: /es/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/es/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "Crea la org"
-  - at: 395
-    label: "Busca Analytics en Configuración"
-  - at: 412
-    label: "Revisa tu total de filas"
+- at: 365
+  label: Crea la org
+- at: 395
+  label: Busca Analytics en Configuración
+- at: 412
+  label: Revisa tu total de filas
 questions:
-  - q: "¿Dónde puedes ver cuántas filas usa una org?"
-    a: "En Configuración, en la página Getting Started de Analytics. Las filas de tus datasets cuentan para el límite de tu licencia."
-  - q: "¿Qué haces cuando una org se acerca a su límite de filas?"
-    a: "Elimina los datasets que nadie usa, filtra filas en la sincronización y en las recetas, quita el historial antiguo y agrupa filas donde nadie necesita el detalle."
+- q: "¿Dónde puedes ver cuántas filas usa una org?"
+  a: En Configuración, en la página Getting Started de Analytics. Las filas de tus datasets cuentan para el límite de tu licencia.
+- q: "¿Qué haces cuando una org se acerca a su límite de filas?"
+  a: Elimina los datasets que nadie usa, filtra filas en la sincronización y en las recetas, quita el historial antiguo y agrupa filas donde nadie necesita el detalle.
 links:
-  - title: "Regístrate en una org Developer Edition de CRM Analytics"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Regístrate en una org Developer Edition de CRM Analytics
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Aquí ves la org de práctica en acción. Crea una desde la página de la Developer Edition con CRM Analytics. Cuando llegue el correo de verificación, copia el enlace y ábrelo en una ventana privada. Así evitas la mayoría de los problemas con contraseñas.
 

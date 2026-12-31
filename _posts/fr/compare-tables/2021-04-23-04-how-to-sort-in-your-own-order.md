@@ -9,10 +9,10 @@ nav: Ordre de tri personnalisé
 icon: arrow-down-narrow-wide
 permalink: "/fr/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: Le problème de l'ordre des étapes
 - at: 531
   label: Grouper par étape, cloner le nombre

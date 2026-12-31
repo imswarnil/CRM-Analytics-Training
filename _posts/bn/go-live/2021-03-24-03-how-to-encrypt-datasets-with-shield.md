@@ -9,10 +9,10 @@ slug: how-to-encrypt-datasets-with-shield
 icon: lock
 permalink: "/bn/go-live/how-to-encrypt-datasets-with-shield/"
 video: "-_XMAbPTbW4"
-start: 208
-end: 260
+start: 209.7
+end: 260.8
 moments:
-- at: 212
+- at: 209
   label: Shield লাগবে
 - at: 231
   label: ডেটাসেটের জন্য আলাদা কি

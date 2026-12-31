@@ -9,11 +9,11 @@ nav: কোয়েরি পড়ুন
 icon: list-ordered
 permalink: "/bn/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: কখন SAQL অর্থপূর্ণ
+  label: SAQL কী কাজে লাগে
 - at: 181
   label: 'load: ডেটাসেট বাছুন'
 - at: 211

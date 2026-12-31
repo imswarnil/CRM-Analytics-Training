@@ -9,10 +9,10 @@ slug: how-to-show-live-salesforce-data
 icon: zap
 permalink: "/bn/technical-terms/how-to-show-live-salesforce-data/"
 video: gIba679YfL0
-start: 434
-end: 506
+start: 437.6
+end: 506.2
 moments:
-- at: 441
+- at: 437
   label: ডেটাসেটের সংখ্যা পুরোনো হতে পারে কেন
 - at: 456
   label: সরাসরি Salesforce-এ কোয়েরি

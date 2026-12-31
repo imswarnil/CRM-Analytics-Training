@@ -9,10 +9,10 @@ nav: Tambah ke halaman
 icon: app-window
 permalink: "/id/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 'Dua bagian: taruh dan filter'
 - at: 168
   label: Buka sebuah akun

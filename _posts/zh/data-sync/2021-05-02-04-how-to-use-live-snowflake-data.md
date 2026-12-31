@@ -9,10 +9,10 @@ slug: how-to-use-live-snowflake-data
 icon: snowflake
 permalink: "/zh/data-sync/how-to-use-live-snowflake-data/"
 video: Dll-NX8n5ys
-start: 385
-end: 535
+start: 388.6
+end: 548.2
 moments:
-- at: 389
+- at: 388
   label: 通过 MuleSoft 连接
 - at: 402
   label: 复制表还是实时查询

@@ -30,6 +30,13 @@
   [data-toggle] .icon:last-child, &.is-playing [data-toggle] .icon:first-child, [data-mute] .icon:last-child, [data-mute][aria-pressed="true"] .icon:first-child { display: none; }
   &.is-playing [data-toggle] .icon:last-child, [data-mute][aria-pressed="true"] .icon:last-child { display: block; }
 }
+.volume {
+  flex: none; width: 4.5rem; height: 2.5rem; margin: 0 .25rem 0 0; background: none; appearance: none; cursor: pointer; &:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; border-radius: 6px; }
+  &::-webkit-slider-runnable-track { height: 5px; border-radius: 3px; background: linear-gradient(var(--ink2) 0 0) 0 / calc(var(--v, 1) * 100%) 100% no-repeat var(--line); }
+  &::-webkit-slider-thumb { appearance: none; width: 12px; height: 12px; margin-top: -3.5px; border: 0; border-radius: 50%; background: var(--ink2); }
+  &::-moz-range-track { height: 5px; border-radius: 3px; background: linear-gradient(var(--ink2) 0 0) 0 / calc(var(--v, 1) * 100%) 100% no-repeat var(--line); }
+  &::-moz-range-thumb { width: 12px; height: 12px; border: 0; border-radius: 50%; background: var(--ink2); }
+}
 // One line for the lesson. Small notches show where a key moment starts.
 .seek {
   --x: calc(8px + var(--at, 0) * (100% - 16px)); position: relative; flex: 1; min-width: 4rem; height: 2.5rem;

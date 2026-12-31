@@ -9,10 +9,10 @@ nav: फ़ोन वाले पेज पर
 icon: tablet-smartphone
 permalink: "/hi/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
 video: keuwXKOcp1g
-start: 436
-end: 643
+start: 435.9
+end: 643.6
 moments:
-- at: 436
+- at: 435
   label: डेस्कटॉप और फ़ोन अलग हैं
 - at: 452
   label: Salesforce ऐप या Analytics ऐप?

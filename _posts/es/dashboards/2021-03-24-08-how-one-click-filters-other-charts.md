@@ -9,8 +9,8 @@ slug: how-one-click-filters-other-charts
 icon: mouse-pointer-2
 permalink: "/es/dashboards/how-one-click-filters-other-charts/"
 video: pBkGxhKw5p4
-start: 1320
-end: 1406
+start: 1320.3
+end: 1404.7
 moments:
 - at: 1320
   label: Prueba ambos gráficos en la vista previa

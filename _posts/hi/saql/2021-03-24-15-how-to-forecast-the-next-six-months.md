@@ -9,8 +9,8 @@ nav: Forecast
 icon: chart-spline
 permalink: "/hi/saql/how-to-forecast-the-next-six-months/"
 video: i0cy9wol9Oo
-start: 1093
-end: 1312
+start: 1093.1
+end: 1318.2
 moments:
 - at: 1093
   label: कंपेयर टेबल या SAQL में forecast

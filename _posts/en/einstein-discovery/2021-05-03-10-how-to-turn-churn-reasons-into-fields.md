@@ -1,34 +1,34 @@
 ---
-title: "Turn churn reasons into dataset fields"
-nav: "Reasons into fields"
-description: "Use a phone company example to go from customer groups to churn reasons to fields such as time since last phone. This is feature engineering."
+title: Turn churn reasons into dataset fields
+nav: Reasons into fields
+description: Use a phone company example to go from customer groups to churn reasons to fields such as time since last phone. This is feature engineering.
 lang: en
 section: einstein-discovery
 number: 10
 slug: how-to-turn-churn-reasons-into-fields
 icon: smartphone
-permalink: /en/einstein-discovery/how-to-turn-churn-reasons-into-fields/
-video: "8j8znCSR_SU"
-start: 766
-end: 1108
+permalink: "/en/einstein-discovery/how-to-turn-churn-reasons-into-fields/"
+video: 8j8znCSR_SU
+start: 764.4
+end: 1107.6
 moments:
-  - at: 766
-    label: "Churn at a phone company"
-  - at: 786
-    label: "Four groups of customers"
-  - at: 826
-    label: "Why the groups matter"
-  - at: 851
-    label: "Reasons in each group"
-  - at: 929
-    label: "Turn reasons into metrics"
-  - at: 1056
-    label: "The skill that makes the difference"
+- at: 764
+  label: Churn at a phone company
+- at: 786
+  label: Four groups of customers
+- at: 826
+  label: Why the groups matter
+- at: 851
+  label: Reasons in each group
+- at: 929
+  label: Turn reasons into metrics
+- at: 1056
+  label: The skill that makes the difference
 questions:
-  - q: "What is feature engineering? Give an example."
-    a: "Creating new input fields from the data you have. For example, turn the date of the last phone change into the number of months since that change."
-  - q: "The business talks about customer groups that are not in your data. What do you do?"
-    a: "Find out whether a rule can create them, such as age or plan type. Agree on the rule with the business, add the field in a recipe, and test whether it improves the model."
+- q: What is feature engineering? Give an example.
+  a: Creating new input fields from the data you have. For example, turn the date of the last phone change into the number of months since that change.
+- q: The business talks about customer groups that are not in your data. What do you do?
+  a: Find out whether a rule can create them, such as age or plan type. Agree on the rule with the business, add the field in a recipe, and test whether it improves the model.
 ---
 A phone company wants to know why subscribers leave. Do not start with the table. Start with the people, and work in three steps.
 

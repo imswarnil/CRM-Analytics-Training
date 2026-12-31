@@ -1,28 +1,28 @@
 ---
-title: "Architecture: how data flows"
-description: "Data arrives from Salesforce objects, connectors, CSV files or an API, is prepared, then feeds datasets and dashboards. Live connections can skip the copy."
+title: 'Architecture: how data flows'
+description: Data arrives from Salesforce objects, connectors, CSV files or an API, is prepared, then feeds datasets and dashboards. Live connections can skip the copy.
 lang: en
 section: basics
 number: 3
 slug: architecture
-nav: "Architecture"
+nav: Architecture
 icon: network
-permalink: /en/basics/architecture/
-video: "aPwndqsmaGk"
-start: 515
-end: 662
+permalink: "/en/basics/architecture/"
+video: aPwndqsmaGk
+start: 515.0
+end: 661.4
 moments:
-  - at: 515
-    label: "Ways to bring data in"
-  - at: 581
-    label: "Live and output connections"
-  - at: 628
-    label: "Why it does not slow down your org"
+- at: 515
+  label: Ways to bring data in
+- at: 581
+  label: Live and output connections
+- at: 628
+  label: Why it does not slow down your org
 questions:
-  - q: "How does data get into CRM Analytics?"
-    a: "Through the local Salesforce connection, connectors to other clouds, a CSV upload, or the External Data API, which ETL tools can also use."
-  - q: "What is a live dataset?"
-    a: "A live dataset queries an outside source such as Snowflake directly, without copying the rows. Use it when the data is too large to copy or must be current."
+- q: How does data get into CRM Analytics?
+  a: Through the local Salesforce connection, connectors to other clouds, a CSV upload, or the External Data API, which ETL tools can also use.
+- q: What is a live dataset?
+  a: A live dataset queries an outside source such as Snowflake directly, without copying the rows. Use it when the data is too large to copy or must be current.
 ---
 CRM Analytics sits next to your Salesforce org, in the same cloud. Data can reach it in several ways:
 

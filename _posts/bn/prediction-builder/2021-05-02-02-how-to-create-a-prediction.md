@@ -9,10 +9,10 @@ nav: তৈরি ও সেগমেন্ট
 icon: target
 permalink: "/bn/prediction-builder/how-to-create-a-prediction/"
 video: xnCiaQRCIX8
-start: 126
-end: 223
+start: 125.7
+end: 222.8
 moments:
-- at: 126
+- at: 125
   label: Setup-এ Prediction Builder খুলুন
 - at: 151
   label: নাম দিন ও অবজেক্ট বাছুন

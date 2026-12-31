@@ -9,10 +9,10 @@ slug: how-snapshots-show-trends
 icon: camera
 permalink: "/ru/apps/how-snapshots-show-trends/"
 video: VpHRUao0AF0
-start: 312
-end: 380
+start: 311.8
+end: 380.2
 moments:
-- at: 312
+- at: 311
   label: Попробуйте приложения сами
 - at: 326
   label: Что делает снимок

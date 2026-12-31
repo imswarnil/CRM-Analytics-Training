@@ -9,10 +9,10 @@ nav: আগের স্টেজ ও পরিবর্তন
 icon: trending-up
 permalink: "/bn/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: source field থেকে আগের স্টেজ
 - at: 1587
   label: SAQL দিয়ে বাড়া, কমা বা অপরিবর্তিত

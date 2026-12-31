@@ -9,10 +9,10 @@ slug: how-to-add-a-number-formula
 icon: calculator
 permalink: "/pt/recipes/how-to-add-a-number-formula/"
 video: RwAjt3m4uBU
-start: 930
-end: 1117
+start: 935.3
+end: 1117.7
 moments:
-- at: 930
+- at: 935
   label: Os dois valores a comparar
 - at: 953
   label: Escreva a fórmula personalizada

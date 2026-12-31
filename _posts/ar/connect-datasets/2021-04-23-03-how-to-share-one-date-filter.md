@@ -9,10 +9,10 @@ nav: اربط تصفية التاريخ
 icon: calendar-range
 permalink: "/ar/connect-datasets/how-to-share-one-date-filter/"
 video: ohWr_sTvH3c
-start: 364
-end: 512
+start: 365.1
+end: 522.0
 moments:
-- at: 364
+- at: 365
   label: قرر أي مجموعة هي القائدة
 - at: 392
   label: أضف عنصر تاريخ الإغلاق

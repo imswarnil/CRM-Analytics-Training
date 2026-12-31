@@ -1,31 +1,31 @@
 ---
-title: "Analytics Integration User: зачем он нужен"
-description: "CRM Analytics читает данные Salesforce от имени Integration User. Дайте ему доступ на чтение к пользовательским объектам и полям и никогда не удаляйте его."
+title: 'Analytics Integration User: зачем он нужен'
+description: CRM Analytics читает данные Salesforce от имени Integration User. Дайте ему доступ на чтение к пользовательским объектам и полям и никогда не удаляйте его.
 lang: ru
 section: setup
 number: 3
 slug: what-the-integration-user-does
-nav: "Integration User"
+nav: Integration User
 icon: plug
-permalink: /ru/setup/what-the-integration-user-does/
-video: "0UrasqsdHXU"
-start: 124
-end: 233
+permalink: "/ru/setup/what-the-integration-user-does/"
+video: 0UrasqsdHXU
+start: 123.7
+end: 233.6
 moments:
-  - at: 124
-    label: "Кто читает ваши данные Salesforce"
-  - at: 160
-    label: "Дайте доступ к пользовательским полям"
-  - at: 190
-    label: "Его язык определяет язык значений"
+- at: 123
+  label: Кто читает ваши данные Salesforce
+- at: 160
+  label: Дайте доступ к пользовательским полям
+- at: 190
+  label: Его язык определяет язык значений
 questions:
-  - q: "Синхронизация падает, потому что не может прочитать поле. В чём вероятная причина?"
-    a: "У Integration User нет доступа на чтение этого поля. Дайте ему доступ на уровне поля и запустите синхронизацию снова."
-  - q: "Integration User может читать много записей. Как сохранить конфиденциальность данных?"
-    a: "Его доступ определяет только то, что загружается. Ограничьте то, что видит каждый, с помощью доступа к приложению и безопасности на уровне строк в датасете."
+- q: Синхронизация падает, потому что не может прочитать поле. В чём вероятная причина?
+  a: У Integration User нет доступа на чтение этого поля. Дайте ему доступ на уровне поля и запустите синхронизацию снова.
+- q: Integration User может читать много записей. Как сохранить конфиденциальность данных?
+  a: Его доступ определяет только то, что загружается. Ограничьте то, что видит каждый, с помощью доступа к приложению и безопасности на уровне строк в датасете.
 links:
-  - title: "Trailhead: безопасность данных в CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: безопасность данных в CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 Когда CRM Analytics копирует данные из Salesforce, их должен читать какой-то пользователь. Это Analytics Integration User. Salesforce создаёт его сама. Не удаляйте его, иначе загрузка данных остановится.
 

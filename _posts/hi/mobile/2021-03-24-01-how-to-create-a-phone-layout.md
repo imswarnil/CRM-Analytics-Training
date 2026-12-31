@@ -9,10 +9,10 @@ nav: फ़ोन लेआउट
 icon: smartphone
 permalink: "/hi/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: लेआउट आख़िर में क्यों
 - at: 41
   label: लेआउट के बिना फ़ोन क्या दिखाता है

@@ -9,10 +9,10 @@ slug: how-to-add-date-toggles
 icon: toggle-left
 permalink: "/bn/dashboards/how-to-add-date-toggles/"
 video: 947dd51bXE4
-start: 106
-end: 374
+start: 105.9
+end: 369.4
 moments:
-- at: 106
+- at: 105
   label: তারিখের সময়কালের toggle
 - at: 132
   label: আগে কোয়েরি বানান

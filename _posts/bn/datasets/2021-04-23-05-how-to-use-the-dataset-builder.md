@@ -9,10 +9,10 @@ slug: how-to-use-the-dataset-builder
 icon: list-plus
 permalink: "/bn/datasets/how-to-use-the-dataset-builder/"
 video: "-0mp2mUjyVI"
-start: 942
-end: 1309
+start: 943.9
+end: 1309.2
 moments:
-- at: 942
+- at: 943
   label: Salesforce ডেটা থেকে শুরু করুন
 - at: 974
   label: ডেটাফ্লো বেছে নিন

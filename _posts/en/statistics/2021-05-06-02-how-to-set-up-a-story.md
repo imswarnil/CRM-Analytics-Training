@@ -1,37 +1,37 @@
 ---
-title: "Set up a story: goal, dates and categories"
-nav: "Story settings"
-description: "Choose what to maximize, pick the right date grouping, leave out a period, and decide what happens to rare categories before you create a story."
+title: 'Set up a story: goal, dates and categories'
+nav: Story settings
+description: Choose what to maximize, pick the right date grouping, leave out a period, and decide what happens to rare categories before you create a story.
 lang: en
 section: statistics
 number: 2
 slug: how-to-set-up-a-story
 icon: sliders-horizontal
-permalink: /en/statistics/how-to-set-up-a-story/
-video: "HqbInfF2-18"
-start: 130
-end: 356
+permalink: "/en/statistics/how-to-set-up-a-story/"
+video: HqbInfF2-18
+start: 128.1
+end: 355.3
 moments:
-  - at: 130
-    label: "The retail sales example"
-  - at: 173
-    label: "Create the story and set the goal"
-  - at: 219
-    label: "Choose how to group dates"
-  - at: 274
-    label: "Leave out part of the year"
-  - at: 301
-    label: "Rare values and the Other group"
-  - at: 338
-    label: "Order of the bars"
+- at: 128
+  label: The retail sales example
+- at: 173
+  label: Create the story and set the goal
+- at: 219
+  label: Choose how to group dates
+- at: 274
+  label: Leave out part of the year
+- at: 301
+  label: Rare values and the Other group
+- at: 338
+  label: Order of the bars
 questions:
-  - q: "When do you use month of year instead of month?"
-    a: "When you have several years and want to test for seasons. Month of year puts every November together, while month keeps November 2017 and November 2018 apart."
-  - q: "How many different values can one text column have in a story?"
-    a: "The limit is 100 categories per column. Put rare values into Other, or use a higher level, to stay below it."
+- q: When do you use month of year instead of month?
+  a: When you have several years and want to test for seasons. Month of year puts every November together, while month keeps November 2017 and November 2018 apart.
+- q: How many different values can one text column have in a story?
+  a: The limit is 100 categories per column. Put rare values into Other, or use a higher level, to stay below it.
 links:
-  - title: "Trailhead: Create a Model"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
+- title: 'Trailhead: Create a Model'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
 ---
 The example has one year of daily sales by city, product, promotion and discount. The goal is to maximize daily quantity.
 

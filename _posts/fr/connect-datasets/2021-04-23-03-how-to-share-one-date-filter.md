@@ -9,10 +9,10 @@ nav: Relier un filtre de date
 icon: calendar-range
 permalink: "/fr/connect-datasets/how-to-share-one-date-filter/"
 video: ohWr_sTvH3c
-start: 364
-end: 512
+start: 365.1
+end: 522.0
 moments:
-- at: 364
+- at: 365
   label: Choisir le jeu qui mène
 - at: 392
   label: Ajouter un widget de date de clôture

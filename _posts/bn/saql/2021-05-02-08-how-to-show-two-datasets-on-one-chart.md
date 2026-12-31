@@ -9,8 +9,8 @@ nav: দুই ডেটাসেট, এক চার্ট
 icon: blend
 permalink: "/bn/saql/how-to-show-two-datasets-on-one-chart/"
 video: jBpda8PQX58
-start: 1430
-end: 1727
+start: 1430.4
+end: 1732.0
 moments:
 - at: 1430
   label: এক কোয়েরিতে দুই ডেটাসেট কেন লাগে

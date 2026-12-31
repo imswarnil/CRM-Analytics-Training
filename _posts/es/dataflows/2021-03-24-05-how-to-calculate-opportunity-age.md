@@ -9,10 +9,10 @@ nav: Antigüedad en días
 icon: calendar-clock
 permalink: "/es/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: Crea un campo numérico de antigüedad
 - at: 918
   label: Cómo lee las fechas daysBetween

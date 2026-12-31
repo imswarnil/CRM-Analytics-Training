@@ -9,12 +9,10 @@ slug: what-changed-since-last-time
 icon: history
 permalink: "/id/analyze-reports/what-changed-since-last-time/"
 video: TAsGCH0nJYM
-start: 237
-end: 322
+start: 255.6
+end: 323.6
 moments:
-- at: 237
-  label: Apa yang diberikan insight
-- at: 249
+- at: 255
   label: Refresh saat report berubah
 - at: 273
   label: Buka tampilan what changed

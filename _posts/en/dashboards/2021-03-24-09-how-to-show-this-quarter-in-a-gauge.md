@@ -1,42 +1,42 @@
 ---
-title: "Show this quarter's amount in a gauge chart"
-nav: "Current quarter gauge"
-description: "Filter one query to the current quarter with a relative date, show the total as a gauge, and learn three ways to open a query for editing."
+title: Show this quarter's amount in a gauge chart
+nav: Current quarter gauge
+description: Filter one query to the current quarter with a relative date, show the total as a gauge, and learn three ways to open a query for editing.
 lang: en
 section: dashboards
 number: 9
 slug: how-to-show-this-quarter-in-a-gauge
 icon: gauge
-permalink: /en/dashboards/how-to-show-this-quarter-in-a-gauge/
-video: "pBkGxhKw5p4"
-start: 1406
-end: 1549
+permalink: "/en/dashboards/how-to-show-this-quarter-in-a-gauge/"
+video: pBkGxhKw5p4
+start: 1406.0
+end: 1549.1
 moments:
-  - at: 1406
-    label: "A total for the current quarter"
-  - at: 1435
-    label: "Sum of amount without a group"
-  - at: 1447
-    label: "Date filter options"
-  - at: 1476
-    label: "Pick the current quarter"
-  - at: 1489
-    label: "Three ways to edit a query"
-  - at: 1520
-    label: "Switch to a gauge"
+- at: 1406
+  label: A total for the current quarter
+- at: 1435
+  label: Sum of amount without a group
+- at: 1447
+  label: Date filter options
+- at: 1476
+  label: Pick the current quarter
+- at: 1489
+  label: Three ways to edit a query
+- at: 1520
+  label: Switch to a gauge
 questions:
-  - q: "What is the difference between an absolute and a relative date filter?"
-    a: "An absolute filter has fixed dates and has to be changed by hand. A relative one, such as current quarter, moves forward with the calendar."
-  - q: "When is a gauge better than a plain number?"
-    a: "When there is a target or a range to compare with. Without one, a number widget says the same in less space."
+- q: What is the difference between an absolute and a relative date filter?
+  a: An absolute filter has fixed dates and has to be changed by hand. A relative one, such as current quarter, moves forward with the calendar.
+- q: When is a gauge better than a plain number?
+  a: When there is a target or a range to compare with. Without one, a number widget says the same in less space.
 snippets:
-  - title: "Total amount for the current quarter"
-    lang: saql
-    code: |
-      q = load "Opportunities";
-      q = filter q by date('CloseDate_Year', 'CloseDate_Month', 'CloseDate_Day') in ["current quarter".."current quarter"];
-      q = group q by all;
-      q = foreach q generate sum('Amount') as 'sum_Amount';
+- title: Total amount for the current quarter
+  lang: saql
+  code: |
+    q = load "Opportunities";
+    q = filter q by date('CloseDate_Year', 'CloseDate_Month', 'CloseDate_Day') in ["current quarter".."current quarter"];
+    q = group q by all;
+    q = foreach q generate sum('Amount') as 'sum_Amount';
 ---
 Managers often ask for one number first: how much is in this quarter?
 

@@ -9,10 +9,10 @@ slug: when-one-model-is-not-enough
 icon: split
 permalink: "/ar/einstein-discovery/when-one-model-is-not-enough/"
 video: 8j8znCSR_SU
-start: 397
-end: 766
+start: 399.3
+end: 763.1
 moments:
-- at: 402
+- at: 399
   label: النسخة البسيطة من تقييم الصفقات
 - at: 462
   label: الصفقات ليست كلها متساوية

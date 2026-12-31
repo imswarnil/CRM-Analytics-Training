@@ -9,10 +9,10 @@ nav: দ্রুততর ডেটাসেট
 icon: database-zap
 permalink: "/bn/performance/how-to-make-datasets-faster/"
 video: 7GnANeEAS60
-start: 168
-end: 271
+start: 169.6
+end: 270.8
 moments:
-- at: 168
+- at: 169
   label: SAQL-এ গ্রুপের ক্রম
 - at: 182
   label: কম দশমিক

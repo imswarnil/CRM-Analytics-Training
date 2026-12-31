@@ -9,10 +9,10 @@ slug: what-it-is-good-at
 icon: thumbs-up
 permalink: "/id/einstein-discovery/what-it-is-good-at/"
 video: 8j8znCSR_SU
-start: 1438
-end: 1575
+start: 1442.0
+end: 1573.4
 moments:
-- at: 1440
+- at: 1442
   label: Insight yang didukung statistik
 - at: 1456
   label: Bagikan yang diketahui ahli

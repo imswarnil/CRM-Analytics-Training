@@ -1,32 +1,32 @@
 ---
-title: "Statistical significance explained with a coin"
-nav: "Statistical significance"
-description: "Is a difference real or just luck? A coin that lands on heads 65 times in 100 shows how a significance test works, with no formulas to learn."
+title: Statistical significance explained with a coin
+nav: Statistical significance
+description: Is a difference real or just luck? A coin that lands on heads 65 times in 100 shows how a significance test works, with no formulas to learn.
 lang: en
 section: statistics
 number: 5
 slug: what-is-statistical-significance
 icon: coins
-permalink: /en/statistics/what-is-statistical-significance/
-video: "HqbInfF2-18"
-start: 647
-end: 775
+permalink: "/en/statistics/what-is-statistical-significance/"
+video: HqbInfF2-18
+start: 647.1
+end: 772.8
 moments:
-  - at: 647
-    label: "Bars are ordered by count"
-  - at: 673
-    label: "Gray and blue bars"
-  - at: 685
-    label: "Flip a coin 100 times"
-  - at: 700
-    label: "65 heads: is the coin fair?"
-  - at: 742
-    label: "47 heads is nothing special"
+- at: 647
+  label: Bars are ordered by count
+- at: 673
+  label: Gray and blue bars
+- at: 685
+  label: Flip a coin 100 times
+- at: 700
+  label: '65 heads: is the coin fair?'
+- at: 742
+  label: 47 heads is nothing special
 questions:
-  - q: "What does a p-value tell you?"
-    a: "How likely a result at least this extreme would be if there were no real difference. It is not the probability that your idea is true."
-  - q: "Does a significant result always matter to the business?"
-    a: "No. With a lot of data, even a tiny difference is significant. Look at the size of the effect and at how many records it covers."
+- q: What does a p-value tell you?
+  a: How likely a result at least this extreme would be if there were no real difference. It is not the probability that your idea is true.
+- q: Does a significant result always matter to the business?
+  a: No. With a lot of data, even a tiny difference is significant. Look at the size of the effect and at how many records it covers.
 ---
 In the city chart the bars are ordered by number of rows, not by name. The cities on the left matter most, because more of your business is there.
 

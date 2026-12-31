@@ -9,8 +9,8 @@ nav: 下载数据
 icon: download
 permalink: "/zh/share-dashboards/how-to-download-data-to-excel/"
 video: O3VOuWrCsIY
-start: 330
-end: 601
+start: 330.3
+end: 596.4
 moments:
 - at: 330
   label: 从一个组件导出图片、Excel 或 CSV

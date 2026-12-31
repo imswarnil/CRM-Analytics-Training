@@ -1,28 +1,28 @@
 ---
-title: "Full or incremental data sync: which one?"
-nav: "Full or incremental"
-description: "Incremental sync reads only changed records and is fast, but it can miss deletes and formula changes. Run a full sync from time to time."
+title: 'Full or incremental data sync: which one?'
+nav: Full or incremental
+description: Incremental sync reads only changed records and is fast, but it can miss deletes and formula changes. Run a full sync from time to time.
 lang: en
 section: data-sync
 number: 2
 slug: full-or-incremental
 icon: history
-permalink: /en/data-sync/full-or-incremental/
-video: "Dll-NX8n5ys"
-start: 121
-end: 196
+permalink: "/en/data-sync/full-or-incremental/"
+video: Dll-NX8n5ys
+start: 122.3
+end: 195.6
 moments:
-  - at: 121
-    label: "More dataflows and connectors"
-  - at: 128
-    label: "The limit of 100 objects"
-  - at: 154
-    label: "Why you still need a full sync"
+- at: 122
+  label: More dataflows and connectors
+- at: 136
+  label: The limit of 100 objects
+- at: 157
+  label: Why you still need a full sync
 questions:
-  - q: "Deleted opportunities still show on a dashboard although sync runs every hour. Why?"
-    a: "The object probably uses incremental sync, which looks for changed records and can miss deletes. Run a full sync, then the recipe or dataflow."
-  - q: "Why can a formula field be out of date after an incremental sync?"
-    a: "When a formula result changes because of another record, the last modified date of this record stays the same. Incremental sync sees no change and skips it."
+- q: Deleted opportunities still show on a dashboard although sync runs every hour. Why?
+  a: The object probably uses incremental sync, which looks for changed records and can miss deletes. Run a full sync, then the recipe or dataflow.
+- q: Why can a formula field be out of date after an incremental sync?
+  a: When a formula result changes because of another record, the last modified date of this record stays the same. Incremental sync sees no change and skips it.
 ---
 Sync has two main ways to run for each object.
 

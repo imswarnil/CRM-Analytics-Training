@@ -1,7 +1,7 @@
 ---
 title: Calculer l'âge d'une opportunité dans une recette
 nav: Âge de l'opportunité
-description: Comptez les jours entre deux dates avec Date Difference ou datediff, et un case pour mesurer les affaires ouvertes jusqu'à aujourd'hui.
+description: Comptez les jours entre deux dates avec l'option Date Difference d'une recette, sans code, et corrigez un âge qui sort négatif.
 lang: fr
 section: recipes
 number: 6
@@ -9,46 +9,34 @@ slug: how-to-calculate-opportunity-age
 icon: hourglass
 permalink: "/fr/recipes/how-to-calculate-opportunity-age/"
 video: RwAjt3m4uBU
-start: 1120
-end: 1428
+start: 1117.5
+end: 1241.8
 moments:
-- at: 1120
+- at: 1117
   label: Combien de temps l'affaire a duré
 - at: 1146
   label: Date Difference sans code
 - at: 1197
   label: Corriger un résultat négatif
-- at: 1246
-  label: La même chose en formule
-- at: 1287
-  label: Un case pour les affaires ouvertes
-- at: 1364
-  label: Type de sortie et valeur par défaut
 questions:
-- q: Dans quel ordre donner les dates à datediff dans une recette ?
-  a: La date de fin d'abord, puis celle de début. Inversées, les nombres sont négatifs.
-- q: Pourquoi vérifier une date de clôture vide ne suffit-il pas à trouver les affaires ouvertes ?
-  a: 'Salesforce exige une date de clôture sur chaque opportunité : les ouvertes ont une date prévue. Utilisez IsClosed pour savoir si l''affaire est finie.'
-snippets:
-- title: Âge en jours, ouvertes comptées jusqu'à maintenant
-  lang: text
-  code: |
-    case
-      when IsClosed = 'true' then datediff(CloseDate, CreatedDate)
-      else datediff(now(), CreatedDate)
-    end
+- q: Date Difference donne un nombre de jours négatif. Quel est le problème ?
+  a: Les deux dates sont inversées. Pour l'âge d'une opportunité, partez de la date de création et prenez la date de clôture comme date de fin.
+- q: Comment calculer les jours entre deux dates sans écrire de formule ?
+  a: Ajoutez une transformation sur un champ date et choisissez Date Difference. Vous choisissez les deux dates, sans avoir à connaître la syntaxe.
 links:
-- title: 'Salesforce Blogger : démystifier les dates dans les recettes'
+- title: 'Salesforce Blogger : les dates dans les recettes, expliquées'
   url: https://www.salesforceblogger.com/2022/03/18/demystifying-dates-in-recipes/
 ---
-L'âge est le nombre de jours de la création à la clôture.
+L'âge est le nombre de jours entre la date de création et la date de clôture. Il dit combien de temps une affaire est restée ouverte.
 
-**Sans code.** Sélectionnez la date de création, ouvrez le menu des formules et choisissez **Date Difference**. Prenez la date de clôture comme fin. Si le résultat est négatif, vous êtes parti de la mauvaise date.
+1. Dans la recette, sélectionnez la date de création et ouvrez le menu des formules.
+2. Choisissez **Date Difference**.
+3. Prenez la date de clôture comme date de fin.
+4. Nommez le champ, par exemple « Opportunity Age », et cliquez sur Apply.
+5. Vérifiez la nouvelle colonne dans l'aperçu.
 
-**Avec une formule.** `datediff` prend la date de fin d'abord et la date de début ensuite. Il faut cette version quand la règle a des conditions.
+**Ce qui peut mal tourner.** Si les nombres sont négatifs, vous êtes parti de la mauvaise date. Supprimez la transformation, ou modifiez-la, et commencez par la date de création.
 
-Une affaire ouverte en demande une : compter jusqu'à aujourd'hui, et utiliser la date de clôture seulement pour les affaires finies. Une instruction `case` le fait. La vidéo teste si la date de clôture est vide. Sur les opportunités standard elle ne l'est jamais, car Salesforce la remplit avec la date prévue. Testez l'indicateur de clôture, comme dans l'extrait.
-
-Mettez la sortie en nombre sans décimales. Laissez le défaut vide si vous voulez que les dates manquantes restent visibles. Un zéro ressemble à une affaire close le premier jour.
+Vous n'avez pas besoin de connaître la syntaxe des formules pour cela. N'utilisez une formule personnalisée que si la règle a des conditions, comme compter jusqu'à aujourd'hui pour une affaire encore ouverte.
 
 Faites-le dans la recette, et chaque tableau de bord montre le même âge.

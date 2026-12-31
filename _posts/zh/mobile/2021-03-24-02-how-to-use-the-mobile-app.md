@@ -9,8 +9,8 @@ nav: 在手机上探索
 icon: pointer
 permalink: "/zh/mobile/how-to-use-the-mobile-app/"
 video: xX95CqeAAwY
-start: 215
-end: 422
+start: 215.1
+end: 422.2
 moments:
 - at: 215
   label: 点按图表并展开

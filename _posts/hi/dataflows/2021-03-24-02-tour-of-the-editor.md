@@ -9,8 +9,8 @@ nav: एडिटर का टूर
 icon: scan-search
 permalink: "/hi/dataflows/tour-of-the-editor/"
 video: fiVVRLc58Yw
-start: 205
-end: 423
+start: 205.1
+end: 423.4
 moments:
 - at: 205
   label: Data Manager में अपने डेटाफ़्लो ढूँढें

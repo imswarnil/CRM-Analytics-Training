@@ -9,10 +9,10 @@ slug: how-to-compare-two-groups
 icon: scale
 permalink: "/bn/statistics/how-to-compare-two-groups/"
 video: o2_2j4X1KQI
-start: 280
-end: 389
+start: 279.9
+end: 389.7
 moments:
-- at: 280
+- at: 279
   label: ডিসেম্বর নভেম্বরের চেয়ে কম
 - at: 292
   label: পার্থক্য জিজ্ঞেস করুন

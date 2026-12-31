@@ -9,10 +9,10 @@ nav: Langganan email
 icon: mail
 permalink: "/id/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: Langganan, learning links, watchlist
 - at: 839
   label: Berlangganan widget pertama

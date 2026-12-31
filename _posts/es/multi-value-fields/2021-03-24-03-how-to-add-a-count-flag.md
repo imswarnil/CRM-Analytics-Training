@@ -9,10 +9,10 @@ slug: how-to-add-a-count-flag
 icon: list-plus
 permalink: "/es/multi-value-fields/how-to-add-a-count-flag/"
 video: pjW57Q8pi70
-start: 279
-end: 464
+start: 278.6
+end: 463.5
 moments:
-- at: 279
+- at: 278
   label: 'La meta: casos por cuenta'
 - at: 319
   label: Carga cuentas y casos

@@ -9,10 +9,10 @@ nav: Buka record
 icon: external-link
 permalink: "/id/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: Pilih field yang diklik pengguna
 - at: 183
   label: Pilih objek yang dibuka

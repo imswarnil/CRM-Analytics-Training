@@ -9,10 +9,10 @@ nav: Garder les trous
 icon: filter-x
 permalink: "/fr/saql/how-to-list-accounts-without-opportunities/"
 video: i0cy9wol9Oo
-start: 305
-end: 522
+start: 304.8
+end: 528.9
 moments:
-- at: 305
+- at: 304
   label: Filtrer sur is null
 - at: 335
   label: Ou filtrer sur un compte à zéro

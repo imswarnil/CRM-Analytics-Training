@@ -9,10 +9,10 @@ nav: تسطيح تسلسل هرمي
 icon: network
 permalink: "/ar/dataflows/how-to-flatten-a-role-hierarchy/"
 video: RMf50gmKnng
-start: 926
-end: 1210
+start: 925.9
+end: 1215.1
 moments:
-- at: 930
+- at: 925
   label: متى تحتاج إلى flatten
 - at: 976
   label: تسلسل صغير على الورق

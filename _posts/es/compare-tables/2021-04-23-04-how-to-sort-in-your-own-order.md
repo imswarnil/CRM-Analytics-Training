@@ -9,10 +9,10 @@ nav: Orden propio
 icon: arrow-down-narrow-wide
 permalink: "/es/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: El problema con el orden de las etapas
 - at: 531
   label: Agrupa por etapa y clona el conteo

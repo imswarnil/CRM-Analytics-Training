@@ -9,10 +9,10 @@ nav: 分区与排序顺序
 icon: list-ordered
 permalink: "/zh/dataflows/how-to-partition-and-sort-rows/"
 video: fiVVRLc58Yw
-start: 1308
-end: 1515
+start: 1309.2
+end: 1514.8
 moments:
-- at: 1308
+- at: 1309
   label: 为什么行顺序重要
 - at: 1332
   label: 创建单独的数据流

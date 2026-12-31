@@ -9,10 +9,10 @@ nav: Explorar um widget
 icon: compass
 permalink: "/pt/share-dashboards/how-to-explore-a-widget/"
 video: O3VOuWrCsIY
-start: 606
-end: 712
+start: 607.9
+end: 709.7
 moments:
-- at: 606
+- at: 607
   label: Responda à própria pergunta
 - at: 626
   label: Abra o widget como lente

@@ -9,8 +9,8 @@ nav: 何时写 SAQL
 icon: lightbulb
 permalink: "/zh/saql/when-do-you-need-it/"
 video: jBpda8PQX58
-start: 3
-end: 157
+start: 3.1
+end: 157.5
 moments:
 - at: 3
   label: SAQL 是什么
@@ -20,8 +20,6 @@ moments:
   label: 累计值、排名和变化
 - at: 125
   label: 查询在哪里运行
-- at: 155
-  label: 这几个字母代表什么
 questions:
 - q: 写 SAQL 之前您先试什么？
   a: 先试普通图表，再试带公式和列筛选器的比较表。如果该值属于单条记录行且很多仪表板需要它，就在配方中构建。

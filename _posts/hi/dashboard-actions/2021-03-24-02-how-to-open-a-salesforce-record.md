@@ -9,10 +9,10 @@ nav: रिकॉर्ड खोलें
 icon: external-link
 permalink: "/hi/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: वह फ़ील्ड चुनें जिस पर यूज़र क्लिक करें
 - at: 183
   label: खोलने वाला ऑब्जेक्ट चुनें

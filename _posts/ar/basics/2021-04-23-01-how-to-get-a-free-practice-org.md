@@ -1,31 +1,33 @@
 ---
-title: "كيف تحصل على بيئة CRM Analytics مجانية"
-description: "سجّل في بيئة Salesforce Developer Edition مجانية مع CRM Analytics، واختر لغتها، وتجنّب مشكلة رابط التحقق المعطّل التي توقف كثيرًا من المبتدئين."
+title: كيف تحصل على بيئة CRM Analytics مجانية
+description: سجّل في بيئة Salesforce Developer Edition مجانية مع CRM Analytics، واختر لغتها، وتجنّب مشكلة رابط التحقق المعطّل التي توقف كثيرًا من المبتدئين.
 lang: ar
 section: basics
 number: 1
 slug: how-to-get-a-free-practice-org
-nav: "احصل على بيئة مجانية"
+nav: احصل على بيئة مجانية
 icon: key-round
-permalink: /ar/basics/how-to-get-a-free-practice-org/
-video: "aPwndqsmaGk"
-start: 19
-end: 306
+permalink: "/ar/basics/how-to-get-a-free-practice-org/"
+video: aPwndqsmaGk
+start: 22.7
+end: 301.7
 moments:
-  - at: 101
-    label: "كيف رُتّبت الدورة"
-  - at: 147
-    label: "افتح صفحة التسجيل المجاني"
-  - at: 222
-    label: "افتح رابط التحقق في نافذة خاصة"
+- at: 22
+  label: ما تغطيه السلسلة
+- at: 101
+  label: كيف رُتّبت الدورة
+- at: 147
+  label: افتح صفحة التسجيل المجاني
+- at: 222
+  label: افتح رابط التحقق في نافذة خاصة
 questions:
-  - q: "كيف تتدرب على CRM Analytics دون ترخيص من شركة؟"
-    a: "سجّل في بيئة Developer Edition مجانية تتضمن CRM Analytics. لها تسجيل دخول وبيانات نموذجية خاصة بها، فلا يؤثر ما تفعله في أي بيئة حقيقية."
-  - q: "بأي ترتيب تبني مشروع CRM Analytics؟"
-    a: "ابدأ بالبيانات: اربطها وحضّرها في وصفة وتحقق من مجموعة البيانات. ثم استكشفها بعدسة، وابنِ لوحة المعلومات، وأضف Einstein Discovery في النهاية."
+- q: كيف تتدرب على CRM Analytics دون ترخيص من شركة؟
+  a: سجّل في بيئة Developer Edition مجانية تتضمن CRM Analytics. لها تسجيل دخول وبيانات نموذجية خاصة بها، فلا يؤثر ما تفعله في أي بيئة حقيقية.
+- q: بأي ترتيب تبني مشروع CRM Analytics؟
+  a: 'ابدأ بالبيانات: اربطها وحضّرها في وصفة وتحقق من مجموعة البيانات. ثم استكشفها بعدسة، وابنِ لوحة المعلومات، وأضف Einstein Discovery في النهاية.'
 links:
-  - title: "التسجيل في بيئة CRM Analytics Developer Edition"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: التسجيل في بيئة CRM Analytics Developer Edition
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 تحتاج إلى بيئة خاصة بك لمتابعة الدورة. يبدأ Ziad بترتيب المواضيع: الأساسيات أولًا، ثم العمل على البيانات، ثم لوحات المعلومات المتقدمة، وفي النهاية Einstein Discovery.
 

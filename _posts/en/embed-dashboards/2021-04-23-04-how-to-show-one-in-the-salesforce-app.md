@@ -1,34 +1,34 @@
 ---
-title: "Show a dashboard in the Salesforce mobile app"
-description: "Switch the record page to its phone view, add the dashboard component again and set its filters. The app then uses the dashboard's mobile layout."
+title: Show a dashboard in the Salesforce mobile app
+description: Switch the record page to its phone view, add the dashboard component again and set its filters. The app then uses the dashboard's mobile layout.
 lang: en
 section: embed-dashboards
 number: 4
 slug: how-to-show-one-in-the-salesforce-app
-nav: "On the phone page"
+nav: On the phone page
 icon: tablet-smartphone
-permalink: /en/embed-dashboards/how-to-show-one-in-the-salesforce-app/
-video: "keuwXKOcp1g"
-start: 436
-end: 643
+permalink: "/en/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
+video: keuwXKOcp1g
+start: 435.9
+end: 643.6
 moments:
-  - at: 436
-    label: "Desktop and phone are separate"
-  - at: 452
-    label: "Salesforce app or Analytics app?"
-  - at: 502
-    label: "Add the component to the phone page"
-  - at: 535
-    label: "The mobile layout is used"
-  - at: 570
-    label: "Layouts for iOS and Android"
-  - at: 596
-    label: "Check the result"
+- at: 435
+  label: Desktop and phone are separate
+- at: 452
+  label: Salesforce app or Analytics app?
+- at: 502
+  label: Add the component to the phone page
+- at: 535
+  label: The mobile layout is used
+- at: 570
+  label: Layouts for iOS and Android
+- at: 596
+  label: Check the result
 questions:
-  - q: "The dashboard is on the account page on a computer but missing on the phone. Why?"
-    a: "The phone view of the page is set up separately. Switch Lightning App Builder to phone, add the component there and set the filters again."
-  - q: "Which dashboard layout appears in the Salesforce mobile app?"
-    a: "The layout whose device properties match the phone. The preview in Lightning App Builder may show another one, so check on a real phone."
+- q: The dashboard is on the account page on a computer but missing on the phone. Why?
+  a: The phone view of the page is set up separately. Switch Lightning App Builder to phone, add the component there and set the filters again.
+- q: Which dashboard layout appears in the Salesforce mobile app?
+  a: The layout whose device properties match the phone. The preview in Lightning App Builder may show another one, so check on a real phone.
 ---
 A dashboard you added to the desktop page does not appear on phones by itself. The phone view is a separate setup.
 

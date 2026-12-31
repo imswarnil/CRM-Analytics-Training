@@ -9,10 +9,10 @@ nav: 前 10 加 Other
 icon: trophy
 permalink: "/zh/saql/how-to-show-top-10-and-other/"
 video: i0cy9wol9Oo
-start: 665
-end: 948
+start: 668.7
+end: 944.5
 moments:
-- at: 665
+- at: 668
   label: 问题：前十名和其余
 - at: 743
   label: 第一部分：limit 10

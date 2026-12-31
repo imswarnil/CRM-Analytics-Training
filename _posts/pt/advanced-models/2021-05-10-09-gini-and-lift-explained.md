@@ -9,10 +9,10 @@ slug: gini-and-lift-explained
 icon: chart-spline
 permalink: "/pt/advanced-models/gini-and-lift-explained/"
 video: 1vYfxiqKStU
-start: 3
-end: 123
+start: 4.7
+end: 122.4
 moments:
-- at: 12
+- at: 4
   label: Abra as métricas do modelo
 - at: 26
   label: Leia o gráfico de taxa de captura

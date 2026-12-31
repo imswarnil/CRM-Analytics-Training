@@ -1,28 +1,28 @@
 ---
-title: "Pengaturan Analytics di Salesforce Setup"
-description: "Temukan pengaturan Analytics di Salesforce Setup, aktifkan atau matikan fitur, dan uji fitur beta di sandbox sebelum ke production."
+title: Pengaturan Analytics di Salesforce Setup
+description: Temukan pengaturan Analytics di Salesforce Setup, aktifkan atau matikan fitur, dan uji fitur beta di sandbox sebelum ke production.
 lang: id
 section: setup
 number: 5
 slug: which-settings-to-check-first
-nav: "Pengaturan Analytics"
+nav: Pengaturan Analytics
 icon: settings
-permalink: /id/setup/which-settings-to-check-first/
-video: "0UrasqsdHXU"
-start: 312
-end: 366
+permalink: "/id/setup/which-settings-to-check-first/"
+video: 0UrasqsdHXU
+start: 315.3
+end: 365.4
 moments:
-  - at: 312
-    label: "Buka pengaturan Analytics"
-  - at: 326
-    label: "Aktifkan atau matikan fitur"
-  - at: 342
-    label: "Coba fitur beta di sandbox"
+- at: 315
+  label: Buka pengaturan Analytics
+- at: 326
+  label: Aktifkan atau matikan fitur
+- at: 342
+  label: Coba fitur beta di sandbox
 questions:
-  - q: "Bagaimana cara mengaktifkan CRM Analytics di sebuah org?"
-    a: "Di Setup, cari Analytics, buka Getting Started, dan aktifkan CRM Analytics. Lalu berikan lisensi dan permission set kepada pengguna."
-  - q: "Mengapa pengaturan analitik perlu diuji di sandbox dulu?"
-    a: "Beberapa pengaturan mengaktifkan fitur beta atau mengubah cara data dimuat. Sandbox menunjukkan dampaknya sebelum pengguna dan dashboard sungguhan bergantung padanya."
+- q: Bagaimana cara mengaktifkan CRM Analytics di sebuah org?
+  a: Di Setup, cari Analytics, buka Getting Started, dan aktifkan CRM Analytics. Lalu berikan lisensi dan permission set kepada pengguna.
+- q: Mengapa pengaturan analitik perlu diuji di sandbox dulu?
+  a: Beberapa pengaturan mengaktifkan fitur beta atau mengubah cara data dimuat. Sandbox menunjukkan dampaknya sebelum pengguna dan dashboard sungguhan bergantung padanya.
 ---
 Bagian terakhir dari penyiapan awal adalah halaman pengaturan. Di Salesforce Setup, cari Analytics dan buka Settings. Anda akan melihat daftar fitur dengan kotak centang.
 

@@ -9,10 +9,10 @@ slug: how-to-build-in-production-safely
 icon: archive
 permalink: "/zh/go-live/how-to-build-in-production-safely/"
 video: "-_XMAbPTbW4"
-start: 121
-end: 208
+start: 124.1
+end: 209.6
 moments:
-- at: 127
+- at: 124
   label: 在生产环境构建安全吗？
 - at: 141
   label: 使用单独的应用程序

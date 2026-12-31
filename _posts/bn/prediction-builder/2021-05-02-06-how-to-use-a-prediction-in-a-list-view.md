@@ -9,10 +9,10 @@ nav: স্কোর চালু ও ব্যবহার
 icon: list-ordered
 permalink: "/bn/prediction-builder/how-to-use-a-prediction-in-a-list-view/"
 video: xnCiaQRCIX8
-start: 653
-end: 758
+start: 653.4
+end: 754.6
 moments:
-- at: 658
+- at: 653
   label: প্রেডিকশন চালু করুন
 - at: 675
   label: প্রথম স্কোরের অপেক্ষা

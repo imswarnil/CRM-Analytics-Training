@@ -9,8 +9,8 @@ nav: কখন SAQL লিখবেন
 icon: lightbulb
 permalink: "/bn/saql/when-do-you-need-it/"
 video: jBpda8PQX58
-start: 3
-end: 157
+start: 3.1
+end: 157.5
 moments:
 - at: 3
   label: SAQL কী
@@ -20,8 +20,6 @@ moments:
   label: রানিং টোটাল, র‍্যাংক ও পরিবর্তন
 - at: 125
   label: কোয়েরি কোথায় চলে
-- at: 155
-  label: অক্ষরগুলোর পূর্ণ রূপ
 questions:
 - q: SAQL লেখার আগে কী চেষ্টা করবেন?
   a: প্রথমে সাধারণ চার্ট, তারপর ফর্মুলা ও কলাম ফিল্টারসহ কম্পেয়ার টেবিল। মানটি যদি আলাদা রোর হয় এবং অনেক ড্যাশবোর্ডে লাগে, রেসিপিতে বানান।

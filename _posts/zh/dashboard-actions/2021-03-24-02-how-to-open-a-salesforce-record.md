@@ -9,10 +9,10 @@ nav: 打开记录
 icon: external-link
 permalink: "/zh/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: 选择用户点击的字段
 - at: 183
   label: 选择要打开的对象

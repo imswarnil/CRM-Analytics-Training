@@ -9,10 +9,10 @@ nav: পেজে যোগ করুন
 icon: app-window
 permalink: "/bn/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 'দুই অংশ: বসানো ও ফিল্টার'
 - at: 168
   label: একটি অ্যাকাউন্ট খুলুন

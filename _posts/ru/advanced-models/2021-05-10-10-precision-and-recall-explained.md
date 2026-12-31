@@ -9,10 +9,10 @@ slug: precision-and-recall-explained
 icon: target
 permalink: "/ru/advanced-models/precision-and-recall-explained/"
 video: 1vYfxiqKStU
-start: 123
-end: 301
+start: 122.6
+end: 303.3
 moments:
-- at: 129
+- at: 122
   label: Три метрики, на которых сосредоточиться
 - at: 156
   label: Порог превращает оценку в "да" или "нет"

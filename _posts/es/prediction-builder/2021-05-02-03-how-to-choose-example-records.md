@@ -9,10 +9,10 @@ nav: Registros de ejemplo
 icon: history
 permalink: "/es/prediction-builder/how-to-choose-example-records/"
 video: xnCiaQRCIX8
-start: 223
-end: 391
+start: 223.1
+end: 390.0
 moments:
-- at: 227
+- at: 223
   label: El campo que tiene la respuesta
 - at: 259
   label: Aprende de registros pasados

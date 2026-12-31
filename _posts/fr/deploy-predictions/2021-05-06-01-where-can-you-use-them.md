@@ -9,10 +9,10 @@ slug: where-can-you-use-them
 icon: workflow
 permalink: "/fr/deploy-predictions/where-can-you-use-them/"
 video: yS1hQtdjGr4
-start: 41
-end: 221
+start: 42.9
+end: 221.0
 moments:
-- at: 53
+- at: 42
   label: Réunir les données dans un jeu
 - at: 105
   label: Regarder avant d'entraîner

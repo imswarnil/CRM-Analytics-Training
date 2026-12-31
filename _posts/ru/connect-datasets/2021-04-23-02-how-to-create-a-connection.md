@@ -9,10 +9,10 @@ nav: Создать связь
 icon: cable
 permalink: "/ru/connect-datasets/how-to-create-a-connection/"
 video: ohWr_sTvH3c
-start: 231
-end: 364
+start: 230.7
+end: 364.9
 moments:
-- at: 231
+- at: 230
   label: Откройте Connect Data Sources
 - at: 249
   label: Сопоставьте отрасль с отраслью

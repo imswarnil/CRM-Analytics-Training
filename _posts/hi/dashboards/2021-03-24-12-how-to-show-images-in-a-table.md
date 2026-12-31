@@ -9,8 +9,8 @@ slug: how-to-show-images-in-a-table
 icon: image
 permalink: "/hi/dashboards/how-to-show-images-in-a-table/"
 video: 947dd51bXE4
-start: 374
-end: 565
+start: 374.3
+end: 564.1
 moments:
 - at: 374
   label: वैल्यू टेबल जोड़ें

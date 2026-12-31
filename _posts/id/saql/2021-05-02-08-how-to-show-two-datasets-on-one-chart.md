@@ -9,8 +9,8 @@ nav: Dua dataset, satu chart
 icon: blend
 permalink: "/id/saql/how-to-show-two-datasets-on-one-chart/"
 video: jBpda8PQX58
-start: 1430
-end: 1727
+start: 1430.4
+end: 1732.0
 moments:
 - at: 1430
   label: Mengapa satu query butuh dua dataset

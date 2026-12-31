@@ -9,10 +9,10 @@ nav: Estágio anterior
 icon: trending-up
 permalink: "/pt/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: Estágio anterior a partir de um campo
 - at: 1587
   label: Sobe, desce ou igual com SAQL

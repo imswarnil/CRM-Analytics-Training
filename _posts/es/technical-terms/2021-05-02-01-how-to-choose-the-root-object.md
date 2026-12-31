@@ -9,10 +9,10 @@ slug: how-to-choose-the-root-object
 icon: git-branch
 permalink: "/es/technical-terms/how-to-choose-the-root-object/"
 video: gIba679YfL0
-start: 29
-end: 138
+start: 33.3
+end: 137.8
 moments:
-- at: 29
+- at: 33
   label: "¿De qué trata este dataset?"
 - at: 57
   label: Trae los campos de lookup

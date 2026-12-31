@@ -9,10 +9,10 @@ nav: 手机布局
 icon: smartphone
 permalink: "/zh/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: 为什么布局放在最后做
 - at: 41
   label: 没有布局时手机上显示什么

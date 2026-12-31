@@ -9,10 +9,10 @@ nav: Di halaman ponsel
 icon: tablet-smartphone
 permalink: "/id/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
 video: keuwXKOcp1g
-start: 436
-end: 643
+start: 435.9
+end: 643.6
 moments:
-- at: 436
+- at: 435
   label: Desktop dan ponsel terpisah
 - at: 452
   label: Aplikasi Salesforce atau Analytics?

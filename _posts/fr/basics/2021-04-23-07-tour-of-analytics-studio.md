@@ -1,28 +1,28 @@
 ---
-title: "Visite guidée d'Analytics Studio"
-description: "Ouvrez Analytics Studio depuis l'App Launcher et retrouvez applications, tableaux de bord, lentilles, jeux de données, abonnements et liste de suivi."
+title: Visite guidée d'Analytics Studio
+description: Ouvrez Analytics Studio depuis l'App Launcher et retrouvez applications, tableaux de bord, lentilles, jeux de données, abonnements et liste de suivi.
 lang: fr
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Visite d'Analytics Studio"
+nav: Visite d'Analytics Studio
 icon: compass
-permalink: /fr/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/fr/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "Ouvrir Analytics Studio"
-  - at: 1084
-    label: "Applications privées et partagées"
-  - at: 1120
-    label: "Ouvrir un tableau de bord et une lentille"
+- at: 988
+  label: Ouvrir Analytics Studio
+- at: 1084
+  label: Applications privées et partagées
+- at: 1120
+  label: Ouvrir un tableau de bord et une lentille
 questions:
-  - q: "Quelle différence entre My Private App et Shared App ?"
-    a: "Vous seul voyez My Private App : gardez-la pour vos brouillons. Tous les utilisateurs Analytics voient Shared App. Pour un vrai projet, créez une application à part et partagez-la avec les bonnes personnes."
-  - q: "À quoi sert la liste de suivi ?"
-    a: "Elle suit dans le temps les chiffres que vous choisissez. Vous voyez ce qui a changé sans ouvrir chaque tableau de bord."
+- q: Quelle différence entre My Private App et Shared App ?
+  a: 'Vous seul voyez My Private App : gardez-la pour vos brouillons. Tous les utilisateurs Analytics voient Shared App. Pour un vrai projet, créez une application à part et partagez-la avec les bonnes personnes.'
+- q: À quoi sert la liste de suivi ?
+  a: Elle suit dans le temps les chiffres que vous choisissez. Vous voyez ce qui a changé sans ouvrir chaque tableau de bord.
 ---
 Analytics Studio est l'endroit où les concepteurs passent leur temps. Une nouvelle org d'essai s'ouvre sur la page Configuration : allez dans l'App Launcher et choisissez Analytics Studio.
 

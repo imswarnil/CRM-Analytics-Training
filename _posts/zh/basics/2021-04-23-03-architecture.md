@@ -1,28 +1,28 @@
 ---
-title: "架构：数据如何流动"
-description: "数据来自 Salesforce 对象、连接器、CSV 文件或 API，经过准备后进入数据集和仪表板。使用实时连接则可以省去复制。"
+title: 架构：数据如何流动
+description: 数据来自 Salesforce 对象、连接器、CSV 文件或 API，经过准备后进入数据集和仪表板。使用实时连接则可以省去复制。
 lang: zh
 section: basics
 number: 3
 slug: architecture
-nav: "架构"
+nav: 架构
 icon: network
-permalink: /zh/basics/architecture/
-video: "aPwndqsmaGk"
-start: 515
-end: 662
+permalink: "/zh/basics/architecture/"
+video: aPwndqsmaGk
+start: 515.0
+end: 661.4
 moments:
-  - at: 515
-    label: "导入数据的几种方式"
-  - at: 581
-    label: "实时连接和输出连接"
-  - at: 628
-    label: "为什么不会拖慢您的组织"
+- at: 515
+  label: 导入数据的几种方式
+- at: 581
+  label: 实时连接和输出连接
+- at: 628
+  label: 为什么不会拖慢您的组织
 questions:
-  - q: "数据如何进入 CRM Analytics？"
-    a: "通过本地 Salesforce 连接、连接其他云的连接器、上传 CSV，或者 External Data API（ETL 工具也可以使用它）。"
-  - q: "什么是实时数据集？"
-    a: "实时数据集直接查询 Snowflake 等外部数据源，不复制数据行。适合数据量太大无法复制，或者必须保持最新的情况。"
+- q: 数据如何进入 CRM Analytics？
+  a: 通过本地 Salesforce 连接、连接其他云的连接器、上传 CSV，或者 External Data API（ETL 工具也可以使用它）。
+- q: 什么是实时数据集？
+  a: 实时数据集直接查询 Snowflake 等外部数据源，不复制数据行。适合数据量太大无法复制，或者必须保持最新的情况。
 ---
 CRM Analytics 与您的 Salesforce 组织并列，运行在同一个云中。数据可以通过几种方式进入：
 

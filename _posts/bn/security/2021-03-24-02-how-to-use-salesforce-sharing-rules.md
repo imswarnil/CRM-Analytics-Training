@@ -9,10 +9,10 @@ slug: how-to-use-salesforce-sharing-rules
 icon: share-2
 permalink: "/bn/security/how-to-use-salesforce-sharing-rules/"
 video: bMAmFPI1qLY
-start: 135
-end: 279
+start: 134.7
+end: 280.3
 moments:
-- at: 149
+- at: 134
   label: Setup-এ চালু করুন
 - at: 179
   label: ডেটাসেটে সেট করুন

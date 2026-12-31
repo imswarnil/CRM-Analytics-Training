@@ -9,10 +9,10 @@ nav: Top 10 और Other
 icon: trophy
 permalink: "/hi/saql/how-to-show-top-10-and-other/"
 video: i0cy9wol9Oo
-start: 665
-end: 948
+start: 668.7
+end: 944.5
 moments:
-- at: 665
+- at: 668
   label: 'सवाल: टॉप दस और बाकी'
 - at: 743
   label: 'पहला हिस्सा: limit 10'

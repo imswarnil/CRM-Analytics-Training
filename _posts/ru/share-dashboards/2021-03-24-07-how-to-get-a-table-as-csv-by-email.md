@@ -9,10 +9,10 @@ nav: Таблицы по почте
 icon: file-spreadsheet
 permalink: "/ru/share-dashboards/how-to-get-a-table-as-csv-by-email/"
 video: O3VOuWrCsIY
-start: 996
-end: 1143
+start: 1000.4
+end: 1143.8
 moments:
-- at: 996
+- at: 1000
   label: Таблицы работают иначе
 - at: 1037
   label: Дополнительное разрешение

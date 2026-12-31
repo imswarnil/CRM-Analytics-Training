@@ -9,10 +9,10 @@ slug: how-to-show-and-hide-a-table
 icon: eye
 permalink: "/id/dashboard-pages/how-to-show-and-hide-a-table/"
 video: eBN3EyA-wN8
-start: 218
-end: 335
+start: 224.1
+end: 336.6
 moments:
-- at: 218
+- at: 224
   label: Sediakan ruang untuk tombol kedua
 - at: 245
   label: Tautkan Details kembali ke Summary
@@ -25,31 +25,17 @@ questions:
   a: Buat dua halaman yang sama kecuali widget itu, dan hubungkan dengan widget link yang menuju halaman dalam layout.
 - q: Bagaimana membuat gambar di dashboard membuka halaman lain?
   a: Jadikan gambar itu latar container dan taruh widget link transparan di atasnya. Pengguna mengklik link tetapi yang terlihat gambarnya.
-snippets:
-- title: Widget link yang membuka halaman lain (dashboard JSON)
-  lang: json
-  code: |
-    "link_1": {
-      "type": "link",
-      "parameters": {
-        "destinationType": "page",
-        "destinationLink": { "name": "details" },
-        "includeState": false,
-        "text": "Show Details",
-        "textAlignment": "center",
-        "textColor": "#44A2F5",
-        "fontSize": 12
-      }
-    }
 links:
 - title: 'Salesforce Developers: contoh dashboard JSON'
   url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-json/guide/bi-dbjson-wave-designer.html
 ---
 Kedua halaman sudah ada. Yang belum ada adalah jalan di antaranya.
 
-1. Di **Summary**, pilih widget link, pilih **Page in Layout** sebagai tujuan, lalu pilih **Details**.
-2. Buka **Details**. Pertahankan tabelnya dan turunkan widget untuk memberi ruang tombol.
-3. Tambahkan widget link dengan teks "Hide Details" dan arahkan ke **Summary**.
+Tombol "Show Details" di **Summary** sudah menuju **Details**. Sekarang buat jalan kembalinya.
+
+1. Buka **Details**. Pertahankan tabelnya dan turunkan widget untuk memberi ruang tombol.
+2. Tambahkan widget link dengan teks "Hide Details".
+3. Pilih **Page in Layout** sebagai tujuan, lalu pilih **Summary**.
 4. Pratinjau dashboard dan tekan kedua tombol.
 
 Taruh kedua tombol persis di tempat yang sama. Mata akan melihat satu tombol yang berganti teks, dan tabel seolah membuka dan menutup.

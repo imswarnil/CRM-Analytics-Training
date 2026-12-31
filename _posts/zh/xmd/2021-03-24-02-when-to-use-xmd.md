@@ -9,10 +9,10 @@ slug: when-to-use-xmd
 icon: file-up
 permalink: "/zh/xmd/when-to-use-xmd/"
 video: JVyC97f0FKE
-start: 62
-end: 128
+start: 61.9
+end: 121.9
 moments:
-- at: 62
+- at: 61
   label: 被忽略的格式
 - at: 82
   label: 比较表优先

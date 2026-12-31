@@ -9,10 +9,10 @@ slug: how-to-read-the-first-insights
 icon: chart-column
 permalink: "/bn/einstein-discovery/how-to-read-the-first-insights/"
 video: ihmdSFf7-6Y
-start: 521
-end: 768
+start: 519.8
+end: 767.0
 moments:
-- at: 548
+- at: 519
   label: স্টোরির প্রথম পেজ
 - at: 562
   label: সবচেয়ে জোরালো ফ্যাক্টর

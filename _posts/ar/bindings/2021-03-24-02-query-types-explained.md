@@ -9,10 +9,10 @@ nav: أنواع الاستعلامات
 icon: layers
 permalink: "/ar/bindings/query-types-explained/"
 video: vVw8j_tw7KQ
-start: 371
-end: 764
+start: 365.5
+end: 768.8
 moments:
-- at: 371
+- at: 365
   label: Aggregate flex، الصيغة المدمجة
 - at: 444
   label: Grain، جدول القيم القديم

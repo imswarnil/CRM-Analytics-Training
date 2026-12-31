@@ -9,10 +9,10 @@ nav: Campo calculado
 icon: calculator
 permalink: "/es/dataflows/how-to-add-a-computed-field/"
 video: fiVVRLc58Yw
-start: 706
-end: 889
+start: 704.5
+end: 894.3
 moments:
-- at: 706
+- at: 704
   label: Elige dónde va el nodo
 - at: 750
   label: Ponle nombre y elige su origen

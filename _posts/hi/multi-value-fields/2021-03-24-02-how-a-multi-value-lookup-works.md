@@ -9,8 +9,8 @@ slug: how-a-multi-value-lookup-works
 icon: combine
 permalink: "/hi/multi-value-fields/how-a-multi-value-lookup-works/"
 video: pjW57Q8pi70
-start: 103
-end: 279
+start: 103.5
+end: 278.8
 moments:
 - at: 103
   label: डिटेल को ऊँचे लेवल पर लाएँ

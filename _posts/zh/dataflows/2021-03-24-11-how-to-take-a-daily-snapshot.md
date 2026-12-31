@@ -9,8 +9,8 @@ nav: 每日数据集快照
 icon: camera
 permalink: "/zh/dataflows/how-to-take-a-daily-snapshot/"
 video: RMf50gmKnng
-start: 579
-end: 926
+start: 579.1
+end: 926.1
 moments:
 - at: 579
   label: 思路和更简单的选项

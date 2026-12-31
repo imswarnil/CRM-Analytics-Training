@@ -9,10 +9,10 @@ nav: Pourquoi intégrer
 icon: lightbulb
 permalink: "/fr/embed-dashboards/why-embed-in-salesforce/"
 video: keuwXKOcp1g
-start: 4
-end: 142
+start: 3.5
+end: 138.4
 moments:
-- at: 4
+- at: 3
   label: Pourquoi l'intégration compte
 - at: 26
   label: 'Exemple : la carte dans un avion'

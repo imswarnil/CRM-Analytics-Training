@@ -9,10 +9,10 @@ nav: Stage lama dan selisih
 icon: trending-up
 permalink: "/id/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: Stage sebelumnya dari source field
 - at: 1587
   label: Naik, turun, atau tetap dengan SAQL

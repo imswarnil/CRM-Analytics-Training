@@ -1,28 +1,28 @@
 ---
-title: "Perbedaan lens, dashboard, dan app"
-description: "Lens adalah tampilan cepat satu dataset, dashboard menggabungkan banyak tampilan, dan app adalah folder yang mengatur siapa yang boleh membukanya."
+title: Perbedaan lens, dashboard, dan app
+description: Lens adalah tampilan cepat satu dataset, dashboard menggabungkan banyak tampilan, dan app adalah folder yang mengatur siapa yang boleh membukanya.
 lang: id
 section: basics
 number: 5
 slug: difference-between-lens-dashboard-and-app
-nav: "Lens, dashboard, app"
+nav: Lens, dashboard, app
 icon: layers
-permalink: /id/basics/difference-between-lens-dashboard-and-app/
-video: "aPwndqsmaGk"
-start: 791
-end: 861
+permalink: "/id/basics/difference-between-lens-dashboard-and-app/"
+video: aPwndqsmaGk
+start: 793.0
+end: 861.0
 moments:
-  - at: 791
-    label: "Jelajahi data dengan lens"
-  - at: 807
-    label: "Gabungkan tampilan di dashboard"
-  - at: 824
-    label: "Atur akses dengan app"
+- at: 793
+  label: Jelajahi data dengan lens
+- at: 817
+  label: Gabungkan tampilan di dashboard
+- at: 833
+  label: Atur akses dengan app
 questions:
-  - q: "Apa perbedaan lens dan dashboard?"
-    a: "Lens menjelajahi satu dataset sebagai satu chart atau tabel. Dashboard menggabungkan banyak chart, angka, dan filter untuk sekelompok pengguna."
-  - q: "Bagaimana mengatur siapa yang bisa membuka dashboard?"
-    a: "Bagikan app tempat dashboard itu berada dengan akses Viewer, Editor, atau Manager. Row-level security di dataset lalu menentukan baris yang dilihat tiap orang."
+- q: Apa perbedaan lens dan dashboard?
+  a: Lens menjelajahi satu dataset sebagai satu chart atau tabel. Dashboard menggabungkan banyak chart, angka, dan filter untuk sekelompok pengguna.
+- q: Bagaimana mengatur siapa yang bisa membuka dashboard?
+  a: Bagikan app tempat dashboard itu berada dengan akses Viewer, Editor, atau Manager. Row-level security di dataset lalu menentukan baris yang dilihat tiap orang.
 ---
 Tiga istilah dari lapisan desain ini muncul setiap hari.
 

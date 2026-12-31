@@ -9,10 +9,10 @@ nav: Manter só as lacunas
 icon: filter-x
 permalink: "/pt/saql/how-to-list-accounts-without-opportunities/"
 video: i0cy9wol9Oo
-start: 305
-end: 522
+start: 304.8
+end: 528.9
 moments:
-- at: 305
+- at: 304
   label: Filtre com is null
 - at: 335
   label: Ou filtre uma contagem igual a zero

@@ -9,10 +9,10 @@ nav: استكشاف عنصر
 icon: compass
 permalink: "/ar/share-dashboards/how-to-explore-a-widget/"
 video: O3VOuWrCsIY
-start: 606
-end: 712
+start: 607.9
+end: 709.7
 moments:
-- at: 606
+- at: 607
   label: أجب عن سؤالك الخاص
 - at: 626
   label: افتح العنصر كعدسة

@@ -9,10 +9,10 @@ slug: how-to-load-the-titanic-data
 icon: ship
 permalink: "/fr/einstein-discovery/how-to-load-the-titanic-data/"
 video: ihmdSFf7-6Y
-start: 2
-end: 350
+start: 4.1
+end: 340.7
 moments:
-- at: 14
+- at: 4
   label: Obtenir le fichier Titanic
 - at: 43
   label: Créer un jeu depuis le CSV

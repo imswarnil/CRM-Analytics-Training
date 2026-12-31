@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/id/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: Lebih banyak dataflow dan konektor
-- at: 128
+- at: 136
   label: Batas 100 objek
-- at: 154
+- at: 157
   label: Mengapa full sync tetap perlu
 questions:
 - q: Opportunity yang sudah dihapus masih muncul di dashboard meskipun sync berjalan tiap jam. Mengapa?

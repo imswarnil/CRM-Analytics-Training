@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/id/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: Buat analisis baru
-- at: 131
+- at: 136
   label: Kolom mana yang bisa jadi goal
-- at: 144
+- at: 156
   label: Rata-rata win rate dan kolom teratas
 - at: 169
   label: Deal kecil lebih baik

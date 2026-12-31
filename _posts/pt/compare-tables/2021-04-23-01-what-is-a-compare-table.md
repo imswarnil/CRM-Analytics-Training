@@ -9,8 +9,8 @@ nav: Comece uma tabela
 icon: columns-3
 permalink: "/pt/compare-tables/what-is-a-compare-table/"
 video: N9PnO2TVC1o
-start: 4
-end: 159
+start: 4.1
+end: 159.6
 moments:
 - at: 4
   label: Para que serve

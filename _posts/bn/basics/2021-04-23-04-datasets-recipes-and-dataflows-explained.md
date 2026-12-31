@@ -1,31 +1,33 @@
 ---
-title: "ডেটাসেট, রেসিপি, ডেটাফ্লো ও ডেটা সিঙ্ক"
-description: "ডেটা সিঙ্ক ডেটা কপি করে, রেসিপি ও ডেটাফ্লো তা সাজায়, আর ডেটাসেট দ্রুত কোয়েরির জন্য রাখে। নতুন কাজ কেন রেসিপি দিয়ে শুরু করবেন, জানুন।"
+title: ডেটাসেট, রেসিপি, ডেটাফ্লো ও ডেটা সিঙ্ক
+description: ডেটা সিঙ্ক ডেটা কপি করে, রেসিপি ও ডেটাফ্লো তা সাজায়, আর ডেটাসেট দ্রুত কোয়েরির জন্য রাখে। নতুন কাজ কেন রেসিপি দিয়ে শুরু করবেন, জানুন।
 lang: bn
 section: basics
 number: 4
 slug: datasets-recipes-and-dataflows-explained
-nav: "ডেটাসেট ও রেসিপি"
+nav: ডেটাসেট ও রেসিপি
 icon: database
-permalink: /bn/basics/datasets-recipes-and-dataflows-explained/
-video: "aPwndqsmaGk"
-start: 662
-end: 791
+permalink: "/bn/basics/datasets-recipes-and-dataflows-explained/"
+video: aPwndqsmaGk
+start: 662.1
+end: 793.0
 moments:
-  - at: 679
-    label: "ডেটা সিঙ্ক ডেটা আনে"
-  - at: 714
-    label: "ডেটাফ্লো ও রেসিপি তা প্রস্তুত করে"
-  - at: 761
-    label: "ডেটাসেট তা জমা রাখে"
+- at: 662
+  label: 'ডেটা লেয়ার: জমা রাখা ও প্রস্তুত করা'
+- at: 687
+  label: ডেটা সিঙ্ক ডেটা আনে
+- at: 726
+  label: ডেটাফ্লো ও রেসিপি তা প্রস্তুত করে
+- at: 769
+  label: ডেটাসেট তা জমা রাখে
 questions:
-  - q: "ডেটাফ্লো ও রেসিপির মধ্যে পার্থক্য কী?"
-    a: "দুটোই ডেটা প্রস্তুত করে ও ডেটাসেট বানায়। ডেটাফ্লো পুরোনো টুল। রেসিপি ভিজ্যুয়াল এবং প্রতিটি ধাপে ডেটার প্রিভিউ দেখায়, তাই নতুন কাজে রেসিপি ব্যবহার করুন।"
-  - q: "ডেটা সিঙ্ক কী এবং কেন ব্যবহার করবেন?"
-    a: "রেসিপি চলার আগে ডেটা সিঙ্ক Salesforce অবজেক্ট ও বাইরের ডেটা CRM Analytics-এ কপি করে। একই কপি অনেক রেসিপি ব্যবহার করতে পারে, আর ইনক্রিমেন্টাল সিঙ্ক শুধু বদলানো ডেটা আনে।"
+- q: ডেটাফ্লো ও রেসিপির মধ্যে পার্থক্য কী?
+  a: দুটোই ডেটা প্রস্তুত করে ও ডেটাসেট বানায়। ডেটাফ্লো পুরোনো টুল। রেসিপি ভিজ্যুয়াল এবং প্রতিটি ধাপে ডেটার প্রিভিউ দেখায়, তাই নতুন কাজে রেসিপি ব্যবহার করুন।
+- q: ডেটা সিঙ্ক কী এবং কেন ব্যবহার করবেন?
+  a: রেসিপি চলার আগে ডেটা সিঙ্ক Salesforce অবজেক্ট ও বাইরের ডেটা CRM Analytics-এ কপি করে। একই কপি অনেক রেসিপি ব্যবহার করতে পারে, আর ইনক্রিমেন্টাল সিঙ্ক শুধু বদলানো ডেটা আনে।
 links:
-  - title: "Trailhead: CRM Analytics-এ ডেটা ইন্টিগ্রেশন"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
+- title: 'Trailhead: CRM Analytics-এ ডেটা ইন্টিগ্রেশন'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
 ---
 প্রোডাক্টটির তিনটি স্তর: ডেটা, ডিজাইন ও ইন্টেলিজেন্স। এই লেসনে আছে ডেটা স্তর, ডেটা যে ক্রমে এগোয় সেই ক্রমে।
 

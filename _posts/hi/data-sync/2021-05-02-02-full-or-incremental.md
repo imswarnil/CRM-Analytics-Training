@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/hi/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: ज़्यादा डेटाफ़्लो और कनेक्टर
-- at: 128
+- at: 136
   label: 100 ऑब्जेक्ट की लिमिट
-- at: 154
+- at: 157
   label: full सिंक की ज़रूरत फिर भी क्यों
 questions:
 - q: सिंक हर घंटे चलता है, फिर भी डिलीट की हुई opportunity डैशबोर्ड पर दिखती हैं। क्यों?

@@ -9,10 +9,10 @@ nav: ড্যাশবোর্ড ধীর কেন
 icon: gauge
 permalink: "/bn/performance/why-is-my-dashboard-slow/"
 video: 7GnANeEAS60
-start: 30
-end: 168
+start: 29.5
+end: 168.2
 moments:
-- at: 30
+- at: 29
   label: ড্যাশবোর্ড খুললে কী চলে
 - at: 67
   label: নেটওয়ার্ক, কম্পিউটার ও ব্রাউজার

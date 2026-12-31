@@ -9,10 +9,10 @@ slug: how-it-differs-from-other-einstein-products
 icon: layers
 permalink: "/zh/einstein-discovery/how-it-differs-from-other-einstein-products/"
 video: R1xLX3gdl0Q
-start: 92
-end: 332
+start: 100.1
+end: 331.9
 moments:
-- at: 92
+- at: 100
   label: 人人可用的预测
 - at: 145
   label: 分数、原因和操作

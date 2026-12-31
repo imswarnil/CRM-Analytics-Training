@@ -9,8 +9,8 @@ slug: how-to-color-by-threshold
 icon: traffic-cone
 permalink: "/ar/dashboards/how-to-color-by-threshold/"
 video: 947dd51bXE4
-start: 1
-end: 106
+start: 1.1
+end: 100.2
 moments:
 - at: 1
   label: لماذا تضيف ألوانًا إلى رقم

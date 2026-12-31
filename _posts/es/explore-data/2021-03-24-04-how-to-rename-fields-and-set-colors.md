@@ -9,10 +9,10 @@ slug: how-to-rename-fields-and-set-colors
 icon: tags
 permalink: "/es/explore-data/how-to-rename-fields-and-set-colors/"
 video: G3NLtd5A1VM
-start: 457
-end: 733
+start: 462.8
+end: 736.4
 moments:
-- at: 457
+- at: 462
   label: Qué cambia el panel Fields
 - at: 505
   label: Los cambios que hay que hacer

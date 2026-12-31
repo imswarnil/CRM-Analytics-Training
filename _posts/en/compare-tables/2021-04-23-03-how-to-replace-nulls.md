@@ -1,37 +1,38 @@
 ---
-title: "Replace nulls and chart a compare table"
-description: "Wrap a compare table formula in coalesce to show 0 instead of a dash, then turn the table into a combo chart with two axes on your dashboard."
+title: Replace nulls and chart a compare table
+description: Wrap a compare table formula in coalesce to show 0 instead of a dash, then turn the table into a combo chart with two axes on your dashboard.
 lang: en
 section: compare-tables
 number: 3
 slug: how-to-replace-nulls
-nav: "Fix nulls, add a chart"
+nav: Fix nulls, add a chart
 icon: chart-column-big
-permalink: /en/compare-tables/how-to-replace-nulls/
-video: "N9PnO2TVC1o"
-start: 311
-end: 504
+permalink: "/en/compare-tables/how-to-replace-nulls/"
+video: N9PnO2TVC1o
+start: 311.1
+end: 497.9
 moments:
-  - at: 311
-    label: "See the formula behind the column"
-  - at: 337
-    label: "Replace the dash with a zero"
-  - at: 387
-    label: "Turn the table into a combo chart"
-  - at: 423
-    label: "Place it on the dashboard"
-  - at: 452
-    label: "Colors, legend and two axes"
+- at: 311
+  label: See the formula behind the column
+- at: 337
+  label: Replace the dash with a zero
+- at: 387
+  label: Turn the table into a combo chart
+- at: 423
+  label: Place it on the dashboard
+- at: 452
+  label: Colors, legend and two axes
 questions:
-  - q: "What does coalesce do in SAQL?"
-    a: "It returns the first value in its list that is not null. For example, coalesce(sum(Amount), 0) gives 0 when a group has no amount."
-  - q: "When is it wrong to replace null with zero?"
-    a: "When null means unknown or not possible. A first month with 0% change looks like nothing changed, but there was simply nothing to compare it with."
+- q: What does coalesce do in SAQL?
+  a: It returns the first value in its list that is not null. For example, coalesce(sum(Amount), 0) gives 0 when a group has no amount.
+- q: When is it wrong to replace null with zero?
+  a: When null means unknown or not possible. A first month with 0% change looks like nothing changed, but there was simply nothing to compare it with.
 snippets:
-  - title: "Compare table formula with a zero for null"
-    lang: text
-    code: |
-      coalesce((A - B) / B, 0)
+- title: Compare table formula with a zero for null
+  lang: text
+  code: 'coalesce((A - B) / B, 0)
+
+    '
 ---
 When you pick a ready-made function, the compare table writes a formula for you. Open the column again and you can read and change it.
 

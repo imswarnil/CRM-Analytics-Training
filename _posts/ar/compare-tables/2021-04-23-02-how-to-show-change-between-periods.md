@@ -9,8 +9,8 @@ nav: فترة مقابل فترة
 icon: percent
 permalink: "/ar/compare-tables/how-to-show-change-between-periods/"
 video: N9PnO2TVC1o
-start: 159
-end: 311
+start: 159.4
+end: 310.2
 moments:
 - at: 159
   label: عدّل العمود المستنسخ

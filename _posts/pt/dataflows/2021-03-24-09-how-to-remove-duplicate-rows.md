@@ -9,10 +9,10 @@ nav: Remover duplicadas
 icon: copy-x
 permalink: "/pt/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'O objetivo: uma linha por oportunidade'
 - at: 58
   label: Adicione um segundo nó computeRelative

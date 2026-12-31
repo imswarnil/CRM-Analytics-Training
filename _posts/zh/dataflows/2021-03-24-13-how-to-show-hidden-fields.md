@@ -9,10 +9,10 @@ nav: Schema 与 JSON 备份
 icon: braces
 permalink: "/zh/dataflows/how-to-show-hidden-fields/"
 video: RMf50gmKnng
-start: 1210
-end: 1348
+start: 1214.9
+end: 1348.8
 moments:
-- at: 1210
+- at: 1214
   label: 销售应用中的 flatten
 - at: 1238
   label: 为什么 Roles 和 RolePath 被隐藏

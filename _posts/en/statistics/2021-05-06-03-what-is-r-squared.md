@@ -1,44 +1,44 @@
 ---
-title: "What is R squared? A simple explanation"
-nav: "R² explained"
-description: "R² tells you how much smaller the prediction error gets when you use a column. See it with five points, squared errors and one simple formula."
+title: What is R squared? A simple explanation
+nav: R² explained
+description: R² tells you how much smaller the prediction error gets when you use a column. See it with five points, squared errors and one simple formula.
 lang: en
 section: statistics
 number: 3
 slug: what-is-r-squared
 icon: square-sigma
-permalink: /en/statistics/what-is-r-squared/
-video: "HqbInfF2-18"
-start: 371
-end: 537
+permalink: "/en/statistics/what-is-r-squared/"
+video: HqbInfF2-18
+start: 371.5
+end: 537.4
 moments:
-  - at: 371
-    label: "City explains 35.3%"
-  - at: 395
-    label: "Five points on a chart"
-  - at: 408
-    label: "Guess with the average"
-  - at: 439
-    label: "Why errors are squared"
-  - at: 491
-    label: "Guess again with x"
-  - at: 519
-    label: "40% less error is the R²"
+- at: 371
+  label: City explains 35.3%
+- at: 395
+  label: Five points on a chart
+- at: 408
+  label: Guess with the average
+- at: 439
+  label: Why errors are squared
+- at: 491
+  label: Guess again with x
+- at: 519
+  label: 40% less error is the R²
 questions:
-  - q: "How would you explain R² to a business user?"
-    a: "If you guess the average every time, you make a certain amount of error. R² is the share of that error, measured in squares, that disappears when you use the model."
-  - q: "Why are errors squared before they are added?"
-    a: "Errors above and below the average cancel out, so their plain sum is zero. Squares are always positive, and they give more weight to big misses."
+- q: How would you explain R² to a business user?
+  a: If you guess the average every time, you make a certain amount of error. R² is the share of that error, measured in squares, that disappears when you use the model.
+- q: Why are errors squared before they are added?
+  a: Errors above and below the average cancel out, so their plain sum is zero. Squares are always positive, and they give more weight to big misses.
 snippets:
-  - title: "The calculation from the example"
-    lang: text
-    code: |
-      R2 = 1 - (squared error with the model / squared error with the average)
-      R2 = 1 - (7.93 / 13.24)
-      R2 = 0.40
+- title: The calculation from the example
+  lang: text
+  code: |
+    R2 = 1 - (squared error with the model / squared error with the average)
+    R2 = 1 - (7.93 / 13.24)
+    R2 = 0.40
 links:
-  - title: "Trailhead: Evaluate a Model"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/evaluate-a-model
+- title: 'Trailhead: Evaluate a Model'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/evaluate-a-model
 ---
 The first chart gives city a value of 35.3%. That number is its R².
 

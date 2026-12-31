@@ -1,28 +1,28 @@
 ---
-title: "جولة في Analytics Studio"
-description: "افتح Analytics Studio من App Launcher واعثر على تطبيقاتك ولوحاتك وعدساتك ومجموعات بياناتك واشتراكاتك وقائمة المتابعة في مكان واحد."
+title: جولة في Analytics Studio
+description: افتح Analytics Studio من App Launcher واعثر على تطبيقاتك ولوحاتك وعدساتك ومجموعات بياناتك واشتراكاتك وقائمة المتابعة في مكان واحد.
 lang: ar
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "جولة Analytics Studio"
+nav: جولة Analytics Studio
 icon: compass
-permalink: /ar/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/ar/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "افتح Analytics Studio"
-  - at: 1084
-    label: "التطبيقات الخاصة والمشتركة"
-  - at: 1120
-    label: "افتح لوحة معلومات وعدسة"
+- at: 988
+  label: افتح Analytics Studio
+- at: 1084
+  label: التطبيقات الخاصة والمشتركة
+- at: 1120
+  label: افتح لوحة معلومات وعدسة
 questions:
-  - q: "ما الفرق بين My Private App وShared App؟"
-    a: "أنت وحدك ترى My Private App، فاستخدمه للمسودات. أما Shared App فيراه كل مستخدمي التحليلات. وللمشروع الحقيقي أنشئ تطبيقًا مستقلًا وشاركه مع الأشخاص المناسبين."
-  - q: "ما فائدة قائمة المتابعة (watchlist)؟"
-    a: "تتابع الأرقام التي تختارها مع مرور الوقت، فترى ما تغيّر دون فتح كل لوحة معلومات."
+- q: ما الفرق بين My Private App وShared App؟
+  a: أنت وحدك ترى My Private App، فاستخدمه للمسودات. أما Shared App فيراه كل مستخدمي التحليلات. وللمشروع الحقيقي أنشئ تطبيقًا مستقلًا وشاركه مع الأشخاص المناسبين.
+- q: ما فائدة قائمة المتابعة (watchlist)؟
+  a: تتابع الأرقام التي تختارها مع مرور الوقت، فترى ما تغيّر دون فتح كل لوحة معلومات.
 ---
 في Analytics Studio يقضي المصممون معظم وقتهم. تفتح بيئة التدريب الجديدة على صفحة Setup، فانتقل إلى App Launcher واختر Analytics Studio.
 

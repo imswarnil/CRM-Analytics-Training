@@ -9,10 +9,10 @@ nav: 查询类型
 icon: layers
 permalink: "/zh/bindings/query-types-explained/"
 video: vVw8j_tw7KQ
-start: 371
-end: 764
+start: 365.5
+end: 768.8
 moments:
-- at: 371
+- at: 365
   label: Aggregate flex，紧凑形式
 - at: 444
   label: Grain，旧的值表格

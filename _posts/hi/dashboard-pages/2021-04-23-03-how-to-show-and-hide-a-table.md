@@ -9,10 +9,10 @@ slug: how-to-show-and-hide-a-table
 icon: eye
 permalink: "/hi/dashboard-pages/how-to-show-and-hide-a-table/"
 video: eBN3EyA-wN8
-start: 218
-end: 335
+start: 224.1
+end: 336.6
 moments:
-- at: 218
+- at: 224
   label: दूसरे बटन के लिए जगह बनाएँ
 - at: 245
   label: Details को Summary से वापस लिंक करें
@@ -25,31 +25,17 @@ questions:
   a: दो पेज बनाएँ जो उस विजेट को छोड़कर एक जैसे हों, और उन्हें ऐसे लिंक विजेट से जोड़ें जो लेआउट के पेज पर ले जाते हों।
 - q: डैशबोर्ड पर किसी तस्वीर से दूसरा पेज कैसे खुलवाते हैं?
   a: तस्वीर को किसी container का बैकग्राउंड बनाएँ और उसके ऊपर पारदर्शी लिंक विजेट रखें। यूज़र लिंक पर क्लिक करता है पर तस्वीर देखता है।
-snippets:
-- title: दूसरा पेज खोलने वाला लिंक विजेट (डैशबोर्ड JSON)
-  lang: json
-  code: |
-    "link_1": {
-      "type": "link",
-      "parameters": {
-        "destinationType": "page",
-        "destinationLink": { "name": "details" },
-        "includeState": false,
-        "text": "Show Details",
-        "textAlignment": "center",
-        "textColor": "#44A2F5",
-        "fontSize": 12
-      }
-    }
 links:
 - title: 'Salesforce Developers: डैशबोर्ड JSON का उदाहरण'
   url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-json/guide/bi-dbjson-wave-designer.html
 ---
 अब दोनों पेज बन गए हैं। कमी बस उनके बीच के रास्ते की है।
 
-1. **Summary** पर लिंक विजेट चुनें, destination में **Page in Layout** चुनें और **Details** लें।
-2. **Details** खोलें। टेबल रहने दें और बटन की जगह बनाने के लिए विजेट नीचे खिसकाएँ।
-3. "Hide Details" टेक्स्ट वाला लिंक विजेट जोड़ें और उसे **Summary** पर भेजें।
+**Summary** पर "Show Details" बटन पहले से **Details** पर ले जाता है। अब वापसी का रास्ता बनाएँ।
+
+1. **Details** खोलें। टेबल रहने दें और बटन की जगह बनाने के लिए विजेट नीचे खिसकाएँ।
+2. "Hide Details" टेक्स्ट वाला लिंक विजेट जोड़ें।
+3. destination में **Page in Layout** चुनें और **Summary** लें।
 4. डैशबोर्ड का प्रीव्यू करें और दोनों बटन दबाएँ।
 
 दोनों बटन बिल्कुल एक ही जगह पर रखें। तब आँख को एक ही बटन दिखता है जिसका टेक्स्ट बदलता है, और टेबल खुलती-बंद होती लगती है।

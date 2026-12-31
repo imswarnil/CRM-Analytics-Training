@@ -9,10 +9,10 @@ nav: Mise en page mobile
 icon: smartphone
 permalink: "/fr/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: Pourquoi la mise en page en dernier
 - at: 41
   label: Ce qu'un téléphone affiche sans elle

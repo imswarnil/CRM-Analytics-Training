@@ -1,31 +1,31 @@
 ---
-title: "What is Einstein Discovery?"
-description: "Einstein Discovery finds what drives a result in a dataset, builds a model from it, and shows users a prediction with the reasons behind it."
+title: What is Einstein Discovery?
+description: Einstein Discovery finds what drives a result in a dataset, builds a model from it, and shows users a prediction with the reasons behind it.
 lang: en
 section: basics
 number: 6
 slug: what-is-einstein-discovery
-nav: "Einstein Discovery"
+nav: Einstein Discovery
 icon: sparkles
-permalink: /en/basics/what-is-einstein-discovery/
-video: "aPwndqsmaGk"
-start: 861
-end: 989
+permalink: "/en/basics/what-is-einstein-discovery/"
+video: aPwndqsmaGk
+start: 860.7
+end: 987.7
 moments:
-  - at: 861
-    label: "What a story tells you"
-  - at: 889
-    label: "Deploy a model as a prediction"
-  - at: 939
-    label: "Insights on standard reports"
+- at: 860
+  label: What a story tells you
+- at: 889
+  label: Deploy a model as a prediction
+- at: 939
+  label: Insights on standard reports
 questions:
-  - q: "What is the difference between a story and a prediction?"
-    a: "A story explains what drove a result in past data. A deployed model uses those patterns to score new records and shows the main reasons for each score."
-  - q: "What kinds of result can Einstein Discovery predict?"
-    a: "A number, such as the value of a deal. One of two results, such as won or lost. Or one of several categories."
+- q: What is the difference between a story and a prediction?
+  a: A story explains what drove a result in past data. A deployed model uses those patterns to score new records and shows the main reasons for each score.
+- q: What kinds of result can Einstein Discovery predict?
+  a: A number, such as the value of a deal. One of two results, such as won or lost. Or one of several categories.
 links:
-  - title: "Trailhead: Einstein Discovery features and insights"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: Einstein Discovery features and insights'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 The third layer is intelligence, and its tool is Einstein Discovery. The work goes in this order:
 

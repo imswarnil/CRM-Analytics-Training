@@ -9,8 +9,8 @@ slug: how-to-connect-lightning-components
 icon: plug-zap
 permalink: "/pt/go-live/how-to-connect-lightning-components/"
 video: "-_XMAbPTbW4"
-start: 260
-end: 340
+start: 260.6
+end: 338.2
 moments:
 - at: 260
   label: Para que serve o SDK

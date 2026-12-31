@@ -9,10 +9,10 @@ slug: precision-and-recall-explained
 icon: target
 permalink: "/zh/advanced-models/precision-and-recall-explained/"
 video: 1vYfxiqKStU
-start: 123
-end: 301
+start: 122.6
+end: 303.3
 moments:
-- at: 129
+- at: 122
   label: 三个要关注的指标
 - at: 156
   label: 阈值把分数变成是或否

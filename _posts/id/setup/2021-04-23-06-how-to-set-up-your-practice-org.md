@@ -1,31 +1,31 @@
 ---
-title: "Menyiapkan org latihan"
-description: "Buat org latihan, verifikasi di jendela privat, lalu buka halaman Getting Started di Setup untuk melihat jumlah baris dan tautan berguna."
+title: Menyiapkan org latihan
+description: Buat org latihan, verifikasi di jendela privat, lalu buka halaman Getting Started di Setup untuk melihat jumlah baris dan tautan berguna.
 lang: id
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "Tur org latihan"
+nav: Tur org latihan
 icon: map
-permalink: /id/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/id/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "Buat org"
-  - at: 395
-    label: "Cari Analytics di Setup"
-  - at: 412
-    label: "Periksa total baris"
+- at: 365
+  label: Buat org
+- at: 395
+  label: Cari Analytics di Setup
+- at: 412
+  label: Periksa total baris
 questions:
-  - q: "Di mana melihat jumlah baris yang dipakai org?"
-    a: "Di Setup, pada halaman Getting Started milik Analytics. Baris di dataset Anda dihitung ke dalam batas lisensi."
-  - q: "Apa yang dilakukan saat org mendekati batas baris?"
-    a: "Hapus dataset yang tidak dipakai, filter baris saat sync dan di recipe, buang riwayat lama, dan kelompokkan baris jika detailnya tidak diperlukan."
+- q: Di mana melihat jumlah baris yang dipakai org?
+  a: Di Setup, pada halaman Getting Started milik Analytics. Baris di dataset Anda dihitung ke dalam batas lisensi.
+- q: Apa yang dilakukan saat org mendekati batas baris?
+  a: Hapus dataset yang tidak dipakai, filter baris saat sync dan di recipe, buang riwayat lama, dan kelompokkan baris jika detailnya tidak diperlukan.
 links:
-  - title: "Daftar org CRM Analytics Developer Edition"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Daftar org CRM Analytics Developer Edition
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Di sini org latihan diperlihatkan langsung. Buat org dari halaman CRM Analytics Developer Edition. Saat email verifikasi datang, salin tautannya dan buka di jendela privat. Cara ini menghindari sebagian besar masalah kata sandi.
 

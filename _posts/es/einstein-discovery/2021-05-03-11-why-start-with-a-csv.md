@@ -9,10 +9,10 @@ slug: why-start-with-a-csv
 icon: footprints
 permalink: "/es/einstein-discovery/why-start-with-a-csv/"
 video: 8j8znCSR_SU
-start: 1108
-end: 1438
+start: 1108.6
+end: 1438.1
 moments:
-- at: 1117
+- at: 1108
   label: 'Fase 1: un CSV rápido'
 - at: 1143
   label: No empieces por las tuberías de datos

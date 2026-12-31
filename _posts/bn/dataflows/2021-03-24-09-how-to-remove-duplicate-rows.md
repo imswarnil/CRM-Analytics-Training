@@ -9,10 +9,10 @@ nav: ডুপ্লিকেট রো সরান
 icon: copy-x
 permalink: "/bn/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'লক্ষ্য: প্রতি অপরচুনিটিতে এক রো'
 - at: 58
   label: দ্বিতীয় computeRelative নোড যোগ করুন

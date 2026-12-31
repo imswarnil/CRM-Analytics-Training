@@ -9,10 +9,10 @@ nav: Deux années, deux colonnes
 icon: columns-2
 permalink: "/fr/saql/how-to-prepare-columns-for-rows/"
 video: jBpda8PQX58
-start: 341
-end: 667
+start: 337.1
+end: 671.4
 moments:
-- at: 341
+- at: 337
   label: Deux mesures, pas de champ année
 - at: 404
   label: La forme voulue

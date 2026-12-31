@@ -9,10 +9,10 @@ nav: Abonnements par e-mail
 icon: mail
 permalink: "/fr/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: Abonnements, aide et liste de suivi
 - at: 839
   label: S'abonner à un premier widget

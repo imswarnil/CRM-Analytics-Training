@@ -9,10 +9,10 @@ slug: how-to-use-live-snowflake-data
 icon: snowflake
 permalink: "/id/data-sync/how-to-use-live-snowflake-data/"
 video: Dll-NX8n5ys
-start: 385
-end: 535
+start: 388.6
+end: 548.2
 moments:
-- at: 389
+- at: 388
   label: Terhubung lewat MuleSoft
 - at: 402
   label: Salin tabel atau query live

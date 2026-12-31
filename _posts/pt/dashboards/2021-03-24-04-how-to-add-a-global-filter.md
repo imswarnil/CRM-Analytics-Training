@@ -9,12 +9,12 @@ slug: how-to-add-a-global-filter
 icon: funnel
 permalink: "/pt/dashboards/how-to-add-a-global-filter/"
 video: pBkGxhKw5p4
-start: 583
-end: 832
+start: 583.5
+end: 830.5
 moments:
 - at: 583
   label: O que um filtro global faz
-- at: 590
+- at: 597
   label: 20 milhões de linhas ou 5 milhões
 - at: 645
   label: Adicione o painel e os campos

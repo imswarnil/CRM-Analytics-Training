@@ -9,10 +9,10 @@ nav: عمر الفرصة بالأيام
 icon: calendar-clock
 permalink: "/ar/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: أنشئ حقل عمر رقميًا
 - at: 918
   label: كيف يقرأ daysBetween التواريخ

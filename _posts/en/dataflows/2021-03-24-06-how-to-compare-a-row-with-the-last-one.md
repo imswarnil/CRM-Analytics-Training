@@ -1,35 +1,35 @@
 ---
-title: "computeRelative: compare a row with the last one"
-description: "computeRelative reads the previous, next or first row of a group. Use it to store the last stage, the last amount and the change between two snapshots."
+title: 'computeRelative: compare a row with the last one'
+description: computeRelative reads the previous, next or first row of a group. Use it to store the last stage, the last amount and the change between two snapshots.
 lang: en
 section: dataflows
 number: 6
 slug: how-to-compare-a-row-with-the-last-one
-nav: "What computeRelative does"
+nav: What computeRelative does
 icon: arrow-up-down
-permalink: /en/dataflows/how-to-compare-a-row-with-the-last-one/
-video: "fiVVRLc58Yw"
-start: 1114
-end: 1308
+permalink: "/en/dataflows/how-to-compare-a-row-with-the-last-one/"
+video: fiVVRLc58Yw
+start: 1114.1
+end: 1309.1
 moments:
-  - at: 1114
-    label: "Same row or across rows"
-  - at: 1141
-    label: "First, previous, current and next"
-  - at: 1170
-    label: "Common uses"
-  - at: 1206
-    label: "The fields we will build"
-  - at: 1239
-    label: "Upload the snapshot file"
+- at: 1114
+  label: Same row or across rows
+- at: 1141
+  label: First, previous, current and next
+- at: 1170
+  label: Common uses
+- at: 1206
+  label: The fields we will build
+- at: 1239
+  label: Upload the snapshot file
 questions:
-  - q: "What is the difference between computeExpression and computeRelative?"
-    a: "computeExpression uses fields of the same row. computeRelative reads the same field in other rows of a sorted group, such as the previous or the first one."
-  - q: "Give a business case for computeRelative."
-    a: "Showing which deals went backwards. With one row per deal per month, it can store the previous stage and amount next to the current ones, so you can filter on the change."
+- q: What is the difference between computeExpression and computeRelative?
+  a: computeExpression uses fields of the same row. computeRelative reads the same field in other rows of a sorted group, such as the previous or the first one.
+- q: Give a business case for computeRelative.
+  a: Showing which deals went backwards. With one row per deal per month, it can store the previous stage and amount next to the current ones, so you can filter on the change.
 links:
-  - title: "Salesforce Ben: dataflow transformations overview"
-    url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
+- title: 'Salesforce Ben: dataflow transformations overview'
+  url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
 ---
 Some questions need two rows. Did this deal grow since last month? What stage was it in before? A computeExpression node sees only one row. A computeRelative node can look up and down.
 

@@ -9,10 +9,10 @@ nav: Макет для телефона
 icon: smartphone
 permalink: "/ru/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: Почему макеты делают в конце
 - at: 41
   label: Что видно на телефоне без макета

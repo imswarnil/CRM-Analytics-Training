@@ -9,10 +9,10 @@ slug: how-to-count-cases-per-account
 icon: sigma
 permalink: "/fr/multi-value-fields/how-to-count-cases-per-account/"
 video: pjW57Q8pi70
-start: 464
-end: 704
+start: 463.5
+end: 716.2
 moments:
-- at: 470
+- at: 463
   label: Comptes à gauche, cases à droite
 - at: 505
   label: Définir les deux clés

@@ -1,28 +1,28 @@
 ---
-title: "ترخيص المستخدمين"
-description: "كل مستخدم CRM Analytics يجب أن يكون أولًا مستخدم Salesforce. ثم تعيّن له ترخيص مجموعة الأذونات CRM Analytics Plus ومجموعة أذونات."
+title: ترخيص المستخدمين
+description: كل مستخدم CRM Analytics يجب أن يكون أولًا مستخدم Salesforce. ثم تعيّن له ترخيص مجموعة الأذونات CRM Analytics Plus ومجموعة أذونات.
 lang: ar
 section: setup
 number: 1
 slug: which-license-do-users-need
-nav: "ترخيص المستخدمين"
+nav: ترخيص المستخدمين
 icon: badge-check
-permalink: /ar/setup/which-license-do-users-need/
-video: "0UrasqsdHXU"
-start: 0
-end: 72
+permalink: "/ar/setup/which-license-do-users-need/"
+video: 0UrasqsdHXU
+start: 3.2
+end: 72.3
 moments:
-  - at: 14
-    label: "ما الذي تتحقق منه أولًا"
-  - at: 29
-    label: "المستخدمون يأتون من Salesforce"
-  - at: 43
-    label: "عيّن ترخيص مجموعة الأذونات"
+- at: 3
+  label: ما الذي تتحقق منه أولًا
+- at: 29
+  label: المستخدمون يأتون من Salesforce
+- at: 43
+  label: عيّن ترخيص مجموعة الأذونات
 questions:
-  - q: "ماذا يحتاج المستخدم ليفتح CRM Analytics؟"
-    a: "مستخدم Salesforce نشط، وترخيص مجموعة أذونات مثل CRM Analytics Plus، ومجموعة أذونات تتضمن أذونات التحليلات، ووصول إلى تطبيق."
-  - q: "ما الفرق بين ترخيص مجموعة الأذونات ومجموعة الأذونات؟"
-    a: "الترخيص يتيح الميزات للمستخدم، ومجموعة الأذونات تحدد ما يمكنه فعله بها. يحتاج المستخدم إلى كليهما."
+- q: ماذا يحتاج المستخدم ليفتح CRM Analytics؟
+  a: مستخدم Salesforce نشط، وترخيص مجموعة أذونات مثل CRM Analytics Plus، ومجموعة أذونات تتضمن أذونات التحليلات، ووصول إلى تطبيق.
+- q: ما الفرق بين ترخيص مجموعة الأذونات ومجموعة الأذونات؟
+  a: الترخيص يتيح الميزات للمستخدم، ومجموعة الأذونات تحدد ما يمكنه فعله بها. يحتاج المستخدم إلى كليهما.
 ---
 قبل بدء أي تدريب أو مشروع، اتفق مع مسؤول Salesforce على طريقة منح الوصول. وإذا كنت أنت المسؤول، فهذه مهمتك الأولى.
 

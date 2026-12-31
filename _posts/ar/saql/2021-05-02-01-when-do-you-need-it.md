@@ -9,8 +9,8 @@ nav: متى تكتب SAQL
 icon: lightbulb
 permalink: "/ar/saql/when-do-you-need-it/"
 video: jBpda8PQX58
-start: 3
-end: 157
+start: 3.1
+end: 157.5
 moments:
 - at: 3
   label: ما هي SAQL
@@ -20,8 +20,6 @@ moments:
   label: المجموع التراكمي والترتيب والتغير
 - at: 125
   label: أين يعمل الاستعلام
-- at: 155
-  label: ماذا تعني الحروف
 questions:
 - q: ماذا تجرب قبل أن تكتب SAQL؟
   a: أولًا مخطط عادي، ثم جدول مقارنة بصيغه وعوامل تصفية الأعمدة. وإذا كانت القيمة تخص صفوفًا مفردة وتحتاجها لوحات كثيرة، فابنِها في الوصفة.

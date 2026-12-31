@@ -9,10 +9,10 @@ nav: Achatar uma hierarquia
 icon: network
 permalink: "/pt/dataflows/how-to-flatten-a-role-hierarchy/"
 video: RMf50gmKnng
-start: 926
-end: 1210
+start: 925.9
+end: 1215.1
 moments:
-- at: 930
+- at: 925
   label: Quando você precisa do flatten
 - at: 976
   label: Uma pequena hierarquia no papel

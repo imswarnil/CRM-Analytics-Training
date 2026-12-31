@@ -9,8 +9,8 @@ nav: Quand écrire du SAQL
 icon: lightbulb
 permalink: "/fr/saql/when-do-you-need-it/"
 video: jBpda8PQX58
-start: 3
-end: 157
+start: 3.1
+end: 157.5
 moments:
 - at: 3
   label: Ce qu'est SAQL
@@ -20,8 +20,6 @@ moments:
   label: Cumul, rang et variation
 - at: 125
   label: Où la requête s'exécute
-- at: 155
-  label: Ce que signifient les lettres
 questions:
 - q: Qu'essayez-vous avant d'écrire du SAQL ?
   a: D'abord un graphique normal, puis un tableau comparatif avec ses formules et filtres de colonne. Si la valeur est par ligne et utile à plusieurs tableaux de bord, créez-la dans la recette.

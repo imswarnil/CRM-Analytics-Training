@@ -9,10 +9,10 @@ nav: Почему дашборд медленный
 icon: gauge
 permalink: "/ru/performance/why-is-my-dashboard-slow/"
 video: 7GnANeEAS60
-start: 30
-end: 168
+start: 29.5
+end: 168.2
 moments:
-- at: 30
+- at: 29
   label: Что выполняется при открытии дашборда
 - at: 67
   label: Сеть, компьютер и браузер

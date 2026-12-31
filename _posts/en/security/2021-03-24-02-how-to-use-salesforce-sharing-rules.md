@@ -1,35 +1,35 @@
 ---
-title: "Use Salesforce sharing rules on a dataset"
-nav: "Sharing inheritance"
-description: "Sharing inheritance applies the Salesforce sharing of an object to a dataset. Learn where to switch it on, its limits and why it needs a backup."
+title: Use Salesforce sharing rules on a dataset
+nav: Sharing inheritance
+description: Sharing inheritance applies the Salesforce sharing of an object to a dataset. Learn where to switch it on, its limits and why it needs a backup.
 lang: en
 section: security
 number: 2
 slug: how-to-use-salesforce-sharing-rules
 icon: share-2
-permalink: /en/security/how-to-use-salesforce-sharing-rules/
-video: "bMAmFPI1qLY"
-start: 135
-end: 279
+permalink: "/en/security/how-to-use-salesforce-sharing-rules/"
+video: bMAmFPI1qLY
+start: 134.7
+end: 280.3
 moments:
-  - at: 149
-    label: "Switch it on in Setup"
-  - at: 179
-    label: "Set it on the dataset"
-  - at: 209
-    label: "Know the limits"
-  - at: 236
-    label: "Try it before a predicate"
-  - at: 249
-    label: "Use both together"
+- at: 134
+  label: Switch it on in Setup
+- at: 179
+  label: Set it on the dataset
+- at: 209
+  label: Know the limits
+- at: 236
+  label: Try it before a predicate
+- at: 249
+  label: Use both together
 questions:
-  - q: "Why does a dataset with sharing inheritance still need a security predicate?"
-    a: "Sharing cannot be applied for users who have access to very many records. For them the predicate decides instead, and the default value \"false\" shows no rows."
-  - q: "What must a dataset contain for sharing inheritance to work?"
-    a: "The Id of the object whose sharing it follows, for example the opportunity Id if Opportunity is the sharing source."
+- q: Why does a dataset with sharing inheritance still need a security predicate?
+  a: Sharing cannot be applied for users who have access to very many records. For them the predicate decides instead, and the default value "false" shows no rows.
+- q: What must a dataset contain for sharing inheritance to work?
+  a: The Id of the object whose sharing it follows, for example the opportunity Id if Opportunity is the sharing source.
 links:
-  - title: "Salesforce: Analytics security guide (PDF)"
-    url: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/bi_admin_guide_security.pdf
+- title: 'Salesforce: Analytics security guide (PDF)'
+  url: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/bi_admin_guide_security.pdf
 ---
 Your Salesforce admin has already decided who may see which opportunity. Sharing inheritance lets a dataset follow those rules, so you need not write them again.
 

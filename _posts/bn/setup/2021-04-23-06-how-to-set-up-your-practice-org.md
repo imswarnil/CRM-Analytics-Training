@@ -1,31 +1,31 @@
 ---
-title: "প্র্যাকটিস অর্গ সেটআপ"
-description: "প্র্যাকটিস অর্গ তৈরি করুন, প্রাইভেট উইন্ডোতে ভেরিফাই করুন, তারপর সেটআপে Getting Started পেজ খুলে রো-এর সংখ্যা ও দরকারি লিংক দেখুন।"
+title: প্র্যাকটিস অর্গ সেটআপ
+description: প্র্যাকটিস অর্গ তৈরি করুন, প্রাইভেট উইন্ডোতে ভেরিফাই করুন, তারপর সেটআপে Getting Started পেজ খুলে রো-এর সংখ্যা ও দরকারি লিংক দেখুন।
 lang: bn
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "প্র্যাকটিস অর্গের ডেমো"
+nav: প্র্যাকটিস অর্গের ডেমো
 icon: map
-permalink: /bn/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/bn/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "অর্গ তৈরি করুন"
-  - at: 395
-    label: "সেটআপে Analytics খুঁজুন"
-  - at: 412
-    label: "মোট রো দেখে নিন"
+- at: 365
+  label: অর্গ তৈরি করুন
+- at: 395
+  label: সেটআপে Analytics খুঁজুন
+- at: 412
+  label: মোট রো দেখে নিন
 questions:
-  - q: "অর্গ কতগুলো রো ব্যবহার করছে তা কোথায় দেখা যায়?"
-    a: "সেটআপে, Analytics-এর Getting Started পেজে। আপনার ডেটাসেটের রো লাইসেন্সের সীমার মধ্যে গোনা হয়।"
-  - q: "অর্গ রো-এর সীমার কাছাকাছি পৌঁছালে কী করবেন?"
-    a: "যে ডেটাসেট কেউ ব্যবহার করে না তা ডিলিট করুন, সিঙ্ক ও রেসিপিতে রো ফিল্টার করুন, পুরোনো হিস্ট্রি সরান এবং যেখানে খুঁটিনাটি দরকার নেই সেখানে রো গ্রুপ করুন।"
+- q: অর্গ কতগুলো রো ব্যবহার করছে তা কোথায় দেখা যায়?
+  a: সেটআপে, Analytics-এর Getting Started পেজে। আপনার ডেটাসেটের রো লাইসেন্সের সীমার মধ্যে গোনা হয়।
+- q: অর্গ রো-এর সীমার কাছাকাছি পৌঁছালে কী করবেন?
+  a: যে ডেটাসেট কেউ ব্যবহার করে না তা ডিলিট করুন, সিঙ্ক ও রেসিপিতে রো ফিল্টার করুন, পুরোনো হিস্ট্রি সরান এবং যেখানে খুঁটিনাটি দরকার নেই সেখানে রো গ্রুপ করুন।
 links:
-  - title: "CRM Analytics Developer Edition অর্গের জন্য সাইন-আপ করুন"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: CRM Analytics Developer Edition অর্গের জন্য সাইন-আপ করুন
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 এখানে প্র্যাকটিস অর্গ চালিয়ে দেখানো হয়েছে। CRM Analytics Developer Edition পেজ থেকে একটি তৈরি করুন। ভেরিফিকেশন ইমেইল এলে লিংক কপি করে প্রাইভেট উইন্ডোতে খুলুন। এতে পাসওয়ার্ডের বেশিরভাগ সমস্যা এড়ানো যায়।
 

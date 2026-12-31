@@ -9,12 +9,10 @@ slug: what-changed-since-last-time
 icon: history
 permalink: "/es/analyze-reports/what-changed-since-last-time/"
 video: TAsGCH0nJYM
-start: 237
-end: 322
+start: 255.6
+end: 323.6
 moments:
-- at: 237
-  label: Qué te dan los insights
-- at: 249
+- at: 255
   label: Actualiza cuando cambie el informe
 - at: 273
   label: Abre la vista de cambios

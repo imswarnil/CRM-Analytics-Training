@@ -1,31 +1,33 @@
 ---
-title: "Einstein Discovery स्टोरी कैसे पढ़ें"
-description: "तैयार स्टोरी खोलें, देखें कि किन बातों का असर सबसे ज़्यादा है, what-if प्रेडिक्शन आज़माएँ और R², MAE व RMSE से मॉडल की क्वालिटी जाँचें।"
+title: Einstein Discovery स्टोरी कैसे पढ़ें
+description: तैयार स्टोरी खोलें, देखें कि किन बातों का असर सबसे ज़्यादा है, what-if प्रेडिक्शन आज़माएँ और R², MAE व RMSE से मॉडल की क्वालिटी जाँचें।
 lang: hi
 section: basics
 number: 9
 slug: how-to-read-an-einstein-discovery-story
-nav: "स्टोरी पढ़ना"
+nav: स्टोरी पढ़ना
 icon: book-open
-permalink: /hi/basics/how-to-read-an-einstein-discovery-story/
-video: "aPwndqsmaGk"
-start: 1362
-end: 1504
+permalink: "/hi/basics/how-to-read-an-einstein-discovery-story/"
+video: aPwndqsmaGk
+start: 1362.6
+end: 1510.7
 moments:
-  - at: 1396
-    label: "सबसे असरदार फ़ैक्टर ढूँढें"
-  - at: 1442
-    label: "what-if प्रेडिक्शन आज़माएँ"
-  - at: 1457
-    label: "मॉडल की क्वालिटी जाँचें"
+- at: 1362
+  label: स्टोरी खोलें
+- at: 1406
+  label: सबसे असरदार फ़ैक्टर ढूँढें
+- at: 1442
+  label: what-if प्रेडिक्शन आज़माएँ
+- at: 1457
+  label: मॉडल की क्वालिटी जाँचें
 questions:
-  - q: "R² मॉडल के बारे में क्या बताता है?"
-    a: "किसी नंबर के बदलाव का कितना हिस्सा मॉडल समझा पाता है, 0 से 1 तक। ज़्यादा होना बेहतर है, लेकिन 1 के बहुत करीब होने का मतलब हो सकता है कि कोई फ़ील्ड पहले ही जवाब बता रहा है।"
-  - q: "डेटा लीकेज क्या है?"
-    a: "ऐसा फ़ील्ड इस्तेमाल करना जो नतीजा पता चलने के बाद ही भरा जाता है, जैसे डील हारने की वजह। मॉडल टेस्ट में सटीक लगता है लेकिन नए रिकॉर्ड पर फ़ेल होता है, इसलिए उस फ़ील्ड को हटा दें।"
+- q: R² मॉडल के बारे में क्या बताता है?
+  a: किसी नंबर के बदलाव का कितना हिस्सा मॉडल समझा पाता है, 0 से 1 तक। ज़्यादा होना बेहतर है, लेकिन 1 के बहुत करीब होने का मतलब हो सकता है कि कोई फ़ील्ड पहले ही जवाब बता रहा है।
+- q: डेटा लीकेज क्या है?
+  a: ऐसा फ़ील्ड इस्तेमाल करना जो नतीजा पता चलने के बाद ही भरा जाता है, जैसे डील हारने की वजह। मॉडल टेस्ट में सटीक लगता है लेकिन नए रिकॉर्ड पर फ़ेल होता है, इसलिए उस फ़ील्ड को हटा दें।
 links:
-  - title: "Trailhead: मॉडल बनाएँ"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
+- title: 'Trailhead: मॉडल बनाएँ'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
 ---
 स्टोरी एक डेटासेट और एक लक्ष्य पर बनती है। उदाहरण में लक्ष्य है रोज़ बिकने वाली मात्रा को जितना हो सके बढ़ाना।
 

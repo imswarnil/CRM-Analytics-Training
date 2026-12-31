@@ -9,10 +9,10 @@ nav: উইজেট এক্সপ্লোর
 icon: compass
 permalink: "/bn/share-dashboards/how-to-explore-a-widget/"
 video: O3VOuWrCsIY
-start: 606
-end: 712
+start: 607.9
+end: 709.7
 moments:
-- at: 606
+- at: 607
   label: নিজের প্রশ্নের উত্তর নিজে দিন
 - at: 626
   label: উইজেট লেন্স হিসেবে খুলুন

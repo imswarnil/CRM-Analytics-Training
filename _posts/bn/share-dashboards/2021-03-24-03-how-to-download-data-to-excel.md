@@ -9,8 +9,8 @@ nav: ডেটা ডাউনলোড
 icon: download
 permalink: "/bn/share-dashboards/how-to-download-data-to-excel/"
 video: O3VOuWrCsIY
-start: 330
-end: 601
+start: 330.3
+end: 596.4
 moments:
 - at: 330
   label: এক উইজেট থেকে ছবি, Excel বা CSV

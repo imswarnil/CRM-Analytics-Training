@@ -9,10 +9,10 @@ slug: what-is-a-good-r-squared
 icon: gauge
 permalink: "/zh/statistics/what-is-a-good-r-squared/"
 video: HqbInfF2-18
-start: 537
-end: 647
+start: 537.2
+end: 647.1
 moments:
-- at: 547
+- at: 537
   label: 把城市变成真和假
 - at: 561
   label: 忘掉教科书界限

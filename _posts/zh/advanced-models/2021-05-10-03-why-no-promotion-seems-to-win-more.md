@@ -9,10 +9,10 @@ slug: why-no-promotion-seems-to-win-more
 icon: triangle-alert
 permalink: "/zh/advanced-models/why-no-promotion-seems-to-win-more/"
 video: OIrIw3kVJ9c
-start: 327
-end: 503
+start: 326.8
+end: 503.1
 moments:
-- at: 327
+- at: 326
   label: 没促销结果更好？
 - at: 356
   label: 想想别的原因

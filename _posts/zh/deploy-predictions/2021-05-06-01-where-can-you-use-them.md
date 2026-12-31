@@ -9,10 +9,10 @@ slug: where-can-you-use-them
 icon: workflow
 permalink: "/zh/deploy-predictions/where-can-you-use-them/"
 video: yS1hQtdjGr4
-start: 41
-end: 221
+start: 42.9
+end: 221.0
 moments:
-- at: 53
+- at: 42
   label: 把数据组合成一个数据集
 - at: 105
   label: 训练前先看一眼

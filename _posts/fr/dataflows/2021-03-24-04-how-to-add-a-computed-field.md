@@ -9,10 +9,10 @@ nav: Ajouter un champ calculé
 icon: calculator
 permalink: "/fr/dataflows/how-to-add-a-computed-field/"
 video: fiVVRLc58Yw
-start: 706
-end: 889
+start: 704.5
+end: 894.3
 moments:
-- at: 706
+- at: 704
   label: Choisir où placer le nœud
 - at: 750
   label: Nommer le nœud, choisir sa source

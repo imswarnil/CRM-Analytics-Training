@@ -1,31 +1,33 @@
 ---
-title: "Как получить CRM Analytics бесплатно"
-description: "Зарегистрируйте бесплатную организацию Salesforce Developer Edition с CRM Analytics, выберите язык и обойдите проблему с нерабочей ссылкой подтверждения."
+title: Как получить CRM Analytics бесплатно
+description: Зарегистрируйте бесплатную организацию Salesforce Developer Edition с CRM Analytics, выберите язык и обойдите проблему с нерабочей ссылкой подтверждения.
 lang: ru
 section: basics
 number: 1
 slug: how-to-get-a-free-practice-org
-nav: "Бесплатная организация"
+nav: Бесплатная организация
 icon: key-round
-permalink: /ru/basics/how-to-get-a-free-practice-org/
-video: "aPwndqsmaGk"
-start: 19
-end: 306
+permalink: "/ru/basics/how-to-get-a-free-practice-org/"
+video: aPwndqsmaGk
+start: 22.7
+end: 301.7
 moments:
-  - at: 101
-    label: "Как построен курс"
-  - at: 147
-    label: "Откройте страницу бесплатной регистрации"
-  - at: 222
-    label: "Откройте ссылку подтверждения в приватном окне"
+- at: 22
+  label: Что охватывает серия
+- at: 101
+  label: Как построен курс
+- at: 147
+  label: Откройте страницу бесплатной регистрации
+- at: 222
+  label: Откройте ссылку подтверждения в приватном окне
 questions:
-  - q: "Как практиковаться в CRM Analytics без корпоративной лицензии?"
-    a: "Зарегистрируйте бесплатную организацию Developer Edition, в которую входит CRM Analytics. У неё свой логин и примеры данных, поэтому ваши действия не затронут реальную организацию."
-  - q: "В каком порядке вы бы строили проект CRM Analytics?"
-    a: "Начните с данных: подключите их, подготовьте в рецепте и проверьте датасет. Затем исследуйте его в линзе, соберите дашборд и в конце добавьте Einstein Discovery."
+- q: Как практиковаться в CRM Analytics без корпоративной лицензии?
+  a: Зарегистрируйте бесплатную организацию Developer Edition, в которую входит CRM Analytics. У неё свой логин и примеры данных, поэтому ваши действия не затронут реальную организацию.
+- q: В каком порядке вы бы строили проект CRM Analytics?
+  a: 'Начните с данных: подключите их, подготовьте в рецепте и проверьте датасет. Затем исследуйте его в линзе, соберите дашборд и в конце добавьте Einstein Discovery.'
 links:
-  - title: "Регистрация организации CRM Analytics Developer Edition"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Регистрация организации CRM Analytics Developer Edition
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Для курса нужна собственная организация. Ziad начинает с порядка тем: сначала основы, затем работа с данными, сложные дашборды, а в конце Einstein Discovery.
 

@@ -9,10 +9,10 @@ nav: দুই বছর, দুই কলাম
 icon: columns-2
 permalink: "/bn/saql/how-to-prepare-columns-for-rows/"
 video: jBpda8PQX58
-start: 341
-end: 667
+start: 337.1
+end: 671.4
 moments:
-- at: 341
+- at: 337
   label: দুটি মেজার, কোনো বছরের ফিল্ড নেই
 - at: 404
   label: যে আকার চাই

@@ -9,10 +9,10 @@ slug: how-to-add-a-count-flag
 icon: list-plus
 permalink: "/bn/multi-value-fields/how-to-add-a-count-flag/"
 video: pjW57Q8pi70
-start: 279
-end: 464
+start: 278.6
+end: 463.5
 moments:
-- at: 279
+- at: 278
   label: 'লক্ষ্য: প্রতি অ্যাকাউন্টে কেস'
 - at: 319
   label: অ্যাকাউন্ট ও কেস লোড করুন

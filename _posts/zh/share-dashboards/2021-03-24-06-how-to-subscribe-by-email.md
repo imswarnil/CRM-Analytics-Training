@@ -9,10 +9,10 @@ nav: 邮件订阅
 icon: mail
 permalink: "/zh/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: 订阅、学习链接、关注列表
 - at: 839
   label: 订阅您的第一个组件

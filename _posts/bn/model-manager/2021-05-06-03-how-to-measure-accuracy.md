@@ -9,8 +9,8 @@ slug: how-to-measure-accuracy
 icon: gauge
 permalink: "/bn/model-manager/how-to-measure-accuracy/"
 video: CMAFDfxLQLc
-start: 298
-end: 440
+start: 298.4
+end: 450.2
 moments:
 - at: 298
   label: Analyze Accuracy কখন দেখা যায়

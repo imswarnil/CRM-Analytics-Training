@@ -9,12 +9,12 @@ slug: chart-table-and-saql-modes
 icon: code-xml
 permalink: "/id/explore-data/chart-table-and-saql-modes/"
 video: G3NLtd5A1VM
-start: 335
-end: 456
+start: 335.9
+end: 461.7
 moments:
 - at: 335
   label: Ubah tipe chart
-- at: 347
+- at: 349
   label: Format dan riwayat
 - at: 361
   label: Mode tabel

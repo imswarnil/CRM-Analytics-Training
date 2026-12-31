@@ -1,7 +1,7 @@
 ---
 title: Hitung umur opportunity di recipe
 nav: Umur opportunity
-description: Hitung hari antara dua tanggal dengan tombol Date Difference atau datediff, dan pakai statement case supaya deal terbuka diukur sampai hari ini.
+description: Hitung hari antara dua tanggal dengan opsi Date Difference di recipe, tanpa kode, dan perbaiki umur yang hasilnya negatif.
 lang: id
 section: recipes
 number: 6
@@ -9,46 +9,34 @@ slug: how-to-calculate-opportunity-age
 icon: hourglass
 permalink: "/id/recipes/how-to-calculate-opportunity-age/"
 video: RwAjt3m4uBU
-start: 1120
-end: 1428
+start: 1117.5
+end: 1241.8
 moments:
-- at: 1120
+- at: 1117
   label: Berapa lama deal itu terbuka
 - at: 1146
   label: Pakai Date Difference tanpa kode
 - at: 1197
   label: Perbaiki hasil negatif
-- at: 1246
-  label: Tulis hal yang sama sebagai formula
-- at: 1287
-  label: Case untuk deal yang masih terbuka
-- at: 1364
-  label: Tipe output dan nilai default
 questions:
-- q: Dalam urutan apa tanggal diberikan ke datediff di recipe?
-  a: Tanggal akhir dulu, baru tanggal awal. Kalau tertukar, hasilnya angka negatif.
-- q: Mengapa memeriksa close date yang kosong tidak cukup untuk menemukan opportunity terbuka?
-  a: Salesforce mewajibkan close date di setiap opportunity, jadi deal terbuka berisi tanggal perkiraan. Pakai IsClosed untuk tahu apakah deal sudah selesai.
-snippets:
-- title: Umur dalam hari, deal terbuka dihitung sampai sekarang
-  lang: text
-  code: |
-    case
-      when IsClosed = 'true' then datediff(CloseDate, CreatedDate)
-      else datediff(now(), CreatedDate)
-    end
+- q: Date Difference memberi jumlah hari negatif. Apa yang salah?
+  a: Kedua tanggalnya terbalik. Untuk umur opportunity, mulai dari created date dan pakai close date sebagai tanggal akhir.
+- q: Bagaimana menghitung hari antara dua tanggal tanpa menulis formula?
+  a: Tambahkan transformasi pada field tanggal dan pilih Date Difference. Anda tinggal memilih kedua tanggal, jadi tidak perlu tahu sintaksnya.
 links:
 - title: 'Salesforce Blogger: mengurai soal tanggal di recipe'
   url: https://www.salesforceblogger.com/2022/03/18/demystifying-dates-in-recipes/
 ---
-Umur adalah jumlah hari dari created date sampai close date.
+Umur adalah jumlah hari dari created date sampai close date. Ia memberi tahu berapa lama deal terbuka.
 
-**Tanpa kode.** Pilih created date, buka menu formula, dan pilih **Date Difference**. Pilih close date sebagai tanggal akhir. Kalau hasilnya negatif, Anda mulai dari tanggal yang salah.
+1. Di recipe, pilih created date dan buka menu formula.
+2. Pilih **Date Difference**.
+3. Pilih close date sebagai tanggal akhir.
+4. Beri nama field, misalnya "Opportunity Age", lalu klik Apply.
+5. Periksa kolom baru di pratinjau.
 
-**Dengan formula.** `datediff` menerima tanggal akhir lebih dulu dan tanggal awal kedua. Anda butuh versi ini kalau aturannya punya syarat.
+**Yang bisa salah.** Kalau angkanya negatif, Anda mulai dari tanggal yang salah. Hapus transformasinya, atau edit, dan mulai dari created date.
 
-Deal terbuka butuh syarat: hitung sampai hari ini, dan pakai close date hanya untuk deal yang sudah selesai. Statement `case` melakukannya. Video memeriksa apakah close date kosong. Pada opportunity standar tidak pernah kosong, karena Salesforce mengisinya dengan tanggal perkiraan. Periksa flag closed, seperti di snippet.
-
-Atur output ke angka tanpa desimal. Biarkan nilai default kosong kalau ingin tanggal yang hilang tetap terlihat. Nol terlihat seperti deal yang closed di hari pertama.
+Anda tidak perlu tahu sintaks formula untuk ini. Pakai custom formula hanya kalau aturannya punya syarat, seperti menghitung sampai hari ini untuk deal yang masih terbuka.
 
 Kerjakan ini di recipe, dan semua dashboard menampilkan umur yang sama.

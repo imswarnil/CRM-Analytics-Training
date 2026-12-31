@@ -9,10 +9,10 @@ nav: Choisir les exemples
 icon: history
 permalink: "/fr/prediction-builder/how-to-choose-example-records/"
 video: xnCiaQRCIX8
-start: 223
-end: 391
+start: 223.1
+end: 390.0
 moments:
-- at: 227
+- at: 223
   label: Le champ qui contient la réponse
 - at: 259
   label: Apprendre du passé

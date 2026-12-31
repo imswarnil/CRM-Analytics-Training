@@ -9,10 +9,10 @@ nav: 两年，两列
 icon: columns-2
 permalink: "/zh/saql/how-to-prepare-columns-for-rows/"
 video: jBpda8PQX58
-start: 341
-end: 667
+start: 337.1
+end: 671.4
 moments:
-- at: 341
+- at: 337
   label: 两个度量，没有年份字段
 - at: 404
   label: 我们想要的结构

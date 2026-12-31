@@ -9,10 +9,10 @@ slug: the-four-questions-it-answers
 icon: circle-question-mark
 permalink: "/zh/einstein-discovery/the-four-questions-it-answers/"
 video: R1xLX3gdl0Q
-start: 588
-end: 874
+start: 592.3
+end: 879.3
 moments:
-- at: 588
+- at: 592
   label: 四类分析
 - at: 631
   label: 自动找出原因

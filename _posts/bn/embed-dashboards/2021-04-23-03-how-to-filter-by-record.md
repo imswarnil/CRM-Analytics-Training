@@ -9,8 +9,8 @@ nav: রেকর্ড দিয়ে ফিল্টার
 icon: funnel
 permalink: "/bn/embed-dashboards/how-to-filter-by-record/"
 video: keuwXKOcp1g
-start: 261
-end: 436
+start: 261.2
+end: 436.2
 moments:
 - at: 261
   label: শুধু এই অ্যাকাউন্ট দেখান

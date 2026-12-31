@@ -9,10 +9,10 @@ slug: how-to-load-the-titanic-data
 icon: ship
 permalink: "/ar/einstein-discovery/how-to-load-the-titanic-data/"
 video: ihmdSFf7-6Y
-start: 2
-end: 350
+start: 4.1
+end: 340.7
 moments:
-- at: 14
+- at: 4
   label: احصل على ملف Titanic
 - at: 43
   label: أنشئ مجموعة بيانات من CSV

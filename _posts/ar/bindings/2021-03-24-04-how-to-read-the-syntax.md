@@ -9,10 +9,10 @@ nav: اقرأ الربط
 icon: scan-eye
 permalink: "/ar/bindings/how-to-read-the-syntax/"
 video: vVw8j_tw7KQ
-start: 990
-end: 1258
+start: 989.7
+end: 1258.2
 moments:
-- at: 990
+- at: 989
   label: تتبع القيمة وتنسيقها
 - at: 1039
   label: قوسان معقوفان يميزان الربط

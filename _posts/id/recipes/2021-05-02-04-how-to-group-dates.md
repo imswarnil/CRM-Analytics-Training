@@ -9,8 +9,8 @@ slug: how-to-group-dates
 icon: calendar-range
 permalink: "/id/recipes/how-to-group-dates/"
 video: RwAjt3m4uBU
-start: 623
-end: 930
+start: 623.1
+end: 935.5
 moments:
 - at: 623
   label: Toggle untuk rentang tanggal

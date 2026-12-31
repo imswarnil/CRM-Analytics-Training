@@ -9,8 +9,8 @@ slug: what-is-an-xmd-file
 icon: file-json
 permalink: "/bn/xmd/what-is-an-xmd-file/"
 video: JVyC97f0FKE
-start: 3
-end: 62
+start: 3.3
+end: 62.1
 moments:
 - at: 3
   label: প্রতিটি ডেটাসেটের একটি XMD

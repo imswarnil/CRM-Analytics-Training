@@ -9,10 +9,10 @@ nav: Urutan sortir kustom
 icon: arrow-down-narrow-wide
 permalink: "/id/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: Masalah urutan stage
 - at: 531
   label: Kelompokkan per stage dan kloning hitungan

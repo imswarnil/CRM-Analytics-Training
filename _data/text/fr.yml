@@ -32,6 +32,7 @@ ui:
   back10: Reculer de 10 secondes
   forward10: "Avancer de 10 secondes"
   mute: "Activer ou couper le son"
+  volume: "Volume"
   pause: Lecture ou pause
   wide: Lecteur large
   share: Copier le lien
@@ -110,7 +111,7 @@ home:
     - q: "Faut-il savoir coder ?"
       a: "Pas pour débuter. Les jeux de données, les recettes et les tableaux de bord se créent en quelques clics. Le code arrive plus tard, dans les sections sur les bindings et SAQL."
     - q: "Combien de temps dure la formation ?"
-      a: "Environ 16 heures de vidéo en 300 leçons. La plupart durent de deux à cinq minutes : vous pouvez avancer un peu chaque jour."
+      a: "Environ 16 heures de vidéo en 308 leçons. La plupart durent de deux à cinq minutes : vous pouvez avancer un peu chaque jour."
 
 sections:
   basics: { title: "Les bases", description: "Les notions à connaître d'abord : jeux de données, recettes, lentilles, tableaux de bord, applications et Einstein Discovery, avec une visite du produit." }

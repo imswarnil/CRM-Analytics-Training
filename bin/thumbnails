@@ -22,7 +22,7 @@ Dir["_posts/en/**/*.md"].sort.each do |file|
   lines = post["title"].split.each_with_object([+""]) { |w, all| (all.last + w).size > 17 ? all << +"#{w} " : all.last << "#{w} " }
   y = 610 - (lines.size - 1) * 92
   text = lines.each_with_index.map { |l, i| %(<text x="80" y="#{y + i * 92}">#{CGI.escapeHTML(l.strip)}</text>) }.join
-  length = post["end"] - post["start"]
+  length = (post["end"] - post["start"]).floor
   svg = <<~SVG
     <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="Figtree">
       <defs><radialGradient id="g" cx="0" cy="1" r="1.1"><stop offset="0" stop-color="#0b5cab"/><stop offset=".8" stop-color="#001a3e"/></radialGradient></defs>

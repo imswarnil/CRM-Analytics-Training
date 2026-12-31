@@ -9,8 +9,8 @@ slug: how-to-use-the-analyze-button
 icon: scan-search
 permalink: "/bn/analyze-reports/how-to-use-the-analyze-button/"
 video: TAsGCH0nJYM
-start: 4
-end: 123
+start: 4.6
+end: 124.7
 moments:
 - at: 4
   label: আগে এর কী নাম ছিল

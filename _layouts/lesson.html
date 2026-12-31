@@ -8,7 +8,7 @@ layout: base
 <div class="main">
 <div class="stage">
 <div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.key }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
-<a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s"><span class="art">{% include icon.html name=l.icon %}</span><span class="kicker">{{ l.label }} · {{ s.title }}</span><strong>{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
+<a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.from }}s"><span class="art">{% include icon.html name=l.icon %}</span><span class="kicker">{{ l.label }} · {{ s.title }}</span><strong>{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
 <p class="loading" role="status" hidden data-loading>{{ t.loading }}</p>
 <div class="ended" hidden data-ended><p role="status">{% include icon.html name="check" %}{{ t.completed }}</p>{% if n %}<strong>{{ n.title }}</strong>{% endif %}<div class="actions">{% if n %}<a class="button primary" href="{{ n.url }}" data-lesson="{{ n.key }}">{% include icon.html name="play" %}{{ t.next }} <span data-count></span></a>{% else %}<a class="button primary" href="{{ page.home_url }}#contents">{{ t.all_lessons }}</a>{% endif %}<button class="button ghost" type="button" data-replay>{% include icon.html name="back" %}{{ t.replay }}</button></div></div>
 </div>
@@ -18,6 +18,7 @@ layout: base
 <button class="tool" type="button" data-jump="10" aria-label="{{ t.forward10 }}" data-tip="{{ t.forward10 }}" data-key="L">{% include icon.html name="forward-10" %}</button>
 {% if n %}<a class="tool roomy" href="{{ n.url }}" data-lesson="{{ n.key }}" aria-label="{{ t.next }}: {{ n.title | escape }}" data-tip="{{ t.next }}: {{ n.title | escape }}">{% include icon.html name="next" %}</a>{% endif %}
 <button class="tool roomy" type="button" data-mute aria-pressed="false" aria-label="{{ t.mute }}" data-tip="{{ t.mute }}" data-key="M">{% include icon.html name="volume" %}{% include icon.html name="volume-off" %}</button>
+<input class="volume roomy" type="range" min="0" max="100" value="100" step="5" aria-label="{{ t.volume }}" title="{{ t.volume }}" data-volume>
 <span class="clock"><output data-clock>0:00</output> / <time>{{ l.time }}</time></span>
 <div class="seek">
 <span class="track"></span>{% for m in l.moments %}{% if m.at > 0 %}<i style="--p:{{ m.at | times: 1.0 | divided_by: l.seconds }}"></i>{% endif %}{% endfor %}

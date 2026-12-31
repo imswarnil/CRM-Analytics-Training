@@ -9,10 +9,10 @@ slug: what-is-crisp-dm
 icon: refresh-cw
 permalink: "/zh/einstein-discovery/what-is-crisp-dm/"
 video: 8j8znCSR_SU
-start: 127
-end: 397
+start: 134.6
+end: 399.6
 moments:
-- at: 139
+- at: 134
   label: 从业务开始
 - at: 196
   label: CRISP-DM 方法

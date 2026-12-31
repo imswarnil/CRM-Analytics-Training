@@ -9,10 +9,10 @@ nav: computed ফিল্ড যোগ
 icon: calculator
 permalink: "/bn/dataflows/how-to-add-a-computed-field/"
 video: fiVVRLc58Yw
-start: 706
-end: 889
+start: 704.5
+end: 894.3
 moments:
-- at: 706
+- at: 704
   label: নোড কোথায় যাবে বাছুন
 - at: 750
   label: নোডের নাম ও সোর্স দিন

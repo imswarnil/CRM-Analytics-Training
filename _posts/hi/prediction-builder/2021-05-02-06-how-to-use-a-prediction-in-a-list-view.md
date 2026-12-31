@@ -9,10 +9,10 @@ nav: स्कोर enable और इस्तेमाल
 icon: list-ordered
 permalink: "/hi/prediction-builder/how-to-use-a-prediction-in-a-list-view/"
 video: xnCiaQRCIX8
-start: 653
-end: 758
+start: 653.4
+end: 754.6
 moments:
-- at: 658
+- at: 653
   label: प्रेडिक्शन enable करें
 - at: 675
   label: पहले स्कोर का इंतज़ार करें

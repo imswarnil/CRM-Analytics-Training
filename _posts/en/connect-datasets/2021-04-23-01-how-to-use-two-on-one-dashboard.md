@@ -1,34 +1,34 @@
 ---
-title: "Use two datasets on one dashboard"
-description: "Add a chart from another dataset to a dashboard, and see why it does not react when users click the other charts. Different datasets do not filter each other."
+title: Use two datasets on one dashboard
+description: Add a chart from another dataset to a dashboard, and see why it does not react when users click the other charts. Different datasets do not filter each other.
 lang: en
 section: connect-datasets
 number: 1
 slug: how-to-use-two-on-one-dashboard
-nav: "Add a second dataset"
+nav: Add a second dataset
 icon: database
-permalink: /en/connect-datasets/how-to-use-two-on-one-dashboard/
-video: "ohWr_sTvH3c"
-start: 3
-end: 231
+permalink: "/en/connect-datasets/how-to-use-two-on-one-dashboard/"
+video: ohWr_sTvH3c
+start: 4.3
+end: 231.0
 moments:
-  - at: 3
-    label: "One dataset is best, two can happen"
-  - at: 28
-    label: "Shared fields make it possible"
-  - at: 54
-    label: "A new request: product family"
-  - at: 96
-    label: "Add a chart from another dataset"
-  - at: 164
-    label: "Two datasets on one dashboard"
-  - at: 193
-    label: "Why the new chart does not change"
+- at: 4
+  label: One dataset is best, two can happen
+- at: 28
+  label: Shared fields make it possible
+- at: 54
+  label: 'A new request: product family'
+- at: 96
+  label: Add a chart from another dataset
+- at: 164
+  label: Two datasets on one dashboard
+- at: 193
+  label: Why the new chart does not change
 questions:
-  - q: "What is faceting in a CRM Analytics dashboard?"
-    a: "A click in one chart filters the other charts. It works by itself only between queries on the same dataset."
-  - q: "Users ask for a field that your dataset does not have. What are your options?"
-    a: "Add it to the dataset in the recipe if it has the same level of detail. If it is more detailed, such as products of an opportunity, add a chart from a second dataset and connect the two."
+- q: What is faceting in a CRM Analytics dashboard?
+  a: A click in one chart filters the other charts. It works by itself only between queries on the same dataset.
+- q: Users ask for a field that your dataset does not have. What are your options?
+  a: Add it to the dataset in the recipe if it has the same level of detail. If it is more detailed, such as products of an opportunity, add a chart from a second dataset and connect the two.
 ---
 One dataset for each dashboard is the simplest design, but requests change. Here users like the opportunity dashboard and ask to see **product family** too. The opportunity dataset has no such field, because one opportunity can hold many products.
 

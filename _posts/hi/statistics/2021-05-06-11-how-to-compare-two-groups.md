@@ -9,10 +9,10 @@ slug: how-to-compare-two-groups
 icon: scale
 permalink: "/hi/statistics/how-to-compare-two-groups/"
 video: o2_2j4X1KQI
-start: 280
-end: 389
+start: 279.9
+end: 389.7
 moments:
-- at: 280
+- at: 279
   label: December, November से नीचे है
 - at: 292
   label: फ़र्क पूछें

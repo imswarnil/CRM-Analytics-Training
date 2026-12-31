@@ -9,10 +9,10 @@ nav: 连接日期筛选器
 icon: calendar-range
 permalink: "/zh/connect-datasets/how-to-share-one-date-filter/"
 video: ohWr_sTvH3c
-start: 364
-end: 512
+start: 365.1
+end: 522.0
 moments:
-- at: 364
+- at: 365
   label: 决定哪个数据集主导
 - at: 392
   label: 添加结束日期组件

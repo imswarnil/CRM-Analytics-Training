@@ -9,8 +9,8 @@ nav: Instantanés quotidiens
 icon: camera
 permalink: "/fr/dataflows/how-to-take-a-daily-snapshot/"
 video: RMf50gmKnng
-start: 579
-end: 926
+start: 579.1
+end: 926.1
 moments:
 - at: 579
   label: L'idée et l'option plus simple

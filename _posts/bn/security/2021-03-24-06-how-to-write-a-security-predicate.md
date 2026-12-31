@@ -9,10 +9,10 @@ slug: how-to-write-a-security-predicate
 icon: quote
 permalink: "/bn/security/how-to-write-a-security-predicate/"
 video: bMAmFPI1qLY
-start: 604
-end: 677
+start: 603.5
+end: 674.8
 moments:
-- at: 604
+- at: 603
   label: রোল পাথ দেখতে কেমন
 - at: 632
   label: স্পেস, কোট ও এস্কেপ

@@ -9,10 +9,10 @@ slug: how-to-count-cases-per-account
 icon: sigma
 permalink: "/zh/multi-value-fields/how-to-count-cases-per-account/"
 video: pjW57Q8pi70
-start: 464
-end: 704
+start: 463.5
+end: 716.2
 moments:
-- at: 470
+- at: 463
   label: 客户在左，个案在右
 - at: 505
   label: 设置两个键

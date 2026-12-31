@@ -9,10 +9,10 @@ nav: 上一阶段和变化
 icon: trending-up
 permalink: "/zh/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: 从来源字段取上一阶段
 - at: 1587
   label: 用 SAQL 判断升、降、不变

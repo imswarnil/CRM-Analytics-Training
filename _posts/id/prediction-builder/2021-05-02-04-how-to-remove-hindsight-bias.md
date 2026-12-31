@@ -9,10 +9,10 @@ nav: Field dan hindsight bias
 icon: scale
 permalink: "/id/prediction-builder/how-to-remove-hindsight-bias/"
 video: xnCiaQRCIX8
-start: 391
-end: 489
+start: 391.4
+end: 488.5
 moments:
-- at: 395
+- at: 391
   label: Semua field dipakai di awal
 - at: 414
   label: Kapan membuang field

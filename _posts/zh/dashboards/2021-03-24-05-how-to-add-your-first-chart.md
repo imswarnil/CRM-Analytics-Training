@@ -9,8 +9,8 @@ slug: how-to-add-your-first-chart
 icon: chart-bar
 permalink: "/zh/dashboards/how-to-add-your-first-chart/"
 video: pBkGxhKw5p4
-start: 832
-end: 1007
+start: 832.3
+end: 1006.5
 moments:
 - at: 832
   label: 为什么要用慢办法做一次

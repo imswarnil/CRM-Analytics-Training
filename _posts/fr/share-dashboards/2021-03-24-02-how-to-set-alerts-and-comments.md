@@ -9,8 +9,8 @@ nav: Alertes et commentaires
 icon: bell
 permalink: "/fr/share-dashboards/how-to-set-alerts-and-comments/"
 video: O3VOuWrCsIY
-start: 114
-end: 330
+start: 114.7
+end: 329.0
 moments:
 - at: 114
   label: Un tableau de bord, beaucoup de lecteurs

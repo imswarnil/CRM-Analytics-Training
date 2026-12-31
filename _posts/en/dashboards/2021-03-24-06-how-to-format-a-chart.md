@@ -1,35 +1,35 @@
 ---
-title: "Format a chart: theme, titles and reference line"
-nav: "Theme and target line"
-description: "Make a bar chart easy to read: match the theme to the background, remove titles and legends you do not need, and add a red line for the target."
+title: 'Format a chart: theme, titles and reference line'
+nav: Theme and target line
+description: 'Make a bar chart easy to read: match the theme to the background, remove titles and legends you do not need, and add a red line for the target.'
 lang: en
 section: dashboards
 number: 6
 slug: how-to-format-a-chart
 icon: paintbrush
-permalink: /en/dashboards/how-to-format-a-chart/
-video: "pBkGxhKw5p4"
-start: 1007
-end: 1148
+permalink: "/en/dashboards/how-to-format-a-chart/"
+video: pBkGxhKw5p4
+start: 1006.3
+end: 1150.2
 moments:
-  - at: 1007
-    label: "Give the chart a title"
-  - at: 1025
-    label: "Remove the axis title and legend"
-  - at: 1053
-    label: "Theme and background go together"
-  - at: 1097
-    label: "Add a reference line"
-  - at: 1129
-    label: "Rename the measure on the axis"
+- at: 1006
+  label: Give the chart a title
+- at: 1025
+  label: Remove the axis title and legend
+- at: 1053
+  label: Theme and background go together
+- at: 1097
+  label: Add a reference line
+- at: 1129
+  label: Rename the measure on the axis
 questions:
-  - q: "How do you show a sales target on a bar chart?"
-    a: "Add a reference line on the axis of the measure, with a value, a label and a color. A binding can make the value change with a selection."
-  - q: "You set a dark background and the labels disappeared. What happened?"
-    a: "The chart still uses a light theme, so its text is dark. Choose the dark theme, or a light background."
+- q: How do you show a sales target on a bar chart?
+  a: Add a reference line on the axis of the measure, with a value, a label and a color. A binding can make the value change with a selection.
+- q: You set a dark background and the labels disappeared. What happened?
+  a: The chart still uses a light theme, so its text is dark. Choose the dark theme, or a light background.
 links:
-  - title: "Trailhead: Make Dashboard Widgets Interactive"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_dashboard_designer_basics/wave_make_dashboard_widgets_interactive
+- title: 'Trailhead: Make Dashboard Widgets Interactive'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_dashboard_designer_basics/wave_make_dashboard_widgets_interactive
 ---
 A new chart shows more than people need. Clean it up in the widget properties.
 

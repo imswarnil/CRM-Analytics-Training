@@ -9,12 +9,12 @@ slug: how-widgets-and-queries-work
 icon: layers
 permalink: "/bn/technical-terms/how-widgets-and-queries-work/"
 video: gIba679YfL0
-start: 319
-end: 434
+start: 323.5
+end: 437.7
 moments:
-- at: 319
+- at: 323
   label: চার্টের পেছনে কী থাকে
-- at: 334
+- at: 341
   label: উইজেট ও স্টেপ
 - at: 374
   label: ডেটাসেটে যাওয়া ও ফেরা

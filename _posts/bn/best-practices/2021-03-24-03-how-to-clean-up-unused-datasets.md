@@ -9,10 +9,10 @@ slug: how-to-clean-up-unused-datasets
 icon: trash-2
 permalink: "/bn/best-practices/how-to-clean-up-unused-datasets/"
 video: U0hTmWpG_1g
-start: 228
-end: 334
+start: 227.9
+end: 333.4
 moments:
-- at: 228
+- at: 227
   label: একাধিক ডেটা জব ব্যবহার করুন
 - at: 254
   label: পুরোনো নোড এখনো চলে

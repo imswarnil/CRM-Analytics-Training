@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/es/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: Crea un análisis nuevo
-- at: 131
+- at: 136
   label: Qué columnas pueden ser un objetivo
-- at: 144
+- at: 156
   label: Tasa de cierre promedio y columnas principales
 - at: 169
   label: A las ventas pequeñas les va mejor

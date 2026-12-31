@@ -9,16 +9,16 @@ slug: how-to-start-a-project-well
 icon: rocket
 permalink: "/bn/best-practices/how-to-start-a-project-well/"
 video: U0hTmWpG_1g
-start: 6
-end: 104
+start: 4.1
+end: 103.6
 moments:
-- at: 13
+- at: 4
   label: ব্যবহার (adoption) সবার আগে
 - at: 28
   label: প্রথম দিন থেকে গতির পরিকল্পনা
-- at: 66
+- at: 67
   label: কমিউনিটি কাজে লাগান
-- at: 73
+- at: 81
   label: বছরে তিনটি রিলিজ অনুসরণ করুন
 questions:
 - q: ড্যাশবোর্ড স্যান্ডবক্সে দ্রুত ছিল, প্রোডাকশনে ধীর। টিম কী বাদ দিয়েছে?

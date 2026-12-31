@@ -9,10 +9,10 @@ nav: Correos programados
 icon: mail
 permalink: "/es/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: Suscripciones, ayudas y lista de seguimiento
 - at: 839
   label: Suscríbete a tu primer widget

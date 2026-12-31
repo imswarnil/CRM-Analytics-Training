@@ -1,31 +1,33 @@
 ---
-title: "Datasets, receitas, dataflows e sincronização"
-description: "A sincronização copia os dados, receitas e dataflows transformam e os datasets guardam para consultas rápidas. Veja por que começar pelas receitas."
+title: Datasets, receitas, dataflows e sincronização
+description: A sincronização copia os dados, receitas e dataflows transformam e os datasets guardam para consultas rápidas. Veja por que começar pelas receitas.
 lang: pt
 section: basics
 number: 4
 slug: datasets-recipes-and-dataflows-explained
-nav: "Datasets e receitas"
+nav: Datasets e receitas
 icon: database
-permalink: /pt/basics/datasets-recipes-and-dataflows-explained/
-video: "aPwndqsmaGk"
-start: 662
-end: 791
+permalink: "/pt/basics/datasets-recipes-and-dataflows-explained/"
+video: aPwndqsmaGk
+start: 662.1
+end: 793.0
 moments:
-  - at: 679
-    label: "A sincronização traz os dados"
-  - at: 714
-    label: "Dataflows e receitas preparam os dados"
-  - at: 761
-    label: "Os datasets guardam os dados"
+- at: 662
+  label: 'A camada de dados: guardar e preparar'
+- at: 687
+  label: A sincronização traz os dados
+- at: 726
+  label: Dataflows e receitas preparam os dados
+- at: 769
+  label: Os datasets guardam os dados
 questions:
-  - q: "Qual é a diferença entre um dataflow e uma receita?"
-    a: "Os dois preparam dados e criam datasets. Dataflows são a ferramenta mais antiga. Receitas são visuais e mostram uma prévia dos dados em cada etapa, então use receitas em trabalhos novos."
-  - q: "O que é a sincronização de dados e por que usar?"
-    a: "Ela copia objetos do Salesforce e dados externos para o CRM Analytics antes da execução das receitas. Várias receitas podem usar a mesma cópia, e a sincronização incremental traz só o que mudou."
+- q: Qual é a diferença entre um dataflow e uma receita?
+  a: Os dois preparam dados e criam datasets. Dataflows são a ferramenta mais antiga. Receitas são visuais e mostram uma prévia dos dados em cada etapa, então use receitas em trabalhos novos.
+- q: O que é a sincronização de dados e por que usar?
+  a: Ela copia objetos do Salesforce e dados externos para o CRM Analytics antes da execução das receitas. Várias receitas podem usar a mesma cópia, e a sincronização incremental traz só o que mudou.
 links:
-  - title: "Trailhead: integração de dados para o CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
+- title: 'Trailhead: integração de dados para o CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
 ---
 O produto tem três camadas: dados, design e inteligência. Esta parte trata da camada de dados, na ordem em que os dados andam.
 

@@ -9,10 +9,10 @@ nav: Открыть запись
 icon: external-link
 permalink: "/ru/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: Выберите поле, на которое нажимают
 - at: 183
   label: Выберите объект для открытия

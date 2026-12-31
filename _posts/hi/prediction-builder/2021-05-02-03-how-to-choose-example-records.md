@@ -9,10 +9,10 @@ nav: उदाहरण रिकॉर्ड चुनें
 icon: history
 permalink: "/hi/prediction-builder/how-to-choose-example-records/"
 video: xnCiaQRCIX8
-start: 223
-end: 391
+start: 223.1
+end: 390.0
 moments:
-- at: 227
+- at: 223
   label: जवाब वाला फ़ील्ड
 - at: 259
   label: पुराने रिकॉर्ड से सीखें

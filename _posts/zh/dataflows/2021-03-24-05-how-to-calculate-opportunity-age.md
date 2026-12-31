@@ -9,10 +9,10 @@ nav: 商机天龄（天）
 icon: calendar-clock
 permalink: "/zh/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: 创建数字类型的天龄字段
 - at: 918
   label: daysBetween 如何读日期

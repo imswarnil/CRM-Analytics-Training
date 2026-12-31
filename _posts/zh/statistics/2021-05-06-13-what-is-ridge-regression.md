@@ -9,10 +9,10 @@ slug: what-is-ridge-regression
 icon: hammer
 permalink: "/zh/statistics/what-is-ridge-regression/"
 video: o2_2j4X1KQI
-start: 533
-end: 645
+start: 532.9
+end: 646.2
 moments:
-- at: 541
+- at: 532
   label: 强地鼠和弱地鼠
 - at: 554
   label: 不用锤子：普通回归

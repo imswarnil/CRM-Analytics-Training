@@ -9,10 +9,10 @@ nav: 何时需要绑定
 icon: git-compare
 permalink: "/zh/bindings/when-do-you-need-a-binding/"
 video: vVw8j_tw7KQ
-start: 764
-end: 990
+start: 769.0
+end: 989.9
 moments:
-- at: 764
+- at: 769
   label: 连接组件的三种方式
 - at: 800
   label: 连接两个数据集

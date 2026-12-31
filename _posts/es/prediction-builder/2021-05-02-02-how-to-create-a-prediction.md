@@ -9,10 +9,10 @@ nav: Crea y segmenta
 icon: target
 permalink: "/es/prediction-builder/how-to-create-a-prediction/"
 video: xnCiaQRCIX8
-start: 126
-end: 223
+start: 125.7
+end: 222.8
 moments:
-- at: 126
+- at: 125
   label: Abre Prediction Builder en Setup
 - at: 151
   label: Ponle nombre y elige el objeto

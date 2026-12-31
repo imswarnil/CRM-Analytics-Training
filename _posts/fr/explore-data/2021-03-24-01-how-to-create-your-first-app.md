@@ -9,10 +9,10 @@ slug: how-to-create-your-first-app
 icon: panel-top
 permalink: "/fr/explore-data/how-to-create-your-first-app/"
 video: G3NLtd5A1VM
-start: 17
-end: 174
+start: 15.9
+end: 171.8
 moments:
-- at: 17
+- at: 15
   label: L'onglet manque dans Sales
 - at: 55
   label: L'ajouter à la barre de navigation

@@ -9,8 +9,8 @@ nav: Выгрузка данных
 icon: download
 permalink: "/ru/share-dashboards/how-to-download-data-to-excel/"
 video: O3VOuWrCsIY
-start: 330
-end: 601
+start: 330.3
+end: 596.4
 moments:
 - at: 330
   label: Картинка, Excel или CSV из одного виджета

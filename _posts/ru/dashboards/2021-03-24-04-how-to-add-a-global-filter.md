@@ -9,12 +9,12 @@ slug: how-to-add-a-global-filter
 icon: funnel
 permalink: "/ru/dashboards/how-to-add-a-global-filter/"
 video: pBkGxhKw5p4
-start: 583
-end: 832
+start: 583.5
+end: 830.5
 moments:
 - at: 583
   label: Что делает глобальный фильтр
-- at: 590
+- at: 597
   label: 20 миллионов строк или 5
 - at: 645
   label: Добавьте панель и поля

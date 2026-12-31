@@ -1,37 +1,37 @@
 ---
-title: "Create a dashboard from a template"
-nav: "Dashboard from template"
-description: "Pick a dashboard template, choose a dataset, measures, a date and filters, and get a working dashboard in a few minutes. See when that is enough."
+title: Create a dashboard from a template
+nav: Dashboard from template
+description: Pick a dashboard template, choose a dataset, measures, a date and filters, and get a working dashboard in a few minutes. See when that is enough.
 lang: en
 section: dashboards
 number: 2
 slug: how-to-start-from-a-template
 icon: layout-template
-permalink: /en/dashboards/how-to-start-from-a-template/
-video: "pBkGxhKw5p4"
-start: 153
-end: 356
+permalink: "/en/dashboards/how-to-start-from-a-template/"
+video: pBkGxhKw5p4
+start: 155.5
+end: 356.8
 moments:
-  - at: 153
-    label: "What a smart template is"
-  - at: 199
-    label: "Pick the Metrics Trend template"
-  - at: 212
-    label: "Choose the dataset and measures"
-  - at: 247
-    label: "Choose the date and the filters"
-  - at: 287
-    label: "The finished dashboard"
-  - at: 341
-    label: "When to start from a template"
+- at: 155
+  label: What a smart template is
+- at: 199
+  label: Pick the Metrics Trend template
+- at: 212
+  label: Choose the dataset and measures
+- at: 247
+  label: Choose the date and the filters
+- at: 287
+  label: The finished dashboard
+- at: 341
+  label: When to start from a template
 questions:
-  - q: "When would you start a dashboard from a template?"
-    a: "When the question matches the template, such as a few measures over time. You get a working page quickly and spend your time on the details."
-  - q: "Can you apply a template to a dashboard that already exists?"
-    a: "No. A template is chosen when you create the dashboard. Afterwards you can edit the result like any other dashboard."
+- q: When would you start a dashboard from a template?
+  a: When the question matches the template, such as a few measures over time. You get a working page quickly and spend your time on the details.
+- q: Can you apply a template to a dashboard that already exists?
+  a: No. A template is chosen when you create the dashboard. Afterwards you can edit the result like any other dashboard.
 links:
-  - title: "Trailhead: Create a Templated Dashboard"
-    url: https://trailhead.salesforce.com/content/learn/projects/customize-a-dashboard-with-einstein-analytics-advanced-editor/create-a-templated-dashboard
+- title: 'Trailhead: Create a Templated Dashboard'
+  url: https://trailhead.salesforce.com/content/learn/projects/customize-a-dashboard-with-einstein-analytics-advanced-editor/create-a-templated-dashboard
 ---
 A smart template asks a few questions and then builds the charts from your own dataset.
 

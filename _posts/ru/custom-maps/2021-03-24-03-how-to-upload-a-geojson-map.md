@@ -9,10 +9,10 @@ slug: how-to-upload-a-geojson-map
 icon: upload
 permalink: "/ru/custom-maps/how-to-upload-a-geojson-map/"
 video: vE_KkxSHG7I
-start: 265
-end: 528
+start: 265.8
+end: 534.2
 moments:
-- at: 283
+- at: 265
   label: Сгруппируйте зарплаты по индексу
 - at: 298
   label: Откройте форматирование карты

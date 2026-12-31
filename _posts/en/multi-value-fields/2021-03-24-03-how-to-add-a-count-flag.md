@@ -1,54 +1,54 @@
 ---
-title: "Add a count flag to case rows in a dataflow"
-nav: "Add a count flag"
-description: "Give every case a field with the value 1. When cases are added up to their account, the sum of these ones is the number of cases."
+title: Add a count flag to case rows in a dataflow
+nav: Add a count flag
+description: Give every case a field with the value 1. When cases are added up to their account, the sum of these ones is the number of cases.
 lang: en
 section: multi-value-fields
 number: 3
 slug: how-to-add-a-count-flag
 icon: list-plus
-permalink: /en/multi-value-fields/how-to-add-a-count-flag/
-video: "pjW57Q8pi70"
-start: 279
-end: 464
+permalink: "/en/multi-value-fields/how-to-add-a-count-flag/"
+video: pjW57Q8pi70
+start: 278.6
+end: 463.5
 moments:
-  - at: 279
-    label: "The goal: cases per account"
-  - at: 319
-    label: "Load accounts and cases"
-  - at: 361
-    label: "Add a compute expression"
-  - at: 402
-    label: "Why the value is always 1"
-  - at: 444
-    label: "Scale, default and save"
+- at: 278
+  label: 'The goal: cases per account'
+- at: 319
+  label: Load accounts and cases
+- at: 361
+  label: Add a compute expression
+- at: 402
+  label: Why the value is always 1
+- at: 444
+  label: Scale, default and save
 questions:
-  - q: "How do you count child records if a lookup can only add numbers?"
-    a: "Add a numeric field with the value 1 to every child row. Adding the ones gives the number of rows."
-  - q: "What is the difference between computeExpression and computeRelative in a dataflow?"
-    a: "computeExpression works with the fields of one row. computeRelative can look at other rows of the same group, for example the previous value."
+- q: How do you count child records if a lookup can only add numbers?
+  a: Add a numeric field with the value 1 to every child row. Adding the ones gives the number of rows.
+- q: What is the difference between computeExpression and computeRelative in a dataflow?
+  a: computeExpression works with the fields of one row. computeRelative can look at other rows of the same group, for example the previous value.
 snippets:
-  - title: "The flag as a dataflow node"
-    lang: json
-    code: |
-      "Add_Case_Count": {
-        "action": "computeExpression",
-        "parameters": {
-          "source": "Load_Cases",
-          "mergeWithSource": true,
-          "computedFields": [
-            {
-              "name": "CaseCount",
-              "label": "Case Count",
-              "type": "Numeric",
-              "precision": 18,
-              "scale": 0,
-              "defaultValue": "1",
-              "saqlExpression": "1"
-            }
-          ]
-        }
+- title: The flag as a dataflow node
+  lang: json
+  code: |
+    "Add_Case_Count": {
+      "action": "computeExpression",
+      "parameters": {
+        "source": "Load_Cases",
+        "mergeWithSource": true,
+        "computedFields": [
+          {
+            "name": "CaseCount",
+            "label": "Case Count",
+            "type": "Numeric",
+            "precision": 18,
+            "scale": 0,
+            "defaultValue": "1",
+            "saqlExpression": "1"
+          }
+        ]
       }
+    }
 ---
 The goal is a dataset of accounts in which each account knows how many cases it has. The lookup can add numbers but it cannot count, so first we give it something to add.
 

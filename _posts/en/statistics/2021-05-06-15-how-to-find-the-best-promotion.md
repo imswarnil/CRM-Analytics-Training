@@ -1,34 +1,34 @@
 ---
-title: "Predict a campaign and find the best promotion"
-nav: "Predict and improve"
-description: "Enter a scenario, check the prediction bar by bar, and let Einstein Discovery compare promotions. Also learn why you can ignore the baseline bar."
+title: Predict a campaign and find the best promotion
+nav: Predict and improve
+description: Enter a scenario, check the prediction bar by bar, and let Einstein Discovery compare promotions. Also learn why you can ignore the baseline bar.
 lang: en
 section: statistics
 number: 15
 slug: how-to-find-the-best-promotion
 icon: trending-up
-permalink: /en/statistics/how-to-find-the-best-promotion/
-video: "o2_2j4X1KQI"
-start: 796
-end: 1018
+permalink: "/en/statistics/how-to-find-the-best-promotion/"
+video: o2_2j4X1KQI
+start: 795.5
+end: 1019.4
 moments:
-  - at: 796
-    label: "Enter a scenario"
-  - at: 825
-    label: "The prediction and its reasons"
-  - at: 891
-    label: "Check it with what you know"
-  - at: 903
-    label: "Which promotion is better?"
-  - at: 941
-    label: "What the baseline bar is"
-  - at: 973
-    label: "Salary at age zero"
+- at: 795
+  label: Enter a scenario
+- at: 825
+  label: The prediction and its reasons
+- at: 891
+  label: Check it with what you know
+- at: 903
+  label: Which promotion is better?
+- at: 941
+  label: What the baseline bar is
+- at: 973
+  label: Salary at age zero
 questions:
-  - q: "What is an actionable variable?"
-    a: "A column that people can change, such as promotion or discount. The model tests its other values and suggests the best one. A column such as city can explain a result, but nobody can change it."
-  - q: "What is the intercept of a regression model?"
-    a: "The value it gives when every input is zero. It is often outside the real data, so it has no business meaning by itself."
+- q: What is an actionable variable?
+  a: A column that people can change, such as promotion or discount. The model tests its other values and suggests the best one. A column such as city can explain a result, but nobody can change it.
+- q: What is the intercept of a regression model?
+  a: The value it gives when every input is zero. It is often outside the real data, so it has no business meaning by itself.
 ---
 Open **predictions and improvements** and describe a campaign: May, San Francisco, scarves, a mail-in rebate, 10% off. The answer is about 806 units.
 

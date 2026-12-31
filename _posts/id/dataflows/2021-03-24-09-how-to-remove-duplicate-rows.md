@@ -9,10 +9,10 @@ nav: Hapus baris duplikat
 icon: copy-x
 permalink: "/id/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'Tujuannya: satu baris per opportunity'
 - at: 58
   label: Tambahkan node computeRelative kedua

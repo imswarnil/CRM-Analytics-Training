@@ -9,10 +9,10 @@ slug: how-to-upload-a-geojson-map
 icon: upload
 permalink: "/es/custom-maps/how-to-upload-a-geojson-map/"
 video: vE_KkxSHG7I
-start: 265
-end: 528
+start: 265.8
+end: 534.2
 moments:
-- at: 283
+- at: 265
   label: Agrupa los salarios por código postal
 - at: 298
   label: Abre el formato del mapa

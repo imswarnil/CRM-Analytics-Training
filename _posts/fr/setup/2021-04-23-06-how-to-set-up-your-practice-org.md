@@ -1,31 +1,31 @@
 ---
-title: "Configurer votre org d'essai"
-description: "Créez l'org, vérifiez-la en navigation privée, puis ouvrez la page de démarrage dans Configuration pour voir votre nombre de lignes et des liens utiles."
+title: Configurer votre org d'essai
+description: Créez l'org, vérifiez-la en navigation privée, puis ouvrez la page de démarrage dans Configuration pour voir votre nombre de lignes et des liens utiles.
 lang: fr
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "Votre org pas à pas"
+nav: Votre org pas à pas
 icon: map
-permalink: /fr/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/fr/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "Créer l'org"
-  - at: 395
-    label: "Chercher Analytics dans Configuration"
-  - at: 412
-    label: "Vérifier le nombre total de lignes"
+- at: 365
+  label: Créer l'org
+- at: 395
+  label: Chercher Analytics dans Configuration
+- at: 412
+  label: Vérifier le nombre total de lignes
 questions:
-  - q: "Où voir combien de lignes une org utilise ?"
-    a: "Dans Configuration, sur la page Getting Started d'Analytics. Les lignes de vos jeux de données comptent dans la limite de votre licence."
-  - q: "Que faire quand une org approche de sa limite de lignes ?"
-    a: "Supprimez les jeux de données inutilisés, filtrez les lignes à la synchronisation et dans les recettes, retirez l'ancien historique et regroupez les lignes là où personne n'a besoin du détail."
+- q: Où voir combien de lignes une org utilise ?
+  a: Dans Configuration, sur la page Getting Started d'Analytics. Les lignes de vos jeux de données comptent dans la limite de votre licence.
+- q: Que faire quand une org approche de sa limite de lignes ?
+  a: Supprimez les jeux de données inutilisés, filtrez les lignes à la synchronisation et dans les recettes, retirez l'ancien historique et regroupez les lignes là où personne n'a besoin du détail.
 links:
-  - title: "Créer une org Developer Edition avec CRM Analytics"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Créer une org Developer Edition avec CRM Analytics
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Voici l'org d'essai en action. Créez-en une depuis la page de la Developer Edition avec CRM Analytics. Quand l'e-mail de vérification arrive, copiez le lien et ouvrez-le dans une fenêtre de navigation privée. Vous éviterez la plupart des problèmes de mot de passe.
 

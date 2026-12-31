@@ -9,10 +9,10 @@ nav: duplicate रो हटाएँ
 icon: copy-x
 permalink: "/hi/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'लक्ष्य: हर opportunity की एक रो'
 - at: 58
   label: दूसरा computeRelative नोड जोड़ें

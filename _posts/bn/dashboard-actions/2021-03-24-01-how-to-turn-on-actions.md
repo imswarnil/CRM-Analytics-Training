@@ -9,10 +9,10 @@ nav: অ্যাকশন চালু করুন
 icon: mouse-pointer-click
 permalink: "/bn/dashboard-actions/how-to-turn-on-actions/"
 video: vr5qqwdUbac
-start: 3
-end: 167
+start: 4.6
+end: 169.6
 moments:
-- at: 3
+- at: 4
   label: অ্যাকশন ইউজারকে কী দেয়
 - at: 44
   label: কোন ফিল্ডে মেনু লাগবে

@@ -9,10 +9,10 @@ slug: dataflow-xmd-json-and-saql-explained
 icon: book-open
 permalink: "/hi/technical-terms/dataflow-xmd-json-and-saql-explained/"
 video: gIba679YfL0
-start: 219
-end: 319
+start: 220.6
+end: 323.8
 moments:
-- at: 225
+- at: 220
   label: हर चार्ट निर्देशों का एक सेट है
 - at: 251
   label: डेटाफ़्लो और रेसिपी

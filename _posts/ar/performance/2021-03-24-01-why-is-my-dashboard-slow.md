@@ -9,10 +9,10 @@ nav: لماذا اللوحة بطيئة
 icon: gauge
 permalink: "/ar/performance/why-is-my-dashboard-slow/"
 video: 7GnANeEAS60
-start: 30
-end: 168
+start: 29.5
+end: 168.2
 moments:
-- at: 30
+- at: 29
   label: ما يعمل عند فتح لوحة المعلومات
 - at: 67
   label: الشبكة والكمبيوتر والمتصفح

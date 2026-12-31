@@ -9,10 +9,10 @@ slug: the-four-layers-explained
 icon: layers-2
 permalink: "/id/security/the-four-layers-explained/"
 video: bMAmFPI1qLY
-start: 8
-end: 135
+start: 3.4
+end: 134.9
 moments:
-- at: 15
+- at: 3
   label: 'Login: siapa Anda?'
 - at: 28
   label: Lisensi dan izin

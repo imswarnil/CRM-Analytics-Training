@@ -1,31 +1,31 @@
 ---
-title: "Что такое Einstein Discovery?"
-description: "Einstein Discovery находит в датасете то, что влияет на результат, строит на этом модель и показывает пользователям прогноз вместе с причинами."
+title: Что такое Einstein Discovery?
+description: Einstein Discovery находит в датасете то, что влияет на результат, строит на этом модель и показывает пользователям прогноз вместе с причинами.
 lang: ru
 section: basics
 number: 6
 slug: what-is-einstein-discovery
-nav: "Einstein Discovery"
+nav: Einstein Discovery
 icon: sparkles
-permalink: /ru/basics/what-is-einstein-discovery/
-video: "aPwndqsmaGk"
-start: 861
-end: 989
+permalink: "/ru/basics/what-is-einstein-discovery/"
+video: aPwndqsmaGk
+start: 860.7
+end: 987.7
 moments:
-  - at: 861
-    label: "Что рассказывает история"
-  - at: 889
-    label: "Разверните модель как прогноз"
-  - at: 939
-    label: "Инсайты в стандартных отчётах"
+- at: 860
+  label: Что рассказывает история
+- at: 889
+  label: Разверните модель как прогноз
+- at: 939
+  label: Инсайты в стандартных отчётах
 questions:
-  - q: "В чём разница между историей и прогнозом?"
-    a: "История объясняет, что повлияло на результат в прошлых данных. Развёрнутая модель по этим закономерностям оценивает новые записи и показывает главные причины каждой оценки."
-  - q: "Какие результаты может прогнозировать Einstein Discovery?"
-    a: "Число, например сумму сделки. Один из двух исходов, например выиграна или проиграна. Или одну из нескольких категорий."
+- q: В чём разница между историей и прогнозом?
+  a: История объясняет, что повлияло на результат в прошлых данных. Развёрнутая модель по этим закономерностям оценивает новые записи и показывает главные причины каждой оценки.
+- q: Какие результаты может прогнозировать Einstein Discovery?
+  a: Число, например сумму сделки. Один из двух исходов, например выиграна или проиграна. Или одну из нескольких категорий.
 links:
-  - title: "Trailhead: функции и инсайты Einstein Discovery"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: функции и инсайты Einstein Discovery'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 Третий уровень - интеллект, и его инструмент называется Einstein Discovery. Порядок работы такой:
 

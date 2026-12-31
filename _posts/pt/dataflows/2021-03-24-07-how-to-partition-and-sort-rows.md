@@ -9,10 +9,10 @@ nav: Partição e ordem
 icon: list-ordered
 permalink: "/pt/dataflows/how-to-partition-and-sort-rows/"
 video: fiVVRLc58Yw
-start: 1308
-end: 1515
+start: 1309.2
+end: 1514.8
 moments:
-- at: 1308
+- at: 1309
   label: Por que a ordem das linhas importa
 - at: 1332
   label: Crie um dataflow separado

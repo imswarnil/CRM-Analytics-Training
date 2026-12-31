@@ -9,10 +9,10 @@ slug: what-are-the-limits
 icon: ruler
 permalink: "/hi/einstein-discovery/what-are-the-limits/"
 video: ihmdSFf7-6Y
-start: 1249
-end: 1380
+start: 1247.8
+end: 1381.4
 moments:
-- at: 1251
+- at: 1247
   label: Deploy और version history
 - at: 1265
   label: जाने-पहचाने डेटा पर प्रैक्टिस करें

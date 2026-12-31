@@ -9,10 +9,10 @@ slug: what-is-multicollinearity
 icon: copy
 permalink: "/zh/advanced-models/what-is-multicollinearity/"
 video: OIrIw3kVJ9c
-start: 719
-end: 888
+start: 719.9
+end: 884.2
 moments:
-- at: 724
+- at: 719
   label: 一条很强的新洞察
 - at: 763
   label: 某主管为何这么好

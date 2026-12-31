@@ -9,10 +9,10 @@ slug: why-more-data-helps
 icon: waves
 permalink: "/id/statistics/why-more-data-helps/"
 video: HqbInfF2-18
-start: 999
-end: 1192
+start: 1001.2
+end: 1192.2
 moments:
-- at: 999
+- at: 1001
   label: Kesalahan umum soal uji
 - at: 1045
   label: Rata-rata dari banyak sampel

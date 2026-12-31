@@ -9,8 +9,8 @@ slug: how-to-show-this-quarter-in-a-gauge
 icon: gauge
 permalink: "/zh/dashboards/how-to-show-this-quarter-in-a-gauge/"
 video: pBkGxhKw5p4
-start: 1406
-end: 1549
+start: 1406.0
+end: 1549.1
 moments:
 - at: 1406
   label: 当前季度的总计

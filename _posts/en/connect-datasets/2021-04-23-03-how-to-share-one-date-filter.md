@@ -1,32 +1,32 @@
 ---
-title: "Make one date filter work for two datasets"
-description: "A date widget filters only its own dataset. Connect the date field of both datasets and check that the numbers change when users pick a quarter."
+title: Make one date filter work for two datasets
+description: A date widget filters only its own dataset. Connect the date field of both datasets and check that the numbers change when users pick a quarter.
 lang: en
 section: connect-datasets
 number: 3
 slug: how-to-share-one-date-filter
-nav: "Connect a date filter"
+nav: Connect a date filter
 icon: calendar-range
-permalink: /en/connect-datasets/how-to-share-one-date-filter/
-video: "ohWr_sTvH3c"
-start: 364
-end: 512
+permalink: "/en/connect-datasets/how-to-share-one-date-filter/"
+video: ohWr_sTvH3c
+start: 365.1
+end: 522.0
 moments:
-  - at: 364
-    label: "Decide which dataset leads"
-  - at: 392
-    label: "Add a close date widget"
-  - at: 438
-    label: "The second dataset ignores the date"
-  - at: 466
-    label: "Connect the two date fields"
-  - at: 486
-    label: "Test with the current quarter"
+- at: 365
+  label: Decide which dataset leads
+- at: 392
+  label: Add a close date widget
+- at: 438
+  label: The second dataset ignores the date
+- at: 466
+  label: Connect the two date fields
+- at: 486
+  label: Test with the current quarter
 questions:
-  - q: "Why should you test a date filter on every chart?"
-    a: "A chart from an unconnected dataset keeps its old numbers and gives no warning. The user then compares one quarter with all time and does not know it."
-  - q: "Two datasets have different date fields, such as close date and created date. Should you connect them?"
-    a: "Only if the business agrees that they mean the same thing for this dashboard. It works technically, but the charts then count different events in the same period."
+- q: Why should you test a date filter on every chart?
+  a: A chart from an unconnected dataset keeps its old numbers and gives no warning. The user then compares one quarter with all time and does not know it.
+- q: Two datasets have different date fields, such as close date and created date. Should you connect them?
+  a: Only if the business agrees that they mean the same thing for this dashboard. It works technically, but the charts then count different events in the same period.
 ---
 Start by deciding which dataset leads. This dashboard is about opportunities, and the product chart only adds detail. So filters are built on the opportunity dataset and passed on to the products.
 

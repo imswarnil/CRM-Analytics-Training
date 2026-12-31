@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/bn/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: নতুন অ্যানালাইসিস তৈরি করুন
-- at: 131
+- at: 136
   label: কোন কলাম লক্ষ্য হতে পারে
-- at: 144
+- at: 156
   label: গড় উইন রেট ও শীর্ষ কলাম
 - at: 169
   label: ছোট ডিল ভালো করে

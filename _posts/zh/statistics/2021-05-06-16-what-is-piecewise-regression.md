@@ -9,10 +9,10 @@ slug: what-is-piecewise-regression
 icon: spline
 permalink: "/zh/statistics/what-is-piecewise-regression/"
 video: o2_2j4X1KQI
-start: 1018
-end: 1243
+start: 1020.4
+end: 1238.5
 moments:
-- at: 1018
+- at: 1020
   label: 不是一切都是直线
 - at: 1051
   label: 近看好像是平的
@@ -22,7 +22,7 @@ moments:
   label: 一条线错过曲线
 - at: 1130
   label: 两段，然后十组
-- at: 1174
+- at: 1186
   label: 为什么必须审查故事
 questions:
 - q: 线性模型如何描述曲线？

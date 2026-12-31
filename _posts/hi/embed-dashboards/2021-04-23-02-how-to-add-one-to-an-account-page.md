@@ -9,10 +9,10 @@ nav: पेज पर जोड़ें
 icon: app-window
 permalink: "/hi/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 'दो हिस्से: रखना और फ़िल्टर करना'
 - at: 168
   label: कोई अकाउंट खोलें

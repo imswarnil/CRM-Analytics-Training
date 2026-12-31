@@ -9,10 +9,10 @@ nav: Nyalakan action
 icon: mouse-pointer-click
 permalink: "/id/dashboard-actions/how-to-turn-on-actions/"
 video: vr5qqwdUbac
-start: 3
-end: 167
+start: 4.6
+end: 169.6
 moments:
-- at: 3
+- at: 4
   label: Apa yang diberikan action ke pengguna
 - at: 44
   label: Field mana yang butuh menu

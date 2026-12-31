@@ -9,10 +9,10 @@ nav: OR দিয়ে ফিল্টার
 icon: split
 permalink: "/bn/saql/how-to-filter-with-or/"
 video: jBpda8PQX58
-start: 667
-end: 775
+start: 671.1
+end: 775.3
 moments:
-- at: 667
+- at: 671
   label: ফিল্টারগুলো and দিয়ে জোড়া
 - at: 694
   label: SAQL মোড খুলুন

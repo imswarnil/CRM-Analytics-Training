@@ -1,42 +1,42 @@
 ---
-title: "ইউজারের অ্যাক্সেস যাচাই"
-description: "সেটআপে ইউজার খুলে দুটি তালিকা দেখুন, পারমিশন সেট লাইসেন্স অ্যাসাইনমেন্ট ও পারমিশন সেট অ্যাসাইনমেন্ট। ইউজারের দুটোই লাগবে।"
+title: ইউজারের অ্যাক্সেস যাচাই
+description: সেটআপে ইউজার খুলে দুটি তালিকা দেখুন, পারমিশন সেট লাইসেন্স অ্যাসাইনমেন্ট ও পারমিশন সেট অ্যাসাইনমেন্ট। ইউজারের দুটোই লাগবে।
 lang: bn
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "ইউজারের অ্যাক্সেস যাচাই"
+nav: ইউজারের অ্যাক্সেস যাচাই
 icon: user-check
-permalink: /bn/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/bn/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "সেটআপে ইউজার খুলুন"
-  - at: 457
-    label: "লাইসেন্স দেখে নিন"
-  - at: 487
-    label: "পারমিশন সেট দেখে নিন"
+- at: 442
+  label: সেটআপে ইউজার খুলুন
+- at: 457
+  label: লাইসেন্স দেখে নিন
+- at: 487
+  label: পারমিশন সেট দেখে নিন
 questions:
-  - q: "ইউজারের লাইসেন্স আছে, কিন্তু ড্যাশবোর্ড দেখতে পাচ্ছেন না। কী কী দেখবেন?"
-    a: "প্রথমে পারমিশন সেট, তারপর অ্যাপটি ইউজারের সঙ্গে শেয়ার করা আছে কি না, তারপর ডেটাসেটের সিকিউরিটি প্রেডিকেট, যা সব রো লুকিয়ে ফেলতে পারে।"
-  - q: "একসঙ্গে ২০০ জন ইউজারকে কীভাবে অ্যাক্সেস দেবেন?"
-    a: "পারমিশন সেট খুলুন, Manage Assignments বেছে নিন এবং একসঙ্গে অনেক ইউজার সিলেক্ট করুন। তালিকা আরও বড় হলে Data Loader দিয়ে অ্যাসাইনমেন্ট লোড করুন।"
+- q: ইউজারের লাইসেন্স আছে, কিন্তু ড্যাশবোর্ড দেখতে পাচ্ছেন না। কী কী দেখবেন?
+  a: প্রথমে পারমিশন সেট, তারপর অ্যাপটি ইউজারের সঙ্গে শেয়ার করা আছে কি না, তারপর ডেটাসেটের সিকিউরিটি প্রেডিকেট, যা সব রো লুকিয়ে ফেলতে পারে।
+- q: একসঙ্গে ২০০ জন ইউজারকে কীভাবে অ্যাক্সেস দেবেন?
+  a: পারমিশন সেট খুলুন, Manage Assignments বেছে নিন এবং একসঙ্গে অনেক ইউজার সিলেক্ট করুন। তালিকা আরও বড় হলে Data Loader দিয়ে অ্যাসাইনমেন্ট লোড করুন।
 snippets:
-  - title: "SOQL: এই ইউজারের কোন কোন লাইসেন্স আছে?"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL: এই ইউজারের কোন কোন পারমিশন সেট আছে?"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: 'SOQL: এই ইউজারের কোন কোন লাইসেন্স আছে?'
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: 'SOQL: এই ইউজারের কোন কোন পারমিশন সেট আছে?'
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 কেউ যদি বলেন অ্যানালিটিক্স তাঁর কাজ করছে না, তাঁর ইউজার রেকর্ড থেকে শুরু করুন।
 

@@ -1,31 +1,33 @@
 ---
-title: "Einstein Discovery স্টোরি কীভাবে পড়বেন"
-description: "তৈরি একটি স্টোরি খুলুন, কোন ফ্যাক্টরের প্রভাব বেশি দেখুন, what-if প্রেডিকশন করে দেখুন এবং R², MAE ও RMSE দিয়ে মডেলের মান যাচাই করুন।"
+title: Einstein Discovery স্টোরি কীভাবে পড়বেন
+description: তৈরি একটি স্টোরি খুলুন, কোন ফ্যাক্টরের প্রভাব বেশি দেখুন, what-if প্রেডিকশন করে দেখুন এবং R², MAE ও RMSE দিয়ে মডেলের মান যাচাই করুন।
 lang: bn
 section: basics
 number: 9
 slug: how-to-read-an-einstein-discovery-story
-nav: "স্টোরি পড়া"
+nav: স্টোরি পড়া
 icon: book-open
-permalink: /bn/basics/how-to-read-an-einstein-discovery-story/
-video: "aPwndqsmaGk"
-start: 1362
-end: 1504
+permalink: "/bn/basics/how-to-read-an-einstein-discovery-story/"
+video: aPwndqsmaGk
+start: 1362.6
+end: 1510.7
 moments:
-  - at: 1396
-    label: "সবচেয়ে প্রভাবশালী ফ্যাক্টর খুঁজুন"
-  - at: 1442
-    label: "what-if প্রেডিকশন করে দেখুন"
-  - at: 1457
-    label: "মডেলের মান যাচাই করুন"
+- at: 1362
+  label: একটি স্টোরি খুলুন
+- at: 1406
+  label: সবচেয়ে প্রভাবশালী ফ্যাক্টর খুঁজুন
+- at: 1442
+  label: what-if প্রেডিকশন করে দেখুন
+- at: 1457
+  label: মডেলের মান যাচাই করুন
 questions:
-  - q: "R² থেকে মডেল সম্পর্কে কী জানা যায়?"
-    a: "কোনো সংখ্যার পরিবর্তনের কতটা মডেল ব্যাখ্যা করতে পারে, ০ থেকে ১ পর্যন্ত। বেশি হলে ভালো, তবে ১-এর খুব কাছে হলে বুঝতে হবে কোনো ফিল্ড হয়তো আগেই উত্তর বলে দিচ্ছে।"
-  - q: "ডেটা লিকেজ কী?"
-    a: "এমন ফিল্ড ব্যবহার করা যা ফলাফল জানার পরেই পূরণ হয়, যেমন ডিল হারানোর কারণ। পরীক্ষায় মডেলকে নির্ভুল মনে হয়, কিন্তু নতুন রেকর্ডে ব্যর্থ হয়, তাই ফিল্ডটি বাদ দিন।"
+- q: R² থেকে মডেল সম্পর্কে কী জানা যায়?
+  a: কোনো সংখ্যার পরিবর্তনের কতটা মডেল ব্যাখ্যা করতে পারে, ০ থেকে ১ পর্যন্ত। বেশি হলে ভালো, তবে ১-এর খুব কাছে হলে বুঝতে হবে কোনো ফিল্ড হয়তো আগেই উত্তর বলে দিচ্ছে।
+- q: ডেটা লিকেজ কী?
+  a: এমন ফিল্ড ব্যবহার করা যা ফলাফল জানার পরেই পূরণ হয়, যেমন ডিল হারানোর কারণ। পরীক্ষায় মডেলকে নির্ভুল মনে হয়, কিন্তু নতুন রেকর্ডে ব্যর্থ হয়, তাই ফিল্ডটি বাদ দিন।
 links:
-  - title: "Trailhead: মডেল তৈরি করুন"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
+- title: 'Trailhead: মডেল তৈরি করুন'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
 ---
 একটি স্টোরি তৈরি হয় একটি ডেটাসেট ও একটি লক্ষ্যের ওপর। উদাহরণে লক্ষ্য হলো রোজ বিক্রির পরিমাণ যতটা সম্ভব বাড়ানো।
 

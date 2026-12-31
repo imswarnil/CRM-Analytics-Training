@@ -9,10 +9,10 @@ slug: how-to-write-a-security-predicate
 icon: quote
 permalink: "/zh/security/how-to-write-a-security-predicate/"
 video: bMAmFPI1qLY
-start: 604
-end: 677
+start: 603.5
+end: 674.8
 moments:
-- at: 604
+- at: 603
   label: 角色路径长什么样
 - at: 632
   label: 空格、引号和转义

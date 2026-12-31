@@ -9,10 +9,10 @@ nav: মিলিয়ে ফাঁক দেখুন
 icon: unplug
 permalink: "/bn/saql/how-to-match-accounts-and-opportunities/"
 video: i0cy9wol9Oo
-start: 1
-end: 305
+start: 0.8
+end: 305.0
 moments:
-- at: 1
+- at: 0
   label: কী নেই তা নিয়ে প্রশ্ন
 - at: 40
   label: রেসিপি না কোয়েরি?

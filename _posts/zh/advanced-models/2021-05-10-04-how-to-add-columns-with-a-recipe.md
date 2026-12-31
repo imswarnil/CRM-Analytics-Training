@@ -9,10 +9,10 @@ slug: how-to-add-columns-with-a-recipe
 icon: table-properties
 permalink: "/zh/advanced-models/how-to-add-columns-with-a-recipe/"
 video: OIrIw3kVJ9c
-start: 503
-end: 623
+start: 502.9
+end: 604.7
 moments:
-- at: 503
+- at: 502
   label: 为什么加更多列
 - at: 521
   label: 开始一个配方

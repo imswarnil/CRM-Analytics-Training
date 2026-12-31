@@ -9,10 +9,10 @@ nav: 邮件收表格
 icon: file-spreadsheet
 permalink: "/zh/share-dashboards/how-to-get-a-table-as-csv-by-email/"
 video: O3VOuWrCsIY
-start: 996
-end: 1143
+start: 1000.4
+end: 1143.8
 moments:
-- at: 996
+- at: 1000
   label: 表格的处理方式不同
 - at: 1037
   label: 额外权限

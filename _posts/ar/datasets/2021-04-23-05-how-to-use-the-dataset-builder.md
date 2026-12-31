@@ -9,10 +9,10 @@ slug: how-to-use-the-dataset-builder
 icon: list-plus
 permalink: "/ar/datasets/how-to-use-the-dataset-builder/"
 video: "-0mp2mUjyVI"
-start: 942
-end: 1309
+start: 943.9
+end: 1309.2
 moments:
-- at: 942
+- at: 943
   label: ابدأ من بيانات Salesforce
 - at: 974
   label: اختر تدفق البيانات

@@ -9,10 +9,10 @@ slug: how-to-set-up-a-story
 icon: sliders-horizontal
 permalink: "/ru/statistics/how-to-set-up-a-story/"
 video: HqbInfF2-18
-start: 130
-end: 356
+start: 128.1
+end: 355.3
 moments:
-- at: 130
+- at: 128
   label: Пример с розничными продажами
 - at: 173
   label: Создайте историю и задайте цель

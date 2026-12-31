@@ -9,10 +9,10 @@ nav: कनेक्शन बनाएँ
 icon: cable
 permalink: "/hi/connect-datasets/how-to-create-a-connection/"
 video: ohWr_sTvH3c
-start: 231
-end: 364
+start: 230.7
+end: 364.9
 moments:
-- at: 231
+- at: 230
   label: Connect Data Sources खोलें
 - at: 249
   label: industry को industry से मिलाएँ

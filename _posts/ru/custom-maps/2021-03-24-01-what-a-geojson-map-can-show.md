@@ -9,10 +9,10 @@ slug: what-a-geojson-map-can-show
 icon: map
 permalink: "/ru/custom-maps/what-a-geojson-map-can-show/"
 video: vE_KkxSHG7I
-start: 14
-end: 135
+start: 13.1
+end: 135.6
 moments:
-- at: 14
+- at: 13
   label: Город с его зданиями
 - at: 39
   label: Секторы стадиона, на которые можно нажать

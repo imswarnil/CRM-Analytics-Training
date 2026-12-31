@@ -9,10 +9,10 @@ nav: 展开层次结构
 icon: network
 permalink: "/zh/dataflows/how-to-flatten-a-role-hierarchy/"
 video: RMf50gmKnng
-start: 926
-end: 1210
+start: 925.9
+end: 1215.1
 moments:
-- at: 930
+- at: 925
   label: 什么时候需要 flatten
 - at: 976
   label: 纸上的小层次结构

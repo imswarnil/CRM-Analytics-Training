@@ -9,8 +9,8 @@ slug: what-is-r-squared
 icon: square-sigma
 permalink: "/id/statistics/what-is-r-squared/"
 video: HqbInfF2-18
-start: 371
-end: 537
+start: 371.5
+end: 537.4
 moments:
 - at: 371
   label: City menjelaskan 35,3%

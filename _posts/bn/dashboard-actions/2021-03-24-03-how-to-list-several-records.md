@@ -9,10 +9,10 @@ nav: অনেক রেকর্ড থেকে বাছুন
 icon: list
 permalink: "/bn/dashboard-actions/how-to-list-several-records/"
 video: vr5qqwdUbac
-start: 283
-end: 455
+start: 282.7
+end: 476.9
 moments:
-- at: 283
+- at: 282
   label: অ্যাকাউন্ট থেকে তার অপরচুনিটিতে
 - at: 312
   label: একই ID নিয়ম, আরও ডিসপ্লে ফিল্ড

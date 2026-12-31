@@ -1,42 +1,42 @@
 ---
-title: "Open a Salesforce record from a dashboard"
-description: "Set an action on opportunity name: choose the object, the dataset field with the record ID, and whether users can open the record or run quick actions."
+title: Open a Salesforce record from a dashboard
+description: 'Set an action on opportunity name: choose the object, the dataset field with the record ID, and whether users can open the record or run quick actions.'
 lang: en
 section: dashboard-actions
 number: 2
 slug: how-to-open-a-salesforce-record
-nav: "Open a record"
+nav: Open a record
 icon: external-link
-permalink: /en/dashboard-actions/how-to-open-a-salesforce-record/
-video: "vr5qqwdUbac"
-start: 167
-end: 283
+permalink: "/en/dashboard-actions/how-to-open-a-salesforce-record/"
+video: vr5qqwdUbac
+start: 169.5
+end: 283.0
 moments:
-  - at: 167
-    label: "Choose the field users click"
-  - at: 183
-    label: "Choose the object to open"
-  - at: 197
-    label: "The dataset must hold the record ID"
-  - at: 223
-    label: "Display fields"
-  - at: 247
-    label: "Open the record or run quick actions"
+- at: 169
+  label: Choose the field users click
+- at: 183
+  label: Choose the object to open
+- at: 197
+  label: The dataset must hold the record ID
+- at: 223
+  label: Display fields
+- at: 247
+  label: Open the record or run quick actions
 questions:
-  - q: "An action opens nothing or the wrong record. What do you check first?"
-    a: "Check the record ID field in the action setup. It must hold the ID of the object you chose, such as Opportunity ID for Opportunity."
-  - q: "Can a user edit a record through a dashboard action without access to it?"
-    a: "No. The action runs with the user's own Salesforce access. If they cannot open or edit the record in Salesforce, the action does not change that."
+- q: An action opens nothing or the wrong record. What do you check first?
+  a: Check the record ID field in the action setup. It must hold the ID of the object you chose, such as Opportunity ID for Opportunity.
+- q: Can a user edit a record through a dashboard action without access to it?
+  a: No. The action runs with the user's own Salesforce access. If they cannot open or edit the record in Salesforce, the action does not change that.
 snippets:
-  - title: "Settings for opportunity name"
-    lang: text
-    code: |
-      Dataset field:              Opportunity Name
-      Salesforce object:          Opportunity
-      Record ID field:            Opportunity ID
-      Display fields:             Opportunity Name
-      Open Salesforce record:     on
-      Perform Salesforce actions: all actions
+- title: Settings for opportunity name
+  lang: text
+  code: |
+    Dataset field:              Opportunity Name
+    Salesforce object:          Opportunity
+    Record ID field:            Opportunity ID
+    Display fields:             Opportunity Name
+    Open Salesforce record:     on
+    Perform Salesforce actions: all actions
 ---
 The goal: whenever someone sees an opportunity name, they can go to that opportunity.
 

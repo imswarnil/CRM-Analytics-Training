@@ -9,10 +9,10 @@ nav: গত বছরের একই তারিখ
 icon: calendar-check
 permalink: "/bn/saql/how-to-compare-with-the-same-date-last-year/"
 video: jBpda8PQX58
-start: 1095
-end: 1270
+start: 1098.7
+end: 1268.4
 moments:
-- at: 1095
+- at: 1098
   label: ফিল্টারের পেছনের প্রশ্ন
 - at: 1136
   label: কম্পেয়ার টেবিলে দুটি কলাম

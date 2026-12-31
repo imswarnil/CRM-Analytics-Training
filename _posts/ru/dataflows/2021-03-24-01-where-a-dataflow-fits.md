@@ -9,8 +9,8 @@ nav: Где нужны потоки
 icon: map
 permalink: "/ru/dataflows/where-a-dataflow-fits/"
 video: fiVVRLc58Yw
-start: 23
-end: 205
+start: 23.0
+end: 204.8
 moments:
 - at: 23
   label: Карта всех источников данных

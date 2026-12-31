@@ -9,10 +9,10 @@ nav: Возраст сделки в днях
 icon: calendar-clock
 permalink: "/ru/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: Создайте числовое поле возраста
 - at: 918
   label: Как daysBetween читает даты

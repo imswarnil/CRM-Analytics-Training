@@ -9,12 +9,12 @@ slug: how-to-raise-dashboard-adoption
 icon: users
 permalink: "/es/best-practices/how-to-raise-dashboard-adoption/"
 video: U0hTmWpG_1g
-start: 104
-end: 228
+start: 103.8
+end: 228.0
 moments:
-- at: 104
+- at: 103
   label: Entrega, escucha, mejora
-- at: 113
+- at: 117
   label: Trabaja con el administrador de Salesforce
 - at: 153
   label: Deja que actúen sobre los datos

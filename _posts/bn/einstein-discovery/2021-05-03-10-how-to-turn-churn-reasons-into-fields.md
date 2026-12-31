@@ -9,10 +9,10 @@ slug: how-to-turn-churn-reasons-into-fields
 icon: smartphone
 permalink: "/bn/einstein-discovery/how-to-turn-churn-reasons-into-fields/"
 video: 8j8znCSR_SU
-start: 766
-end: 1108
+start: 764.4
+end: 1107.6
 moments:
-- at: 766
+- at: 764
   label: ফোন কোম্পানিতে churn
 - at: 786
   label: কাস্টমারের চার দল

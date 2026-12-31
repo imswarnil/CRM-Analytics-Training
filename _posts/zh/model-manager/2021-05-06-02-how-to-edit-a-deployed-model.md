@@ -9,10 +9,10 @@ slug: how-to-edit-a-deployed-model
 icon: settings-2
 permalink: "/zh/model-manager/how-to-edit-a-deployed-model/"
 video: CMAFDfxLQLc
-start: 130
-end: 298
+start: 129.9
+end: 298.6
 moments:
-- at: 142
+- at: 129
   label: 阅读预测列表
 - at: 170
   label: 在字段映射中修复缺失的列

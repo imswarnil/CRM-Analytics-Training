@@ -1,31 +1,31 @@
 ---
-title: "Usuário de integração do Analytics: o que faz"
-description: "O CRM Analytics lê os dados do Salesforce com o usuário de integração. Dê a ele acesso de leitura a objetos e campos personalizados e nunca o exclua."
+title: 'Usuário de integração do Analytics: o que faz'
+description: O CRM Analytics lê os dados do Salesforce com o usuário de integração. Dê a ele acesso de leitura a objetos e campos personalizados e nunca o exclua.
 lang: pt
 section: setup
 number: 3
 slug: what-the-integration-user-does
-nav: "Usuário de integração"
+nav: Usuário de integração
 icon: plug
-permalink: /pt/setup/what-the-integration-user-does/
-video: "0UrasqsdHXU"
-start: 124
-end: 233
+permalink: "/pt/setup/what-the-integration-user-does/"
+video: 0UrasqsdHXU
+start: 123.7
+end: 233.6
 moments:
-  - at: 124
-    label: "Quem lê seus dados do Salesforce"
-  - at: 160
-    label: "Dê acesso aos campos personalizados"
-  - at: 190
-    label: "O idioma dele define os valores dos seus dados"
+- at: 123
+  label: Quem lê seus dados do Salesforce
+- at: 160
+  label: Dê acesso aos campos personalizados
+- at: 190
+  label: O idioma dele define os valores dos seus dados
 questions:
-  - q: "A sincronização falha porque não consegue ler um campo. Qual é a causa provável?"
-    a: "O usuário de integração não tem acesso de leitura a esse campo. Dê a ele acesso em nível de campo e execute a sincronização de novo."
-  - q: "O usuário de integração pode ler muitos registros. Como você mantém os dados privados?"
-    a: "O acesso dele define só o que entra. Use o compartilhamento de apps e a segurança em nível de linha do dataset para limitar o que cada pessoa vê."
+- q: A sincronização falha porque não consegue ler um campo. Qual é a causa provável?
+  a: O usuário de integração não tem acesso de leitura a esse campo. Dê a ele acesso em nível de campo e execute a sincronização de novo.
+- q: O usuário de integração pode ler muitos registros. Como você mantém os dados privados?
+  a: O acesso dele define só o que entra. Use o compartilhamento de apps e a segurança em nível de linha do dataset para limitar o que cada pessoa vê.
 links:
-  - title: "Trailhead: segurança de dados no CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: segurança de dados no CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 Quando o CRM Analytics copia dados do Salesforce, ele precisa de um usuário para ler esses dados. É o usuário de integração do Analytics (Analytics Integration User). O Salesforce cria esse usuário para você. Não o exclua, ou as cargas de dados vão parar de funcionar.
 

@@ -32,6 +32,7 @@ ui:
   back10: Retroceder 10 segundos
   forward10: "Avanzar 10 segundos"
   mute: "Activar o quitar el sonido"
+  volume: "Volumen"
   pause: Reproducir o pausar
   wide: Reproductor ancho
   share: Copiar enlace
@@ -110,7 +111,7 @@ home:
     - q: ¿Necesito saber programar?
       a: Para empezar, no. Los datasets, las recetas y los dashboards se crean con clics. El código aparece más adelante, en las secciones de bindings y SAQL.
     - q: ¿Cuánto dura el curso?
-      a: "Unas 16 horas de video en 300 lecciones. La mayoría dura de dos a cinco minutos, así que puedes aprender un poco cada día."
+      a: "Unas 16 horas de video en 308 lecciones. La mayoría dura de dos a cinco minutos, así que puedes aprender un poco cada día."
 
 sections:
   basics: { title: "Fundamentos", description: "Los términos y las capas que necesitas primero: datasets, recetas, lentes, dashboards, apps y Einstein Discovery, con un recorrido por el producto." }

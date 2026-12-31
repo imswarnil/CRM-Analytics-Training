@@ -9,8 +9,8 @@ nav: JSON дашборда
 icon: braces
 permalink: "/ru/bindings/how-to-read-dashboard-json/"
 video: vVw8j_tw7KQ
-start: 14
-end: 371
+start: 14.7
+end: 365.7
 moments:
 - at: 14
   label: Откройте JSON дашборда

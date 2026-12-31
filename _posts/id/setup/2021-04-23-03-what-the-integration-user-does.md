@@ -1,31 +1,31 @@
 ---
-title: "Apa fungsi Analytics Integration User?"
-description: "CRM Analytics membaca data Salesforce sebagai Integration User. Beri akses baca ke objek dan field kustom, dan jangan pernah menghapusnya."
+title: Apa fungsi Analytics Integration User?
+description: CRM Analytics membaca data Salesforce sebagai Integration User. Beri akses baca ke objek dan field kustom, dan jangan pernah menghapusnya.
 lang: id
 section: setup
 number: 3
 slug: what-the-integration-user-does
-nav: "Integration User"
+nav: Integration User
 icon: plug
-permalink: /id/setup/what-the-integration-user-does/
-video: "0UrasqsdHXU"
-start: 124
-end: 233
+permalink: "/id/setup/what-the-integration-user-does/"
+video: 0UrasqsdHXU
+start: 123.7
+end: 233.6
 moments:
-  - at: 124
-    label: "Siapa yang membaca data Salesforce Anda"
-  - at: 160
-    label: "Beri akses ke field kustom"
-  - at: 190
-    label: "Bahasanya menentukan nilai data Anda"
+- at: 123
+  label: Siapa yang membaca data Salesforce Anda
+- at: 160
+  label: Beri akses ke field kustom
+- at: 190
+  label: Bahasanya menentukan nilai data Anda
 questions:
-  - q: "Data sync gagal karena tidak bisa membaca sebuah field. Apa kemungkinan penyebabnya?"
-    a: "Integration User tidak punya akses baca ke field itu. Beri akses tingkat field, lalu jalankan data sync lagi."
-  - q: "Integration User bisa membaca banyak record. Bagaimana menjaga kerahasiaan data?"
-    a: "Aksesnya hanya menentukan data yang masuk. Gunakan berbagi app dan row-level security di dataset untuk membatasi yang dilihat tiap orang."
+- q: Data sync gagal karena tidak bisa membaca sebuah field. Apa kemungkinan penyebabnya?
+  a: Integration User tidak punya akses baca ke field itu. Beri akses tingkat field, lalu jalankan data sync lagi.
+- q: Integration User bisa membaca banyak record. Bagaimana menjaga kerahasiaan data?
+  a: Aksesnya hanya menentukan data yang masuk. Gunakan berbagi app dan row-level security di dataset untuk membatasi yang dilihat tiap orang.
 links:
-  - title: "Trailhead: keamanan data di CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: keamanan data di CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 Saat CRM Analytics menyalin data dari Salesforce, perlu ada pengguna yang membacanya. Itulah Analytics Integration User. Salesforce membuatnya untuk Anda. Jangan dihapus, atau pemuatan data akan berhenti.
 

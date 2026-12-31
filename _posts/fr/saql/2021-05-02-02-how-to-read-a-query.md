@@ -9,11 +9,11 @@ nav: Lire une requête
 icon: list-ordered
 permalink: "/fr/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: Quand SAQL a du sens
+  label: À quoi sert SAQL
 - at: 181
   label: 'load : choisir le jeu'
 - at: 211

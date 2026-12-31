@@ -9,10 +9,10 @@ nav: Aplana una jerarquía
 icon: network
 permalink: "/es/dataflows/how-to-flatten-a-role-hierarchy/"
 video: RMf50gmKnng
-start: 926
-end: 1210
+start: 925.9
+end: 1215.1
 moments:
-- at: 930
+- at: 925
   label: Cuándo necesitas flatten
 - at: 976
   label: Una jerarquía pequeña en papel

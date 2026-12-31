@@ -9,10 +9,10 @@ slug: how-to-bucket-text-values
 icon: tags
 permalink: "/zh/recipes/how-to-bucket-text-values/"
 video: RwAjt3m4uBU
-start: 342
-end: 616
+start: 341.7
+end: 622.7
 moments:
-- at: 342
+- at: 341
   label: 添加节点或开分支
 - at: 391
   label: 文本列的转换

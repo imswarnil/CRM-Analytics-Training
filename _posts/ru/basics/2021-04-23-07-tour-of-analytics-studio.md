@@ -1,28 +1,28 @@
 ---
-title: "Обзор Analytics Studio"
-description: "Откройте Analytics Studio из App Launcher и найдите в одном месте приложения, дашборды, линзы, датасеты, подписки и список отслеживания."
+title: Обзор Analytics Studio
+description: Откройте Analytics Studio из App Launcher и найдите в одном месте приложения, дашборды, линзы, датасеты, подписки и список отслеживания.
 lang: ru
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Обзор Analytics Studio"
+nav: Обзор Analytics Studio
 icon: compass
-permalink: /ru/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/ru/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "Откройте Analytics Studio"
-  - at: 1084
-    label: "Личные и общие приложения"
-  - at: 1120
-    label: "Откройте дашборд и линзу"
+- at: 988
+  label: Откройте Analytics Studio
+- at: 1084
+  label: Личные и общие приложения
+- at: 1120
+  label: Откройте дашборд и линзу
 questions:
-  - q: "В чём разница между My Private App и Shared App?"
-    a: "My Private App видите только вы, поэтому держите там черновики. Shared App видят все пользователи аналитики. Для реального проекта создайте отдельное приложение и откройте его нужным людям."
-  - q: "Для чего нужен список отслеживания (watchlist)?"
-    a: "Он следит за выбранными показателями во времени, и вы видите изменения, не открывая каждый дашборд."
+- q: В чём разница между My Private App и Shared App?
+  a: My Private App видите только вы, поэтому держите там черновики. Shared App видят все пользователи аналитики. Для реального проекта создайте отдельное приложение и откройте его нужным людям.
+- q: Для чего нужен список отслеживания (watchlist)?
+  a: Он следит за выбранными показателями во времени, и вы видите изменения, не открывая каждый дашборд.
 ---
 В Analytics Studio дизайнеры проводят больше всего времени. Новая организация для практики открывается на странице Setup, поэтому перейдите в App Launcher и выберите Analytics Studio.
 

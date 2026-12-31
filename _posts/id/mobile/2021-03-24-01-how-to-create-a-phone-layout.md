@@ -9,10 +9,10 @@ nav: Layout ponsel
 icon: smartphone
 permalink: "/id/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: Mengapa layout dikerjakan terakhir
 - at: 41
   label: Tampilan ponsel tanpa layout khusus

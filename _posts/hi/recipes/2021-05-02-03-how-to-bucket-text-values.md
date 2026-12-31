@@ -9,10 +9,10 @@ slug: how-to-bucket-text-values
 icon: tags
 permalink: "/hi/recipes/how-to-bucket-text-values/"
 video: RwAjt3m4uBU
-start: 342
-end: 616
+start: 341.7
+end: 622.7
 moments:
-- at: 342
+- at: 341
   label: नोड जोड़ें या branch शुरू करें
 - at: 391
   label: टेक्स्ट कॉलम के transformation

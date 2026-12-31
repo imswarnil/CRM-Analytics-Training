@@ -9,10 +9,10 @@ nav: बाइंडिंग पढ़ें
 icon: scan-eye
 permalink: "/hi/bindings/how-to-read-the-syntax/"
 video: vVw8j_tw7KQ
-start: 990
-end: 1258
+start: 989.7
+end: 1258.2
 moments:
-- at: 990
+- at: 989
   label: वैल्यू और उसका फ़ॉर्मेट ट्रेस करें
 - at: 1039
   label: दो curly brackets बाइंडिंग बताते हैं

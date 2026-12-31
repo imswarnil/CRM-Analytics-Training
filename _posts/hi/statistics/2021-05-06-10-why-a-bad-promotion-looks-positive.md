@@ -9,10 +9,10 @@ slug: why-a-bad-promotion-looks-positive
 icon: diff
 permalink: "/hi/statistics/why-a-bad-promotion-looks-positive/"
 video: o2_2j4X1KQI
-start: 156
-end: 280
+start: 157.1
+end: 278.8
 moments:
-- at: 156
+- at: 157
   label: Mail-in rebate +40 दिखाते हैं
 - at: 166
   label: साल का 57%, November का 9%

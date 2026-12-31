@@ -1,31 +1,31 @@
 ---
-title: "Analytics Integration User क्या करता है"
-description: "CRM Analytics, Integration User बनकर Salesforce डेटा पढ़ता है। उसे कस्टम ऑब्जेक्ट और फ़ील्ड का रीड एक्सेस दें और उसे कभी डिलीट न करें।"
+title: Analytics Integration User क्या करता है
+description: CRM Analytics, Integration User बनकर Salesforce डेटा पढ़ता है। उसे कस्टम ऑब्जेक्ट और फ़ील्ड का रीड एक्सेस दें और उसे कभी डिलीट न करें।
 lang: hi
 section: setup
 number: 3
 slug: what-the-integration-user-does
-nav: "Integration User"
+nav: Integration User
 icon: plug
-permalink: /hi/setup/what-the-integration-user-does/
-video: "0UrasqsdHXU"
-start: 124
-end: 233
+permalink: "/hi/setup/what-the-integration-user-does/"
+video: 0UrasqsdHXU
+start: 123.7
+end: 233.6
 moments:
-  - at: 124
-    label: "आपका Salesforce डेटा कौन पढ़ता है"
-  - at: 160
-    label: "कस्टम फ़ील्ड का एक्सेस दें"
-  - at: 190
-    label: "इसकी भाषा से डेटा वैल्यू की भाषा तय होती है"
+- at: 123
+  label: आपका Salesforce डेटा कौन पढ़ता है
+- at: 160
+  label: कस्टम फ़ील्ड का एक्सेस दें
+- at: 190
+  label: इसकी भाषा से डेटा वैल्यू की भाषा तय होती है
 questions:
-  - q: "डेटा सिंक फ़ेल हो गया क्योंकि वह एक फ़ील्ड नहीं पढ़ सका। वजह क्या हो सकती है?"
-    a: "Integration User के पास उस फ़ील्ड का रीड एक्सेस नहीं है। उसे फ़ील्ड-लेवल एक्सेस दें और डेटा सिंक दोबारा चलाएँ।"
-  - q: "Integration User बहुत से रिकॉर्ड पढ़ सकता है। डेटा को प्राइवेट कैसे रखेंगे?"
-    a: "उसका एक्सेस सिर्फ़ यह तय करता है कि अंदर क्या आएगा। किसे क्या दिखे, इसे सीमित करने के लिए ऐप शेयरिंग और डेटासेट पर रो-लेवल सिक्योरिटी इस्तेमाल करें।"
+- q: डेटा सिंक फ़ेल हो गया क्योंकि वह एक फ़ील्ड नहीं पढ़ सका। वजह क्या हो सकती है?
+  a: Integration User के पास उस फ़ील्ड का रीड एक्सेस नहीं है। उसे फ़ील्ड-लेवल एक्सेस दें और डेटा सिंक दोबारा चलाएँ।
+- q: Integration User बहुत से रिकॉर्ड पढ़ सकता है। डेटा को प्राइवेट कैसे रखेंगे?
+  a: उसका एक्सेस सिर्फ़ यह तय करता है कि अंदर क्या आएगा। किसे क्या दिखे, इसे सीमित करने के लिए ऐप शेयरिंग और डेटासेट पर रो-लेवल सिक्योरिटी इस्तेमाल करें।
 links:
-  - title: "Trailhead: CRM Analytics में डेटा सिक्योरिटी"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: CRM Analytics में डेटा सिक्योरिटी'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 जब CRM Analytics, Salesforce से डेटा कॉपी करता है, तो उसे पढ़ने के लिए एक यूज़र चाहिए। वही है Analytics Integration User। Salesforce इसे अपने आप बनाता है। इसे डिलीट न करें, वरना डेटा लोड होना बंद हो जाएगा।
 

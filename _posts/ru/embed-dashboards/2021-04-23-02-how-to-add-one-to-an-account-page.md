@@ -9,10 +9,10 @@ nav: Добавить на страницу
 icon: app-window
 permalink: "/ru/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 'Две части: разместить и отфильтровать'
 - at: 168
   label: Откройте клиента

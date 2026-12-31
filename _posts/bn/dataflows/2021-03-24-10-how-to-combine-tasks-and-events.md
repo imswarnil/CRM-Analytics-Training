@@ -9,10 +9,10 @@ nav: Task ও Event append
 icon: list-plus
 permalink: "/bn/dataflows/how-to-combine-tasks-and-events/"
 video: RMf50gmKnng
-start: 426
-end: 579
+start: 427.1
+end: 578.9
 moments:
-- at: 430
+- at: 427
   label: অ্যাক্টিভিটিতে দুই অবজেক্ট কেন লাগে
 - at: 457
   label: সেলস অ্যাপকে উদাহরণ নিন

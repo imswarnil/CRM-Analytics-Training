@@ -9,10 +9,10 @@ slug: how-to-format-a-chart
 icon: paintbrush
 permalink: "/es/dashboards/how-to-format-a-chart/"
 video: pBkGxhKw5p4
-start: 1007
-end: 1148
+start: 1006.3
+end: 1150.2
 moments:
-- at: 1007
+- at: 1006
   label: Ponle un título al gráfico
 - at: 1025
   label: Quita el título del eje y la leyenda

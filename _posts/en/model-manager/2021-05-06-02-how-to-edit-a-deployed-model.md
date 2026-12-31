@@ -1,47 +1,47 @@
 ---
-title: "Edit a deployed model and find its prediction ID"
-nav: "Edit model settings"
-description: "Fix missing columns, disable a model, open the story behind it and copy the prediction ID, all in Model Manager and without deploying again."
+title: Edit a deployed model and find its prediction ID
+nav: Edit model settings
+description: Fix missing columns, disable a model, open the story behind it and copy the prediction ID, all in Model Manager and without deploying again.
 lang: en
 section: model-manager
 number: 2
 slug: how-to-edit-a-deployed-model
 icon: settings-2
-permalink: /en/model-manager/how-to-edit-a-deployed-model/
-video: "CMAFDfxLQLc"
-start: 130
-end: 298
+permalink: "/en/model-manager/how-to-edit-a-deployed-model/"
+video: CMAFDfxLQLc
+start: 129.9
+end: 298.6
 moments:
-  - at: 142
-    label: "Read the list of predictions"
-  - at: 170
-    label: "Fix missing columns in the field map"
-  - at: 200
-    label: "Disable a model or open its story"
-  - at: 256
-    label: "Copy the prediction ID"
-  - at: 271
-    label: "Score records and daily limits"
+- at: 129
+  label: Read the list of predictions
+- at: 170
+  label: Fix missing columns in the field map
+- at: 200
+  label: Disable a model or open its story
+- at: 256
+  label: Copy the prediction ID
+- at: 271
+  label: Score records and daily limits
 questions:
-  - q: "Where do you find the ID you need to call a prediction from Apex or REST?"
-    a: "Open the prediction's settings in Model Manager. The prediction definition ID is shown there, and it starts with 1OR."
-  - q: "A prediction shows a missing columns warning. What do you check first?"
-    a: "The field map. A model column may not be mapped, or the mapped Salesforce field may be empty or renamed. Correct the mapping in the settings instead of deploying again."
-  - q: "What is a terminal state?"
-    a: "The condition that says a record is finished, such as Closed equals true on an opportunity. Only finished records have a real result to compare with the prediction."
+- q: Where do you find the ID you need to call a prediction from Apex or REST?
+  a: Open the prediction's settings in Model Manager. The prediction definition ID is shown there, and it starts with 1OR.
+- q: A prediction shows a missing columns warning. What do you check first?
+  a: The field map. A model column may not be mapped, or the mapped Salesforce field may be empty or renamed. Correct the mapping in the settings instead of deploying again.
+- q: What is a terminal state?
+  a: The condition that says a record is finished, such as Closed equals true on an opportunity. Only finished records have a real result to compare with the prediction.
 snippets:
-  - title: "Ask for a prediction by REST (POST .../smartdatadiscovery/predict)"
-    lang: json
-    code: |
-      {
-        "predictionDefinition": "yourPredictionDefinitionId",
-        "type": "RawData",
-        "columnNames": ["Amount", "Region", "Lead_Source"],
-        "rows": [["25000", "Germany", "Web"]]
-      }
+- title: Ask for a prediction by REST (POST .../smartdatadiscovery/predict)
+  lang: json
+  code: |
+    {
+      "predictionDefinition": "yourPredictionDefinitionId",
+      "type": "RawData",
+      "columnNames": ["Amount", "Region", "Lead_Source"],
+      "rows": [["25000", "Germany", "Web"]]
+    }
 links:
-  - title: "Trailhead: Get Predictions with REST Requests"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-prediction-service/get-predictions-with-rest-requests
+- title: 'Trailhead: Get Predictions with REST Requests'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-prediction-service/get-predictions-with-rest-requests
 ---
 Click a prediction to see its models. If you have several, the number shows the order in which they are tried.
 

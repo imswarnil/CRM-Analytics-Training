@@ -9,10 +9,10 @@ slug: precision-and-recall-explained
 icon: target
 permalink: "/es/advanced-models/precision-and-recall-explained/"
 video: 1vYfxiqKStU
-start: 123
-end: 301
+start: 122.6
+end: 303.3
 moments:
-- at: 129
+- at: 122
   label: Tres métricas en las que fijarse
 - at: 156
   label: Un umbral convierte la puntuación en sí o no

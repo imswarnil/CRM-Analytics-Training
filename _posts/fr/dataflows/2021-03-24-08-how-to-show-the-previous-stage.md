@@ -9,10 +9,10 @@ nav: Étape précédente, écart
 icon: trending-up
 permalink: "/fr/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: Étape précédente par un champ source
 - at: 1587
   label: Hausse, baisse ou égal en SAQL

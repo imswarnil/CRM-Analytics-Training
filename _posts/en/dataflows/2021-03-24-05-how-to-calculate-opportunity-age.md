@@ -1,46 +1,46 @@
 ---
-title: "Calculate opportunity age in a dataflow"
-description: "Calculate how many days a deal has been open with daysBetween, add the date of the last run, then connect the new node and run the dataflow without errors."
+title: Calculate opportunity age in a dataflow
+description: Calculate how many days a deal has been open with daysBetween, add the date of the last run, then connect the new node and run the dataflow without errors.
 lang: en
 section: dataflows
 number: 5
 slug: how-to-calculate-opportunity-age
-nav: "Opportunity age in days"
+nav: Opportunity age in days
 icon: calendar-clock
-permalink: /en/dataflows/how-to-calculate-opportunity-age/
-video: "fiVVRLc58Yw"
-start: 892
-end: 1110
+permalink: "/en/dataflows/how-to-calculate-opportunity-age/"
+video: fiVVRLc58Yw
+start: 894.1
+end: 1112.4
 moments:
-  - at: 892
-    label: "Create a numeric age field"
-  - at: 918
-    label: "How daysBetween reads dates"
-  - at: 976
-    label: "Precision, scale and default value"
-  - at: 1010
-    label: "Add the date of the run"
-  - at: 1058
-    label: "Connect the new node and run"
+- at: 894
+  label: Create a numeric age field
+- at: 918
+  label: How daysBetween reads dates
+- at: 976
+  label: Precision, scale and default value
+- at: 1010
+  label: Add the date of the run
+- at: 1058
+  label: Connect the new node and run
 questions:
-  - q: "How do you calculate the age of an open opportunity in SAQL?"
-    a: "Use daysBetween with the created date and now(). Convert the created date first, for example toDate(CreatedDate_sec_epoch)."
-  - q: "What are precision and scale on a numeric field?"
-    a: "Precision is the total number of digits the field can hold. Scale is how many of them come after the decimal point."
-  - q: "A dataflow fails on a new date field. What do you check first?"
-    a: "The date format. It must match the way the value is written, including the time part if there is one."
+- q: How do you calculate the age of an open opportunity in SAQL?
+  a: Use daysBetween with the created date and now(). Convert the created date first, for example toDate(CreatedDate_sec_epoch).
+- q: What are precision and scale on a numeric field?
+  a: Precision is the total number of digits the field can hold. Scale is how many of them come after the decimal point.
+- q: A dataflow fails on a new date field. What do you check first?
+  a: The date format. It must match the way the value is written, including the time part if there is one.
 snippets:
-  - title: "Days open, for open and closed deals"
-    lang: saql
-    code: |
-      case
-        when 'StageName' == "Closed Won" || 'StageName' == "Closed Lost"
-          then daysBetween(toDate(CreatedDate_sec_epoch), toDate(CloseDate_sec_epoch))
-        else daysBetween(toDate(CreatedDate_sec_epoch), now())
-      end
+- title: Days open, for open and closed deals
+  lang: saql
+  code: |
+    case
+      when 'StageName' == "Closed Won" || 'StageName' == "Closed Lost"
+        then daysBetween(toDate(CreatedDate_sec_epoch), toDate(CloseDate_sec_epoch))
+      else daysBetween(toDate(CreatedDate_sec_epoch), now())
+    end
 links:
-  - title: "Salesforce Ben: dataflow transformations overview"
-    url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
+- title: 'Salesforce Ben: dataflow transformations overview'
+  url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
 ---
 For a closed deal, count from the created date to the close date. For an open one, count from the created date to today.
 

@@ -1,40 +1,42 @@
 ---
-title: "Usuario de seguridad de Analytics: qué hace"
-description: "Hace posible la vista previa de recetas y lee campos de usuario para los predicados de seguridad, que deciden qué filas ve cada persona. Nunca lo elimines."
+title: 'Usuario de seguridad de Analytics: qué hace'
+description: Hace posible la vista previa de recetas y lee campos de usuario para los predicados de seguridad, que deciden qué filas ve cada persona. Nunca lo elimines.
 lang: es
 section: setup
 number: 4
 slug: what-the-security-user-does
-nav: "Usuario de seguridad"
+nav: Usuario de seguridad
 icon: lock
-permalink: /es/setup/what-the-security-user-does/
-video: "0UrasqsdHXU"
-start: 233
-end: 312
+permalink: "/es/setup/what-the-security-user-does/"
+video: 0UrasqsdHXU
+start: 233.4
+end: 315.5
 moments:
-  - at: 233
-    label: "Vista previa de recetas"
-  - at: 265
-    label: "Predicados de seguridad a nivel de fila"
-  - at: 294
-    label: "Acceso a campos de usuario personalizados"
+- at: 233
+  label: Vista previa de recetas
+- at: 265
+  label: Predicados de seguridad a nivel de fila
+- at: 294
+  label: Acceso a campos de usuario personalizados
 questions:
-  - q: "¿Qué es un predicado de seguridad?"
-    a: "Un filtro en un dataset que decide qué filas ve cada usuario. Por ejemplo, 'OwnerId' == \"$User.Id\" muestra a cada persona solo los registros que le pertenecen."
-  - q: "¿Cuál es la diferencia entre el usuario de integración y el usuario de seguridad?"
-    a: "El usuario de integración lee los datos de Salesforce y los lleva a CRM Analytics. El usuario de seguridad lee campos del objeto User para los predicados de seguridad."
+- q: "¿Qué es un predicado de seguridad?"
+  a: Un filtro en un dataset que decide qué filas ve cada usuario. Por ejemplo, 'OwnerId' == "$User.Id" muestra a cada persona solo los registros que le pertenecen.
+- q: "¿Cuál es la diferencia entre el usuario de integración y el usuario de seguridad?"
+  a: El usuario de integración lee los datos de Salesforce y los lleva a CRM Analytics. El usuario de seguridad lee campos del objeto User para los predicados de seguridad.
 snippets:
-  - title: "Predicado de seguridad: mostrar solo mis registros"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id"
-  - title: "Predicado de seguridad: mis registros o los de mi región"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id" || 'Region' == "$User.Region__c"
+- title: 'Predicado de seguridad: mostrar solo mis registros'
+  lang: text
+  code: '''OwnerId'' == "$User.Id"
+
+    '
+- title: 'Predicado de seguridad: mis registros o los de mi región'
+  lang: text
+  code: '''OwnerId'' == "$User.Id" || ''Region'' == "$User.Region__c"
+
+    '
 links:
-  - title: "Trailhead: seguridad de datos en CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: seguridad de datos en CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 El usuario de seguridad de Analytics (Analytics Security User) es el segundo usuario especial que crea Salesforce. El video le atribuye dos tareas.
 

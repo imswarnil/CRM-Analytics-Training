@@ -9,10 +9,10 @@ slug: what-a-geojson-map-can-show
 icon: map
 permalink: "/zh/custom-maps/what-a-geojson-map-can-show/"
 video: vE_KkxSHG7I
-start: 14
-end: 135
+start: 13.1
+end: 135.6
 moments:
-- at: 14
+- at: 13
   label: 一座城市和它的建筑
 - at: 39
   label: 可点击的体育场分区

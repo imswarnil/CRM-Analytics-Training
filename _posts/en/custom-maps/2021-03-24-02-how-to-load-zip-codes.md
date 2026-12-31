@@ -1,30 +1,32 @@
 ---
-title: "Load zip codes as a dimension for a map"
-nav: "Zip codes as dimension"
-description: "Upload a CSV for a custom map and change the zip code from measure to dimension. Without that change you cannot group the map by zip code."
+title: Load zip codes as a dimension for a map
+nav: Zip codes as dimension
+description: Upload a CSV for a custom map and change the zip code from measure to dimension. Without that change you cannot group the map by zip code.
 lang: en
 section: custom-maps
 number: 2
 slug: how-to-load-zip-codes
 icon: hash
-permalink: /en/custom-maps/how-to-load-zip-codes/
-video: "vE_KkxSHG7I"
-start: 135
-end: 265
+permalink: "/en/custom-maps/how-to-load-zip-codes/"
+video: vE_KkxSHG7I
+start: 135.4
+end: 262.4
 moments:
-  - at: 152
-    label: "Create a dataset from a CSV file"
-  - at: 207
-    label: "Zip code arrives as a measure"
-  - at: 219
-    label: "Change it to a dimension"
-  - at: 244
-    label: "Follow the upload in the monitor"
+- at: 135
+  label: The files you need
+- at: 152
+  label: Create a dataset from a CSV file
+- at: 207
+  label: Zip code arrives as a measure
+- at: 219
+  label: Change it to a dimension
+- at: 244
+  label: Follow the upload in the monitor
 questions:
-  - q: "Why should a zip code be a dimension and not a measure?"
-    a: "You group by a zip code and never add zip codes together. As text it also keeps a zero at the start, which a number would lose."
-  - q: "After a CSV upload, a field you want to group by is missing from the group list. Why?"
-    a: "It was probably read as a measure because it holds only digits. Change its field type to dimension during the upload and load the file again."
+- q: Why should a zip code be a dimension and not a measure?
+  a: You group by a zip code and never add zip codes together. As text it also keeps a zero at the start, which a number would lose.
+- q: After a CSV upload, a field you want to group by is missing from the group list. Why?
+  a: It was probably read as a measure because it holds only digits. Change its field type to dimension during the upload and load the file again.
 ---
 A map needs two things: the shapes and the data. This part prepares the data.
 

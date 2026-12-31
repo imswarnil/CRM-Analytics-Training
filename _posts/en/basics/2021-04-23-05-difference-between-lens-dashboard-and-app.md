@@ -1,28 +1,28 @@
 ---
-title: "Lens, dashboard and app: the difference"
-description: "A lens is a quick look at one dataset, a dashboard combines many views, and an app is the folder that controls who can open them."
+title: 'Lens, dashboard and app: the difference'
+description: A lens is a quick look at one dataset, a dashboard combines many views, and an app is the folder that controls who can open them.
 lang: en
 section: basics
 number: 5
 slug: difference-between-lens-dashboard-and-app
-nav: "Lens, dashboard, app"
+nav: Lens, dashboard, app
 icon: layers
-permalink: /en/basics/difference-between-lens-dashboard-and-app/
-video: "aPwndqsmaGk"
-start: 791
-end: 861
+permalink: "/en/basics/difference-between-lens-dashboard-and-app/"
+video: aPwndqsmaGk
+start: 793.0
+end: 861.0
 moments:
-  - at: 791
-    label: "Explore with a lens"
-  - at: 807
-    label: "Combine views in a dashboard"
-  - at: 824
-    label: "Control access with an app"
+- at: 793
+  label: Explore with a lens
+- at: 817
+  label: Combine views in a dashboard
+- at: 833
+  label: Control access with an app
 questions:
-  - q: "What is the difference between a lens and a dashboard?"
-    a: "A lens explores one dataset as a single chart or table. A dashboard combines many charts, numbers and filters for a group of users."
-  - q: "How do you control who can open a dashboard?"
-    a: "Share the app that holds it, with Viewer, Editor or Manager access. Row-level security on the dataset then decides which rows each person sees."
+- q: What is the difference between a lens and a dashboard?
+  a: A lens explores one dataset as a single chart or table. A dashboard combines many charts, numbers and filters for a group of users.
+- q: How do you control who can open a dashboard?
+  a: Share the app that holds it, with Viewer, Editor or Manager access. Row-level security on the dataset then decides which rows each person sees.
 ---
 Three words from the design layer come up every day.
 

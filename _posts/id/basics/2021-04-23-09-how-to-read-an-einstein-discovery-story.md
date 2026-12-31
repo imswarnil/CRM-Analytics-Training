@@ -1,31 +1,33 @@
 ---
-title: "Cara membaca story Einstein Discovery"
-description: "Buka story yang sudah jadi, lihat faktor terpenting, coba prediksi what-if, dan periksa kualitas model dengan R², MAE, dan RMSE."
+title: Cara membaca story Einstein Discovery
+description: Buka story yang sudah jadi, lihat faktor terpenting, coba prediksi what-if, dan periksa kualitas model dengan R², MAE, dan RMSE.
 lang: id
 section: basics
 number: 9
 slug: how-to-read-an-einstein-discovery-story
-nav: "Membaca sebuah story"
+nav: Membaca sebuah story
 icon: book-open
-permalink: /id/basics/how-to-read-an-einstein-discovery-story/
-video: "aPwndqsmaGk"
-start: 1362
-end: 1504
+permalink: "/id/basics/how-to-read-an-einstein-discovery-story/"
+video: aPwndqsmaGk
+start: 1362.6
+end: 1510.7
 moments:
-  - at: 1396
-    label: "Temukan faktor terkuat"
-  - at: 1442
-    label: "Coba prediksi what-if"
-  - at: 1457
-    label: "Periksa kualitas model"
+- at: 1362
+  label: Buka sebuah story
+- at: 1406
+  label: Temukan faktor terkuat
+- at: 1442
+  label: Coba prediksi what-if
+- at: 1457
+  label: Periksa kualitas model
 questions:
-  - q: "Apa arti R² pada sebuah model?"
-    a: "Seberapa besar perubahan suatu angka yang bisa dijelaskan model, dari 0 sampai 1. Makin tinggi makin baik, tetapi nilai yang sangat dekat dengan 1 bisa berarti ada field yang membocorkan jawabannya."
-  - q: "Apa itu data leakage?"
-    a: "Memakai field yang baru diisi setelah hasilnya diketahui, misalnya alasan kalah. Model tampak akurat saat diuji tetapi gagal pada record baru, jadi jangan sertakan field itu."
+- q: Apa arti R² pada sebuah model?
+  a: Seberapa besar perubahan suatu angka yang bisa dijelaskan model, dari 0 sampai 1. Makin tinggi makin baik, tetapi nilai yang sangat dekat dengan 1 bisa berarti ada field yang membocorkan jawabannya.
+- q: Apa itu data leakage?
+  a: Memakai field yang baru diisi setelah hasilnya diketahui, misalnya alasan kalah. Model tampak akurat saat diuji tetapi gagal pada record baru, jadi jangan sertakan field itu.
 links:
-  - title: "Trailhead: membuat model"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
+- title: 'Trailhead: membuat model'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
 ---
 Story dibangun dari satu dataset dan satu tujuan. Di contoh ini, tujuannya memaksimalkan jumlah yang terjual per hari.
 

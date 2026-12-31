@@ -9,10 +9,10 @@ slug: how-to-find-the-best-promotion
 icon: trending-up
 permalink: "/hi/statistics/how-to-find-the-best-promotion/"
 video: o2_2j4X1KQI
-start: 796
-end: 1018
+start: 795.5
+end: 1019.4
 moments:
-- at: 796
+- at: 795
   label: एक scenario डालें
 - at: 825
   label: प्रेडिक्शन और उसकी वजहें

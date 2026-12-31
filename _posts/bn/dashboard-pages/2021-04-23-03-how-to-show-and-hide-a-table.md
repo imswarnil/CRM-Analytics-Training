@@ -9,10 +9,10 @@ slug: how-to-show-and-hide-a-table
 icon: eye
 permalink: "/bn/dashboard-pages/how-to-show-and-hide-a-table/"
 video: eBN3EyA-wN8
-start: 218
-end: 335
+start: 224.1
+end: 336.6
 moments:
-- at: 218
+- at: 224
   label: দ্বিতীয় বোতামের জায়গা করুন
 - at: 245
   label: Details থেকে Summary-তে ফেরার লিংক
@@ -25,31 +25,17 @@ questions:
   a: ওই উইজেট ছাড়া হুবহু একই দুটি পেজ বানান এবং লেআউটের পেজে নিয়ে যায় এমন লিংক উইজেট দিয়ে জুড়ুন।
 - q: ড্যাশবোর্ডের একটি ছবিতে ক্লিক করলে অন্য পেজ খুলবে, কীভাবে করবেন?
   a: ছবিটি একটি কন্টেইনারের ব্যাকগ্রাউন্ড করুন এবং তার ওপর একটি স্বচ্ছ লিংক উইজেট রাখুন। ইউজার লিংকে ক্লিক করেন, কিন্তু দেখেন ছবি।
-snippets:
-- title: অন্য পেজ খোলে এমন লিংক উইজেট (ড্যাশবোর্ড JSON)
-  lang: json
-  code: |
-    "link_1": {
-      "type": "link",
-      "parameters": {
-        "destinationType": "page",
-        "destinationLink": { "name": "details" },
-        "includeState": false,
-        "text": "Show Details",
-        "textAlignment": "center",
-        "textColor": "#44A2F5",
-        "fontSize": 12
-      }
-    }
 links:
 - title: 'Salesforce Developers: ড্যাশবোর্ড JSON-এর উদাহরণ'
   url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-json/guide/bi-dbjson-wave-designer.html
 ---
 দুটি পেজই এখন আছে। বাকি শুধু তাদের মধ্যে যাওয়ার পথ।
 
-1. **Summary**-তে লিংক উইজেট বেছে নিন, গন্তব্য হিসেবে **Page in Layout** বেছে **Details** নিন।
-2. **Details** খুলুন। টেবিল রাখুন এবং বোতামের জায়গা করতে উইজেটগুলো নিচে সরান।
-3. "Hide Details" লেখা একটি লিংক উইজেট যোগ করে **Summary**-তে পাঠান।
+**Summary**-র "Show Details" বোতাম আগে থেকেই **Details**-এ যায়। এবার ফেরার পথ বানান।
+
+1. **Details** খুলুন। টেবিল রাখুন এবং বোতামের জায়গা করতে উইজেটগুলো নিচে সরান।
+2. "Hide Details" লেখা একটি লিংক উইজেট যোগ করুন।
+3. গন্তব্য হিসেবে **Page in Layout** বেছে **Summary** নিন।
 4. ড্যাশবোর্ড প্রিভিউ করে দুটি বোতামই চাপুন।
 
 দুটি বোতাম হুবহু একই জায়গায় রাখুন। তাহলে চোখে মনে হয় একটি বোতামের লেখা বদলাচ্ছে, আর টেবিল খুলছে ও বন্ধ হচ্ছে।

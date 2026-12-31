@@ -9,10 +9,10 @@ slug: how-to-use-live-snowflake-data
 icon: snowflake
 permalink: "/hi/data-sync/how-to-use-live-snowflake-data/"
 video: Dll-NX8n5ys
-start: 385
-end: 535
+start: 388.6
+end: 548.2
 moments:
-- at: 389
+- at: 388
   label: MuleSoft से कनेक्ट करें
 - at: 402
   label: टेबल कॉपी करें या लाइव क्वेरी करें

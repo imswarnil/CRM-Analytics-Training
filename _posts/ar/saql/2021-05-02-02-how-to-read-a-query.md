@@ -9,11 +9,11 @@ nav: اقرأ استعلامًا
 icon: list-ordered
 permalink: "/ar/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: متى تكون SAQL منطقية
+  label: ما فائدة SAQL
 - at: 181
   label: 'load: اختر مجموعة البيانات'
 - at: 211

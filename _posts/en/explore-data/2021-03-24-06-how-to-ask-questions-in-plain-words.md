@@ -1,33 +1,33 @@
 ---
-title: "Ask questions in plain words"
-nav: "Ask in plain words"
-description: "Type a question such as \"amount by industry\" and get a chart. Learn which setting to turn on and how to word a question so it works."
+title: Ask questions in plain words
+nav: Ask in plain words
+description: Type a question such as "amount by industry" and get a chart. Learn which setting to turn on and how to word a question so it works.
 lang: en
 section: explore-data
 number: 6
 slug: how-to-ask-questions-in-plain-words
 icon: message-circle-question-mark
-permalink: /en/explore-data/how-to-ask-questions-in-plain-words/
-video: "G3NLtd5A1VM"
-start: 888
-end: 996
+permalink: "/en/explore-data/how-to-ask-questions-in-plain-words/"
+video: G3NLtd5A1VM
+start: 890.5
+end: 996.2
 moments:
-  - at: 888
-    label: "Why typed questions matter"
-  - at: 919
-    label: "The setting behind it"
-  - at: 945
-    label: "Put the measure first"
-  - at: 970
-    label: "Colors carry over"
+- at: 890
+  label: Why typed questions matter
+- at: 919
+  label: The setting behind it
+- at: 945
+  label: Put the measure first
+- at: 970
+  label: Colors carry over
 questions:
-  - q: "The box for typed questions is missing in a lens. What do you check?"
-    a: "Check that Enable Conversational Exploration is turned on under Analytics settings in Setup."
-  - q: "How do you prepare a dataset so that typed questions work well?"
-    a: "Give fields the names people use in conversation, such as Account Name or Industry, and hide fields nobody needs. The suggestions are then easier to understand."
+- q: The box for typed questions is missing in a lens. What do you check?
+  a: Check that Enable Conversational Exploration is turned on under Analytics settings in Setup.
+- q: How do you prepare a dataset so that typed questions work well?
+  a: Give fields the names people use in conversation, such as Account Name or Industry, and hide fields nobody needs. The suggestions are then easier to understand.
 links:
-  - title: "Trailhead: Create a dashboard with a conversational query"
-    url: https://trailhead.salesforce.com/content/learn/projects/quick-start-einstein-analytics/create-a-dashboard-and-query
+- title: 'Trailhead: Create a dashboard with a conversational query'
+  url: https://trailhead.salesforce.com/content/learn/projects/quick-start-einstein-analytics/create-a-dashboard-and-query
 ---
 You can type a question and let the lens build the chart. Salesforce calls this conversational exploration. It helps people who do not know which button groups the data.
 

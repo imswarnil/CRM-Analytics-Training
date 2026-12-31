@@ -1,28 +1,28 @@
 ---
-title: "Настройки Analytics в Salesforce Setup"
-description: "Найдите настройки Analytics в Salesforce Setup, включайте и отключайте функции и проверяйте бета-функции в песочнице до продуктивной среды."
+title: Настройки Analytics в Salesforce Setup
+description: Найдите настройки Analytics в Salesforce Setup, включайте и отключайте функции и проверяйте бета-функции в песочнице до продуктивной среды.
 lang: ru
 section: setup
 number: 5
 slug: which-settings-to-check-first
-nav: "Настройки Analytics"
+nav: Настройки Analytics
 icon: settings
-permalink: /ru/setup/which-settings-to-check-first/
-video: "0UrasqsdHXU"
-start: 312
-end: 366
+permalink: "/ru/setup/which-settings-to-check-first/"
+video: 0UrasqsdHXU
+start: 315.3
+end: 365.4
 moments:
-  - at: 312
-    label: "Откройте настройки Analytics"
-  - at: 326
-    label: "Включите или отключите функции"
-  - at: 342
-    label: "Проверьте бета-функции в песочнице"
+- at: 315
+  label: Откройте настройки Analytics
+- at: 326
+  label: Включите или отключите функции
+- at: 342
+  label: Проверьте бета-функции в песочнице
 questions:
-  - q: "Как включить CRM Analytics в организации?"
-    a: "В Setup найдите Analytics, откройте Getting Started и включите CRM Analytics. Затем назначьте пользователям лицензии и наборы разрешений."
-  - q: "Зачем сначала проверять настройки аналитики в песочнице?"
-    a: "Некоторые настройки включают бета-функции или меняют способ загрузки данных. Песочница покажет эффект до того, как от него будут зависеть реальные пользователи и дашборды."
+- q: Как включить CRM Analytics в организации?
+  a: В Setup найдите Analytics, откройте Getting Started и включите CRM Analytics. Затем назначьте пользователям лицензии и наборы разрешений.
+- q: Зачем сначала проверять настройки аналитики в песочнице?
+  a: Некоторые настройки включают бета-функции или меняют способ загрузки данных. Песочница покажет эффект до того, как от него будут зависеть реальные пользователи и дашборды.
 ---
 Последняя часть начальной настройки - страница параметров. В Salesforce Setup найдите Analytics и откройте Settings. Вы увидите список функций с флажками.
 

@@ -9,10 +9,10 @@ nav: فعّل الدرجات واستخدمها
 icon: list-ordered
 permalink: "/ar/prediction-builder/how-to-use-a-prediction-in-a-list-view/"
 video: xnCiaQRCIX8
-start: 653
-end: 758
+start: 653.4
+end: 754.6
 moments:
-- at: 658
+- at: 653
   label: فعّل التنبؤ
 - at: 675
   label: انتظر أولى الدرجات

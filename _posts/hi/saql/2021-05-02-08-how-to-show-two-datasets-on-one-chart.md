@@ -9,8 +9,8 @@ nav: दो डेटासेट, एक चार्ट
 icon: blend
 permalink: "/hi/saql/how-to-show-two-datasets-on-one-chart/"
 video: jBpda8PQX58
-start: 1430
-end: 1727
+start: 1430.4
+end: 1732.0
 moments:
 - at: 1430
   label: एक क्वेरी को दो डेटासेट क्यों चाहिए

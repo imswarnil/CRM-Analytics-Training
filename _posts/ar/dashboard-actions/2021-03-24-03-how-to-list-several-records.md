@@ -9,10 +9,10 @@ nav: الاختيار من سجلات عديدة
 icon: list
 permalink: "/ar/dashboard-actions/how-to-list-several-records/"
 video: vr5qqwdUbac
-start: 283
-end: 455
+start: 282.7
+end: 476.9
 moments:
-- at: 283
+- at: 282
   label: من الحساب إلى فرصه
 - at: 312
   label: قاعدة المعرّف نفسها، وحقول عرض أكثر

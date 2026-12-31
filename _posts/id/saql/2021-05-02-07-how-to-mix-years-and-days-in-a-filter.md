@@ -9,8 +9,8 @@ nav: Campur satuan tanggal
 icon: calendar-cog
 permalink: "/id/saql/how-to-mix-years-and-days-in-a-filter/"
 video: jBpda8PQX58
-start: 1270
-end: 1430
+start: 1270.0
+end: 1430.6
 moments:
 - at: 1270
   label: Apa yang ditawarkan filter tanggal

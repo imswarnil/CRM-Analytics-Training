@@ -9,10 +9,10 @@ nav: डेट फ़िल्टर कनेक्ट करें
 icon: calendar-range
 permalink: "/hi/connect-datasets/how-to-share-one-date-filter/"
 video: ohWr_sTvH3c
-start: 364
-end: 512
+start: 365.1
+end: 522.0
 moments:
-- at: 364
+- at: 365
   label: तय करें कि कौन सा डेटासेट मुख्य है
 - at: 392
   label: close date विजेट जोड़ें

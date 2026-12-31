@@ -1,39 +1,39 @@
 ---
-title: "Filter an embedded dashboard by record"
-description: "Use Add Dashboard Filter to pass the current account to each dataset, so an embedded dashboard shows only that account. Repeat it for every dataset."
+title: Filter an embedded dashboard by record
+description: Use Add Dashboard Filter to pass the current account to each dataset, so an embedded dashboard shows only that account. Repeat it for every dataset.
 lang: en
 section: embed-dashboards
 number: 3
 slug: how-to-filter-by-record
-nav: "Filter by record"
+nav: Filter by record
 icon: funnel
-permalink: /en/embed-dashboards/how-to-filter-by-record/
-video: "keuwXKOcp1g"
-start: 261
-end: 436
+permalink: "/en/embed-dashboards/how-to-filter-by-record/"
+video: keuwXKOcp1g
+start: 261.2
+end: 436.2
 moments:
-  - at: 261
-    label: "Show only this account"
-  - at: 276
-    label: "Add a dashboard filter"
-  - at: 325
-    label: "Repeat for each dataset"
-  - at: 352
-    label: "Choose the operator"
-  - at: 370
-    label: "When to use a filter string"
-  - at: 409
-    label: "Height, title and other settings"
+- at: 261
+  label: Show only this account
+- at: 276
+  label: Add a dashboard filter
+- at: 325
+  label: Repeat for each dataset
+- at: 352
+  label: Choose the operator
+- at: 370
+  label: When to use a filter string
+- at: 409
+  label: Height, title and other settings
 questions:
-  - q: "An embedded dashboard has three charts, but one still shows all accounts. Why?"
-    a: "That chart uses another dataset with no filter. Add a dashboard filter for every dataset on the dashboard."
-  - q: "Should you filter an embedded dashboard by account name or account ID?"
-    a: "By ID. Two accounts can share a name, and a name can change after the last data load. The ID is unique and never changes."
-  - q: "Does the embed filter protect data?"
-    a: "No. It only chooses what to show on that page. Use app sharing and row-level security to control what a user may see."
+- q: An embedded dashboard has three charts, but one still shows all accounts. Why?
+  a: That chart uses another dataset with no filter. Add a dashboard filter for every dataset on the dashboard.
+- q: Should you filter an embedded dashboard by account name or account ID?
+  a: By ID. Two accounts can share a name, and a name can change after the last data load. The ID is unique and never changes.
+- q: Does the embed filter protect data?
+  a: No. It only chooses what to show on that page. Use app sharing and row-level security to control what a user may see.
 links:
-  - title: "Trailhead: Filter an Embedded Dashboard"
-    url: https://trailhead.salesforce.com/content/learn/projects/embed-an-einstein-analytics-dashboard-in-lightning-experience/filter-an-embedded-dashboard
+- title: 'Trailhead: Filter an Embedded Dashboard'
+  url: https://trailhead.salesforce.com/content/learn/projects/embed-an-einstein-analytics-dashboard-in-lightning-experience/filter-an-embedded-dashboard
 ---
 An embedded dashboard has to know which record is open. The filter builder passes that value.
 

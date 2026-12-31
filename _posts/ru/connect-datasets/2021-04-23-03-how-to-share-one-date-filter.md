@@ -9,10 +9,10 @@ nav: Связать фильтр по дате
 icon: calendar-range
 permalink: "/ru/connect-datasets/how-to-share-one-date-filter/"
 video: ohWr_sTvH3c
-start: 364
-end: 512
+start: 365.1
+end: 522.0
 moments:
-- at: 364
+- at: 365
   label: Решите, какой датасет главный
 - at: 392
   label: Добавьте виджет по дате закрытия

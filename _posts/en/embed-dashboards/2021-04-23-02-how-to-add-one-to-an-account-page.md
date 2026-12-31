@@ -1,32 +1,32 @@
 ---
-title: "Embed a dashboard on an account page"
-description: "Edit the account page in Lightning App Builder, drag the CRM Analytics Dashboard component onto it and choose the dashboard to show."
+title: Embed a dashboard on an account page
+description: Edit the account page in Lightning App Builder, drag the CRM Analytics Dashboard component onto it and choose the dashboard to show.
 lang: en
 section: embed-dashboards
 number: 2
 slug: how-to-add-one-to-an-account-page
-nav: "Add to a page"
+nav: Add to a page
 icon: app-window
-permalink: /en/embed-dashboards/how-to-add-one-to-an-account-page/
-video: "keuwXKOcp1g"
-start: 142
-end: 261
+permalink: "/en/embed-dashboards/how-to-add-one-to-an-account-page/"
+video: keuwXKOcp1g
+start: 138.5
+end: 261.4
 moments:
-  - at: 142
-    label: "Two parts: place it and filter it"
-  - at: 168
-    label: "Open an account"
-  - at: 200
-    label: "Edit the page and add the component"
-  - at: 227
-    label: "Choose the right dashboard"
-  - at: 240
-    label: "Design a dashboard for this space"
+- at: 138
+  label: 'Two parts: place it and filter it'
+- at: 168
+  label: Open an account
+- at: 200
+  label: Edit the page and add the component
+- at: 227
+  label: Choose the right dashboard
+- at: 240
+  label: Design a dashboard for this space
 questions:
-  - q: "Which tool do you use to put a dashboard on a record page?"
-    a: "Lightning App Builder. Open a record, choose Edit Page and drag the CRM Analytics Dashboard component to the page. Then save and activate the page if it is new."
-  - q: "Some users see the embedded dashboard and others see an error. Why?"
-    a: "The page is visible to all, but the dashboard needs a CRM Analytics license and access to its app. Hide the component from other users with a visibility rule."
+- q: Which tool do you use to put a dashboard on a record page?
+  a: Lightning App Builder. Open a record, choose Edit Page and drag the CRM Analytics Dashboard component to the page. Then save and activate the page if it is new.
+- q: Some users see the embedded dashboard and others see an error. Why?
+  a: The page is visible to all, but the dashboard needs a CRM Analytics license and access to its app. Hide the component from other users with a visibility rule.
 ---
 You need no code to put a dashboard on a record page.
 

@@ -9,8 +9,8 @@ nav: Dois datasets, 1 gráfico
 icon: blend
 permalink: "/pt/saql/how-to-show-two-datasets-on-one-chart/"
 video: jBpda8PQX58
-start: 1430
-end: 1727
+start: 1430.4
+end: 1732.0
 moments:
 - at: 1430
   label: Por que uma consulta precisa de dois datasets

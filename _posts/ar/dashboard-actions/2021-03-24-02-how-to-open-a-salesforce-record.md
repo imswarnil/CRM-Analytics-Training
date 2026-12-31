@@ -9,10 +9,10 @@ nav: فتح سجل
 icon: external-link
 permalink: "/ar/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: اختر الحقل الذي يضغطه المستخدم
 - at: 183
   label: اختر الكائن المراد فتحه

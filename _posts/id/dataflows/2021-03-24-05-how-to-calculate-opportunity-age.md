@@ -9,10 +9,10 @@ nav: Umur opportunity (hari)
 icon: calendar-clock
 permalink: "/id/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: Buat field umur numerik
 - at: 918
   label: Cara daysBetween membaca tanggal

@@ -9,8 +9,8 @@ slug: how-to-join-two-datasets
 icon: combine
 permalink: "/es/recipes/how-to-join-two-datasets/"
 video: RwAjt3m4uBU
-start: 139
-end: 342
+start: 139.5
+end: 341.9
 moments:
 - at: 139
   label: Dos formas de abrir una receta nueva

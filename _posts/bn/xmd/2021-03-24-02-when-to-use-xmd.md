@@ -9,10 +9,10 @@ slug: when-to-use-xmd
 icon: file-up
 permalink: "/bn/xmd/when-to-use-xmd/"
 video: JVyC97f0FKE
-start: 62
-end: 128
+start: 61.9
+end: 121.9
 moments:
-- at: 62
+- at: 61
   label: যে ফরম্যাট কাজ করে না
 - at: 82
   label: কম্পেয়ার টেবিলের সেটিং জেতে

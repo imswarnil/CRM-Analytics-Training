@@ -1,32 +1,32 @@
 ---
-title: "Lens modes: chart, table and SAQL"
-nav: "Chart, table and SAQL"
-description: "Switch a lens between charts, a values table, a compare table, a pivot table and the SAQL editor, and learn which one fits which question."
+title: 'Lens modes: chart, table and SAQL'
+nav: Chart, table and SAQL
+description: Switch a lens between charts, a values table, a compare table, a pivot table and the SAQL editor, and learn which one fits which question.
 lang: en
 section: explore-data
 number: 3
 slug: chart-table-and-saql-modes
 icon: code-xml
-permalink: /en/explore-data/chart-table-and-saql-modes/
-video: "G3NLtd5A1VM"
-start: 335
-end: 456
+permalink: "/en/explore-data/chart-table-and-saql-modes/"
+video: G3NLtd5A1VM
+start: 335.9
+end: 461.7
 moments:
-  - at: 335
-    label: "Change the chart type"
-  - at: 347
-    label: "Format and history"
-  - at: 361
-    label: "Table modes"
-  - at: 401
-    label: "The SAQL editor"
-  - at: 429
-    label: "Lens or dashboard"
+- at: 335
+  label: Change the chart type
+- at: 349
+  label: Format and history
+- at: 361
+  label: Table modes
+- at: 401
+  label: The SAQL editor
+- at: 429
+  label: Lens or dashboard
 questions:
-  - q: "What table types does a lens offer, and when do you use each?"
-    a: "A values table lists single rows, a compare table calculates across columns with formulas, and a pivot table groups by rows and columns."
-  - q: "What is SAQL?"
-    a: "Salesforce Analytics Query Language, the query language of CRM Analytics. Lenses can show the query behind a chart, and you can edit it for calculations the menus do not offer."
+- q: What table types does a lens offer, and when do you use each?
+  a: A values table lists single rows, a compare table calculates across columns with formulas, and a pivot table groups by rows and columns.
+- q: What is SAQL?
+  a: Salesforce Analytics Query Language, the query language of CRM Analytics. Lenses can show the query behind a chart, and you can edit it for calculations the menus do not offer.
 ---
 The right side of a lens controls how the answer looks.
 

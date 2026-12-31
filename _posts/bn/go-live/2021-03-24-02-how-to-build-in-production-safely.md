@@ -9,10 +9,10 @@ slug: how-to-build-in-production-safely
 icon: archive
 permalink: "/bn/go-live/how-to-build-in-production-safely/"
 video: "-_XMAbPTbW4"
-start: 121
-end: 208
+start: 124.1
+end: 209.6
 moments:
-- at: 127
+- at: 124
   label: প্রোডাকশনে বানানো কি নিরাপদ?
 - at: 141
   label: আলাদা অ্যাপ ব্যবহার করুন

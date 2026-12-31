@@ -1,35 +1,35 @@
 ---
-title: "Add columns to a dataset with a recipe for a new story"
-nav: "Add columns by recipe"
-description: "Join three extra columns to the opportunities dataset with a recipe, run it, and create a second Einstein Discovery story from the result."
+title: Add columns to a dataset with a recipe for a new story
+nav: Add columns by recipe
+description: Join three extra columns to the opportunities dataset with a recipe, run it, and create a second Einstein Discovery story from the result.
 lang: en
 section: advanced-models
 number: 4
 slug: how-to-add-columns-with-a-recipe
 icon: table-properties
-permalink: /en/advanced-models/how-to-add-columns-with-a-recipe/
-video: "OIrIw3kVJ9c"
-start: 503
-end: 623
+permalink: "/en/advanced-models/how-to-add-columns-with-a-recipe/"
+video: OIrIw3kVJ9c
+start: 502.9
+end: 604.7
 moments:
-  - at: 503
-    label: "Why add more columns"
-  - at: 521
-    label: "Start a recipe"
-  - at: 547
-    label: "Join the second dataset"
-  - at: 566
-    label: "Remove the duplicate ID and run"
-  - at: 595
-    label: "Create the second story"
+- at: 502
+  label: Why add more columns
+- at: 521
+  label: Start a recipe
+- at: 547
+  label: Join the second dataset
+- at: 566
+  label: Remove the duplicate ID and run
+- at: 595
+  label: Create the second story
 questions:
-  - q: "Which join would you use to add columns without losing rows?"
-    a: "A Lookup or a Left Join from the main dataset, matched on a unique key. Lookup returns one matching row, so the row count stays the same."
-  - q: "Why should an ID column stay out of a model?"
-    a: "It is different on every row, so there is no pattern to learn from it. It only slows the run and can mislead the model."
+- q: Which join would you use to add columns without losing rows?
+  a: A Lookup or a Left Join from the main dataset, matched on a unique key. Lookup returns one matching row, so the row count stays the same.
+- q: Why should an ID column stay out of a model?
+  a: It is different on every row, so there is no pattern to learn from it. It only slows the run and can mislead the model.
 links:
-  - title: "Trailhead: Create a Model"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
+- title: 'Trailhead: Create a Model'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/create-a-model-edb
 ---
 The first story is fine, but some useful columns live in another dataset: account executive, management consulting share and a code called VCode. A recipe can bring them together.
 

@@ -9,12 +9,12 @@ slug: how-widgets-and-queries-work
 icon: layers
 permalink: "/ru/technical-terms/how-widgets-and-queries-work/"
 video: gIba679YfL0
-start: 319
-end: 434
+start: 323.5
+end: 437.7
 moments:
-- at: 319
+- at: 323
   label: Что стоит за диаграммой
-- at: 334
+- at: 341
   label: Виджет и step
 - at: 374
   label: Путь к датасету и обратно

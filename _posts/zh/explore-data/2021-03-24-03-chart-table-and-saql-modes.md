@@ -9,12 +9,12 @@ slug: chart-table-and-saql-modes
 icon: code-xml
 permalink: "/zh/explore-data/chart-table-and-saql-modes/"
 video: G3NLtd5A1VM
-start: 335
-end: 456
+start: 335.9
+end: 461.7
 moments:
 - at: 335
   label: 更改图表类型
-- at: 347
+- at: 349
   label: 格式和历史记录
 - at: 361
   label: 表格模式

@@ -9,10 +9,10 @@ nav: ألحق المهام والأحداث
 icon: list-plus
 permalink: "/ar/dataflows/how-to-combine-tasks-and-events/"
 video: RMf50gmKnng
-start: 426
-end: 579
+start: 427.1
+end: 578.9
 moments:
-- at: 430
+- at: 427
   label: لماذا تحتاج الأنشطة إلى كائنين
 - at: 457
   label: استخدم تطبيق المبيعات كمثال

@@ -9,10 +9,10 @@ slug: what-a-geojson-map-can-show
 icon: map
 permalink: "/id/custom-maps/what-a-geojson-map-can-show/"
 video: vE_KkxSHG7I
-start: 14
-end: 135
+start: 13.1
+end: 135.6
 moments:
-- at: 14
+- at: 13
   label: Kota dengan gedung-gedungnya
 - at: 39
   label: Bagian stadion yang bisa diklik

@@ -1,31 +1,33 @@
 ---
-title: "Cara mendapatkan org CRM Analytics gratis"
-description: "Daftar org Salesforce Developer Edition gratis dengan CRM Analytics, pilih bahasanya, dan hindari tautan verifikasi rusak yang sering menghambat pemula."
+title: Cara mendapatkan org CRM Analytics gratis
+description: Daftar org Salesforce Developer Edition gratis dengan CRM Analytics, pilih bahasanya, dan hindari tautan verifikasi rusak yang sering menghambat pemula.
 lang: id
 section: basics
 number: 1
 slug: how-to-get-a-free-practice-org
-nav: "Daftar org latihan gratis"
+nav: Daftar org latihan gratis
 icon: key-round
-permalink: /id/basics/how-to-get-a-free-practice-org/
-video: "aPwndqsmaGk"
-start: 19
-end: 306
+permalink: "/id/basics/how-to-get-a-free-practice-org/"
+video: aPwndqsmaGk
+start: 22.7
+end: 301.7
 moments:
-  - at: 101
-    label: "Urutan kursus ini"
-  - at: 147
-    label: "Buka halaman daftar org gratis"
-  - at: 222
-    label: "Buka tautan verifikasi di jendela privat"
+- at: 22
+  label: Apa saja isi seri ini
+- at: 101
+  label: Urutan kursus ini
+- at: 147
+  label: Buka halaman daftar org gratis
+- at: 222
+  label: Buka tautan verifikasi di jendela privat
 questions:
-  - q: "Bagaimana cara berlatih CRM Analytics tanpa lisensi perusahaan?"
-    a: "Daftar org Developer Edition gratis yang sudah menyertakan CRM Analytics. Org ini punya login dan data contoh sendiri, jadi tindakan Anda tidak menyentuh org sungguhan."
-  - q: "Bagaimana urutan Anda membangun proyek CRM Analytics?"
-    a: "Mulai dari data: hubungkan, siapkan di recipe, dan periksa dataset-nya. Lalu jelajahi dengan lens, buat dashboard, dan tambahkan Einstein Discovery terakhir."
+- q: Bagaimana cara berlatih CRM Analytics tanpa lisensi perusahaan?
+  a: Daftar org Developer Edition gratis yang sudah menyertakan CRM Analytics. Org ini punya login dan data contoh sendiri, jadi tindakan Anda tidak menyentuh org sungguhan.
+- q: Bagaimana urutan Anda membangun proyek CRM Analytics?
+  a: 'Mulai dari data: hubungkan, siapkan di recipe, dan periksa dataset-nya. Lalu jelajahi dengan lens, buat dashboard, dan tambahkan Einstein Discovery terakhir.'
 links:
-  - title: "Daftar org CRM Analytics Developer Edition"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Daftar org CRM Analytics Developer Edition
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Anda perlu org sendiri untuk mengikuti kursus ini. Ziad memulai dengan urutan topik: dasar dulu, lalu pengolahan data, dashboard tingkat lanjut, dan terakhir Einstein Discovery.
 

@@ -122,8 +122,10 @@
         events: {
           onReady: () => {
             ready = true
-            muted ? player.mute() : player.unMute()
+            sounds()
             player.setPlaybackRate(speed)
+            // YouTube starts at a whole second, the lesson at a tenth.
+            player.seekTo(start + from, true)
             player.playVideo()
             // Always with sound. A browser that does not allow that yet shows YouTube's play button instead.
             setTimeout(reveal, 4000)
@@ -193,9 +195,18 @@
       if (ready) player.setPlaybackRate(speed)
     })
     const sound = $('[data-mute]')
-    const quiet = on => { muted = on; sound.setAttribute('aria-pressed', on) }
-    const mute = () => { quiet(!muted); if (ready) muted ? player.mute() : player.unMute() }
+    const level = $('[data-volume]')
+    level.value = store.get('volume', 100)
+    const quiet = on => { muted = on; sound.setAttribute('aria-pressed', on); level.style.setProperty('--v', on ? 0 : level.value / 100) }
+    const sounds = () => { player.setVolume(+level.value); muted ? player.mute() : player.unMute() }
+    const mute = () => { if (muted && +level.value === 0) level.value = 100; quiet(!muted); if (ready) sounds() }
     sound.addEventListener('click', mute)
+    level.addEventListener('input', () => {
+      quiet(+level.value === 0)
+      if (level.value > 0) store.set('volume', +level.value)
+      if (ready) sounds()
+    })
+    quiet(false)
     // What is at this place of the bar: the time and the key moment.
     const peek = $('[data-peek]')
     const moments = $$('.timeline [data-at]').map(a => ({ at: +a.dataset.at, label: $('strong', a).textContent }))

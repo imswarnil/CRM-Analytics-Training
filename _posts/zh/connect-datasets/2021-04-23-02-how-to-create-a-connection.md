@@ -9,10 +9,10 @@ nav: 创建连接
 icon: cable
 permalink: "/zh/connect-datasets/how-to-create-a-connection/"
 video: ohWr_sTvH3c
-start: 231
-end: 364
+start: 230.7
+end: 364.9
 moments:
-- at: 231
+- at: 230
   label: 打开 Connect Data Sources
 - at: 249
   label: 行业匹配行业

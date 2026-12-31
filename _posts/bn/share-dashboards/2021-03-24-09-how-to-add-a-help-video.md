@@ -9,10 +9,10 @@ nav: লার্নিং লিংক
 icon: graduation-cap
 permalink: "/bn/share-dashboards/how-to-add-a-help-video/"
 video: O3VOuWrCsIY
-start: 1226
-end: 1404
+start: 1225.9
+end: 1416.2
 moments:
-- at: 1226
+- at: 1225
   label: ড্যাশবোর্ডের ভেতরেই সাহায্য
 - at: 1263
   label: টাইটেল ও ঠিকানা যোগ করুন

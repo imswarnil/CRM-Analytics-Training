@@ -9,10 +9,10 @@ slug: how-to-ask-questions-in-plain-words
 icon: message-circle-question-mark
 permalink: "/fr/explore-data/how-to-ask-questions-in-plain-words/"
 video: G3NLtd5A1VM
-start: 888
-end: 996
+start: 890.5
+end: 996.2
 moments:
-- at: 888
+- at: 890
   label: Pourquoi les questions saisies comptent
 - at: 919
   label: Le réglage nécessaire

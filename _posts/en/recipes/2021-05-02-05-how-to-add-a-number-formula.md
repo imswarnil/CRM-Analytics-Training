@@ -1,35 +1,35 @@
 ---
-title: "Add a number formula and hide columns"
-nav: "Number formula"
-description: "Subtract one amount from another with a custom formula, set precision and scale, and use the Columns tab to hide fields the dataset does not need."
+title: Add a number formula and hide columns
+nav: Number formula
+description: Subtract one amount from another with a custom formula, set precision and scale, and use the Columns tab to hide fields the dataset does not need.
 lang: en
 section: recipes
 number: 5
 slug: how-to-add-a-number-formula
 icon: calculator
-permalink: /en/recipes/how-to-add-a-number-formula/
-video: "RwAjt3m4uBU"
-start: 930
-end: 1117
+permalink: "/en/recipes/how-to-add-a-number-formula/"
+video: RwAjt3m4uBU
+start: 935.3
+end: 1117.7
 moments:
-  - at: 930
-    label: "The two amounts to compare"
-  - at: 953
-    label: "Write the custom formula"
-  - at: 989
-    label: "Choose precision"
-  - at: 1030
-    label: "Scale and default value"
-  - at: 1068
-    label: "Hide and show fields in Columns"
+- at: 935
+  label: The two amounts to compare
+- at: 953
+  label: Write the custom formula
+- at: 989
+  label: Choose precision
+- at: 1030
+  label: Scale and default value
+- at: 1068
+  label: Hide and show fields in Columns
 questions:
-  - q: "Amount minus InvoiceAmount is empty on some rows. What is the reason?"
-    a: "One of the two fields is null, for example because the lookup found no match. A calculation with null returns null, so replace nulls first if zero is the right value."
-  - q: "How do you find where a field in a recipe comes from?"
-    a: "Open the Columns tab of the node. It lists every field with its source, which helps when two inputs have similar names."
+- q: Amount minus InvoiceAmount is empty on some rows. What is the reason?
+  a: One of the two fields is null, for example because the lookup found no match. A calculation with null returns null, so replace nulls first if zero is the right value.
+- q: How do you find where a field in a recipe comes from?
+  a: Open the Columns tab of the node. It lists every field with its source, which helps when two inputs have similar names.
 links:
-  - title: "Salesforce Blogger: CRM Analytics Data Platform Best Practices"
-    url: https://www.salesforceblogger.com/2026/08/31/crm-analytics-data-platform-best-practices/
+- title: 'Salesforce Blogger: CRM Analytics Data Platform Best Practices'
+  url: https://www.salesforceblogger.com/2026/08/31/crm-analytics-data-platform-best-practices/
 ---
 The lookup put two amounts in each row: the one from Salesforce and the one from the invoice file. Now you want the difference.
 

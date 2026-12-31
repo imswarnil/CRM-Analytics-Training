@@ -9,10 +9,10 @@ nav: 去年同期
 icon: calendar-check
 permalink: "/zh/saql/how-to-compare-with-the-same-date-last-year/"
 video: jBpda8PQX58
-start: 1095
-end: 1270
+start: 1098.7
+end: 1268.4
 moments:
-- at: 1095
+- at: 1098
   label: 筛选器背后的问题
 - at: 1136
   label: 比较表中的两列

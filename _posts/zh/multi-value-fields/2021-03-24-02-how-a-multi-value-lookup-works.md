@@ -9,8 +9,8 @@ slug: how-a-multi-value-lookup-works
 icon: combine
 permalink: "/zh/multi-value-fields/how-a-multi-value-lookup-works/"
 video: pjW57Q8pi70
-start: 103
-end: 279
+start: 103.5
+end: 278.8
 moments:
 - at: 103
   label: 把明细带到更高层级

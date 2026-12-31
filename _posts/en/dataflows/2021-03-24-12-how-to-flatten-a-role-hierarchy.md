@@ -1,56 +1,56 @@
 ---
-title: "Flatten a role hierarchy: how it works"
-description: "The flatten node writes every manager above a role into one field. See how a parent and child table becomes a path, and why row-level security needs it."
+title: 'Flatten a role hierarchy: how it works'
+description: The flatten node writes every manager above a role into one field. See how a parent and child table becomes a path, and why row-level security needs it.
 lang: en
 section: dataflows
 number: 12
 slug: how-to-flatten-a-role-hierarchy
-nav: "Flatten a hierarchy"
+nav: Flatten a hierarchy
 icon: network
-permalink: /en/dataflows/how-to-flatten-a-role-hierarchy/
-video: "RMf50gmKnng"
-start: 926
-end: 1210
+permalink: "/en/dataflows/how-to-flatten-a-role-hierarchy/"
+video: RMf50gmKnng
+start: 925.9
+end: 1215.1
 moments:
-  - at: 930
-    label: "When you need flatten"
-  - at: 976
-    label: "A small hierarchy on paper"
-  - at: 1017
-    label: "The same hierarchy as a table"
-  - at: 1046
-    label: "What flatten adds"
-  - at: 1121
-    label: "Join the path to your dataset"
-  - at: 1169
-    label: "How managers see their team's rows"
+- at: 925
+  label: When you need flatten
+- at: 976
+  label: A small hierarchy on paper
+- at: 1017
+  label: The same hierarchy as a table
+- at: 1046
+  label: What flatten adds
+- at: 1121
+  label: Join the path to your dataset
+- at: 1169
+  label: How managers see their team's rows
 questions:
-  - q: "What does the flatten transformation do?"
-    a: "It reads a table of nodes and parents and gives each node two new fields: a multi-value list of everyone above it, and the same path as text."
-  - q: "How do you let managers see the records of everyone below them?"
-    a: "Flatten the role hierarchy, join the roles to each record's owner, and write a security predicate that checks if the user's role is in that list."
-  - q: "Which hierarchies other than roles can you flatten?"
-    a: "Any with a parent field, such as parent accounts, product families or territories."
+- q: What does the flatten transformation do?
+  a: 'It reads a table of nodes and parents and gives each node two new fields: a multi-value list of everyone above it, and the same path as text.'
+- q: How do you let managers see the records of everyone below them?
+  a: Flatten the role hierarchy, join the roles to each record's owner, and write a security predicate that checks if the user's role is in that list.
+- q: Which hierarchies other than roles can you flatten?
+  a: Any with a parent field, such as parent accounts, product families or territories.
 snippets:
-  - title: "Flatten the user roles"
-    lang: json
-    code: |
-      {
-        "Flatten_UserRole": {
-          "action": "flatten",
-          "parameters": {
-            "source": "Extract_UserRole",
-            "self_field": "Id",
-            "parent_field": "ParentRoleId",
-            "multi_field": "Roles",
-            "path_field": "RolePath",
-            "include_self_id": false
-          }
+- title: Flatten the user roles
+  lang: json
+  code: |
+    {
+      "Flatten_UserRole": {
+        "action": "flatten",
+        "parameters": {
+          "source": "Extract_UserRole",
+          "self_field": "Id",
+          "parent_field": "ParentRoleId",
+          "multi_field": "Roles",
+          "path_field": "RolePath",
+          "include_self_id": false
         }
       }
+    }
 links:
-  - title: "Salesforce Ben: dataflow transformations overview"
-    url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
+- title: 'Salesforce Ben: dataflow transformations overview'
+  url: https://www.salesforceben.com/einstein-analytics-dataflow-transformations-overview/
 ---
 In Salesforce, each role knows only its direct parent. A table says that Z reports to V, and V to M, but no row says that Z is also under M.
 

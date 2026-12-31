@@ -9,8 +9,8 @@ nav: Убрать null, добавить диаграмму
 icon: chart-column-big
 permalink: "/ru/compare-tables/how-to-replace-nulls/"
 video: N9PnO2TVC1o
-start: 311
-end: 504
+start: 311.1
+end: 497.9
 moments:
 - at: 311
   label: Посмотрите на формулу столбца

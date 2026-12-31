@@ -9,10 +9,10 @@ nav: Lien ou binding
 icon: git-branch
 permalink: "/fr/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: Quand les connexions ne suffisent pas
 - at: 528
   label: De quoi parle le tableau de bord ?

@@ -9,10 +9,10 @@ slug: how-to-show-users-only-their-records
 icon: user-lock
 permalink: "/es/security/how-to-show-users-only-their-records/"
 video: bMAmFPI1qLY
-start: 279
-end: 395
+start: 280.2
+end: 397.7
 moments:
-- at: 289
+- at: 280
   label: Dónde vive el predicado
 - at: 301
   label: Aprende de la app de ventas

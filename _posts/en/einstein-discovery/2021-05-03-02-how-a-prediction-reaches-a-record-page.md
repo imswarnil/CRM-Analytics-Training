@@ -1,37 +1,37 @@
 ---
-title: "How a prediction reaches a Salesforce record page"
-nav: "From data to record page"
-description: "Follow the path from dataset to model to a score on the account page, with the reasons for the score and what the user can do to improve it."
+title: How a prediction reaches a Salesforce record page
+nav: From data to record page
+description: Follow the path from dataset to model to a score on the account page, with the reasons for the score and what the user can do to improve it.
 lang: en
 section: einstein-discovery
 number: 2
 slug: how-a-prediction-reaches-a-record-page
 icon: panel-right
-permalink: /en/einstein-discovery/how-a-prediction-reaches-a-record-page/
-video: "R1xLX3gdl0Q"
-start: 332
-end: 588
+permalink: "/en/einstein-discovery/how-a-prediction-reaches-a-record-page/"
+video: R1xLX3gdl0Q
+start: 332.2
+end: 592.0
 moments:
-  - at: 332
-    label: "Part of CRM Analytics"
-  - at: 359
-    label: "Deploy, or score a dataset"
-  - at: 389
-    label: "Mix Salesforce and outside data"
-  - at: 426
-    label: "What the user sees"
-  - at: 482
-    label: "The score and its causes"
-  - at: 545
-    label: "Put the model to work"
+- at: 332
+  label: Part of CRM Analytics
+- at: 359
+  label: Deploy, or score a dataset
+- at: 389
+  label: Mix Salesforce and outside data
+- at: 426
+  label: What the user sees
+- at: 482
+  label: The score and its causes
+- at: 545
+  label: Put the model to work
 questions:
-  - q: "Why show the reasons next to a prediction score?"
-    a: "A bare number is hard to trust and gives no next step. The top reasons and suggested improvements tell the user what to change on this record."
-  - q: "Where can a deployed Einstein Discovery model be used?"
-    a: "On Lightning record pages, in recipes that score a whole dataset, in automation such as flows, in Tableau, and in other systems through the API."
+- q: Why show the reasons next to a prediction score?
+  a: A bare number is hard to trust and gives no next step. The top reasons and suggested improvements tell the user what to change on this record.
+- q: Where can a deployed Einstein Discovery model be used?
+  a: On Lightning record pages, in recipes that score a whole dataset, in automation such as flows, in Tableau, and in other systems through the API.
 links:
-  - title: "Trailhead: Deploy a Model"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/deploy-a-model
+- title: 'Trailhead: Deploy a Model'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/deploy-a-model
 ---
 Einstein Discovery is one layer of CRM Analytics, not a separate system. The path looks like this:
 

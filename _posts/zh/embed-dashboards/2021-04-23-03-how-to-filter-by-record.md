@@ -9,8 +9,8 @@ nav: 按记录筛选
 icon: funnel
 permalink: "/zh/embed-dashboards/how-to-filter-by-record/"
 video: keuwXKOcp1g
-start: 261
-end: 436
+start: 261.2
+end: 436.2
 moments:
 - at: 261
   label: 只显示这个客户

@@ -9,10 +9,10 @@ nav: Ссылка или привязка
 icon: git-branch
 permalink: "/ru/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: Когда связей недостаточно
 - at: 528
   label: Спросите, о чём этот дашборд

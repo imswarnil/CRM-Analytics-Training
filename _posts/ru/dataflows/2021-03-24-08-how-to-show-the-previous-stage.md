@@ -9,10 +9,10 @@ nav: Прошлая стадия и изменение
 icon: trending-up
 permalink: "/ru/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: Предыдущая стадия из source field
 - at: 1587
   label: Вверх, вниз или без изменений на SAQL

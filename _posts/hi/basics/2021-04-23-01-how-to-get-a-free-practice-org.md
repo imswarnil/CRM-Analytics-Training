@@ -1,31 +1,33 @@
 ---
-title: "फ़्री CRM Analytics ऑर्ग कैसे बनाएँ"
-description: "CRM Analytics वाला फ़्री Salesforce Developer Edition ऑर्ग लें, उसकी भाषा चुनें और वेरिफ़िकेशन लिंक की उस गड़बड़ी से बचें जिसमें कई नए लोग अटकते हैं।"
+title: फ़्री CRM Analytics ऑर्ग कैसे बनाएँ
+description: CRM Analytics वाला फ़्री Salesforce Developer Edition ऑर्ग लें, उसकी भाषा चुनें और वेरिफ़िकेशन लिंक की उस गड़बड़ी से बचें जिसमें कई नए लोग अटकते हैं।
 lang: hi
 section: basics
 number: 1
 slug: how-to-get-a-free-practice-org
-nav: "फ़्री प्रैक्टिस ऑर्ग लें"
+nav: फ़्री प्रैक्टिस ऑर्ग लें
 icon: key-round
-permalink: /hi/basics/how-to-get-a-free-practice-org/
-video: "aPwndqsmaGk"
-start: 19
-end: 306
+permalink: "/hi/basics/how-to-get-a-free-practice-org/"
+video: aPwndqsmaGk
+start: 22.7
+end: 301.7
 moments:
-  - at: 101
-    label: "कोर्स का क्रम"
-  - at: 147
-    label: "फ़्री ऑर्ग का साइन-अप पेज खोलें"
-  - at: 222
-    label: "वेरिफ़ाई लिंक प्राइवेट विंडो में खोलें"
+- at: 22
+  label: सीरीज़ में क्या-क्या है
+- at: 101
+  label: कोर्स का क्रम
+- at: 147
+  label: फ़्री ऑर्ग का साइन-अप पेज खोलें
+- at: 222
+  label: वेरिफ़ाई लिंक प्राइवेट विंडो में खोलें
 questions:
-  - q: "कंपनी के लाइसेंस के बिना आप CRM Analytics की प्रैक्टिस कैसे करेंगे?"
-    a: "CRM Analytics वाले फ़्री Developer Edition ऑर्ग के लिए साइन-अप करें। उसका अपना लॉगिन और सैंपल डेटा होता है, इसलिए आपके किसी काम का असर असली ऑर्ग पर नहीं पड़ता।"
-  - q: "आप CRM Analytics प्रोजेक्ट किस क्रम में बनाएँगे?"
-    a: "डेटा से शुरू करें: उसे कनेक्ट करें, रेसिपी में तैयार करें और डेटासेट जाँचें। फिर लेंस से एक्सप्लोर करें, डैशबोर्ड बनाएँ और आखिर में Einstein Discovery जोड़ें।"
+- q: कंपनी के लाइसेंस के बिना आप CRM Analytics की प्रैक्टिस कैसे करेंगे?
+  a: CRM Analytics वाले फ़्री Developer Edition ऑर्ग के लिए साइन-अप करें। उसका अपना लॉगिन और सैंपल डेटा होता है, इसलिए आपके किसी काम का असर असली ऑर्ग पर नहीं पड़ता।
+- q: आप CRM Analytics प्रोजेक्ट किस क्रम में बनाएँगे?
+  a: 'डेटा से शुरू करें: उसे कनेक्ट करें, रेसिपी में तैयार करें और डेटासेट जाँचें। फिर लेंस से एक्सप्लोर करें, डैशबोर्ड बनाएँ और आखिर में Einstein Discovery जोड़ें।'
 links:
-  - title: "CRM Analytics Developer Edition ऑर्ग के लिए साइन-अप करें"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: CRM Analytics Developer Edition ऑर्ग के लिए साइन-अप करें
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 कोर्स के साथ-साथ चलने के लिए आपको अपना ऑर्ग चाहिए। Ziad पहले टॉपिक का क्रम बताते हैं: पहले बेसिक बातें, फिर डेटा का काम, एडवांस्ड डैशबोर्ड और आखिर में Einstein Discovery।
 

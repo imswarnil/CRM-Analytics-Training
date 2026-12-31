@@ -1,34 +1,34 @@
 ---
-title: "Read the first insights: gender, fare and class"
-nav: "Read the first insights"
-description: "Read the first charts of the Titanic story: the strongest factor, how two factors work together, and what each bar is compared with."
+title: 'Read the first insights: gender, fare and class'
+nav: Read the first insights
+description: 'Read the first charts of the Titanic story: the strongest factor, how two factors work together, and what each bar is compared with.'
 lang: en
 section: einstein-discovery
 number: 17
 slug: how-to-read-the-first-insights
 icon: chart-column
-permalink: /en/einstein-discovery/how-to-read-the-first-insights/
-video: "ihmdSFf7-6Y"
-start: 521
-end: 768
+permalink: "/en/einstein-discovery/how-to-read-the-first-insights/"
+video: ihmdSFf7-6Y
+start: 519.8
+end: 767.0
 moments:
-  - at: 548
-    label: "The first page of a story"
-  - at: 562
-    label: "The strongest factor"
-  - at: 604
-    label: "Two factors together"
-  - at: 673
-    label: "The same in words"
-  - at: 704
-    label: "Compared with the average"
-  - at: 747
-    label: "Where 39% comes from"
+- at: 519
+  label: The first page of a story
+- at: 562
+  label: The strongest factor
+- at: 604
+  label: Two factors together
+- at: 673
+  label: The same in words
+- at: 704
+  label: Compared with the average
+- at: 747
+  label: Where 39% comes from
 questions:
-  - q: "In what order does Einstein Discovery show its insights?"
-    a: "The ones that explain most of the outcome come first. So the first two or three charts usually tell you most of the story."
-  - q: "An overall average is 39% and one group has 74%. What do you check before you act?"
-    a: "How many rows the group has, and whether another factor explains the gap. For example, the group may have more people in first class."
+- q: In what order does Einstein Discovery show its insights?
+  a: The ones that explain most of the outcome come first. So the first two or three charts usually tell you most of the story.
+- q: An overall average is 39% and one group has 74%. What do you check before you act?
+  a: How many rows the group has, and whether another factor explains the gap. For example, the group may have more people in first class.
 ---
 The story opens with the factors sorted by strength. For the Titanic, **sex** is first: women survived far more often than men. **Fare** also matters: people with expensive tickets did better.
 

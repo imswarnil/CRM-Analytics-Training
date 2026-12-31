@@ -9,10 +9,10 @@ slug: which-use-cases-fit
 icon: binary
 permalink: "/bn/einstein-discovery/which-use-cases-fit/"
 video: R1xLX3gdl0Q
-start: 876
-end: 1144
+start: 879.3
+end: 1149.9
 moments:
-- at: 887
+- at: 879
   label: ফলের দুটি প্রধান ধরন
 - at: 921
   label: টুল ধরন চিনে নেয়

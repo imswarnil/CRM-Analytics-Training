@@ -9,8 +9,8 @@ nav: computeRelative কী করে
 icon: arrow-up-down
 permalink: "/bn/dataflows/how-to-compare-a-row-with-the-last-one/"
 video: fiVVRLc58Yw
-start: 1114
-end: 1308
+start: 1114.1
+end: 1309.1
 moments:
 - at: 1114
   label: একই রো, নাকি রোজুড়ে

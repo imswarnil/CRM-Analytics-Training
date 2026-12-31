@@ -9,10 +9,10 @@ slug: tour-of-the-dashboard-designer
 icon: panels-top-left
 permalink: "/hi/dashboards/tour-of-the-dashboard-designer/"
 video: pBkGxhKw5p4
-start: 38
-end: 153
+start: 42.7
+end: 155.8
 moments:
-- at: 38
+- at: 42
   label: पहले ज़रूरी शब्द
 - at: 65
   label: खाली डैशबोर्ड खोलें

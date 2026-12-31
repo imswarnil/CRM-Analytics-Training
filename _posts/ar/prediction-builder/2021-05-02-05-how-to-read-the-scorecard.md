@@ -9,8 +9,8 @@ nav: البناء وقراءة البطاقة
 icon: list-checks
 permalink: "/ar/prediction-builder/how-to-read-the-scorecard/"
 video: xnCiaQRCIX8
-start: 489
-end: 653
+start: 489.2
+end: 650.8
 moments:
 - at: 489
   label: الحقل الذي يخزّن الدرجة

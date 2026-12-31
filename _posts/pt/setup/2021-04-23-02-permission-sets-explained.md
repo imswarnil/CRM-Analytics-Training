@@ -1,28 +1,28 @@
 ---
-title: "Conjuntos de permissões"
-description: "Manage Analytics dá poder total de administrador. Conjuntos de permissões menores podem liberar só ver, baixar dados ou criar dashboards."
+title: Conjuntos de permissões
+description: Manage Analytics dá poder total de administrador. Conjuntos de permissões menores podem liberar só ver, baixar dados ou criar dashboards.
 lang: pt
 section: setup
 number: 2
 slug: permission-sets-explained
-nav: "Conjuntos de permissões"
+nav: Conjuntos de permissões
 icon: shield-check
-permalink: /pt/setup/permission-sets-explained/
-video: "0UrasqsdHXU"
-start: 72
-end: 124
+permalink: "/pt/setup/permission-sets-explained/"
+video: 0UrasqsdHXU
+start: 72.1
+end: 123.9
 moments:
-  - at: 72
-    label: "As permissões definem o que cada usuário pode fazer"
-  - at: 90
-    label: "Manage Analytics é a permissão de administrador"
-  - at: 106
-    label: "Conjuntos menores para outras funções"
+- at: 72
+  label: As permissões definem o que cada usuário pode fazer
+- at: 90
+  label: Manage Analytics é a permissão de administrador
+- at: 106
+  label: Conjuntos menores para outras funções
 questions:
-  - q: "Qual é a diferença entre Manage Analytics e Use Analytics?"
-    a: "Manage Analytics é para administradores e inclui trabalhos de dados e configurações. Use Analytics permite abrir o que foi compartilhado com a pessoa."
-  - q: "Como você configuraria o acesso de leitores, criadores e administradores?"
-    a: "Crie um conjunto de permissões para cada função. Leitores usam o Analytics, criadores também criam apps e dashboards, e administradores gerenciam tudo. Dê a cada pessoa só o que ela precisa."
+- q: Qual é a diferença entre Manage Analytics e Use Analytics?
+  a: Manage Analytics é para administradores e inclui trabalhos de dados e configurações. Use Analytics permite abrir o que foi compartilhado com a pessoa.
+- q: Como você configuraria o acesso de leitores, criadores e administradores?
+  a: Crie um conjunto de permissões para cada função. Leitores usam o Analytics, criadores também criam apps e dashboards, e administradores gerenciam tudo. Dê a cada pessoa só o que ela precisa.
 ---
 A licença dá o produto ao usuário. O conjunto de permissões diz o que ele pode fazer ali. Você pode juntar várias permissões em um conjunto ou manter um conjunto bem pequeno.
 

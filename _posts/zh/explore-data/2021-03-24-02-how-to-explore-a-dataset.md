@@ -9,8 +9,8 @@ slug: how-to-explore-a-dataset
 icon: chart-bar
 permalink: "/zh/explore-data/how-to-explore-a-dataset/"
 video: G3NLtd5A1VM
-start: 175
-end: 334
+start: 175.0
+end: 335.3
 moments:
 - at: 175
   label: 打开数据集

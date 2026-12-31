@@ -9,10 +9,10 @@ slug: how-to-follow-the-role-hierarchy
 icon: network
 permalink: "/ar/security/how-to-follow-the-role-hierarchy/"
 video: bMAmFPI1qLY
-start: 395
-end: 477
+start: 398.6
+end: 481.8
 moments:
-- at: 395
+- at: 398
   label: دورك في المسار
 - at: 424
   label: ما يراه مندوب المبيعات

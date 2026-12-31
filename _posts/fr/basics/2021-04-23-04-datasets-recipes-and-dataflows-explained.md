@@ -1,31 +1,33 @@
 ---
-title: "Jeux de données, recettes, dataflows et synchro"
-description: "La synchronisation copie les données, recettes et dataflows les transforment, les jeux de données les stockent. Voyez pourquoi commencer par les recettes."
+title: Jeux de données, recettes, dataflows et synchro
+description: La synchronisation copie les données, recettes et dataflows les transforment, les jeux de données les stockent. Voyez pourquoi commencer par les recettes.
 lang: fr
 section: basics
 number: 4
 slug: datasets-recipes-and-dataflows-explained
-nav: "Jeux de données, recettes"
+nav: Jeux de données, recettes
 icon: database
-permalink: /fr/basics/datasets-recipes-and-dataflows-explained/
-video: "aPwndqsmaGk"
-start: 662
-end: 791
+permalink: "/fr/basics/datasets-recipes-and-dataflows-explained/"
+video: aPwndqsmaGk
+start: 662.1
+end: 793.0
 moments:
-  - at: 679
-    label: "La synchronisation importe les données"
-  - at: 714
-    label: "Dataflows et recettes les préparent"
-  - at: 761
-    label: "Les jeux de données les stockent"
+- at: 662
+  label: 'La couche de données : stocker et préparer'
+- at: 687
+  label: La synchronisation importe les données
+- at: 726
+  label: Dataflows et recettes les préparent
+- at: 769
+  label: Les jeux de données les stockent
 questions:
-  - q: "Quelle différence entre un dataflow et une recette ?"
-    a: "Les deux préparent les données et créent des jeux de données. Les dataflows sont l'outil le plus ancien. Les recettes sont visuelles et montrent un aperçu des données à chaque étape : utilisez-les pour tout nouveau travail."
-  - q: "Qu'est-ce que la synchronisation des données et à quoi sert-elle ?"
-    a: "Elle copie les objets Salesforce et les données externes dans CRM Analytics avant l'exécution des recettes. Plusieurs recettes peuvent partager la même copie, et la synchronisation incrémentielle n'importe que ce qui a changé."
+- q: Quelle différence entre un dataflow et une recette ?
+  a: 'Les deux préparent les données et créent des jeux de données. Les dataflows sont l''outil le plus ancien. Les recettes sont visuelles et montrent un aperçu des données à chaque étape : utilisez-les pour tout nouveau travail.'
+- q: Qu'est-ce que la synchronisation des données et à quoi sert-elle ?
+  a: Elle copie les objets Salesforce et les données externes dans CRM Analytics avant l'exécution des recettes. Plusieurs recettes peuvent partager la même copie, et la synchronisation incrémentielle n'importe que ce qui a changé.
 links:
-  - title: "Trailhead : intégration de données pour CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
+- title: 'Trailhead : intégration de données pour CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_beginning_the_data_journey
 ---
 Le produit a trois couches : données, conception et intelligence. Cette partie couvre la couche de données, dans l'ordre où les données circulent.
 

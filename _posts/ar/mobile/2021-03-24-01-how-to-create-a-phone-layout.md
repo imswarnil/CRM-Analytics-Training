@@ -9,10 +9,10 @@ nav: تخطيط الهاتف
 icon: smartphone
 permalink: "/ar/mobile/how-to-create-a-phone-layout/"
 video: xX95CqeAAwY
-start: 4
-end: 207
+start: 3.9
+end: 213.6
 moments:
-- at: 4
+- at: 3
   label: لماذا تأتي التخطيطات في النهاية
 - at: 41
   label: ماذا يعرض الهاتف دون تخطيط

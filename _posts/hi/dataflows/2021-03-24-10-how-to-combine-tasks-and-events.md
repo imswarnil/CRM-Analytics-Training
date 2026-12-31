@@ -9,10 +9,10 @@ nav: tasks और events को append करें
 icon: list-plus
 permalink: "/hi/dataflows/how-to-combine-tasks-and-events/"
 video: RMf50gmKnng
-start: 426
-end: 579
+start: 427.1
+end: 578.9
 moments:
-- at: 430
+- at: 427
   label: activities को दो ऑब्जेक्ट क्यों चाहिए
 - at: 457
   label: उदाहरण के लिए sales ऐप

@@ -9,8 +9,8 @@ slug: what-is-overfitting
 icon: brain
 permalink: "/bn/statistics/what-is-overfitting/"
 video: o2_2j4X1KQI
-start: 389
-end: 531
+start: 389.5
+end: 533.1
 moments:
 - at: 389
   label: শেখার জন্য দশটি পয়েন্ট

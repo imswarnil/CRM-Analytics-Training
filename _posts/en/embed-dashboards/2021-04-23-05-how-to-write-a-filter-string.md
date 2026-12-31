@@ -1,44 +1,43 @@
 ---
-title: "Embedded dashboard filter string syntax"
-description: "Write the filter string for an embedded CRM Analytics dashboard by hand: dataset name, fields, operator and record value, for one or several datasets."
+title: Embedded dashboard filter string syntax
+description: 'Write the filter string for an embedded CRM Analytics dashboard by hand: dataset name, fields, operator and record value, for one or several datasets.'
 lang: en
 section: embed-dashboards
 number: 5
 slug: how-to-write-a-filter-string
-nav: "Filter string syntax"
+nav: Filter string syntax
 icon: braces
-permalink: /en/embed-dashboards/how-to-write-a-filter-string/
-video: "keuwXKOcp1g"
-start: 643
-end: 782
+permalink: "/en/embed-dashboards/how-to-write-a-filter-string/"
+video: keuwXKOcp1g
+start: 643.4
+end: 773.1
 moments:
-  - at: 643
-    label: "Recap: place, filter, repeat"
-  - at: 671
-    label: "Record page or separate tab"
-  - at: 708
-    label: "The manual syntax"
-  - at: 727
-    label: "Quotes in Lightning and Classic"
-  - at: 750
-    label: "Add a second dataset"
+- at: 643
+  label: 'Recap: place, filter, repeat'
+- at: 671
+  label: Record page or separate tab
+- at: 708
+  label: The manual syntax
+- at: 727
+  label: Quotes in Lightning and Classic
+- at: 750
+  label: Add a second dataset
 questions:
-  - q: "What parts does a filter string for an embedded dashboard need?"
-    a: "The dataset API name, the field in that dataset, an operator, and the value from the record, such as $Id. Each dataset has its own entry in the datasets object."
-  - q: "What is the difference between a filter and a selection in the string?"
-    a: "A filter removes all other rows, so the user sees only that data. A selection highlights the value on a dashboard that still holds all the data, so the user can change it."
+- q: What parts does a filter string for an embedded dashboard need?
+  a: The dataset API name, the field in that dataset, an operator, and the value from the record, such as $Id. Each dataset has its own entry in the datasets object.
+- q: What is the difference between a filter and a selection in the string?
+  a: A filter removes all other rows, so the user sees only that data. A selection highlights the value on a dashboard that still holds all the data, so the user can change it.
 snippets:
-  - title: "One dataset, Lightning page"
-    lang: text
-    code: |
-      {'datasets': {'Opportunities': [{'fields': ['AccountId'], 'filter': {'operator': 'matches', 'values': ['$Id']}}]}}
-  - title: "Two datasets, Lightning page"
-    lang: text
-    code: |
-      {'datasets': {
-        'Opportunities': [{'fields': ['AccountId'], 'filter': {'operator': 'matches', 'values': ['$Id']}}],
-        'Cases': [{'fields': ['AccountId'], 'filter': {'operator': 'matches', 'values': ['$Id']}}]
-      }}
+- title: One dataset, Lightning page
+  lang: text
+  code: "{'datasets': {'Opportunities': [{'fields': ['AccountId'], 'filter': {'operator': 'matches', 'values': ['$Id']}}]}}\n"
+- title: Two datasets, Lightning page
+  lang: text
+  code: |
+    {'datasets': {
+      'Opportunities': [{'fields': ['AccountId'], 'filter': {'operator': 'matches', 'values': ['$Id']}}],
+      'Cases': [{'fields': ['AccountId'], 'filter': {'operator': 'matches', 'values': ['$Id']}}]
+    }}
 ---
 First the recap: put the component on the page, choose the dashboard, and add one filter for each dataset. You can also give a dashboard its own tab in an app, but then there is no record to filter by.
 

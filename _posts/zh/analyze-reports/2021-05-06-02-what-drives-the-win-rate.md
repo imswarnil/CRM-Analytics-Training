@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/zh/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: 创建新分析
-- at: 131
+- at: 136
   label: 哪些列可以作为目标
-- at: 144
+- at: 156
   label: 平均赢单率和重要的列
 - at: 169
   label: 小额交易表现更好

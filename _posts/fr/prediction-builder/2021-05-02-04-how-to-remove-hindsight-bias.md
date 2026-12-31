@@ -9,10 +9,10 @@ nav: Champs et biais rétrospectif
 icon: scale
 permalink: "/fr/prediction-builder/how-to-remove-hindsight-bias/"
 video: xnCiaQRCIX8
-start: 391
-end: 489
+start: 391.4
+end: 488.5
 moments:
-- at: 395
+- at: 391
   label: Tous les champs au départ
 - at: 414
   label: Quand retirer un champ

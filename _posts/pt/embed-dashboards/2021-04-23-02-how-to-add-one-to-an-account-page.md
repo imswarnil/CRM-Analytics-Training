@@ -9,10 +9,10 @@ nav: Colocar na página
 icon: app-window
 permalink: "/pt/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 'Duas partes: colocar e filtrar'
 - at: 168
   label: Abra uma conta

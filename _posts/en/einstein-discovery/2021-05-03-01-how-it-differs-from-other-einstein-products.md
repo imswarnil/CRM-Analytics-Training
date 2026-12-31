@@ -1,37 +1,37 @@
 ---
-title: "Einstein Discovery and the other Einstein AI products"
-nav: "Among Einstein products"
-description: "Einstein Discovery sits between ready-made AI features and full data science. See how much control each type gives you and who it is for."
+title: Einstein Discovery and the other Einstein AI products
+nav: Among Einstein products
+description: Einstein Discovery sits between ready-made AI features and full data science. See how much control each type gives you and who it is for.
 lang: en
 section: einstein-discovery
 number: 1
 slug: how-it-differs-from-other-einstein-products
 icon: layers
-permalink: /en/einstein-discovery/how-it-differs-from-other-einstein-products/
-video: "R1xLX3gdl0Q"
-start: 92
-end: 332
+permalink: "/en/einstein-discovery/how-it-differs-from-other-einstein-products/"
+video: R1xLX3gdl0Q
+start: 100.1
+end: 331.9
 moments:
-  - at: 92
-    label: "Predictions for everyone"
-  - at: 145
-    label: "Score, reasons and actions"
-  - at: 157
-    label: "Native to Salesforce, open by API"
-  - at: 217
-    label: "Three groups of Einstein products"
-  - at: 270
-    label: "Where Einstein Discovery fits"
-  - at: 296
-    label: "For data scientists"
+- at: 100
+  label: Predictions for everyone
+- at: 145
+  label: Score, reasons and actions
+- at: 157
+  label: Native to Salesforce, open by API
+- at: 217
+  label: Three groups of Einstein products
+- at: 270
+  label: Where Einstein Discovery fits
+- at: 296
+  label: For data scientists
 questions:
-  - q: "When would you choose a ready-made Einstein feature over Einstein Discovery?"
-    a: "When the feature already answers your question and your data meets its requirements. You save time, but you cannot choose the inputs or change how the model is built."
-  - q: "Can Einstein Discovery score records that are not in Salesforce?"
-    a: "Yes. You can load outside data into a dataset to train the model, and an outside system can ask for predictions through the REST API."
+- q: When would you choose a ready-made Einstein feature over Einstein Discovery?
+  a: When the feature already answers your question and your data meets its requirements. You save time, but you cannot choose the inputs or change how the model is built.
+- q: Can Einstein Discovery score records that are not in Salesforce?
+  a: Yes. You can load outside data into a dataset to train the model, and an outside system can ask for predictions through the REST API.
 links:
-  - title: "Trailhead: Explore Einstein Discovery features"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: Explore Einstein Discovery features'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 Salesforce puts the name Einstein on many products, so it helps to sort them by how much control you have.
 

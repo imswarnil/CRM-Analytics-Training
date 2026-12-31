@@ -9,10 +9,10 @@ nav: computed फ़ील्ड जोड़ें
 icon: calculator
 permalink: "/hi/dataflows/how-to-add-a-computed-field/"
 video: fiVVRLc58Yw
-start: 706
-end: 889
+start: 704.5
+end: 894.3
 moments:
-- at: 706
+- at: 704
   label: तय करें कि नोड कहाँ जाए
 - at: 750
   label: नोड को नाम दें और source चुनें

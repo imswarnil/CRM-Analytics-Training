@@ -9,8 +9,8 @@ slug: how-to-monitor-predictions
 icon: activity
 permalink: "/hi/model-manager/how-to-monitor-predictions/"
 video: CMAFDfxLQLc
-start: 3
-end: 130
+start: 3.7
+end: 130.2
 moments:
 - at: 3
   label: प्रेडिक्शन पर नज़र क्यों चाहिए

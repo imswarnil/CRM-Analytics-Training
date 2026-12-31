@@ -9,16 +9,16 @@ slug: how-to-start-a-project-well
 icon: rocket
 permalink: "/ru/best-practices/how-to-start-a-project-well/"
 video: U0hTmWpG_1g
-start: 6
-end: 104
+start: 4.1
+end: 103.6
 moments:
-- at: 13
+- at: 4
   label: Внедрение прежде всего
 - at: 28
   label: Планируйте скорость с первого дня
-- at: 66
+- at: 67
   label: Пользуйтесь сообществом
-- at: 73
+- at: 81
   label: Следите за тремя релизами в год
 questions:
 - q: Дашборд был быстрым в песочнице, а в production медленный. Что упустила команда?

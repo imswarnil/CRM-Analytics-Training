@@ -82,7 +82,8 @@ module Course
           {
             "slug" => m["slug"], "number" => m["number"], "position" => count, "url" => "#{path}#{m["slug"]}/",
             "title" => m["title"], "nav" => m["nav"] || m["title"], "description" => m["description"], "video" => m["video"],
-            "start" => m["start"], "end" => m["end"], "seconds" => m["end"] - m["start"], "time" => clock(m["end"] - m["start"]),
+            "start" => m["start"], "end" => m["end"], "from" => m["start"].floor, "to" => m["end"].ceil,
+            "seconds" => length(m), "time" => clock(length(m)),
             "uploaded" => doc.date.strftime("%F"), "section" => words["title"],
             "icon" => m["icon"], "label" => "#{i + 1}.#{m["number"]}", "questions" => m["questions"],
             "key" => "#{s["slug"]}/#{m["slug"]}", "lang" => lang,
@@ -109,12 +110,16 @@ module Course
       end
     end
 
+    # In whole seconds. The cuts are in tenths, so that they fall between two sentences.
+    def length(post)
+      (post["end"] - post["start"]).floor
+    end
+
     # Key moments, with where each one stops, in seconds from the start of the lesson.
     def moments(post)
-      length = post["end"] - post["start"]
-      list = post["moments"].map { |x| [x["at"] - post["start"], x["label"]] }
+      list = post["moments"].map { |x| [[(x["at"] - post["start"]).round, 0].max, x["label"]] }
       list.each_with_index.map do |(at, label), i|
-        stop = list[i + 1] ? list[i + 1][0] : length
+        stop = list[i + 1] ? list[i + 1][0] : length(post)
         { "at" => at, "end" => stop, "seconds" => stop - at, "time" => clock(at), "until" => clock(stop), "length" => clock(stop - at), "label" => label }
       end
     end
@@ -239,7 +244,7 @@ module Course
         "@type" => "VideoObject", "@id" => "#{@root}#{l["url"]}#video", "name" => l["title"],
         "description" => l["description"], "inLanguage" => "en", "uploadDate" => "#{l["uploaded"]}T00:00:00Z",
         "duration" => iso(l["seconds"]), "thumbnailUrl" => [@root + thumb(l), "https://i.ytimg.com/vi/#{l["video"]}/maxresdefault.jpg"],
-        "embedUrl" => "https://www.youtube.com/embed/#{l["video"]}?start=#{l["start"]}&end=#{l["end"]}",
+        "embedUrl" => "https://www.youtube.com/embed/#{l["video"]}?start=#{l["from"]}&end=#{l["to"]}",
         "url" => @root + l["url"], "isAccessibleForFree" => true, "author" => (l["by"].to_s.empty? ? channel : teacher(l["by"])), "publisher" => channel,
         "hasPart" => l["moments"].map do |m|
           { "@type" => "Clip", "name" => m["label"], "startOffset" => m["at"], "endOffset" => m["end"],
@@ -385,7 +390,7 @@ module Course
           l = slug && @courses[lang][section["number"] - 1]["lessons"].find { |x| x["slug"] == slug }
           vid = l && "<video:video><video:thumbnail_loc>#{@root}#{thumb(l)}</video:thumbnail_loc>" \
                      "<video:title>#{e.(l["title"])}</video:title><video:description>#{e.(l["description"])}</video:description>" \
-                     "<video:player_loc>https://www.youtube.com/embed/#{l["video"]}?start=#{l["start"]}&amp;end=#{l["end"]}</video:player_loc>" \
+                     "<video:player_loc>https://www.youtube.com/embed/#{l["video"]}?start=#{l["from"]}&amp;end=#{l["to"]}</video:player_loc>" \
                      "<video:duration>#{l["seconds"]}</video:duration></video:video>"
           "<url><loc>#{@root}#{path.(lang)}</loc>#{links.join}#{vid}</url>"
         end
@@ -413,7 +418,7 @@ module Course
       full = list.select { |s| s["open"] }.map do |s|
         "\n## #{s["number"]}. #{s["title"]}\n\n#{s["description"]}\n" + s["lessons"].map do |l|
           "\n### #{l["title"]}\n\n#{l["description"]}\n\nPage: #{@root}#{l["url"]}\n" \
-          "Video: https://www.youtube.com/watch?v=#{l["video"]}&t=#{l["start"]}s (#{l["time"]})\nKey moments:\n" +
+          "Video: https://www.youtube.com/watch?v=#{l["video"]}&t=#{l["from"]}s (#{l["time"]})\nKey moments:\n" +
             l["moments"].map { |m| "- #{m["time"]} #{m["label"]}" }.join("\n") +
             "\n\n#{l["doc"].content.strip}" +
             (l["snippets"] || []).map { |x| "\n\n#{x["title"]}:\n\n```#{x["lang"]}\n#{x["code"].strip}\n```" }.join +

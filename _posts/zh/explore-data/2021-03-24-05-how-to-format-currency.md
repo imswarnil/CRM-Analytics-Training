@@ -9,10 +9,10 @@ slug: how-to-format-currency
 icon: euro
 permalink: "/zh/explore-data/how-to-format-currency/"
 video: G3NLtd5A1VM
-start: 733
-end: 888
+start: 736.6
+end: 889.7
 moments:
-- at: 733
+- at: 736
   label: 打开数字格式
 - at: 755
   label: 输入您自己的符号

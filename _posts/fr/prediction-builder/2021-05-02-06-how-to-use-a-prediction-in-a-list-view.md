@@ -9,10 +9,10 @@ nav: Activer et utiliser
 icon: list-ordered
 permalink: "/fr/prediction-builder/how-to-use-a-prediction-in-a-list-view/"
 video: xnCiaQRCIX8
-start: 653
-end: 758
+start: 653.4
+end: 754.6
 moments:
-- at: 658
+- at: 653
   label: Activer la prédiction
 - at: 675
   label: Attendre les premiers scores

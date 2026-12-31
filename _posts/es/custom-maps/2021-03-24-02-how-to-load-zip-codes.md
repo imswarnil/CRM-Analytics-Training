@@ -9,9 +9,11 @@ slug: how-to-load-zip-codes
 icon: hash
 permalink: "/es/custom-maps/how-to-load-zip-codes/"
 video: vE_KkxSHG7I
-start: 135
-end: 265
+start: 135.4
+end: 262.4
 moments:
+- at: 135
+  label: Los archivos que necesitas
 - at: 152
   label: Crea un dataset desde un archivo CSV
 - at: 207

@@ -9,8 +9,8 @@ slug: what-is-statistical-significance
 icon: coins
 permalink: "/pt/statistics/what-is-statistical-significance/"
 video: HqbInfF2-18
-start: 647
-end: 775
+start: 647.1
+end: 772.8
 moments:
 - at: 647
   label: As barras seguem a contagem

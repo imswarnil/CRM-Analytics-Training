@@ -9,10 +9,10 @@ slug: how-to-format-a-chart
 icon: paintbrush
 permalink: "/zh/dashboards/how-to-format-a-chart/"
 video: pBkGxhKw5p4
-start: 1007
-end: 1148
+start: 1006.3
+end: 1150.2
 moments:
-- at: 1007
+- at: 1006
   label: 给图表加标题
 - at: 1025
   label: 去掉坐标轴标题和图例

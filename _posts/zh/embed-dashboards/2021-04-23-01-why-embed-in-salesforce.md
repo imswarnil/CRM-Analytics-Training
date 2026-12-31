@@ -9,10 +9,10 @@ nav: 为什么嵌入
 icon: lightbulb
 permalink: "/zh/embed-dashboards/why-embed-in-salesforce/"
 video: keuwXKOcp1g
-start: 4
-end: 142
+start: 3.5
+end: 138.4
 moments:
-- at: 4
+- at: 3
   label: 嵌入为什么重要
 - at: 26
   label: 示例：飞机屏幕上的地图

@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/hi/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: नया एनालिसिस बनाएँ
-- at: 131
+- at: 136
   label: कौन से कॉलम लक्ष्य बन सकते हैं
-- at: 144
+- at: 156
   label: औसत विन रेट और टॉप कॉलम
 - at: 169
   label: छोटी डील बेहतर चलती हैं

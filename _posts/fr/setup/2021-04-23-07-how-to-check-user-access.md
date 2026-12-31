@@ -1,42 +1,42 @@
 ---
-title: "Vérifier l'accès d'un utilisateur"
-description: "Ouvrez un utilisateur dans Configuration et vérifiez ses licences d'ensemble d'autorisations et ses ensembles d'autorisations. Il lui faut les deux."
+title: Vérifier l'accès d'un utilisateur
+description: Ouvrez un utilisateur dans Configuration et vérifiez ses licences d'ensemble d'autorisations et ses ensembles d'autorisations. Il lui faut les deux.
 lang: fr
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "Vérifier les accès"
+nav: Vérifier les accès
 icon: user-check
-permalink: /fr/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/fr/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "Ouvrir l'utilisateur dans Configuration"
-  - at: 457
-    label: "Vérifier la licence"
-  - at: 487
-    label: "Vérifier l'ensemble d'autorisations"
+- at: 442
+  label: Ouvrir l'utilisateur dans Configuration
+- at: 457
+  label: Vérifier la licence
+- at: 487
+  label: Vérifier l'ensemble d'autorisations
 questions:
-  - q: "Un utilisateur a la licence mais ne voit pas un tableau de bord. Que vérifier ?"
-    a: "D'abord l'ensemble d'autorisations, puis si l'application est partagée avec lui, puis le prédicat de sécurité du jeu de données, qui peut masquer toutes les lignes."
-  - q: "Comment donner l'accès à 200 utilisateurs d'un coup ?"
-    a: "Ouvrez l'ensemble d'autorisations, choisissez Manage Assignments et sélectionnez plusieurs utilisateurs à la fois. Pour de plus longues listes, chargez les attributions avec Data Loader."
+- q: Un utilisateur a la licence mais ne voit pas un tableau de bord. Que vérifier ?
+  a: D'abord l'ensemble d'autorisations, puis si l'application est partagée avec lui, puis le prédicat de sécurité du jeu de données, qui peut masquer toutes les lignes.
+- q: Comment donner l'accès à 200 utilisateurs d'un coup ?
+  a: Ouvrez l'ensemble d'autorisations, choisissez Manage Assignments et sélectionnez plusieurs utilisateurs à la fois. Pour de plus longues listes, chargez les attributions avec Data Loader.
 snippets:
-  - title: "SOQL : quelles licences a cet utilisateur ?"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL : quels ensembles d'autorisations a cet utilisateur ?"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: 'SOQL : quelles licences a cet utilisateur ?'
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: 'SOQL : quels ensembles d''autorisations a cet utilisateur ?'
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 Quand quelqu'un dit qu'Analytics ne marche pas pour lui, commencez par sa fiche utilisateur.
 

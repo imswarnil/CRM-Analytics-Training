@@ -9,10 +9,10 @@ nav: Top 10 más Other
 icon: trophy
 permalink: "/es/saql/how-to-show-top-10-and-other/"
 video: i0cy9wol9Oo
-start: 665
-end: 948
+start: 668.7
+end: 944.5
 moments:
-- at: 665
+- at: 668
   label: 'La pregunta: los diez primeros y el resto'
 - at: 743
   label: 'Primera parte: limit 10'

@@ -9,10 +9,10 @@ nav: Associer et voir les trous
 icon: unplug
 permalink: "/fr/saql/how-to-match-accounts-and-opportunities/"
 video: i0cy9wol9Oo
-start: 1
-end: 305
+start: 0.8
+end: 305.0
 moments:
-- at: 1
+- at: 0
   label: Les questions sur ce qui manque
 - at: 40
   label: Recette ou requête ?

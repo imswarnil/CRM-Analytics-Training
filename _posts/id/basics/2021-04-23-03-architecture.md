@@ -1,28 +1,28 @@
 ---
-title: "Arsitektur: alur datanya"
-description: "Data datang dari objek Salesforce, konektor, file CSV, atau API, disiapkan, lalu mengisi dataset dan dashboard. Koneksi live bisa tanpa menyalin data."
+title: 'Arsitektur: alur datanya'
+description: Data datang dari objek Salesforce, konektor, file CSV, atau API, disiapkan, lalu mengisi dataset dan dashboard. Koneksi live bisa tanpa menyalin data.
 lang: id
 section: basics
 number: 3
 slug: architecture
-nav: "Arsitektur dan alur data"
+nav: Arsitektur dan alur data
 icon: network
-permalink: /id/basics/architecture/
-video: "aPwndqsmaGk"
-start: 515
-end: 662
+permalink: "/id/basics/architecture/"
+video: aPwndqsmaGk
+start: 515.0
+end: 661.4
 moments:
-  - at: 515
-    label: "Cara memasukkan data"
-  - at: 581
-    label: "Koneksi live dan output"
-  - at: 628
-    label: "Mengapa org Anda tidak melambat"
+- at: 515
+  label: Cara memasukkan data
+- at: 581
+  label: Koneksi live dan output
+- at: 628
+  label: Mengapa org Anda tidak melambat
 questions:
-  - q: "Bagaimana data masuk ke CRM Analytics?"
-    a: "Lewat koneksi Salesforce lokal, konektor ke cloud lain, unggahan CSV, atau External Data API yang juga bisa dipakai alat ETL."
-  - q: "Apa itu live dataset?"
-    a: "Live dataset menjalankan query langsung ke sumber luar seperti Snowflake tanpa menyalin baris. Gunakan saat data terlalu besar untuk disalin atau harus selalu terkini."
+- q: Bagaimana data masuk ke CRM Analytics?
+  a: Lewat koneksi Salesforce lokal, konektor ke cloud lain, unggahan CSV, atau External Data API yang juga bisa dipakai alat ETL.
+- q: Apa itu live dataset?
+  a: Live dataset menjalankan query langsung ke sumber luar seperti Snowflake tanpa menyalin baris. Gunakan saat data terlalu besar untuk disalin atau harus selalu terkini.
 ---
 CRM Analytics berjalan di samping org Salesforce Anda, di cloud yang sama. Data bisa masuk lewat beberapa cara:
 

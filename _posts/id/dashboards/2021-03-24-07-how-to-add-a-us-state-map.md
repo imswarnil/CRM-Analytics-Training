@@ -9,10 +9,10 @@ slug: how-to-add-a-us-state-map
 icon: map-pinned
 permalink: "/id/dashboards/how-to-add-a-us-state-map/"
 video: pBkGxhKw5p4
-start: 1148
-end: 1320
+start: 1150.0
+end: 1318.2
 moments:
-- at: 1148
+- at: 1150
   label: Cara biasa menambah chart
 - at: 1184
   label: Dua langkah dalam satu klik

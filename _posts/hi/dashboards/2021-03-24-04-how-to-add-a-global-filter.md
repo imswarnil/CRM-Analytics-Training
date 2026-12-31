@@ -9,12 +9,12 @@ slug: how-to-add-a-global-filter
 icon: funnel
 permalink: "/hi/dashboards/how-to-add-a-global-filter/"
 video: pBkGxhKw5p4
-start: 583
-end: 832
+start: 583.5
+end: 830.5
 moments:
 - at: 583
   label: ग्लोबल फ़िल्टर क्या करता है
-- at: 590
+- at: 597
   label: 2 करोड़ रो या 50 लाख
 - at: 645
   label: पैनल और उसके फ़ील्ड जोड़ें

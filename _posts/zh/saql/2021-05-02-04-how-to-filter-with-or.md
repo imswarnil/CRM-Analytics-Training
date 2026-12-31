@@ -9,10 +9,10 @@ nav: 用 OR 筛选
 icon: split
 permalink: "/zh/saql/how-to-filter-with-or/"
 video: jBpda8PQX58
-start: 667
-end: 775
+start: 671.1
+end: 775.3
 moments:
-- at: 667
+- at: 671
   label: 筛选器之间用 and 连接
 - at: 694
   label: 打开 SAQL 模式

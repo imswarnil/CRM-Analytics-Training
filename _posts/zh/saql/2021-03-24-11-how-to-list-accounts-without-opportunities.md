@@ -9,10 +9,10 @@ nav: 只留缺口
 icon: filter-x
 permalink: "/zh/saql/how-to-list-accounts-without-opportunities/"
 video: i0cy9wol9Oo
-start: 305
-end: 522
+start: 304.8
+end: 528.9
 moments:
-- at: 305
+- at: 304
   label: 按 is null 筛选
 - at: 335
   label: 或按计数为零筛选

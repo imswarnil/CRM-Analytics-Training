@@ -9,10 +9,10 @@ nav: 启用并使用分数
 icon: list-ordered
 permalink: "/zh/prediction-builder/how-to-use-a-prediction-in-a-list-view/"
 video: xnCiaQRCIX8
-start: 653
-end: 758
+start: 653.4
+end: 754.6
 moments:
-- at: 658
+- at: 653
   label: 启用预测
 - at: 675
   label: 等待首批分数

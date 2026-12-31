@@ -9,10 +9,10 @@ nav: Por qué insertar
 icon: lightbulb
 permalink: "/es/embed-dashboards/why-embed-in-salesforce/"
 video: keuwXKOcp1g
-start: 4
-end: 142
+start: 3.5
+end: 138.4
 moments:
-- at: 4
+- at: 3
   label: Por qué importa insertar
 - at: 26
   label: 'Ejemplo: el mapa en la pantalla del avión'

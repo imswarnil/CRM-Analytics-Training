@@ -9,10 +9,10 @@ nav: Abre un registro
 icon: external-link
 permalink: "/es/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: Elige el campo en el que harán clic
 - at: 183
   label: Elige el objeto que se abrirá

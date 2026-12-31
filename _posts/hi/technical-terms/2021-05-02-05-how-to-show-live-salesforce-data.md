@@ -9,10 +9,10 @@ slug: how-to-show-live-salesforce-data
 icon: zap
 permalink: "/hi/technical-terms/how-to-show-live-salesforce-data/"
 video: gIba679YfL0
-start: 434
-end: 506
+start: 437.6
+end: 506.2
 moments:
-- at: 441
+- at: 437
   label: डेटासेट के नंबर पुराने क्यों हो सकते हैं
 - at: 456
   label: सीधे Salesforce से पूछें

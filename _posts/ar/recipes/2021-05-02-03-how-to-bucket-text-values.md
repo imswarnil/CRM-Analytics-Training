@@ -9,10 +9,10 @@ slug: how-to-bucket-text-values
 icon: tags
 permalink: "/ar/recipes/how-to-bucket-text-values/"
 video: RwAjt3m4uBU
-start: 342
-end: 616
+start: 341.7
+end: 622.7
 moments:
-- at: 342
+- at: 341
   label: أضف عقدة أو ابدأ فرعًا
 - at: 391
   label: التحويلات لعمود نصي

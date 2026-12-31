@@ -9,10 +9,10 @@ nav: Mengapa disematkan
 icon: lightbulb
 permalink: "/id/embed-dashboards/why-embed-in-salesforce/"
 video: keuwXKOcp1g
-start: 4
-end: 142
+start: 3.5
+end: 138.4
 moments:
-- at: 4
+- at: 3
   label: Mengapa penyematan penting
 - at: 26
   label: 'Contoh: peta di layar pesawat'

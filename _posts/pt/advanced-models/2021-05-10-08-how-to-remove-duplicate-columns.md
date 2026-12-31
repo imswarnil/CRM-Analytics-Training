@@ -9,8 +9,8 @@ slug: how-to-remove-duplicate-columns
 icon: wand-sparkles
 permalink: "/pt/advanced-models/how-to-remove-duplicate-columns/"
 video: OIrIw3kVJ9c
-start: 1010
-end: 1172
+start: 1010.1
+end: 1169.6
 moments:
 - at: 1010
   label: Dois meios efeitos em uma previsão

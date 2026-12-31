@@ -9,10 +9,10 @@ slug: how-to-use-salesforce-sharing-rules
 icon: share-2
 permalink: "/pt/security/how-to-use-salesforce-sharing-rules/"
 video: bMAmFPI1qLY
-start: 135
-end: 279
+start: 134.7
+end: 280.3
 moments:
-- at: 149
+- at: 134
   label: Ative no Setup
 - at: 179
   label: Defina no dataset

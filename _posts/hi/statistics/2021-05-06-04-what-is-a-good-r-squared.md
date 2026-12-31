@@ -9,10 +9,10 @@ slug: what-is-a-good-r-squared
 icon: gauge
 permalink: "/hi/statistics/what-is-a-good-r-squared/"
 video: HqbInfF2-18
-start: 537
-end: 647
+start: 537.2
+end: 647.1
 moments:
-- at: 547
+- at: 537
   label: city को true और false बनाएँ
 - at: 561
   label: किताबी limit भूलें

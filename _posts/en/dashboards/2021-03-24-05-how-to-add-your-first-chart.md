@@ -1,43 +1,43 @@
 ---
-title: "Create a query and add it to a chart widget"
-nav: "Query first, then chart"
-description: "Build a dashboard chart the slow way once: create the query, name it, sort it, then drop it on a chart widget. It shows how the two are connected."
+title: Create a query and add it to a chart widget
+nav: Query first, then chart
+description: 'Build a dashboard chart the slow way once: create the query, name it, sort it, then drop it on a chart widget. It shows how the two are connected.'
 lang: en
 section: dashboards
 number: 5
 slug: how-to-add-your-first-chart
 icon: chart-bar
-permalink: /en/dashboards/how-to-add-your-first-chart/
-video: "pBkGxhKw5p4"
-start: 832
-end: 1007
+permalink: "/en/dashboards/how-to-add-your-first-chart/"
+video: pBkGxhKw5p4
+start: 832.3
+end: 1006.5
 moments:
-  - at: 832
-    label: "Why do it the slow way once"
-  - at: 858
-    label: "Create and name the query"
-  - at: 890
-    label: "Measure, group and sort"
-  - at: 929
-    label: "Drag a chart widget"
-  - at: 942
-    label: "Drop the query on the widget"
-  - at: 981
-    label: "How it reacts to other widgets"
+- at: 832
+  label: Why do it the slow way once
+- at: 858
+  label: Create and name the query
+- at: 890
+  label: Measure, group and sort
+- at: 929
+  label: Drag a chart widget
+- at: 942
+  label: Drop the query on the widget
+- at: 981
+  label: How it reacts to other widgets
 questions:
-  - q: "Two charts must show the same numbers in different shapes. Do you build two queries?"
-    a: "No. Create one query and use it in both widgets. There is less to load and only one place to change."
-  - q: "Why should you name each query yourself?"
-    a: "A real dashboard has dozens of them. A clear name tells you what a query does when you edit it, link it or write a binding."
+- q: Two charts must show the same numbers in different shapes. Do you build two queries?
+  a: No. Create one query and use it in both widgets. There is less to load and only one place to change.
+- q: Why should you name each query yourself?
+  a: A real dashboard has dozens of them. A clear name tells you what a query does when you edit it, link it or write a binding.
 snippets:
-  - title: "Amount by opportunity, highest first"
-    lang: saql
-    code: |
-      q = load "Opportunities";
-      q = group q by 'Name';
-      q = foreach q generate 'Name' as 'Name', sum('Amount') as 'sum_Amount';
-      q = order q by 'sum_Amount' desc;
-      q = limit q 100;
+- title: Amount by opportunity, highest first
+  lang: saql
+  code: |
+    q = load "Opportunities";
+    q = group q by 'Name';
+    q = foreach q generate 'Name' as 'Name', sum('Amount') as 'sum_Amount';
+    q = order q by 'sum_Amount' desc;
+    q = limit q 100;
 ---
 There is a faster way to add a chart, but do it in two parts once. You will understand every dashboard better after that.
 

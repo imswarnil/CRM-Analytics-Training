@@ -9,8 +9,8 @@ slug: what-to-ask-before-you-build-a-model
 icon: list-checks
 permalink: "/pt/einstein-discovery/what-to-ask-before-you-build-a-model/"
 video: R1xLX3gdl0Q
-start: 1300
-end: 1597
+start: 1300.1
+end: 1612.2
 moments:
 - at: 1300
   label: Por que usar um modelo pronto

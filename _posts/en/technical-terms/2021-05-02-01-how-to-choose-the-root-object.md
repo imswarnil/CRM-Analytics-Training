@@ -1,30 +1,30 @@
 ---
-title: "Choose the root object of a dataset"
-nav: "Root object"
-description: "The root object decides what one row of a CRM Analytics dataset means. Start from the most detailed object and look up to its parents."
+title: Choose the root object of a dataset
+nav: Root object
+description: The root object decides what one row of a CRM Analytics dataset means. Start from the most detailed object and look up to its parents.
 lang: en
 section: technical-terms
 number: 1
 slug: how-to-choose-the-root-object
 icon: git-branch
-permalink: /en/technical-terms/how-to-choose-the-root-object/
-video: "gIba679YfL0"
-start: 29
-end: 138
+permalink: "/en/technical-terms/how-to-choose-the-root-object/"
+video: gIba679YfL0
+start: 33.3
+end: 137.8
 moments:
-  - at: 29
-    label: "What is this dataset about?"
-  - at: 57
-    label: "Bring the lookup fields"
-  - at: 98
-    label: "The root decides the grain"
-  - at: 124
-    label: "When you cannot find an object"
+- at: 33
+  label: What is this dataset about?
+- at: 57
+  label: Bring the lookup fields
+- at: 98
+  label: The root decides the grain
+- at: 124
+  label: When you cannot find an object
 questions:
-  - q: "What does the grain of a dataset mean?"
-    a: "It is what one row stands for, for example one opportunity or one product line. The root object sets it, and every count and sum depends on it."
-  - q: "You start a dataset from Account and cannot add Opportunity. What went wrong?"
-    a: "You started too high. Relationships are followed from child to parent, so start from Opportunity and bring in the account fields."
+- q: What does the grain of a dataset mean?
+  a: It is what one row stands for, for example one opportunity or one product line. The root object sets it, and every count and sum depends on it.
+- q: You start a dataset from Account and cannot add Opportunity. What went wrong?
+  a: You started too high. Relationships are followed from child to parent, so start from Opportunity and bring in the account fields.
 ---
 Before you create a dataset, finish one sentence: "One row of this dataset is one ...". The word at the end is your root object.
 

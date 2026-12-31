@@ -9,10 +9,10 @@ nav: Por que está lento
 icon: gauge
 permalink: "/pt/performance/why-is-my-dashboard-slow/"
 video: 7GnANeEAS60
-start: 30
-end: 168
+start: 29.5
+end: 168.2
 moments:
-- at: 30
+- at: 29
   label: O que roda quando o dashboard abre
 - at: 67
   label: Rede, computador e navegador

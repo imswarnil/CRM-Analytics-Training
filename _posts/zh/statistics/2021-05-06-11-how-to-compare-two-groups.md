@@ -9,10 +9,10 @@ slug: how-to-compare-two-groups
 icon: scale
 permalink: "/zh/statistics/how-to-compare-two-groups/"
 video: o2_2j4X1KQI
-start: 280
-end: 389
+start: 279.9
+end: 389.7
 moments:
-- at: 280
+- at: 279
   label: 十二月低于十一月
 - at: 292
   label: 询问区别

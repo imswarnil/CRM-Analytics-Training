@@ -1,46 +1,46 @@
 ---
-title: "SAQL cogroup: inner, left, right or full?"
-description: "Some months have deals but no cases, others only cases. Choose the right cogroup type, and use coalesce so that no month loses its name or value."
+title: 'SAQL cogroup: inner, left, right or full?'
+description: Some months have deals but no cases, others only cases. Choose the right cogroup type, and use coalesce so that no month loses its name or value.
 lang: en
 section: saql
 number: 9
 slug: inner-left-right-or-full-cogroup
-nav: "Left, right or full"
+nav: Left, right or full
 icon: git-compare
-permalink: /en/saql/inner-left-right-or-full-cogroup/
-video: "jBpda8PQX58"
-start: 1727
-end: 2008
+permalink: "/en/saql/inner-left-right-or-full-cogroup/"
+video: jBpda8PQX58
+start: 1731.8
+end: 2018.2
 moments:
-  - at: 1727
-    label: "Match on year and month"
-  - at: 1754
-    label: "An example with missing months"
-  - at: 1793
-    label: "full keeps every month"
-  - at: 1824
-    label: "The dates you project decide"
-  - at: 1884
-    label: "Run it and use a combo chart"
-  - at: 1946
-    label: "Two charts can be enough"
+- at: 1731
+  label: Match on year and month
+- at: 1754
+  label: An example with missing months
+- at: 1793
+  label: full keeps every month
+- at: 1824
+  label: The dates you project decide
+- at: 1884
+  label: Run it and use a combo chart
+- at: 1946
+  label: Two charts can be enough
 questions:
-  - q: "What do you get from a cogroup without left, right or full?"
-    a: "An inner cogroup. Only groups that exist in both streams stay, and the others are dropped."
-  - q: "After a full cogroup, some rows have no month. Why?"
-    a: "You projected the month from one stream, and these groups exist only in the other. Use coalesce to take the month from whichever stream has it."
+- q: What do you get from a cogroup without left, right or full?
+  a: An inner cogroup. Only groups that exist in both streams stay, and the others are dropped.
+- q: After a full cogroup, some rows have no month. Why?
+  a: You projected the month from one stream, and these groups exist only in the other. Use coalesce to take the month from whichever stream has it.
 snippets:
-  - title: "Keep every month from both sides"
-    lang: saql
-    code: |
-      opps = load "opportunity";
-      cases = load "case";
-      q = cogroup opps by ('CloseDate_Year', 'CloseDate_Month') full, cases by ('ClosedDate_Year', 'ClosedDate_Month');
-      q = foreach q generate coalesce(opps.'CloseDate_Year', cases.'ClosedDate_Year') as 'Year', coalesce(opps.'CloseDate_Month', cases.'ClosedDate_Month') as 'Month', coalesce(sum(opps.'Amount'), 0) as 'sum_Amount', count(cases) as 'case_count';
-      q = order q by ('Year' asc, 'Month' asc);
+- title: Keep every month from both sides
+  lang: saql
+  code: |
+    opps = load "opportunity";
+    cases = load "case";
+    q = cogroup opps by ('CloseDate_Year', 'CloseDate_Month') full, cases by ('ClosedDate_Year', 'ClosedDate_Month');
+    q = foreach q generate coalesce(opps.'CloseDate_Year', cases.'ClosedDate_Year') as 'Year', coalesce(opps.'CloseDate_Month', cases.'ClosedDate_Month') as 'Month', coalesce(sum(opps.'Amount'), 0) as 'sum_Amount', count(cases) as 'case_count';
+    q = order q by ('Year' asc, 'Month' asc);
 links:
-  - title: "SAQL guide: cogroup"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-statement-cogroup.html
+- title: 'SAQL guide: cogroup'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-statement-cogroup.html
 ---
 The two datasets rarely have the same months. Think of deals in January to April and cases in March to June. The word after the first field decides what you keep:
 

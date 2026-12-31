@@ -9,10 +9,10 @@ slug: how-to-use-the-dataset-builder
 icon: list-plus
 permalink: "/fr/datasets/how-to-use-the-dataset-builder/"
 video: "-0mp2mUjyVI"
-start: 942
-end: 1309
+start: 943.9
+end: 1309.2
 moments:
-- at: 942
+- at: 943
   label: Partir des données Salesforce
 - at: 974
   label: Choisir le dataflow

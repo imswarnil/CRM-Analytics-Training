@@ -9,10 +9,10 @@ nav: أضف حقلًا محسوبًا
 icon: calculator
 permalink: "/ar/dataflows/how-to-add-a-computed-field/"
 video: fiVVRLc58Yw
-start: 706
-end: 889
+start: 704.5
+end: 894.3
 moments:
-- at: 706
+- at: 704
   label: اختر موضع العقدة
 - at: 750
   label: سمِّ العقدة واختر مصدرها

@@ -9,11 +9,11 @@ nav: Чтение запроса
 icon: list-ordered
 permalink: "/ru/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: Когда SAQL имеет смысл
+  label: Для чего нужен SAQL
 - at: 181
   label: 'load: выбрать датасет'
 - at: 211

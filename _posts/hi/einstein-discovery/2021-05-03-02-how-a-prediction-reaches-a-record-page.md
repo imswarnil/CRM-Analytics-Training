@@ -9,8 +9,8 @@ slug: how-a-prediction-reaches-a-record-page
 icon: panel-right
 permalink: "/hi/einstein-discovery/how-a-prediction-reaches-a-record-page/"
 video: R1xLX3gdl0Q
-start: 332
-end: 588
+start: 332.2
+end: 592.0
 moments:
 - at: 332
   label: CRM Analytics का हिस्सा

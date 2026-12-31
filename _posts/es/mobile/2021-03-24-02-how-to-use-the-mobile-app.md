@@ -9,8 +9,8 @@ nav: Explora en el teléfono
 icon: pointer
 permalink: "/es/mobile/how-to-use-the-mobile-app/"
 video: xX95CqeAAwY
-start: 215
-end: 422
+start: 215.1
+end: 422.2
 moments:
 - at: 215
   label: Toca un gráfico y amplíalo

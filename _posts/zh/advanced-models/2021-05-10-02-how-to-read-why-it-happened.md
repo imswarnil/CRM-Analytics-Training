@@ -9,10 +9,10 @@ slug: how-to-read-why-it-happened
 icon: scan-search
 permalink: "/zh/advanced-models/how-to-read-why-it-happened/"
 video: OIrIw3kVJ9c
-start: 185
-end: 327
+start: 186.4
+end: 325.4
 moments:
-- at: 194
+- at: 186
   label: 第一条洞察：地区
 - at: 207
   label: 灰色条是什么意思

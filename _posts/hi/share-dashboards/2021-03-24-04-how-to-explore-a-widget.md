@@ -9,10 +9,10 @@ nav: विजेट एक्सप्लोर करें
 icon: compass
 permalink: "/hi/share-dashboards/how-to-explore-a-widget/"
 video: O3VOuWrCsIY
-start: 606
-end: 712
+start: 607.9
+end: 709.7
 moments:
-- at: 606
+- at: 607
   label: अपने सवाल का खुद जवाब दें
 - at: 626
   label: विजेट को लेंस में खोलें

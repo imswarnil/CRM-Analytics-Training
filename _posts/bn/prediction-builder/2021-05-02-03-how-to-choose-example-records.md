@@ -9,10 +9,10 @@ nav: উদাহরণ রেকর্ড বাছুন
 icon: history
 permalink: "/bn/prediction-builder/how-to-choose-example-records/"
 video: xnCiaQRCIX8
-start: 223
-end: 391
+start: 223.1
+end: 390.0
 moments:
-- at: 227
+- at: 223
   label: যে ফিল্ডে উত্তর থাকে
 - at: 259
   label: পুরোনো রেকর্ড থেকে শেখা

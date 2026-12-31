@@ -9,10 +9,10 @@ nav: Veja as lacunas
 icon: unplug
 permalink: "/pt/saql/how-to-match-accounts-and-opportunities/"
 video: i0cy9wol9Oo
-start: 1
-end: 305
+start: 0.8
+end: 305.0
 moments:
-- at: 1
+- at: 0
   label: Perguntas sobre o que falta
 - at: 40
   label: Receita ou consulta?

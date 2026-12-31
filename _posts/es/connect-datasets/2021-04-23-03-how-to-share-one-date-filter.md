@@ -9,10 +9,10 @@ nav: Conecta la fecha
 icon: calendar-range
 permalink: "/es/connect-datasets/how-to-share-one-date-filter/"
 video: ohWr_sTvH3c
-start: 364
-end: 512
+start: 365.1
+end: 522.0
 moments:
-- at: 364
+- at: 365
   label: Decide qué dataset manda
 - at: 392
   label: Agrega un widget de fecha de cierre

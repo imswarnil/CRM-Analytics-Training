@@ -9,10 +9,10 @@ slug: how-to-read-a-two-column-chart
 icon: columns-2
 permalink: "/id/statistics/how-to-read-a-two-column-chart/"
 video: HqbInfF2-18
-start: 906
-end: 999
+start: 902.3
+end: 998.9
 moments:
-- at: 906
+- at: 902
   label: November di tiap kota
 - at: 933
   label: Apa yang dibandingkan uji

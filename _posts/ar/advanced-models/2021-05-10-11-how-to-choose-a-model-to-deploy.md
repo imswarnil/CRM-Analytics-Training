@@ -9,10 +9,10 @@ slug: how-to-choose-a-model-to-deploy
 icon: trophy
 permalink: "/ar/advanced-models/how-to-choose-a-model-to-deploy/"
 video: 1vYfxiqKStU
-start: 301
-end: 456
+start: 303.1
+end: 455.4
 moments:
-- at: 301
+- at: 303
   label: AUC في تبويب التحقق المتقاطع
 - at: 328
   label: قارن قصتين بـ Gini

@@ -1,34 +1,34 @@
 ---
-title: "Choose the data Einstein learns from"
-description: "Tell Prediction Builder which field holds the answer and which past records to learn from. You need at least 400 records, with 100 of each answer."
+title: Choose the data Einstein learns from
+description: Tell Prediction Builder which field holds the answer and which past records to learn from. You need at least 400 records, with 100 of each answer.
 lang: en
 section: prediction-builder
 number: 3
 slug: how-to-choose-example-records
-nav: "Pick the example records"
+nav: Pick the example records
 icon: history
-permalink: /en/prediction-builder/how-to-choose-example-records/
-video: "xnCiaQRCIX8"
-start: 223
-end: 391
+permalink: "/en/prediction-builder/how-to-choose-example-records/"
+video: xnCiaQRCIX8
+start: 223.1
+end: 390.0
 moments:
-  - at: 227
-    label: "The field that holds the answer"
-  - at: 259
-    label: "Learn from past records"
-  - at: 290
-    label: "Old invoices and open invoices"
-  - at: 331
-    label: "Check the data"
-  - at: 348
-    label: "The minimum number of records"
+- at: 223
+  label: The field that holds the answer
+- at: 259
+  label: Learn from past records
+- at: 290
+  label: Old invoices and open invoices
+- at: 331
+  label: Check the data
+- at: 348
+  label: The minimum number of records
 questions:
-  - q: "How many records does a yes or no prediction need?"
-    a: "At least 400 past records, with at least 100 yes and 100 no. More records usually give a better result."
-  - q: "What is the difference between the example set and the prediction set?"
-    a: "The example set has records where the outcome is known, and the model learns from them. The prediction set has the open records that will get a score."
-  - q: "Why must open invoices stay out of the example set?"
-    a: "Their outcome is not known yet. An unpaid invoice would count as not late, and the model would learn something false."
+- q: How many records does a yes or no prediction need?
+  a: At least 400 past records, with at least 100 yes and 100 no. More records usually give a better result.
+- q: What is the difference between the example set and the prediction set?
+  a: The example set has records where the outcome is known, and the model learns from them. The prediction set has the open records that will get a score.
+- q: Why must open invoices stay out of the example set?
+  a: Their outcome is not known yet. An unpaid invoice would count as not late, and the model would learn something false.
 ---
 Einstein learns from cases where you already know the end. Tell it two things.
 

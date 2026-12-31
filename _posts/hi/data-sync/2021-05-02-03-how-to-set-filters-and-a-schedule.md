@@ -9,10 +9,10 @@ slug: how-to-set-filters-and-a-schedule
 icon: calendar-clock
 permalink: "/hi/data-sync/how-to-set-filters-and-a-schedule/"
 video: Dll-NX8n5ys
-start: 196
-end: 385
+start: 196.1
+end: 388.8
 moments:
-- at: 207
+- at: 196
   label: Data Manager में Connect ढूँढें
 - at: 246
   label: कौन से फ़ील्ड सिंक होते हैं

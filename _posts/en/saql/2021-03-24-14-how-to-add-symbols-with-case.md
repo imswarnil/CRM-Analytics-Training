@@ -1,41 +1,41 @@
 ---
-title: "Add symbols to a table with SAQL case"
-description: "Use a case expression to put arrows or emoji next to the numbers in a values table, and coalesce to handle empty values before you compare them."
+title: Add symbols to a table with SAQL case
+description: Use a case expression to put arrows or emoji next to the numbers in a values table, and coalesce to handle empty values before you compare them.
 lang: en
 section: saql
 number: 14
 slug: how-to-add-symbols-with-case
-nav: "Symbols in a table"
+nav: Symbols in a table
 icon: smile
-permalink: /en/saql/how-to-add-symbols-with-case/
-video: "i0cy9wol9Oo"
-start: 948
-end: 1093
+permalink: "/en/saql/how-to-add-symbols-with-case/"
+video: i0cy9wol9Oo
+start: 947.9
+end: 1092.3
 moments:
-  - at: 948
-    label: "A table that is easier to scan"
-  - at: 996
-    label: "coalesce and case"
-  - at: 1020
-    label: "Build it on a values table"
-  - at: 1048
-    label: "The finished table"
+- at: 947
+  label: A table that is easier to scan
+- at: 996
+  label: coalesce and case
+- at: 1020
+  label: Build it on a values table
+- at: 1048
+  label: The finished table
 questions:
-  - q: "In which SAQL statement can you use case?"
-    a: "In foreach. You cannot use it in filter, group or order. Create the field with case first, then use that field in the next statement."
-  - q: "What does case return when no condition is true and there is no else?"
-    a: "Null. Add an else, so that every row gets a value."
+- q: In which SAQL statement can you use case?
+  a: In foreach. You cannot use it in filter, group or order. Create the field with case first, then use that field in the next statement.
+- q: What does case return when no condition is true and there is no else?
+  a: Null. Add an else, so that every row gets a value.
 snippets:
-  - title: "A size label with a symbol"
-    lang: saql
-    code: |
-      q = load "opportunities";
-      q = foreach q generate 'Name' as 'Name', 'Amount' as 'Amount', (case when coalesce('Amount', 0) >= 100000 then "▲ High" when coalesce('Amount', 0) >= 20000 then "● Medium" else "▼ Low" end) as 'Size';
-      q = order q by 'Amount' desc;
-      q = limit q 100;
+- title: A size label with a symbol
+  lang: saql
+  code: |
+    q = load "opportunities";
+    q = foreach q generate 'Name' as 'Name', 'Amount' as 'Amount', (case when coalesce('Amount', 0) >= 100000 then "▲ High" when coalesce('Amount', 0) >= 20000 then "● Medium" else "▼ Low" end) as 'Size';
+    q = order q by 'Amount' desc;
+    q = limit q 100;
 links:
-  - title: "SAQL guide: case"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-operators-casesearch.html
+- title: 'SAQL guide: case'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-operators-casesearch.html
 ---
 A long table of numbers is hard to scan. A small symbol beside the number shows at once where to look.
 

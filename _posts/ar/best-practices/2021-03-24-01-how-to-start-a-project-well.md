@@ -9,16 +9,16 @@ slug: how-to-start-a-project-well
 icon: rocket
 permalink: "/ar/best-practices/how-to-start-a-project-well/"
 video: U0hTmWpG_1g
-start: 6
-end: 104
+start: 4.1
+end: 103.6
 moments:
-- at: 13
+- at: 4
   label: التبني أولًا
 - at: 28
   label: خطط للسرعة من اليوم الأول
-- at: 66
+- at: 67
   label: استعن بالمجتمع
-- at: 73
+- at: 81
   label: تابع الإصدارات الثلاثة في السنة
 questions:
 - q: كانت لوحة معلومات سريعة في sandbox وهي بطيئة في الإنتاج. ماذا فات الفريق؟

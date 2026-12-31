@@ -9,10 +9,10 @@ nav: 添加计算字段
 icon: calculator
 permalink: "/zh/dataflows/how-to-add-a-computed-field/"
 video: fiVVRLc58Yw
-start: 706
-end: 889
+start: 704.5
+end: 894.3
 moments:
-- at: 706
+- at: 704
   label: 选择节点放在哪里
 - at: 750
   label: 命名节点并选择来源

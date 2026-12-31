@@ -1,32 +1,32 @@
 ---
-title: "The central limit theorem, and why more data helps"
-nav: "Central limit theorem"
-description: "Your data does not need a bell curve for a significance test. See why averages of samples form one, and why larger samples give safer answers."
+title: The central limit theorem, and why more data helps
+nav: Central limit theorem
+description: Your data does not need a bell curve for a significance test. See why averages of samples form one, and why larger samples give safer answers.
 lang: en
 section: statistics
 number: 8
 slug: why-more-data-helps
 icon: waves
-permalink: /en/statistics/why-more-data-helps/
-video: "HqbInfF2-18"
-start: 999
-end: 1192
+permalink: "/en/statistics/why-more-data-helps/"
+video: HqbInfF2-18
+start: 1001.2
+end: 1192.2
 moments:
-  - at: 999
-    label: "A common mistake about tests"
-  - at: 1045
-    label: "Averages of many samples"
-  - at: 1086
-    label: "5,000 samples make a bell curve"
-  - at: 1098
-    label: "Try it with two peaks"
-  - at: 1151
-    label: "Small and large samples"
+- at: 1001
+  label: A common mistake about tests
+- at: 1045
+  label: Averages of many samples
+- at: 1086
+  label: 5,000 samples make a bell curve
+- at: 1098
+  label: Try it with two peaks
+- at: 1151
+  label: Small and large samples
 questions:
-  - q: "Must data be normally distributed before you can test a difference in averages?"
-    a: "No. With a large enough sample, the average itself is close to normal, whatever the data looks like. Small samples with extreme values need more care."
-  - q: "How much more data do you need to halve the uncertainty of an average?"
-    a: "About four times as much. The standard error falls with the square root of the sample size."
+- q: Must data be normally distributed before you can test a difference in averages?
+  a: No. With a large enough sample, the average itself is close to normal, whatever the data looks like. Small samples with extreme values need more care.
+- q: How much more data do you need to halve the uncertainty of an average?
+  a: About four times as much. The standard error falls with the square root of the sample size.
 ---
 Many people learn that statistical tests only work on data with a bell shape. Real data rarely has that shape, so it is good news that this is not true.
 

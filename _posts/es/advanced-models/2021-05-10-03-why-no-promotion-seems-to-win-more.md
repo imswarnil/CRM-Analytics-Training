@@ -9,10 +9,10 @@ slug: why-no-promotion-seems-to-win-more
 icon: triangle-alert
 permalink: "/es/advanced-models/why-no-promotion-seems-to-win-more/"
 video: OIrIw3kVJ9c
-start: 327
-end: 503
+start: 326.8
+end: 503.1
 moments:
-- at: 327
+- at: 326
   label: "¿Sin promoción, mejores resultados?"
 - at: 356
   label: Piensa en otra razón

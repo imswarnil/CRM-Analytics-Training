@@ -9,10 +9,10 @@ nav: 不包含
 icon: ban
 permalink: "/zh/saql/how-to-filter-does-not-contain/"
 video: i0cy9wol9Oo
-start: 522
-end: 665
+start: 529.0
+end: 667.9
 moments:
-- at: 522
+- at: 529
   label: 缺少的筛选器
 - at: 575
   label: 先用 contains

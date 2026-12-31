@@ -1,42 +1,42 @@
 ---
-title: "检查用户的访问权限"
-description: "在“设置”中打开用户，检查两个列表：权限集许可证分配和权限集分配。用户必须两者都有。"
+title: 检查用户的访问权限
+description: 在“设置”中打开用户，检查两个列表：权限集许可证分配和权限集分配。用户必须两者都有。
 lang: zh
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "检查用户权限"
+nav: 检查用户权限
 icon: user-check
-permalink: /zh/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/zh/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "在“设置”中打开用户"
-  - at: 457
-    label: "检查许可证"
-  - at: 487
-    label: "检查权限集"
+- at: 442
+  label: 在“设置”中打开用户
+- at: 457
+  label: 检查许可证
+- at: 487
+  label: 检查权限集
 questions:
-  - q: "用户有许可证却看不到仪表板，您会检查什么？"
-    a: "先检查权限集，再看应用程序是否已共享给该用户，最后检查数据集上的安全谓词，它有可能把所有行都隐藏了。"
-  - q: "如何一次为 200 个用户开通访问权限？"
-    a: "打开权限集，选择 Manage Assignments，然后同时选中多个用户。如果名单更长，可以用 Data Loader 导入分配记录。"
+- q: 用户有许可证却看不到仪表板，您会检查什么？
+  a: 先检查权限集，再看应用程序是否已共享给该用户，最后检查数据集上的安全谓词，它有可能把所有行都隐藏了。
+- q: 如何一次为 200 个用户开通访问权限？
+  a: 打开权限集，选择 Manage Assignments，然后同时选中多个用户。如果名单更长，可以用 Data Loader 导入分配记录。
 snippets:
-  - title: "SOQL：该用户有哪些许可证？"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL：该用户有哪些权限集？"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: SOQL：该用户有哪些许可证？
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: SOQL：该用户有哪些权限集？
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 如果有人说分析功能用不了，先从他的用户记录查起。
 

@@ -9,10 +9,10 @@ slug: what-is-a-business-scientist
 icon: user-cog
 permalink: "/es/einstein-discovery/what-is-a-business-scientist/"
 video: R1xLX3gdl0Q
-start: 1150
-end: 1300
+start: 1149.7
+end: 1298.2
 moments:
-- at: 1150
+- at: 1149
   label: Quién es esta persona
 - at: 1162
   label: Conocimiento del negocio y los datos

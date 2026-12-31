@@ -9,10 +9,10 @@ slug: how-to-choose-a-model-to-deploy
 icon: trophy
 permalink: "/zh/advanced-models/how-to-choose-a-model-to-deploy/"
 video: 1vYfxiqKStU
-start: 301
-end: 456
+start: 303.1
+end: 455.4
 moments:
-- at: 301
+- at: 303
   label: 交叉验证标签中的 AUC
 - at: 328
   label: 用 Gini 比较两个故事

@@ -9,10 +9,10 @@ nav: Ordem personalizada
 icon: arrow-down-narrow-wide
 permalink: "/pt/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: O problema com a ordem dos estágios
 - at: 531
   label: Agrupe por estágio e clone a contagem

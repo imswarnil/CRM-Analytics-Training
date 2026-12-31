@@ -1,28 +1,28 @@
 ---
-title: "Analytics Studio 界面导览"
-description: "从 App Launcher 打开 Analytics Studio，在一个地方找到应用程序、仪表板、透镜、数据集、订阅和关注列表。"
+title: Analytics Studio 界面导览
+description: 从 App Launcher 打开 Analytics Studio，在一个地方找到应用程序、仪表板、透镜、数据集、订阅和关注列表。
 lang: zh
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Analytics Studio 导览"
+nav: Analytics Studio 导览
 icon: compass
-permalink: /zh/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/zh/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "打开 Analytics Studio"
-  - at: 1084
-    label: "私有和共享应用程序"
-  - at: 1120
-    label: "打开仪表板和透镜"
+- at: 988
+  label: 打开 Analytics Studio
+- at: 1084
+  label: 私有和共享应用程序
+- at: 1120
+  label: 打开仪表板和透镜
 questions:
-  - q: "My Private App 和 Shared App 有什么区别？"
-    a: "My Private App 只有您自己能看到，适合存放草稿。Shared App 对所有 Analytics 用户可见。正式项目请单独创建应用程序，并共享给合适的人。"
-  - q: "关注列表有什么用？"
-    a: "它会持续跟踪您选择的数字，不用逐个打开仪表板就能看到有什么变化。"
+- q: My Private App 和 Shared App 有什么区别？
+  a: My Private App 只有您自己能看到，适合存放草稿。Shared App 对所有 Analytics 用户可见。正式项目请单独创建应用程序，并共享给合适的人。
+- q: 关注列表有什么用？
+  a: 它会持续跟踪您选择的数字，不用逐个打开仪表板就能看到有什么变化。
 ---
 设计人员大部分时间都在 Analytics Studio 中工作。新的练习组织会先打开“设置”页面，所以请进入 App Launcher，选择 Analytics Studio。
 

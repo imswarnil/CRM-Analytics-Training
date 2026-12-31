@@ -1,31 +1,31 @@
 ---
-title: "Einstein Discovery কী?"
-description: "Einstein Discovery ডেটাসেট থেকে বের করে ফলাফলে কীসের প্রভাব বেশি, তা থেকে মডেল বানায় এবং কারণসহ প্রেডিকশন ইউজারকে দেখায়।"
+title: Einstein Discovery কী?
+description: Einstein Discovery ডেটাসেট থেকে বের করে ফলাফলে কীসের প্রভাব বেশি, তা থেকে মডেল বানায় এবং কারণসহ প্রেডিকশন ইউজারকে দেখায়।
 lang: bn
 section: basics
 number: 6
 slug: what-is-einstein-discovery
-nav: "Einstein Discovery"
+nav: Einstein Discovery
 icon: sparkles
-permalink: /bn/basics/what-is-einstein-discovery/
-video: "aPwndqsmaGk"
-start: 861
-end: 989
+permalink: "/bn/basics/what-is-einstein-discovery/"
+video: aPwndqsmaGk
+start: 860.7
+end: 987.7
 moments:
-  - at: 861
-    label: "স্টোরি থেকে কী জানা যায়"
-  - at: 889
-    label: "মডেলকে প্রেডিকশন হিসেবে ডিপ্লয় করুন"
-  - at: 939
-    label: "স্ট্যান্ডার্ড রিপোর্টে ইনসাইট"
+- at: 860
+  label: স্টোরি থেকে কী জানা যায়
+- at: 889
+  label: মডেলকে প্রেডিকশন হিসেবে ডিপ্লয় করুন
+- at: 939
+  label: স্ট্যান্ডার্ড রিপোর্টে ইনসাইট
 questions:
-  - q: "স্টোরি ও প্রেডিকশনের মধ্যে পার্থক্য কী?"
-    a: "স্টোরি ব্যাখ্যা করে আগের ডেটায় কী কারণে ফলাফলটি এসেছে। ডিপ্লয় করা মডেল সেই প্যাটার্ন দিয়ে নতুন রেকর্ডকে স্কোর দেয় এবং প্রতিটি স্কোরের প্রধান কারণ দেখায়।"
-  - q: "Einstein Discovery কী ধরনের ফলাফল প্রেডিক্ট করতে পারে?"
-    a: "একটি সংখ্যা, যেমন ডিলের মূল্য। দুটি ফলাফলের একটি, যেমন জেতা বা হারা। অথবা কয়েকটি ক্যাটাগরির একটি।"
+- q: স্টোরি ও প্রেডিকশনের মধ্যে পার্থক্য কী?
+  a: স্টোরি ব্যাখ্যা করে আগের ডেটায় কী কারণে ফলাফলটি এসেছে। ডিপ্লয় করা মডেল সেই প্যাটার্ন দিয়ে নতুন রেকর্ডকে স্কোর দেয় এবং প্রতিটি স্কোরের প্রধান কারণ দেখায়।
+- q: Einstein Discovery কী ধরনের ফলাফল প্রেডিক্ট করতে পারে?
+  a: একটি সংখ্যা, যেমন ডিলের মূল্য। দুটি ফলাফলের একটি, যেমন জেতা বা হারা। অথবা কয়েকটি ক্যাটাগরির একটি।
 links:
-  - title: "Trailhead: Einstein Discovery-র ফিচার ও ইনসাইট"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: Einstein Discovery-র ফিচার ও ইনসাইট'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 তৃতীয় স্তর হলো ইন্টেলিজেন্স, আর তার টুল Einstein Discovery। কাজ চলে এই ক্রমে:
 

@@ -9,10 +9,10 @@ nav: Ler um binding
 icon: scan-eye
 permalink: "/pt/bindings/how-to-read-the-syntax/"
 video: vVw8j_tw7KQ
-start: 990
-end: 1258
+start: 989.7
+end: 1258.2
 moments:
-- at: 990
+- at: 989
   label: Siga o valor e o formato
 - at: 1039
   label: Duas chaves marcam um binding

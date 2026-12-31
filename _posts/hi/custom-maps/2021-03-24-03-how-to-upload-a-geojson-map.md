@@ -9,10 +9,10 @@ slug: how-to-upload-a-geojson-map
 icon: upload
 permalink: "/hi/custom-maps/how-to-upload-a-geojson-map/"
 video: vE_KkxSHG7I
-start: 265
-end: 528
+start: 265.8
+end: 534.2
 moments:
-- at: 283
+- at: 265
   label: wages को ज़िप कोड से ग्रुप करें
 - at: 298
   label: मैप फ़ॉर्मेटिंग खोलें

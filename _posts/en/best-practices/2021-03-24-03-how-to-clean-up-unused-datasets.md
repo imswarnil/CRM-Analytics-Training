@@ -1,32 +1,32 @@
 ---
-title: "Clean up unused datasets and dataflow nodes"
-nav: "Clean up the data jobs"
-description: "Old datasets keep running in your dataflows and cost time and rows. Find the ones nobody queries, back up the file, then remove their nodes."
+title: Clean up unused datasets and dataflow nodes
+nav: Clean up the data jobs
+description: Old datasets keep running in your dataflows and cost time and rows. Find the ones nobody queries, back up the file, then remove their nodes.
 lang: en
 section: best-practices
 number: 3
 slug: how-to-clean-up-unused-datasets
 icon: trash-2
-permalink: /en/best-practices/how-to-clean-up-unused-datasets/
-video: "U0hTmWpG_1g"
-start: 228
-end: 334
+permalink: "/en/best-practices/how-to-clean-up-unused-datasets/"
+video: U0hTmWpG_1g
+start: 227.9
+end: 333.4
 moments:
-  - at: 228
-    label: "Use more than one data job"
-  - at: 254
-    label: "Old nodes still run"
-  - at: 266
-    label: "Find datasets nobody uses"
-  - at: 292
-    label: "One clear purpose per dataset"
-  - at: 321
-    label: "Know the limits"
+- at: 227
+  label: Use more than one data job
+- at: 254
+  label: Old nodes still run
+- at: 266
+  label: Find datasets nobody uses
+- at: 292
+  label: One clear purpose per dataset
+- at: 321
+  label: Know the limits
 questions:
-  - q: "Your nightly dataflow takes three hours. Where do you look first?"
-    a: "In the job details in the monitor, to see which nodes take longest. Then remove nodes for unused datasets, drop fields nobody needs and split the rest into separate jobs."
-  - q: "You delete a dataset, and the next day it is back. Why?"
-    a: "The recipe or dataflow still writes it. Remove the output or register node from the job first, then delete the dataset."
+- q: Your nightly dataflow takes three hours. Where do you look first?
+  a: In the job details in the monitor, to see which nodes take longest. Then remove nodes for unused datasets, drop fields nobody needs and split the rest into separate jobs.
+- q: You delete a dataset, and the next day it is back. Why?
+  a: The recipe or dataflow still writes it. Remove the output or register node from the job first, then delete the dataset.
 ---
 In the first months of a project you create many datasets to try things. Later you use five of them, and the other fifteen still run every night. They take time, and their rows count towards your limit.
 

@@ -1,41 +1,41 @@
 ---
-title: "What is multicollinearity? An example with sales data"
-nav: "Multicollinearity"
-description: "Each account executive works in one region, so both columns tell the same story. See how a lens shows this and why it makes model effects unreliable."
+title: What is multicollinearity? An example with sales data
+nav: Multicollinearity
+description: Each account executive works in one region, so both columns tell the same story. See how a lens shows this and why it makes model effects unreliable.
 lang: en
 section: advanced-models
 number: 6
 slug: what-is-multicollinearity
 icon: copy
-permalink: /en/advanced-models/what-is-multicollinearity/
-video: "OIrIw3kVJ9c"
-start: 719
-end: 888
+permalink: "/en/advanced-models/what-is-multicollinearity/"
+video: OIrIw3kVJ9c
+start: 719.9
+end: 884.2
 moments:
-  - at: 724
-    label: "A strong new insight"
-  - at: 763
-    label: "Why one executive does so well"
-  - at: 811
-    label: "The 100% clue"
-  - at: 824
-    label: "Check it with a lens"
-  - at: 849
-    label: "The problem has a name"
+- at: 719
+  label: A strong new insight
+- at: 763
+  label: Why one executive does so well
+- at: 811
+  label: The 100% clue
+- at: 824
+  label: Check it with a lens
+- at: 849
+  label: The problem has a name
 questions:
-  - q: "What is multicollinearity?"
-    a: "Two or more input columns carry nearly the same information. The model cannot tell which one deserves the effect, so single coefficients become unstable even if the prediction is still good."
-  - q: "How do you find it before you train a model?"
-    a: "Group a lens by both columns. If each value of one column appears with only one value of the other, they overlap. For numbers, check their correlation."
+- q: What is multicollinearity?
+  a: Two or more input columns carry nearly the same information. The model cannot tell which one deserves the effect, so single coefficients become unstable even if the prediction is still good.
+- q: How do you find it before you train a model?
+  a: Group a lens by both columns. If each value of one column appears with only one value of the other, they overlap. For numbers, check their correlation.
 snippets:
-  - title: "Does each executive sell in only one region?"
-    lang: saql
-    code: |
-      q = load "Opportunities_Appended";
-      q = group q by ('Account_Executive', 'Region');
-      q = foreach q generate 'Account_Executive' as 'Account_Executive', 'Region' as 'Region', count() as 'Deals';
-      q = order q by ('Account_Executive' asc, 'Deals' desc);
-      q = limit q 2000;
+- title: Does each executive sell in only one region?
+  lang: saql
+  code: |
+    q = load "Opportunities_Appended";
+    q = group q by ('Account_Executive', 'Region');
+    q = foreach q generate 'Account_Executive' as 'Account_Executive', 'Region' as 'Region', count() as 'Deals';
+    q = order q by ('Account_Executive' asc, 'Deals' desc);
+    q = limit q 2000;
 ---
 The new story has a nice chart for account executives. The people with the most deals are also above average, and one of them, McKenzie, is 12% better than the rest. Her why chart says it is mostly just her.
 

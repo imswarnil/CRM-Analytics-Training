@@ -9,8 +9,8 @@ nav: 保存的视图
 icon: bookmark
 permalink: "/zh/share-dashboards/how-to-save-and-share-a-view/"
 video: O3VOuWrCsIY
-start: 712
-end: 819
+start: 712.1
+end: 818.6
 moments:
 - at: 712
   label: 视图有什么用

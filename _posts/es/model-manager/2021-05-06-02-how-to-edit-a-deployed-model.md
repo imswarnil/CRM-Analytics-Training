@@ -9,10 +9,10 @@ slug: how-to-edit-a-deployed-model
 icon: settings-2
 permalink: "/es/model-manager/how-to-edit-a-deployed-model/"
 video: CMAFDfxLQLc
-start: 130
-end: 298
+start: 129.9
+end: 298.6
 moments:
-- at: 142
+- at: 129
   label: Lee la lista de predicciones
 - at: 170
   label: Corrige columnas faltantes en el field map

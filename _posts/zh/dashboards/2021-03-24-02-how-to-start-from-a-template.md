@@ -9,10 +9,10 @@ slug: how-to-start-from-a-template
 icon: layout-template
 permalink: "/zh/dashboards/how-to-start-from-a-template/"
 video: pBkGxhKw5p4
-start: 153
-end: 356
+start: 155.5
+end: 356.8
 moments:
-- at: 153
+- at: 155
   label: 什么是智能模板
 - at: 199
   label: 选 Metrics Trend 模板

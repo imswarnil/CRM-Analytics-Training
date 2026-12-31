@@ -9,10 +9,10 @@ slug: why-start-with-a-template
 icon: layout-template
 permalink: "/bn/apps/why-start-with-a-template/"
 video: VpHRUao0AF0
-start: 5
-end: 171
+start: 4.2
+end: 170.8
 moments:
-- at: 5
+- at: 4
   label: সেলস বা সার্ভিস দিয়ে শুরু করুন
 - at: 41
   label: ব্যবহারের তিন উপায়

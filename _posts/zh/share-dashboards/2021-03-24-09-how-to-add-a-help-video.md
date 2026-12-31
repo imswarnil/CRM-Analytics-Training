@@ -9,10 +9,10 @@ nav: 学习链接
 icon: graduation-cap
 permalink: "/zh/share-dashboards/how-to-add-a-help-video/"
 video: O3VOuWrCsIY
-start: 1226
-end: 1404
+start: 1225.9
+end: 1416.2
 moments:
-- at: 1226
+- at: 1225
   label: 仪表板内的帮助
 - at: 1263
   label: 添加标题和地址

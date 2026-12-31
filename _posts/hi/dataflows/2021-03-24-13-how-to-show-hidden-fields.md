@@ -9,10 +9,10 @@ nav: Schema और JSON बैकअप
 icon: braces
 permalink: "/hi/dataflows/how-to-show-hidden-fields/"
 video: RMf50gmKnng
-start: 1210
-end: 1348
+start: 1214.9
+end: 1348.8
 moments:
-- at: 1210
+- at: 1214
   label: sales ऐप में flatten
 - at: 1238
   label: Roles और RolePath क्यों छिपे हैं

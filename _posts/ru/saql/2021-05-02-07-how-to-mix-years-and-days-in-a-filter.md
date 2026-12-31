@@ -9,8 +9,8 @@ nav: Разные единицы дат
 icon: calendar-cog
 permalink: "/ru/saql/how-to-mix-years-and-days-in-a-filter/"
 video: jBpda8PQX58
-start: 1270
-end: 1430
+start: 1270.0
+end: 1430.6
 moments:
 - at: 1270
   label: Что предлагает фильтр дат

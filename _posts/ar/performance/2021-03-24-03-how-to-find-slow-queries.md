@@ -9,10 +9,10 @@ nav: Dashboard Inspector
 icon: scan-search
 permalink: "/ar/performance/how-to-find-slow-queries/"
 video: 7GnANeEAS60
-start: 271
-end: 371
+start: 270.6
+end: 366.2
 moments:
-- at: 271
+- at: 270
   label: رتّب الملفات الكبيرة قبل الرفع
 - at: 287
   label: استبدل المفاتيح المركبة

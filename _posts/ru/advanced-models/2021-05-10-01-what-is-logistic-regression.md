@@ -9,10 +9,10 @@ slug: what-is-logistic-regression
 icon: toggle-right
 permalink: "/ru/advanced-models/what-is-logistic-regression/"
 video: OIrIw3kVJ9c
-start: 3
-end: 185
+start: 6.7
+end: 184.3
 moments:
-- at: 13
+- at: 6
   label: Когда результат - не число
 - at: 37
   label: Почему прямая линия не годится

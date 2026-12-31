@@ -9,10 +9,10 @@ slug: what-is-piecewise-regression
 icon: spline
 permalink: "/es/statistics/what-is-piecewise-regression/"
 video: o2_2j4X1KQI
-start: 1018
-end: 1243
+start: 1020.4
+end: 1238.5
 moments:
-- at: 1018
+- at: 1020
   label: No todo es una línea
 - at: 1051
   label: De cerca parece plano
@@ -22,7 +22,7 @@ moments:
   label: Una línea no capta la curva
 - at: 1130
   label: Dos partes y luego diez grupos
-- at: 1174
+- at: 1186
   label: Por qué debes revisar la historia
 questions:
 - q: "¿Cómo puede un modelo lineal describir una curva?"

@@ -9,10 +9,10 @@ slug: precision-and-recall-explained
 icon: target
 permalink: "/hi/advanced-models/precision-and-recall-explained/"
 video: 1vYfxiqKStU
-start: 123
-end: 301
+start: 122.6
+end: 303.3
 moments:
-- at: 129
+- at: 122
   label: ध्यान देने वाले तीन मेट्रिक
 - at: 156
   label: threshold स्कोर को हाँ या ना बनाता है

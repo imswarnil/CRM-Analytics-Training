@@ -9,10 +9,10 @@ slug: how-to-show-live-salesforce-data
 icon: zap
 permalink: "/zh/technical-terms/how-to-show-live-salesforce-data/"
 video: gIba679YfL0
-start: 434
-end: 506
+start: 437.6
+end: 506.2
 moments:
-- at: 441
+- at: 437
   label: 为什么数据集的数字可能是旧的
 - at: 456
   label: 直接查询 Salesforce

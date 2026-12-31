@@ -9,10 +9,10 @@ slug: how-to-write-a-security-predicate
 icon: quote
 permalink: "/hi/security/how-to-write-a-security-predicate/"
 video: bMAmFPI1qLY
-start: 604
-end: 677
+start: 603.5
+end: 674.8
 moments:
-- at: 604
+- at: 603
   label: role path कैसा दिखता है
 - at: 632
   label: स्पेस, कोट्स और escape

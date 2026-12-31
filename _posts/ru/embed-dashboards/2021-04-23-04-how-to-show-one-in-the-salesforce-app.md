@@ -9,10 +9,10 @@ nav: На странице телефона
 icon: tablet-smartphone
 permalink: "/ru/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
 video: keuwXKOcp1g
-start: 436
-end: 643
+start: 435.9
+end: 643.6
 moments:
-- at: 436
+- at: 435
   label: Компьютер и телефон настраиваются отдельно
 - at: 452
   label: Приложение Salesforce или Analytics?

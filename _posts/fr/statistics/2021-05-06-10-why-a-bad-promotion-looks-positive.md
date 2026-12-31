@@ -9,10 +9,10 @@ slug: why-a-bad-promotion-looks-positive
 icon: diff
 permalink: "/fr/statistics/why-a-bad-promotion-looks-positive/"
 video: o2_2j4X1KQI
-start: 156
-end: 280
+start: 157.1
+end: 278.8
 moments:
-- at: 156
+- at: 157
   label: 'Les remises par courrier : +40'
 - at: 166
   label: 57 % de l'année, 9 % en novembre

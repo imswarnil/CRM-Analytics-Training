@@ -9,10 +9,10 @@ slug: how-to-install-sales-analytics
 icon: download
 permalink: "/zh/apps/how-to-install-sales-analytics/"
 video: VpHRUao0AF0
-start: 171
-end: 312
+start: 170.7
+end: 311.0
 moments:
-- at: 171
+- at: 170
   label: 从模板创建应用程序
 - at: 212
   label: 阅读概述

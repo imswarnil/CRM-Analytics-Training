@@ -9,8 +9,8 @@ slug: how-to-remove-duplicate-columns
 icon: wand-sparkles
 permalink: "/hi/advanced-models/how-to-remove-duplicate-columns/"
 video: OIrIw3kVJ9c
-start: 1010
-end: 1172
+start: 1010.1
+end: 1169.6
 moments:
 - at: 1010
   label: एक प्रेडिक्शन में दो आधे असर

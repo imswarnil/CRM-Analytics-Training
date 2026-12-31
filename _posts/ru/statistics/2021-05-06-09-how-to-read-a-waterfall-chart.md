@@ -9,10 +9,10 @@ slug: how-to-read-a-waterfall-chart
 icon: chart-bar-stacked
 permalink: "/ru/statistics/how-to-read-a-waterfall-chart/"
 video: o2_2j4X1KQI
-start: 3
-end: 156
+start: 6.5
+end: 156.8
 moments:
-- at: 3
+- at: 6
   label: Спросите, чем ноябрь отличается
 - at: 30
   label: От 335 до 803 единиц

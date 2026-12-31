@@ -9,14 +9,14 @@ slug: full-or-incremental
 icon: history
 permalink: "/ar/data-sync/full-or-incremental/"
 video: Dll-NX8n5ys
-start: 121
-end: 196
+start: 122.3
+end: 195.6
 moments:
-- at: 121
+- at: 122
   label: المزيد من تدفقات البيانات والموصلات
-- at: 128
+- at: 136
   label: حد 100 كائن
-- at: 154
+- at: 157
   label: لماذا لا تزال تحتاج إلى مزامنة كاملة
 questions:
 - q: لا تزال فرص محذوفة تظهر في لوحة معلومات رغم أن المزامنة تعمل كل ساعة. لماذا؟

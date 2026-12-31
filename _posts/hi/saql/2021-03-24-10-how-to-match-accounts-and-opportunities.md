@@ -9,10 +9,10 @@ nav: मिलाएँ और कमी देखें
 icon: unplug
 permalink: "/hi/saql/how-to-match-accounts-and-opportunities/"
 video: i0cy9wol9Oo
-start: 1
-end: 305
+start: 0.8
+end: 305.0
 moments:
-- at: 1
+- at: 0
   label: गायब चीज़ों के बारे में सवाल
 - at: 40
   label: रेसिपी या क्वेरी?

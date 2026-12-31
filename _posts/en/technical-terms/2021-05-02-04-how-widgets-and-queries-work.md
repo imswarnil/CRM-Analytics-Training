@@ -1,30 +1,30 @@
 ---
-title: "How widgets and queries work on a dashboard"
-nav: "Widgets and queries"
-description: "A widget is what you see, a step is the query behind it. Follow one chart from the screen to the dataset, through its XMD, and back."
+title: How widgets and queries work on a dashboard
+nav: Widgets and queries
+description: A widget is what you see, a step is the query behind it. Follow one chart from the screen to the dataset, through its XMD, and back.
 lang: en
 section: technical-terms
 number: 4
 slug: how-widgets-and-queries-work
 icon: layers
-permalink: /en/technical-terms/how-widgets-and-queries-work/
-video: "gIba679YfL0"
-start: 319
-end: 434
+permalink: "/en/technical-terms/how-widgets-and-queries-work/"
+video: gIba679YfL0
+start: 323.5
+end: 437.7
 moments:
-  - at: 319
-    label: "What is behind a chart"
-  - at: 334
-    label: "Widget and step"
-  - at: 374
-    label: "The way to the dataset and back"
-  - at: 402
-    label: "The hidden dashboard XMD"
+- at: 323
+  label: What is behind a chart
+- at: 341
+  label: Widget and step
+- at: 374
+  label: The way to the dataset and back
+- at: 402
+  label: The hidden dashboard XMD
 questions:
-  - q: "What is the difference between a widget and a step?"
-    a: "The step is the query that gets the data. The widget is the chart, table or filter that shows its result, and several widgets can use one step."
-  - q: "You copy dashboard JSON to another dashboard and the conditional formatting is gone. Why?"
-    a: "Conditional formatting is stored in the XMD of the dashboard, a separate file, not in the dashboard JSON. Copy that file too, through the REST API."
+- q: What is the difference between a widget and a step?
+  a: The step is the query that gets the data. The widget is the chart, table or filter that shows its result, and several widgets can use one step.
+- q: You copy dashboard JSON to another dashboard and the conditional formatting is gone. Why?
+  a: Conditional formatting is stored in the XMD of the dashboard, a separate file, not in the dashboard JSON. Copy that file too, through the REST API.
 ---
 Each chart on a dashboard is two things. The **widget** is the picture. The **step** is the query that feeds it. Today the screens say "query" where they once said "step", but the JSON still uses "steps", so you will meet both words.
 

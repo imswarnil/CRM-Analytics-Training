@@ -9,10 +9,10 @@ nav: Ativar ações
 icon: mouse-pointer-click
 permalink: "/pt/dashboard-actions/how-to-turn-on-actions/"
 video: vr5qqwdUbac
-start: 3
-end: 167
+start: 4.6
+end: 169.6
 moments:
-- at: 3
+- at: 4
   label: O que uma ação dá ao usuário
 - at: 44
   label: Quais campos precisam de menu

@@ -9,10 +9,10 @@ nav: Tambah dataset kedua
 icon: database
 permalink: "/id/connect-datasets/how-to-use-two-on-one-dashboard/"
 video: ohWr_sTvH3c
-start: 3
-end: 231
+start: 4.3
+end: 231.0
 moments:
-- at: 3
+- at: 4
   label: Satu dataset paling baik, dua bisa terjadi
 - at: 28
   label: Field bersama membuatnya mungkin

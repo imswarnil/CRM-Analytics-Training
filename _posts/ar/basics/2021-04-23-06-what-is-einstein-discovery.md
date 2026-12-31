@@ -1,31 +1,31 @@
 ---
-title: "ما هو Einstein Discovery؟"
-description: "يكتشف Einstein Discovery العوامل المؤثرة في نتيجة ما داخل مجموعة بيانات، ويبني منها نموذجًا، ويعرض للمستخدمين التنبؤ مع أسبابه."
+title: ما هو Einstein Discovery؟
+description: يكتشف Einstein Discovery العوامل المؤثرة في نتيجة ما داخل مجموعة بيانات، ويبني منها نموذجًا، ويعرض للمستخدمين التنبؤ مع أسبابه.
 lang: ar
 section: basics
 number: 6
 slug: what-is-einstein-discovery
-nav: "شرح Einstein Discovery"
+nav: شرح Einstein Discovery
 icon: sparkles
-permalink: /ar/basics/what-is-einstein-discovery/
-video: "aPwndqsmaGk"
-start: 861
-end: 989
+permalink: "/ar/basics/what-is-einstein-discovery/"
+video: aPwndqsmaGk
+start: 860.7
+end: 987.7
 moments:
-  - at: 861
-    label: "ماذا تخبرك القصة"
-  - at: 889
-    label: "انشر النموذج كتنبؤ"
-  - at: 939
-    label: "رؤى على التقارير القياسية"
+- at: 860
+  label: ماذا تخبرك القصة
+- at: 889
+  label: انشر النموذج كتنبؤ
+- at: 939
+  label: رؤى على التقارير القياسية
 questions:
-  - q: "ما الفرق بين القصة والتنبؤ؟"
-    a: "القصة تشرح ما أثّر في نتيجة ضمن بيانات سابقة. والنموذج المنشور يستخدم تلك الأنماط لتقييم السجلات الجديدة ويعرض الأسباب الرئيسية لكل تقييم."
-  - q: "ما أنواع النتائج التي يمكن أن يتنبأ بها Einstein Discovery؟"
-    a: "رقم، مثل قيمة صفقة. أو نتيجة من اثنتين، مثل الفوز أو الخسارة. أو فئة واحدة من عدة فئات."
+- q: ما الفرق بين القصة والتنبؤ؟
+  a: القصة تشرح ما أثّر في نتيجة ضمن بيانات سابقة. والنموذج المنشور يستخدم تلك الأنماط لتقييم السجلات الجديدة ويعرض الأسباب الرئيسية لكل تقييم.
+- q: ما أنواع النتائج التي يمكن أن يتنبأ بها Einstein Discovery؟
+  a: رقم، مثل قيمة صفقة. أو نتيجة من اثنتين، مثل الفوز أو الخسارة. أو فئة واحدة من عدة فئات.
 links:
-  - title: "Trailhead: ميزات Einstein Discovery ورؤاه"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
+- title: 'Trailhead: ميزات Einstein Discovery ورؤاه'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-quick-look/meet-einstein-discovery
 ---
 الطبقة الثالثة هي الذكاء، وأداتها Einstein Discovery. ويسير العمل بهذا الترتيب:
 

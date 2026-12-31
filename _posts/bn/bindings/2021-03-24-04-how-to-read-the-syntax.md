@@ -9,10 +9,10 @@ nav: বাইন্ডিং পড়ুন
 icon: scan-eye
 permalink: "/bn/bindings/how-to-read-the-syntax/"
 video: vVw8j_tw7KQ
-start: 990
-end: 1258
+start: 989.7
+end: 1258.2
 moments:
-- at: 990
+- at: 989
   label: মান ও তার ফরম্যাট খুঁজুন
 - at: 1039
   label: দুটি কার্লি ব্র্যাকেট বাইন্ডিং চিহ্নিত করে

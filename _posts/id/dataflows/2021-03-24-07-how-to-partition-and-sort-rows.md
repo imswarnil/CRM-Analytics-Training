@@ -9,10 +9,10 @@ nav: Partisi dan urutan
 icon: list-ordered
 permalink: "/id/dataflows/how-to-partition-and-sort-rows/"
 video: fiVVRLc58Yw
-start: 1308
-end: 1515
+start: 1309.2
+end: 1514.8
 moments:
-- at: 1308
+- at: 1309
   label: Mengapa urutan baris penting
 - at: 1332
   label: Buat dataflow terpisah

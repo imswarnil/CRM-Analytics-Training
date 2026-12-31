@@ -9,12 +9,10 @@ slug: what-changed-since-last-time
 icon: history
 permalink: "/zh/analyze-reports/what-changed-since-last-time/"
 video: TAsGCH0nJYM
-start: 237
-end: 322
+start: 255.6
+end: 323.6
 moments:
-- at: 237
-  label: 洞察能给您什么
-- at: 249
+- at: 255
   label: 报表变化时刷新
 - at: 273
   label: 打开“变化内容”视图

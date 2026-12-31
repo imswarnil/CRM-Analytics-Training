@@ -9,10 +9,10 @@ nav: লিংক নাকি বাইন্ডিং
 icon: git-branch
 permalink: "/bn/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: যখন কানেকশন যথেষ্ট নয়
 - at: 528
   label: জিজ্ঞেস করুন ড্যাশবোর্ডটি কী নিয়ে

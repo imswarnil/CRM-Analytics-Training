@@ -9,8 +9,8 @@ nav: صيغة نص التصفية
 icon: braces
 permalink: "/ar/embed-dashboards/how-to-write-a-filter-string/"
 video: keuwXKOcp1g
-start: 643
-end: 782
+start: 643.4
+end: 773.1
 moments:
 - at: 643
   label: 'مراجعة: ضع، صفِّ، كرر'

@@ -1,42 +1,42 @@
 ---
-title: "Проверка доступа пользователя"
-description: "Откройте пользователя в Setup и проверьте два списка: назначения лицензий наборов разрешений и назначения наборов разрешений. Нужны оба."
+title: Проверка доступа пользователя
+description: 'Откройте пользователя в Setup и проверьте два списка: назначения лицензий наборов разрешений и назначения наборов разрешений. Нужны оба.'
 lang: ru
 section: setup
 number: 7
 slug: how-to-check-user-access
-nav: "Доступ пользователя"
+nav: Доступ пользователя
 icon: user-check
-permalink: /ru/setup/how-to-check-user-access/
-video: "0UrasqsdHXU"
-start: 442
-end: 518
+permalink: "/ru/setup/how-to-check-user-access/"
+video: 0UrasqsdHXU
+start: 442.2
+end: 515.4
 moments:
-  - at: 442
-    label: "Откройте пользователя в Setup"
-  - at: 457
-    label: "Проверьте лицензию"
-  - at: 487
-    label: "Проверьте набор разрешений"
+- at: 442
+  label: Откройте пользователя в Setup
+- at: 457
+  label: Проверьте лицензию
+- at: 487
+  label: Проверьте набор разрешений
 questions:
-  - q: "У пользователя есть лицензия, но он не видит дашборд. Что проверить?"
-    a: "Сначала набор разрешений, потом открыт ли пользователю доступ к приложению, затем предикат безопасности датасета: он может скрывать все строки."
-  - q: "Как выдать доступ сразу 200 пользователям?"
-    a: "Откройте набор разрешений, выберите Manage Assignments и отметьте сразу много пользователей. Для более длинных списков загрузите назначения через Data Loader."
+- q: У пользователя есть лицензия, но он не видит дашборд. Что проверить?
+  a: 'Сначала набор разрешений, потом открыт ли пользователю доступ к приложению, затем предикат безопасности датасета: он может скрывать все строки.'
+- q: Как выдать доступ сразу 200 пользователям?
+  a: Откройте набор разрешений, выберите Manage Assignments и отметьте сразу много пользователей. Для более длинных списков загрузите назначения через Data Loader.
 snippets:
-  - title: "SOQL: какие лицензии есть у пользователя?"
-    lang: text
-    code: |
-      SELECT PermissionSetLicense.MasterLabel
-      FROM PermissionSetLicenseAssign
-      WHERE Assignee.Username = 'ana@example.com'
-  - title: "SOQL: какие наборы разрешений есть у пользователя?"
-    lang: text
-    code: |
-      SELECT PermissionSet.Label
-      FROM PermissionSetAssignment
-      WHERE Assignee.Username = 'ana@example.com'
-        AND PermissionSet.IsOwnedByProfile = false
+- title: 'SOQL: какие лицензии есть у пользователя?'
+  lang: text
+  code: |
+    SELECT PermissionSetLicense.MasterLabel
+    FROM PermissionSetLicenseAssign
+    WHERE Assignee.Username = 'ana@example.com'
+- title: 'SOQL: какие наборы разрешений есть у пользователя?'
+  lang: text
+  code: |
+    SELECT PermissionSet.Label
+    FROM PermissionSetAssignment
+    WHERE Assignee.Username = 'ana@example.com'
+      AND PermissionSet.IsOwnedByProfile = false
 ---
 Когда кто-то говорит, что аналитика у него не работает, начните с его записи пользователя.
 

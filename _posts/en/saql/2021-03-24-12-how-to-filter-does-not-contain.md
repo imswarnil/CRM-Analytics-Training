@@ -1,41 +1,41 @@
 ---
-title: "SAQL filter: does not contain"
-description: "In the video the filter menu has contains but no opposite. Set contains, open SAQL and put an exclamation mark before the condition to turn it around."
+title: 'SAQL filter: does not contain'
+description: In the video the filter menu has contains but no opposite. Set contains, open SAQL and put an exclamation mark before the condition to turn it around.
 lang: en
 section: saql
 number: 12
 slug: how-to-filter-does-not-contain
-nav: "Does not contain"
+nav: Does not contain
 icon: ban
-permalink: /en/saql/how-to-filter-does-not-contain/
-video: "i0cy9wol9Oo"
-start: 522
-end: 665
+permalink: "/en/saql/how-to-filter-does-not-contain/"
+video: i0cy9wol9Oo
+start: 529.0
+end: 667.9
 moments:
-  - at: 522
-    label: "The filter that is missing"
-  - at: 575
-    label: "Start with contains"
-  - at: 601
-    label: "Turn it around in SAQL"
-  - at: 627
-    label: "Null filters for measures"
+- at: 529
+  label: The filter that is missing
+- at: 575
+  label: Start with contains
+- at: 601
+  label: Turn it around in SAQL
+- at: 627
+  label: Null filters for measures
 questions:
-  - q: "How do you exclude all stages that contain \"Closed\" in SAQL?"
-    a: "Put an exclamation mark before the condition in brackets: !('StageName' matches \"Closed\")."
-  - q: "Is the matches operator sensitive to capital letters?"
-    a: "No. It finds the text anywhere in the value, whatever the capitals. It does not support wildcards or a search for a single character."
+- q: How do you exclude all stages that contain "Closed" in SAQL?
+  a: 'Put an exclamation mark before the condition in brackets: !(''StageName'' matches "Closed").'
+- q: Is the matches operator sensitive to capital letters?
+  a: No. It finds the text anywhere in the value, whatever the capitals. It does not support wildcards or a search for a single character.
 snippets:
-  - title: "Everything except the matches"
-    lang: saql
-    code: |
-      q = load "accounts";
-      q = filter q by !('Industry' matches "en");
-      q = group q by 'Industry';
-      q = foreach q generate 'Industry' as 'Industry', count() as 'count';
+- title: Everything except the matches
+  lang: saql
+  code: |
+    q = load "accounts";
+    q = filter q by !('Industry' matches "en");
+    q = group q by 'Industry';
+    q = foreach q generate 'Industry' as 'Industry', count() as 'count';
 links:
-  - title: "SAQL guide: comparison operators"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-operators-comparison.html
+- title: 'SAQL guide: comparison operators'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-operators-comparison.html
 ---
 You want every industry except those with "en" in the name. The filter menu in the video has equals, does not equal and contains. It has no "does not contain".
 

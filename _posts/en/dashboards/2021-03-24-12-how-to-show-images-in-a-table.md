@@ -1,34 +1,34 @@
 ---
-title: "Show images in a table widget"
-nav: "Table with photos"
-description: "Add a values table, include a field with an image URL and show it as a picture. Works for owner photos or products, with tips for column names."
+title: Show images in a table widget
+nav: Table with photos
+description: Add a values table, include a field with an image URL and show it as a picture. Works for owner photos or products, with tips for column names.
 lang: en
 section: dashboards
 number: 12
 slug: how-to-show-images-in-a-table
 icon: image
-permalink: /en/dashboards/how-to-show-images-in-a-table/
-video: "947dd51bXE4"
-start: 374
-end: 565
+permalink: "/en/dashboards/how-to-show-images-in-a-table/"
+video: 947dd51bXE4
+start: 374.3
+end: 564.1
 moments:
-  - at: 374
-    label: "Add a values table"
-  - at: 413
-    label: "Default columns and one more"
-  - at: 454
-    label: "Fit the table to the widget"
-  - at: 479
-    label: "Show the data as an image"
-  - at: 518
-    label: "Rename the photo column"
-  - at: 531
-    label: "Edit dataset fields in the lens"
+- at: 374
+  label: Add a values table
+- at: 413
+  label: Default columns and one more
+- at: 454
+  label: Fit the table to the widget
+- at: 479
+  label: Show the data as an image
+- at: 518
+  label: Rename the photo column
+- at: 531
+  label: Edit dataset fields in the lens
 questions:
-  - q: "How do you show product pictures in a dashboard table?"
-    a: "Bring a field with the image URL into the dataset, add it to a values table, and set that column to show its data as an image."
-  - q: "You want to change a field label for the whole dataset but the dashboard only lets you copy the API name. Why?"
-    a: "The query editor in a dashboard does not edit dataset fields. Open the dataset in a lens and use the Fields panel there, with permission to edit the dataset."
+- q: How do you show product pictures in a dashboard table?
+  a: Bring a field with the image URL into the dataset, add it to a values table, and set that column to show its data as an image.
+- q: You want to change a field label for the whole dataset but the dashboard only lets you copy the API name. Why?
+  a: The query editor in a dashboard does not edit dataset fields. Open the dataset in a lens and use the Fields panel there, with permission to edit the dataset.
 ---
 A values table lists single records, so people can check what is behind a chart.
 

@@ -9,16 +9,16 @@ slug: how-to-start-a-project-well
 icon: rocket
 permalink: "/zh/best-practices/how-to-start-a-project-well/"
 video: U0hTmWpG_1g
-start: 6
-end: 104
+start: 4.1
+end: 103.6
 moments:
-- at: 13
+- at: 4
   label: 使用率第一
 - at: 28
   label: 从第一天就规划速度
-- at: 66
+- at: 67
   label: 利用社区
-- at: 73
+- at: 81
   label: 跟进每年三次发布
 questions:
 - q: 仪表板在沙盒里很快，在生产环境里很慢。团队漏掉了什么？

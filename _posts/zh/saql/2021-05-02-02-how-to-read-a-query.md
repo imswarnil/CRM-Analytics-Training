@@ -9,11 +9,11 @@ nav: 读懂查询
 icon: list-ordered
 permalink: "/zh/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: 什么时候用 SAQL 合理
+  label: SAQL 是做什么的
 - at: 181
   label: load：选择数据集
 - at: 211

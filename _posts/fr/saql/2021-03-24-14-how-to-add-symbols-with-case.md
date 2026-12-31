@@ -9,10 +9,10 @@ nav: Symboles dans un tableau
 icon: smile
 permalink: "/fr/saql/how-to-add-symbols-with-case/"
 video: i0cy9wol9Oo
-start: 948
-end: 1093
+start: 947.9
+end: 1092.3
 moments:
-- at: 948
+- at: 947
   label: Un tableau plus facile à parcourir
 - at: 996
   label: coalesce et case

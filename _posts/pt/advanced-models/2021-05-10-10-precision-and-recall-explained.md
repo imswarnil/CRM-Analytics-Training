@@ -9,10 +9,10 @@ slug: precision-and-recall-explained
 icon: target
 permalink: "/pt/advanced-models/precision-and-recall-explained/"
 video: 1vYfxiqKStU
-start: 123
-end: 301
+start: 122.6
+end: 303.3
 moments:
-- at: 129
+- at: 122
   label: Três métricas para focar
 - at: 156
   label: Um limiar transforma a nota em sim ou não

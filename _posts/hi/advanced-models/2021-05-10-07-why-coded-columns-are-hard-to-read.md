@@ -9,10 +9,10 @@ slug: why-coded-columns-are-hard-to-read
 icon: tags
 permalink: "/hi/advanced-models/why-coded-columns-are-hard-to-read/"
 video: OIrIw3kVJ9c
-start: 888
-end: 1010
+start: 887.6
+end: 1010.3
 moments:
-- at: 888
+- at: 887
   label: पढ़ने के लिए बहुत सारे बार
 - at: 911
   label: ऐसी इनसाइट जो कोई न समझे

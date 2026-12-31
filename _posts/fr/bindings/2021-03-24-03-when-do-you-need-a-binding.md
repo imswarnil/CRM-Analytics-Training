@@ -9,10 +9,10 @@ nav: Quand il en faut un
 icon: git-compare
 permalink: "/fr/bindings/when-do-you-need-a-binding/"
 video: vVw8j_tw7KQ
-start: 764
-end: 990
+start: 769.0
+end: 989.9
 moments:
-- at: 764
+- at: 769
   label: Trois façons de relier des widgets
 - at: 800
   label: Relier deux jeux de données

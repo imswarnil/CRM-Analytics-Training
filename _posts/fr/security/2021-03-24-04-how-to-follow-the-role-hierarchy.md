@@ -9,10 +9,10 @@ slug: how-to-follow-the-role-hierarchy
 icon: network
 permalink: "/fr/security/how-to-follow-the-role-hierarchy/"
 video: bMAmFPI1qLY
-start: 395
-end: 477
+start: 398.6
+end: 481.8
 moments:
-- at: 395
+- at: 398
   label: Votre rôle est dans le chemin
 - at: 424
   label: Ce que voit un commercial

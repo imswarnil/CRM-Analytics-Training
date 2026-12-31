@@ -9,10 +9,10 @@ nav: एक्शन चालू करें
 icon: mouse-pointer-click
 permalink: "/hi/dashboard-actions/how-to-turn-on-actions/"
 video: vr5qqwdUbac
-start: 3
-end: 167
+start: 4.6
+end: 169.6
 moments:
-- at: 3
+- at: 4
   label: एक्शन से यूज़र को क्या मिलता है
 - at: 44
   label: किन फ़ील्ड को मेन्यू चाहिए

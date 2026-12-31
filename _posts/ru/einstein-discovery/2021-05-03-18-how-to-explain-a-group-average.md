@@ -9,10 +9,10 @@ slug: how-to-explain-a-group-average
 icon: chart-column-stacked
 permalink: "/ru/einstein-discovery/how-to-explain-a-group-average/"
 video: ihmdSFf7-6Y
-start: 768
-end: 1014
+start: 767.0
+end: 1016.1
 moments:
-- at: 768
+- at: 767
   label: Откройте группу женщин
 - at: 787
   label: Спросите, почему у неё лучше

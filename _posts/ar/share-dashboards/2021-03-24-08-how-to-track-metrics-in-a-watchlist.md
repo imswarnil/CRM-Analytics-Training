@@ -9,8 +9,8 @@ nav: قائمة المتابعة
 icon: eye
 permalink: "/ar/share-dashboards/how-to-track-metrics-in-a-watchlist/"
 video: O3VOuWrCsIY
-start: 1143
-end: 1226
+start: 1143.6
+end: 1226.1
 moments:
 - at: 1143
   label: أضف عنصرًا إلى قائمة المتابعة

@@ -9,10 +9,10 @@ slug: how-to-use-the-dataset-builder
 icon: list-plus
 permalink: "/zh/datasets/how-to-use-the-dataset-builder/"
 video: "-0mp2mUjyVI"
-start: 942
-end: 1309
+start: 943.9
+end: 1309.2
 moments:
-- at: 942
+- at: 943
   label: 从 Salesforce 数据开始
 - at: 974
   label: 选择数据流

@@ -9,10 +9,10 @@ nav: ईमेल सब्सक्रिप्शन
 icon: mail
 permalink: "/hi/share-dashboards/how-to-subscribe-by-email/"
 video: O3VOuWrCsIY
-start: 819
-end: 995
+start: 818.9
+end: 998.6
 moments:
-- at: 824
+- at: 818
   label: सब्सक्रिप्शन, सीखने के लिंक, वॉचलिस्ट
 - at: 839
   label: पहला विजेट सब्सक्राइब करें

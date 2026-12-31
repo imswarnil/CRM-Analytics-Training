@@ -9,8 +9,8 @@ nav: দৈনিক ডেটাসেট স্ন্যাপশট
 icon: camera
 permalink: "/bn/dataflows/how-to-take-a-daily-snapshot/"
 video: RMf50gmKnng
-start: 579
-end: 926
+start: 579.1
+end: 926.1
 moments:
 - at: 579
   label: ধারণা ও সহজ অপশন

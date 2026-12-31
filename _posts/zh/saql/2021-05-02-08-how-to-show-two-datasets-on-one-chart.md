@@ -9,8 +9,8 @@ nav: 两个数据集一张图
 icon: blend
 permalink: "/zh/saql/how-to-show-two-datasets-on-one-chart/"
 video: jBpda8PQX58
-start: 1430
-end: 1727
+start: 1430.4
+end: 1732.0
 moments:
 - at: 1430
   label: 为什么一个查询需要两个数据集

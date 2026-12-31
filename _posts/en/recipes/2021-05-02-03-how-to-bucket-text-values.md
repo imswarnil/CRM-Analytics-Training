@@ -1,34 +1,34 @@
 ---
-title: "Bucket text values in a recipe"
-nav: "Bucket text values"
-description: "Turn true and false, or any list of values, into labels people understand. Includes nulls, remaining values and the option to replace the original column."
+title: Bucket text values in a recipe
+nav: Bucket text values
+description: Turn true and false, or any list of values, into labels people understand. Includes nulls, remaining values and the option to replace the original column.
 lang: en
 section: recipes
 number: 3
 slug: how-to-bucket-text-values
 icon: tags
-permalink: /en/recipes/how-to-bucket-text-values/
-video: "RwAjt3m4uBU"
-start: 342
-end: 616
+permalink: "/en/recipes/how-to-bucket-text-values/"
+video: RwAjt3m4uBU
+start: 341.7
+end: 622.7
 moments:
-  - at: 342
-    label: "Add a node or start a branch"
-  - at: 391
-    label: "Transformations for a text column"
-  - at: 466
-    label: "Turn true and false into Yes and No"
-  - at: 506
-    label: "Values that the preview does not show"
-  - at: 544
-    label: "Nulls and remaining values"
-  - at: 569
-    label: "Keep or replace the original column"
+- at: 341
+  label: Add a node or start a branch
+- at: 391
+  label: Transformations for a text column
+- at: 466
+  label: Turn true and false into Yes and No
+- at: 506
+  label: Values that the preview does not show
+- at: 544
+  label: Nulls and remaining values
+- at: 569
+  label: Keep or replace the original column
 questions:
-  - q: "A value is missing from the list when you build a bucket. Is it missing from the data?"
-    a: "Not always. The list comes from a preview sample, so a rare value may not appear. Type it in yourself and the recipe will use it on the full data."
-  - q: "What happens to values you did not put in any bucket?"
-    a: "If you do not turn on the option for remaining values, those rows keep their original value in the new field. Turn it on to give them a label such as Other."
+- q: A value is missing from the list when you build a bucket. Is it missing from the data?
+  a: Not always. The list comes from a preview sample, so a rare value may not appear. Type it in yourself and the recipe will use it on the full data.
+- q: What happens to values you did not put in any bucket?
+  a: If you do not turn on the option for remaining values, those rows keep their original value in the new field. Turn it on to give them a label such as Other.
 ---
 Raw values are often not what a user wants to read. A bucket maps each value to a label.
 

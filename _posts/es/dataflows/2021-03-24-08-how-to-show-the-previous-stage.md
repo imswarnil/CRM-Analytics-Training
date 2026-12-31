@@ -9,10 +9,10 @@ nav: Etapa anterior y cambio
 icon: trending-up
 permalink: "/es/dataflows/how-to-show-the-previous-stage/"
 video: fiVVRLc58Yw
-start: 1515
-end: 1776
+start: 1514.8
+end: 1776.6
 moments:
-- at: 1518
+- at: 1514
   label: Etapa anterior con un source field
 - at: 1587
   label: Sube, baja o sin cambio con SAQL

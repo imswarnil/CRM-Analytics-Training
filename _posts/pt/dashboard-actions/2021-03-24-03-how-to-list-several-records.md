@@ -9,10 +9,10 @@ nav: Escolher entre vários
 icon: list
 permalink: "/pt/dashboard-actions/how-to-list-several-records/"
 video: vr5qqwdUbac
-start: 283
-end: 455
+start: 282.7
+end: 476.9
 moments:
-- at: 283
+- at: 282
   label: De uma conta para as oportunidades
 - at: 312
   label: Mesma regra do ID, mais campos

@@ -9,10 +9,10 @@ slug: tour-of-the-dashboard-designer
 icon: panels-top-left
 permalink: "/pt/dashboards/tour-of-the-dashboard-designer/"
 video: pBkGxhKw5p4
-start: 38
-end: 153
+start: 42.7
+end: 155.8
 moments:
-- at: 38
+- at: 42
   label: Palavras que você precisa primeiro
 - at: 65
   label: Abra um dashboard em branco

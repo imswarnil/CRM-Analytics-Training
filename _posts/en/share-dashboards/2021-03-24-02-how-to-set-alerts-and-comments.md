@@ -1,37 +1,37 @@
 ---
-title: "Alerts and widget comments"
-description: "Set a notification that emails you when a number passes a limit, and annotate a widget to discuss it with colleagues in Chatter."
+title: Alerts and widget comments
+description: Set a notification that emails you when a number passes a limit, and annotate a widget to discuss it with colleagues in Chatter.
 lang: en
 section: share-dashboards
 number: 2
 slug: how-to-set-alerts-and-comments
-nav: "Alerts and comments"
+nav: Alerts and comments
 icon: bell
-permalink: /en/share-dashboards/how-to-set-alerts-and-comments/
-video: "O3VOuWrCsIY"
-start: 114
-end: 330
+permalink: "/en/share-dashboards/how-to-set-alerts-and-comments/"
+video: O3VOuWrCsIY
+start: 114.7
+end: 329.0
 moments:
-  - at: 114
-    label: "One dashboard, many users"
-  - at: 133
-    label: "Set a notification on a widget"
-  - at: 187
-    label: "The limit and the filter it keeps"
-  - at: 246
-    label: "Set alerts for managers, and on mobile"
-  - at: 263
-    label: "Annotate a widget in Chatter"
+- at: 114
+  label: One dashboard, many users
+- at: 133
+  label: Set a notification on a widget
+- at: 187
+  label: The limit and the filter it keeps
+- at: 246
+  label: Set alerts for managers, and on mobile
+- at: 263
+  label: Annotate a widget in Chatter
 questions:
-  - q: "How many notifications can one CRM Analytics user have?"
-    a: "Ten at a time. Each one runs a query on its schedule, so ask people to keep only the ones they act on."
-  - q: "Two users set an alert on the same number but get different results. Why?"
-    a: "A notification keeps the filters that were on when it was created. One may watch the whole company and the other only one state, and row-level security can also differ."
-  - q: "Can you set a notification on any dashboard widget?"
-    a: "On most of them, but not on timelines or values tables. Use a number or chart that shows the measure instead."
+- q: How many notifications can one CRM Analytics user have?
+  a: Ten at a time. Each one runs a query on its schedule, so ask people to keep only the ones they act on.
+- q: Two users set an alert on the same number but get different results. Why?
+  a: A notification keeps the filters that were on when it was created. One may watch the whole company and the other only one state, and row-level security can also differ.
+- q: Can you set a notification on any dashboard widget?
+  a: On most of them, but not on timelines or values tables. Use a number or chart that shows the measure instead.
 links:
-  - title: "Trailhead: Personalize Your Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_exploration_dashboard_navigation/wave_personalize_your_analytics
+- title: 'Trailhead: Personalize Your Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_exploration_dashboard_navigation/wave_personalize_your_analytics
 ---
 A notification checks a number for you, so nobody has to open the dashboard every day.
 

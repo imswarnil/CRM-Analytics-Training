@@ -1,28 +1,28 @@
 ---
-title: "إعدادات Analytics في Salesforce Setup"
-description: "اعثر على إعدادات Analytics في Salesforce Setup، وشغّل الميزات أو أوقفها، واختبر الميزات التجريبية في sandbox قبل بيئة الإنتاج."
+title: إعدادات Analytics في Salesforce Setup
+description: اعثر على إعدادات Analytics في Salesforce Setup، وشغّل الميزات أو أوقفها، واختبر الميزات التجريبية في sandbox قبل بيئة الإنتاج.
 lang: ar
 section: setup
 number: 5
 slug: which-settings-to-check-first
-nav: "إعدادات Analytics"
+nav: إعدادات Analytics
 icon: settings
-permalink: /ar/setup/which-settings-to-check-first/
-video: "0UrasqsdHXU"
-start: 312
-end: 366
+permalink: "/ar/setup/which-settings-to-check-first/"
+video: 0UrasqsdHXU
+start: 315.3
+end: 365.4
 moments:
-  - at: 312
-    label: "افتح إعدادات Analytics"
-  - at: 326
-    label: "شغّل الميزات أو أوقفها"
-  - at: 342
-    label: "جرّب الميزات التجريبية في sandbox"
+- at: 315
+  label: افتح إعدادات Analytics
+- at: 326
+  label: شغّل الميزات أو أوقفها
+- at: 342
+  label: جرّب الميزات التجريبية في sandbox
 questions:
-  - q: "كيف تفعّل CRM Analytics في بيئة Salesforce؟"
-    a: "في Setup ابحث عن Analytics، وافتح Getting Started، وفعّل CRM Analytics. ثم عيّن التراخيص ومجموعات الأذونات للمستخدمين."
-  - q: "لماذا تختبر إعدادات التحليلات في sandbox أولًا؟"
-    a: "بعض الإعدادات يشغّل ميزات تجريبية أو يغيّر طريقة تحميل البيانات. يُظهر sandbox الأثر قبل أن يعتمد عليها مستخدمون ولوحات معلومات حقيقية."
+- q: كيف تفعّل CRM Analytics في بيئة Salesforce؟
+  a: في Setup ابحث عن Analytics، وافتح Getting Started، وفعّل CRM Analytics. ثم عيّن التراخيص ومجموعات الأذونات للمستخدمين.
+- q: لماذا تختبر إعدادات التحليلات في sandbox أولًا؟
+  a: بعض الإعدادات يشغّل ميزات تجريبية أو يغيّر طريقة تحميل البيانات. يُظهر sandbox الأثر قبل أن يعتمد عليها مستخدمون ولوحات معلومات حقيقية.
 ---
 آخر جزء في الإعداد الأول هو صفحة الإعدادات. في Salesforce Setup ابحث عن Analytics وافتح Settings. ستظهر لك قائمة ميزات مع مربعات اختيار.
 

@@ -9,10 +9,10 @@ nav: শুধু ফাঁকগুলো রাখুন
 icon: filter-x
 permalink: "/bn/saql/how-to-list-accounts-without-opportunities/"
 video: i0cy9wol9Oo
-start: 305
-end: 522
+start: 304.8
+end: 528.9
 moments:
-- at: 305
+- at: 304
   label: is null দিয়ে ফিল্টার
 - at: 335
   label: বা শূন্য কাউন্টে ফিল্টার

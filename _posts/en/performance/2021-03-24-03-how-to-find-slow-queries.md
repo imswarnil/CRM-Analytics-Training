@@ -1,37 +1,38 @@
 ---
-title: "Find slow queries with Dashboard Inspector"
-description: "Open Dashboard Inspector to see how long each query takes and find the slowest one. Also prepare large files and join keys, and test with real volumes."
+title: Find slow queries with Dashboard Inspector
+description: Open Dashboard Inspector to see how long each query takes and find the slowest one. Also prepare large files and join keys, and test with real volumes.
 lang: en
 section: performance
 number: 3
 slug: how-to-find-slow-queries
-nav: "Dashboard Inspector"
+nav: Dashboard Inspector
 icon: scan-search
-permalink: /en/performance/how-to-find-slow-queries/
-video: "7GnANeEAS60"
-start: 271
-end: 371
+permalink: "/en/performance/how-to-find-slow-queries/"
+video: 7GnANeEAS60
+start: 270.6
+end: 366.2
 moments:
-  - at: 271
-    label: "Sort large files before the upload"
-  - at: 287
-    label: "Replace composite keys"
-  - at: 305
-    label: "Test with a large dataset"
-  - at: 319
-    label: "Open Dashboard Inspector"
-  - at: 337
-    label: "Find the slowest query"
+- at: 270
+  label: Sort large files before the upload
+- at: 287
+  label: Replace composite keys
+- at: 305
+  label: Test with a large dataset
+- at: 319
+  label: Open Dashboard Inspector
+- at: 337
+  label: Find the slowest query
 questions:
-  - q: "What does Dashboard Inspector show you?"
-    a: "The queries that ran on the dashboard and the time each one took. It helps you decide which query to fix first."
-  - q: "How do you join two datasets that match on two fields?"
-    a: "You can use both fields as keys, but on large data it is better to combine them into one text field on each side and join on that."
+- q: What does Dashboard Inspector show you?
+  a: The queries that ran on the dashboard and the time each one took. It helps you decide which query to fix first.
+- q: How do you join two datasets that match on two fields?
+  a: You can use both fields as keys, but on large data it is better to combine them into one text field on each side and join on that.
 snippets:
-  - title: "One key from two fields"
-    lang: saql
-    code: |
-      'AccountId' + "-" + 'ProductCode'
+- title: One key from two fields
+  lang: saql
+  code: '''AccountId'' + "-" + ''ProductCode''
+
+    '
 ---
 Do not guess which chart is slow. Dashboard Inspector tells you.
 

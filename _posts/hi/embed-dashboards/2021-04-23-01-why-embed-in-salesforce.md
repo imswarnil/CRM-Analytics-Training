@@ -9,10 +9,10 @@ nav: एम्बेड क्यों करें
 icon: lightbulb
 permalink: "/hi/embed-dashboards/why-embed-in-salesforce/"
 video: keuwXKOcp1g
-start: 4
-end: 142
+start: 3.5
+end: 138.4
 moments:
-- at: 4
+- at: 3
   label: एम्बेडिंग क्यों ज़रूरी है
 - at: 26
   label: 'उदाहरण: हवाई जहाज़ की स्क्रीन का नक्शा'

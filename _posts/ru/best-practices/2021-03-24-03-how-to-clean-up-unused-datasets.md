@@ -9,10 +9,10 @@ slug: how-to-clean-up-unused-datasets
 icon: trash-2
 permalink: "/ru/best-practices/how-to-clean-up-unused-datasets/"
 video: U0hTmWpG_1g
-start: 228
-end: 334
+start: 227.9
+end: 333.4
 moments:
-- at: 228
+- at: 227
   label: Используйте несколько заданий данных
 - at: 254
   label: Старые узлы всё ещё выполняются

@@ -9,10 +9,10 @@ nav: দিনে অপরচুনিটির বয়স
 icon: calendar-clock
 permalink: "/bn/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: সংখ্যার বয়স ফিল্ড বানান
 - at: 918
   label: daysBetween তারিখ কীভাবে পড়ে

@@ -9,10 +9,10 @@ slug: insights-only-or-with-predictions
 icon: circle-plus
 permalink: "/hi/einstein-discovery/insights-only-or-with-predictions/"
 video: ihmdSFf7-6Y
-start: 350
-end: 521
+start: 340.5
+end: 520.0
 moments:
-- at: 350
+- at: 340
   label: डेटासेट से शुरू करें
 - at: 356
   label: 'Survived: Yes को maximize करें'

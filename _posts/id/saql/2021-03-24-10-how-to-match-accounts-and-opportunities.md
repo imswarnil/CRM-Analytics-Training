@@ -9,10 +9,10 @@ nav: Cocokkan, lihat celahnya
 icon: unplug
 permalink: "/id/saql/how-to-match-accounts-and-opportunities/"
 video: i0cy9wol9Oo
-start: 1
-end: 305
+start: 0.8
+end: 305.0
 moments:
-- at: 1
+- at: 0
   label: Pertanyaan tentang yang tidak ada
 - at: 40
   label: Recipe atau query?

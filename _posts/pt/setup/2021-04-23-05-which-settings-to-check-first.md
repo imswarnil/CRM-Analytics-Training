@@ -1,28 +1,28 @@
 ---
-title: "Configurações do Analytics no Salesforce"
-description: "Encontre as configurações do Analytics na Configuração do Salesforce, ative ou desative recursos e teste os recursos beta em um sandbox antes da produção."
+title: Configurações do Analytics no Salesforce
+description: Encontre as configurações do Analytics na Configuração do Salesforce, ative ou desative recursos e teste os recursos beta em um sandbox antes da produção.
 lang: pt
 section: setup
 number: 5
 slug: which-settings-to-check-first
-nav: "Ajustes do Analytics"
+nav: Ajustes do Analytics
 icon: settings
-permalink: /pt/setup/which-settings-to-check-first/
-video: "0UrasqsdHXU"
-start: 312
-end: 366
+permalink: "/pt/setup/which-settings-to-check-first/"
+video: 0UrasqsdHXU
+start: 315.3
+end: 365.4
 moments:
-  - at: 312
-    label: "Abra as configurações do Analytics"
-  - at: 326
-    label: "Ative ou desative recursos"
-  - at: 342
-    label: "Teste recursos beta em um sandbox"
+- at: 315
+  label: Abra as configurações do Analytics
+- at: 326
+  label: Ative ou desative recursos
+- at: 342
+  label: Teste recursos beta em um sandbox
 questions:
-  - q: "Como você ativa o CRM Analytics em uma org?"
-    a: "Na Configuração, busque Analytics, abra Getting Started e ative o CRM Analytics. Depois atribua licenças e conjuntos de permissões aos usuários."
-  - q: "Por que testar as configurações do Analytics primeiro em um sandbox?"
-    a: "Algumas configurações ativam recursos beta ou mudam a forma de carregar os dados. Um sandbox mostra o efeito antes que usuários e dashboards reais dependam disso."
+- q: Como você ativa o CRM Analytics em uma org?
+  a: Na Configuração, busque Analytics, abra Getting Started e ative o CRM Analytics. Depois atribua licenças e conjuntos de permissões aos usuários.
+- q: Por que testar as configurações do Analytics primeiro em um sandbox?
+  a: Algumas configurações ativam recursos beta ou mudam a forma de carregar os dados. Um sandbox mostra o efeito antes que usuários e dashboards reais dependam disso.
 ---
 A última parte da primeira configuração é a página de configurações do Analytics. Na Configuração do Salesforce, busque Analytics e abra Settings. Você verá uma lista de recursos com caixas de seleção.
 

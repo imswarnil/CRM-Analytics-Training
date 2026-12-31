@@ -1,51 +1,51 @@
 ---
-title: "What is an XMD file?"
-nav: "What the XMD stores"
-description: "The XMD file keeps the labels, colors, number formats and default columns of one dataset. See how the Fields panel in a lens changes it for you."
+title: What is an XMD file?
+nav: What the XMD stores
+description: The XMD file keeps the labels, colors, number formats and default columns of one dataset. See how the Fields panel in a lens changes it for you.
 lang: en
 section: xmd
 number: 1
 slug: what-is-an-xmd-file
 icon: file-json
-permalink: /en/xmd/what-is-an-xmd-file/
-video: "JVyC97f0FKE"
-start: 3
-end: 62
+permalink: "/en/xmd/what-is-an-xmd-file/"
+video: JVyC97f0FKE
+start: 3.3
+end: 62.1
 moments:
-  - at: 3
-    label: "One XMD for every dataset"
-  - at: 16
-    label: "Edit it through the Fields panel"
-  - at: 28
-    label: "The permission you need"
-  - at: 42
-    label: "Labels, colors and formats"
+- at: 3
+  label: One XMD for every dataset
+- at: 16
+  label: Edit it through the Fields panel
+- at: 28
+  label: The permission you need
+- at: 42
+  label: Labels, colors and formats
 questions:
-  - q: "Do you have to write JSON to change the XMD of a dataset?"
-    a: "Rarely. The Fields panel in a lens covers most of it. You edit the file for the rest, such as hiding a field from the field list."
-  - q: "You upload an XMD file with only one new label. What happens to the other settings?"
-    a: "They are lost. An upload replaces all customizations of the dataset, so download the current file, change it and upload the whole file."
-  - q: "Is hiding a field in the XMD a way to protect it?"
-    a: "No. It only disappears from the field list. People can still use it in SAQL, in dashboard JSON or through the API."
+- q: Do you have to write JSON to change the XMD of a dataset?
+  a: Rarely. The Fields panel in a lens covers most of it. You edit the file for the rest, such as hiding a field from the field list.
+- q: You upload an XMD file with only one new label. What happens to the other settings?
+  a: They are lost. An upload replaces all customizations of the dataset, so download the current file, change it and upload the whole file.
+- q: Is hiding a field in the XMD a way to protect it?
+  a: No. It only disappears from the field list. People can still use it in SAQL, in dashboard JSON or through the API.
 snippets:
-  - title: "Label and currency format for one measure"
-    lang: json
-    code: |
-      "measures": [
-        {
-          "field": "Amount",
-          "label": "Amount (USD)",
-          "format": {
-            "customFormat": "[\"$#,###,###.##\",1]"
-          },
-          "showInExplorer": true
-        }
-      ]
+- title: Label and currency format for one measure
+  lang: json
+  code: |
+    "measures": [
+      {
+        "field": "Amount",
+        "label": "Amount (USD)",
+        "format": {
+          "customFormat": "[\"$#,###,###.##\",1]"
+        },
+        "showInExplorer": true
+      }
+    ]
 links:
-  - title: "Salesforce Developers: configure the XMD for a dataset"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-edit.html
-  - title: "Salesforce Developers: format fields and values"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-formatting-dataset-fields-and-values.html
+- title: 'Salesforce Developers: configure the XMD for a dataset'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-edit.html
+- title: 'Salesforce Developers: format fields and values'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-formatting-dataset-fields-and-values.html
 ---
 XMD means extended metadata. Each dataset has its own XMD file, a JSON file that says how its fields look. The data itself does not change.
 

@@ -9,10 +9,10 @@ nav: Ouvrir un enregistrement
 icon: external-link
 permalink: "/fr/dashboard-actions/how-to-open-a-salesforce-record/"
 video: vr5qqwdUbac
-start: 167
-end: 283
+start: 169.5
+end: 283.0
 moments:
-- at: 167
+- at: 169
   label: Choisir le champ à cliquer
 - at: 183
   label: Choisir l'objet à ouvrir

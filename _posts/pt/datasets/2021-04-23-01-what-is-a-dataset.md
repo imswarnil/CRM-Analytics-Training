@@ -9,10 +9,10 @@ slug: what-is-a-dataset
 icon: table-2
 permalink: "/pt/datasets/what-is-a-dataset/"
 video: "-0mp2mUjyVI"
-start: 15
-end: 114
+start: 3.7
+end: 114.4
 moments:
-- at: 15
+- at: 3
   label: Por que os dados são copiados antes
 - at: 46
   label: Objetos relacionados em um só lugar

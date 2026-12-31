@@ -9,11 +9,11 @@ nav: Ler uma consulta
 icon: list-ordered
 permalink: "/pt/saql/how-to-read-a-query/"
 video: jBpda8PQX58
-start: 157
-end: 341
+start: 157.3
+end: 337.1
 moments:
 - at: 157
-  label: Quando SAQL faz sentido
+  label: Para que serve o SAQL
 - at: 181
   label: 'load: escolha o dataset'
 - at: 211

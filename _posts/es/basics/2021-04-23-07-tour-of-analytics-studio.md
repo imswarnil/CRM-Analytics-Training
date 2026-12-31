@@ -1,28 +1,28 @@
 ---
-title: "Recorrido por Analytics Studio"
-description: "Abre Analytics Studio desde el App Launcher y encuentra en un solo lugar tus apps, dashboards, lentes, datasets, suscripciones y lista de seguimiento."
+title: Recorrido por Analytics Studio
+description: Abre Analytics Studio desde el App Launcher y encuentra en un solo lugar tus apps, dashboards, lentes, datasets, suscripciones y lista de seguimiento.
 lang: es
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Tour de Analytics Studio"
+nav: Tour de Analytics Studio
 icon: compass
-permalink: /es/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/es/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "Abre Analytics Studio"
-  - at: 1084
-    label: "Apps privadas y compartidas"
-  - at: 1120
-    label: "Abre un dashboard y una lente"
+- at: 988
+  label: Abre Analytics Studio
+- at: 1084
+  label: Apps privadas y compartidas
+- at: 1120
+  label: Abre un dashboard y una lente
 questions:
-  - q: "¿Cuál es la diferencia entre My Private App y Shared App?"
-    a: "Solo tú puedes ver My Private App, así que úsala para borradores. Todos los usuarios de Analytics pueden ver Shared App. Para un proyecto real, crea una app aparte y compártela con las personas indicadas."
-  - q: "¿Para qué sirve la lista de seguimiento?"
-    a: "Sigue en el tiempo los números que eliges, para que veas qué cambió sin abrir cada dashboard."
+- q: "¿Cuál es la diferencia entre My Private App y Shared App?"
+  a: Solo tú puedes ver My Private App, así que úsala para borradores. Todos los usuarios de Analytics pueden ver Shared App. Para un proyecto real, crea una app aparte y compártela con las personas indicadas.
+- q: "¿Para qué sirve la lista de seguimiento?"
+  a: Sigue en el tiempo los números que eliges, para que veas qué cambió sin abrir cada dashboard.
 ---
 Analytics Studio es donde los diseñadores pasan su tiempo. Una org de práctica nueva se abre en la página de Configuración, así que ve al App Launcher y elige Analytics Studio.
 

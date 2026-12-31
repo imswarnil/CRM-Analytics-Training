@@ -9,8 +9,8 @@ slug: how-to-monitor-predictions
 icon: activity
 permalink: "/pt/model-manager/how-to-monitor-predictions/"
 video: CMAFDfxLQLc
-start: 3
-end: 130
+start: 3.7
+end: 130.2
 moments:
 - at: 3
   label: Por que previsões precisam de atenção

@@ -1,28 +1,28 @@
 ---
-title: "Tur Analytics Studio"
-description: "Buka Analytics Studio dari App Launcher dan temukan app, dashboard, lens, dataset, langganan, dan watchlist Anda di satu tempat."
+title: Tur Analytics Studio
+description: Buka Analytics Studio dari App Launcher dan temukan app, dashboard, lens, dataset, langganan, dan watchlist Anda di satu tempat.
 lang: id
 section: basics
 number: 7
 slug: tour-of-analytics-studio
-nav: "Tur Analytics Studio"
+nav: Tur Analytics Studio
 icon: compass
-permalink: /id/basics/tour-of-analytics-studio/
-video: "aPwndqsmaGk"
-start: 989
-end: 1166
+permalink: "/id/basics/tour-of-analytics-studio/"
+video: aPwndqsmaGk
+start: 988.9
+end: 1168.6
 moments:
-  - at: 1005
-    label: "Buka Analytics Studio"
-  - at: 1084
-    label: "App pribadi dan bersama"
-  - at: 1120
-    label: "Buka dashboard dan lens"
+- at: 988
+  label: Buka Analytics Studio
+- at: 1084
+  label: App pribadi dan bersama
+- at: 1120
+  label: Buka dashboard dan lens
 questions:
-  - q: "Apa perbedaan My Private App dan Shared App?"
-    a: "Hanya Anda yang bisa melihat My Private App, jadi pakai untuk draf. Semua pengguna analitik bisa melihat Shared App. Untuk proyek sungguhan, buat app terpisah dan bagikan ke orang yang tepat."
-  - q: "Apa kegunaan watchlist?"
-    a: "Watchlist memantau angka pilihan Anda dari waktu ke waktu, jadi Anda bisa melihat yang berubah tanpa membuka tiap dashboard."
+- q: Apa perbedaan My Private App dan Shared App?
+  a: Hanya Anda yang bisa melihat My Private App, jadi pakai untuk draf. Semua pengguna analitik bisa melihat Shared App. Untuk proyek sungguhan, buat app terpisah dan bagikan ke orang yang tepat.
+- q: Apa kegunaan watchlist?
+  a: Watchlist memantau angka pilihan Anda dari waktu ke waktu, jadi Anda bisa melihat yang berubah tanpa membuka tiap dashboard.
 ---
 Analytics Studio adalah tempat para desainer paling banyak bekerja. Org latihan baru terbuka di halaman Setup, jadi buka App Launcher dan pilih Analytics Studio.
 

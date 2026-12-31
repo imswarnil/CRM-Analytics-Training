@@ -1,35 +1,35 @@
 ---
-title: "Where a dataflow fits"
-description: "A dataset can come from a report, data sync, a CSV file or an API. See where the dataflow sits between them and why the order of your schedules matters."
+title: Where a dataflow fits
+description: A dataset can come from a report, data sync, a CSV file or an API. See where the dataflow sits between them and why the order of your schedules matters.
 lang: en
 section: dataflows
 number: 1
 slug: where-a-dataflow-fits
-nav: "Where dataflows fit"
+nav: Where dataflows fit
 icon: map
-permalink: /en/dataflows/where-a-dataflow-fits/
-video: "fiVVRLc58Yw"
-start: 23
-end: 205
+permalink: "/en/dataflows/where-a-dataflow-fits/"
+video: fiVVRLc58Yw
+start: 23.0
+end: 204.8
 moments:
-  - at: 23
-    label: "The map of all data sources"
-  - at: 84
-    label: "Data sync and connected objects"
-  - at: 125
-    label: "CSV files and API uploads"
-  - at: 149
-    label: "Recipe or dataflow after loading"
-  - at: 191
-    label: "Three schedules to keep in order"
+- at: 23
+  label: The map of all data sources
+- at: 84
+  label: Data sync and connected objects
+- at: 125
+  label: CSV files and API uploads
+- at: 149
+  label: Recipe or dataflow after loading
+- at: 191
+  label: Three schedules to keep in order
 questions:
-  - q: "Data sync, a dataflow and a recipe all run every night. In what order should they run?"
-    a: "Data sync first, then the dataflow or recipe that reads the synced objects, then anything that reads the datasets they create. If the order is wrong, a job finishes without error but works with yesterday's data."
-  - q: "Does every dataset come from a dataflow or a recipe?"
-    a: "No. A CSV upload, a trended Salesforce report and the External Data API can each create a dataset directly."
+- q: Data sync, a dataflow and a recipe all run every night. In what order should they run?
+  a: Data sync first, then the dataflow or recipe that reads the synced objects, then anything that reads the datasets they create. If the order is wrong, a job finishes without error but works with yesterday's data.
+- q: Does every dataset come from a dataflow or a recipe?
+  a: No. A CSV upload, a trended Salesforce report and the External Data API can each create a dataset directly.
 links:
-  - title: "Trailhead: Extract Salesforce Data into CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_extract_salesforce_data
+- title: 'Trailhead: Extract Salesforce Data into CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_extract_salesforce_data
 ---
 Data can reach a dataset by four common roads:
 

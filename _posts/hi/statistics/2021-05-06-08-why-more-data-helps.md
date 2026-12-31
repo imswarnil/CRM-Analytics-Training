@@ -9,10 +9,10 @@ slug: why-more-data-helps
 icon: waves
 permalink: "/hi/statistics/why-more-data-helps/"
 video: HqbInfF2-18
-start: 999
-end: 1192
+start: 1001.2
+end: 1192.2
 moments:
-- at: 999
+- at: 1001
   label: टेस्ट के बारे में आम गलती
 - at: 1045
   label: कई sample के average

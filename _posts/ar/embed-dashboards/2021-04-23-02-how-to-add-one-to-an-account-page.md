@@ -9,10 +9,10 @@ nav: أضفها إلى صفحة
 icon: app-window
 permalink: "/ar/embed-dashboards/how-to-add-one-to-an-account-page/"
 video: keuwXKOcp1g
-start: 142
-end: 261
+start: 138.5
+end: 261.4
 moments:
-- at: 142
+- at: 138
   label: 'جزآن: الوضع والتصفية'
 - at: 168
   label: افتح حسابًا

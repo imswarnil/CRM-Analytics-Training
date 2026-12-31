@@ -9,10 +9,10 @@ nav: رابط أم ربط
 icon: git-branch
 permalink: "/ar/connect-datasets/link-or-binding/"
 video: ohWr_sTvH3c
-start: 512
-end: 672
+start: 511.9
+end: 674.7
 moments:
-- at: 512
+- at: 511
   label: عندما لا تكفي الروابط بين المصادر
 - at: 528
   label: اسأل عن موضوع لوحة المعلومات

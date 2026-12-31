@@ -9,10 +9,10 @@ nav: 放到手机页面
 icon: tablet-smartphone
 permalink: "/zh/embed-dashboards/how-to-show-one-in-the-salesforce-app/"
 video: keuwXKOcp1g
-start: 436
-end: 643
+start: 435.9
+end: 643.6
 moments:
-- at: 436
+- at: 435
   label: 桌面和手机是分开的
 - at: 452
   label: Salesforce 应用还是 Analytics 应用？

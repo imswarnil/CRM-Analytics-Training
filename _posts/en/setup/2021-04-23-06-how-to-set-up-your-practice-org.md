@@ -1,31 +1,31 @@
 ---
-title: "Set up your practice org"
-description: "Create the practice org, verify it in a private window, then open the Getting Started page in Setup to see your row count and useful links."
+title: Set up your practice org
+description: Create the practice org, verify it in a private window, then open the Getting Started page in Setup to see your row count and useful links.
 lang: en
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "Practice org walkthrough"
+nav: Practice org walkthrough
 icon: map
-permalink: /en/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/en/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "Create the org"
-  - at: 395
-    label: "Search for Analytics in Setup"
-  - at: 412
-    label: "Check your total rows"
+- at: 365
+  label: Create the org
+- at: 395
+  label: Search for Analytics in Setup
+- at: 412
+  label: Check your total rows
 questions:
-  - q: "Where can you see how many rows an org uses?"
-    a: "In Setup, on the Analytics Getting Started page. The rows of your datasets count towards the limit of your license."
-  - q: "What do you do when an org gets close to its row limit?"
-    a: "Delete datasets nobody uses, filter rows during sync and in recipes, remove old history, and group rows where nobody needs the detail."
+- q: Where can you see how many rows an org uses?
+  a: In Setup, on the Analytics Getting Started page. The rows of your datasets count towards the limit of your license.
+- q: What do you do when an org gets close to its row limit?
+  a: Delete datasets nobody uses, filter rows during sync and in recipes, remove old history, and group rows where nobody needs the detail.
 links:
-  - title: "Sign up for a CRM Analytics Developer Edition org"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: Sign up for a CRM Analytics Developer Edition org
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 Here the practice org is shown in action. Create one from the CRM Analytics Developer Edition page. When the verification email comes, copy the link and open it in a private window. This avoids most password problems.
 

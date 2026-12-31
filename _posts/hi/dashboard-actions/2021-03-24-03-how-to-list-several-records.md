@@ -9,10 +9,10 @@ nav: कई रिकॉर्ड में से चुनें
 icon: list
 permalink: "/hi/dashboard-actions/how-to-list-several-records/"
 video: vr5qqwdUbac
-start: 283
-end: 455
+start: 282.7
+end: 476.9
 moments:
-- at: 283
+- at: 282
   label: अकाउंट से उसकी opportunity तक
 - at: 312
   label: वही ID का नियम, ज़्यादा display fields

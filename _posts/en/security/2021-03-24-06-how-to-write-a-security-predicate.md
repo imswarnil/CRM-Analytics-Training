@@ -1,44 +1,45 @@
 ---
-title: "Security predicate syntax: quotes and spaces"
-nav: "Predicate syntax"
-description: "Single quotes for the field, double quotes for the value, a space on each side of the operator. The syntax rules that stop predicate errors."
+title: 'Security predicate syntax: quotes and spaces'
+nav: Predicate syntax
+description: Single quotes for the field, double quotes for the value, a space on each side of the operator. The syntax rules that stop predicate errors.
 lang: en
 section: security
 number: 6
 slug: how-to-write-a-security-predicate
 icon: quote
-permalink: /en/security/how-to-write-a-security-predicate/
-video: "bMAmFPI1qLY"
-start: 604
-end: 677
+permalink: "/en/security/how-to-write-a-security-predicate/"
+video: bMAmFPI1qLY
+start: 603.5
+end: 674.8
 moments:
-  - at: 604
-    label: "What the role path looks like"
-  - at: 632
-    label: "Spaces, quotes and escapes"
-  - at: 645
-    label: "Find the security guide"
+- at: 603
+  label: What the role path looks like
+- at: 632
+  label: Spaces, quotes and escapes
+- at: 645
+  label: Find the security guide
 questions:
-  - q: "Why does the predicate 'Amount'>100 fail?"
-    a: "There must be at least one space on each side of the operator. The correct form is 'Amount' > 100."
-  - q: "How do you test a security predicate before users see the dataset?"
-    a: "Log in as users of different kinds, for example a salesperson, a manager and someone with no records, and compare their row counts with Salesforce."
+- q: Why does the predicate 'Amount'>100 fail?
+  a: There must be at least one space on each side of the operator. The correct form is 'Amount' > 100.
+- q: How do you test a security predicate before users see the dataset?
+  a: Log in as users of different kinds, for example a salesperson, a manager and someone with no records, and compare their row counts with Salesforce.
 snippets:
-  - title: "The same predicate in two places"
-    lang: text
-    code: |
-      On the dataset's edit page:
-      'OwnerId' == "$User.Id"
+- title: The same predicate in two places
+  lang: text
+  code: |
+    On the dataset's edit page:
+    'OwnerId' == "$User.Id"
 
-      Inside dataflow JSON:
-      "rowLevelSecurityFilter": "'OwnerId' == \"$User.Id\""
-  - title: "Two conditions with brackets"
-    lang: text
-    code: |
-      ('Amount' > 4000 || 'StageName' == "Closed Won") && 'Region' == "EMEA"
+    Inside dataflow JSON:
+    "rowLevelSecurityFilter": "'OwnerId' == \"$User.Id\""
+- title: Two conditions with brackets
+  lang: text
+  code: '(''Amount'' > 4000 || ''StageName'' == "Closed Won") && ''Region'' == "EMEA"
+
+    '
 links:
-  - title: "Salesforce: Analytics security guide (PDF)"
-    url: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/bi_admin_guide_security.pdf
+- title: 'Salesforce: Analytics security guide (PDF)'
+  url: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/bi_admin_guide_security.pdf
 ---
 Predicates are short, and one missing character breaks them. These are the rules that matter most:
 

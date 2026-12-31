@@ -9,10 +9,10 @@ slug: correlation-or-causation
 icon: git-compare
 permalink: "/fr/statistics/correlation-or-causation/"
 video: HqbInfF2-18
-start: 31
-end: 126
+start: 32.3
+end: 128.2
 moments:
-- at: 31
+- at: 32
   label: Ce que cherche l'outil
 - at: 52
   label: Ventes de chaussures et vaccins

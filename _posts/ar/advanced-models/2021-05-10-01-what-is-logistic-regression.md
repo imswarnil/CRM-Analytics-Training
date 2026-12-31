@@ -9,10 +9,10 @@ slug: what-is-logistic-regression
 icon: toggle-right
 permalink: "/ar/advanced-models/what-is-logistic-regression/"
 video: OIrIw3kVJ9c
-start: 3
-end: 185
+start: 6.7
+end: 184.3
 moments:
-- at: 13
+- at: 6
   label: عندما لا تكون النتيجة رقمًا
 - at: 37
   label: لماذا يفشل الخط المستقيم

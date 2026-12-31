@@ -9,10 +9,10 @@ nav: Simbol di tabel
 icon: smile
 permalink: "/id/saql/how-to-add-symbols-with-case/"
 video: i0cy9wol9Oo
-start: 948
-end: 1093
+start: 947.9
+end: 1092.3
 moments:
-- at: 948
+- at: 947
   label: Tabel yang lebih mudah dipindai
 - at: 996
   label: coalesce dan case

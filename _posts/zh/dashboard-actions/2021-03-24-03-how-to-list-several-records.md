@@ -9,10 +9,10 @@ nav: 从多条记录中选择
 icon: list
 permalink: "/zh/dashboard-actions/how-to-list-several-records/"
 video: vr5qqwdUbac
-start: 283
-end: 455
+start: 282.7
+end: 476.9
 moments:
-- at: 283
+- at: 282
   label: 从客户到它的商机
 - at: 312
   label: ID 规则相同，显示字段更多

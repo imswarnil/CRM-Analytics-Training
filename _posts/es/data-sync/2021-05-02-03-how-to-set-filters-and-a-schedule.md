@@ -9,10 +9,10 @@ slug: how-to-set-filters-and-a-schedule
 icon: calendar-clock
 permalink: "/es/data-sync/how-to-set-filters-and-a-schedule/"
 video: Dll-NX8n5ys
-start: 196
-end: 385
+start: 196.1
+end: 388.8
 moments:
-- at: 207
+- at: 196
   label: Encuentra Connect en Data Manager
 - at: 246
   label: Qué campos se sincronizan

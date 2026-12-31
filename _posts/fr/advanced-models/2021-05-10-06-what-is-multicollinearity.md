@@ -9,10 +9,10 @@ slug: what-is-multicollinearity
 icon: copy
 permalink: "/fr/advanced-models/what-is-multicollinearity/"
 video: OIrIw3kVJ9c
-start: 719
-end: 888
+start: 719.9
+end: 884.2
 moments:
-- at: 724
+- at: 719
   label: Un nouvel insight fort
 - at: 763
   label: Pourquoi un responsable réussit tant

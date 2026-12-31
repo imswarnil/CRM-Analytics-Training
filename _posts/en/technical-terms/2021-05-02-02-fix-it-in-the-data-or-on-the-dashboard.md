@@ -1,30 +1,30 @@
 ---
-title: "Fix it in the data or on the dashboard?"
-nav: "Data or dashboard layer"
-description: "A calculation can live in a recipe or on one dashboard. Put it in the data if many dashboards need it, and on the dashboard if it is a one-off."
+title: Fix it in the data or on the dashboard?
+nav: Data or dashboard layer
+description: A calculation can live in a recipe or on one dashboard. Put it in the data if many dashboards need it, and on the dashboard if it is a one-off.
 lang: en
 section: technical-terms
 number: 2
 slug: fix-it-in-the-data-or-on-the-dashboard
 icon: scale
-permalink: /en/technical-terms/fix-it-in-the-data-or-on-the-dashboard/
-video: "gIba679YfL0"
-start: 138
-end: 219
+permalink: "/en/technical-terms/fix-it-in-the-data-or-on-the-dashboard/"
+video: gIba679YfL0
+start: 138.4
+end: 220.7
 moments:
-  - at: 138
-    label: "Two places to solve a problem"
-  - at: 150
-    label: "Solve it in the data"
-  - at: 178
-    label: "Solve it on the dashboard"
-  - at: 194
-    label: "What it costs you later"
+- at: 138
+  label: Two places to solve a problem
+- at: 150
+  label: Solve it in the data
+- at: 178
+  label: Solve it on the dashboard
+- at: 194
+  label: What it costs you later
 questions:
-  - q: "When would you calculate a field in a recipe and not in a dashboard query?"
-    a: "When more than one dashboard needs it, or when it is slow to calculate. It is then worked out once per run and has the same meaning everywhere."
-  - q: "What is the risk of keeping business logic in dashboard queries?"
-    a: "Each dashboard has its own copy. When the rule changes, someone has to find and change every copy, and one is usually forgotten."
+- q: When would you calculate a field in a recipe and not in a dashboard query?
+  a: When more than one dashboard needs it, or when it is slow to calculate. It is then worked out once per run and has the same meaning everywhere.
+- q: What is the risk of keeping business logic in dashboard queries?
+  a: Each dashboard has its own copy. When the rule changes, someone has to find and change every copy, and one is usually forgotten.
 ---
 Most problems in analytics can be solved in two places.
 

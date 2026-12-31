@@ -9,8 +9,8 @@ nav: جولة في المحرر
 icon: scan-search
 permalink: "/ar/dataflows/tour-of-the-editor/"
 video: fiVVRLc58Yw
-start: 205
-end: 423
+start: 205.1
+end: 423.4
 moments:
 - at: 205
   label: اعثر على تدفقاتك في Data Manager

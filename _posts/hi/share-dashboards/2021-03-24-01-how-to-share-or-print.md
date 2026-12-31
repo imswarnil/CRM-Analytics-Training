@@ -9,8 +9,8 @@ nav: शेयर और प्रिंट
 icon: share-2
 permalink: "/hi/share-dashboards/how-to-share-or-print/"
 video: O3VOuWrCsIY
-start: 12
-end: 114
+start: 12.5
+end: 114.2
 moments:
 - at: 12
   label: ये फ़ीचर क्यों ज़रूरी हैं

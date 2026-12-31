@@ -9,10 +9,10 @@ nav: Выбор из многих записей
 icon: list
 permalink: "/ru/dashboard-actions/how-to-list-several-records/"
 video: vr5qqwdUbac
-start: 283
-end: 455
+start: 282.7
+end: 476.9
 moments:
-- at: 283
+- at: 282
   label: От клиента к его сделкам
 - at: 312
   label: То же правило ID, больше полей

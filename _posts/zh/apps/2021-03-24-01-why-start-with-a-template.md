@@ -9,10 +9,10 @@ slug: why-start-with-a-template
 icon: layout-template
 permalink: "/zh/apps/why-start-with-a-template/"
 video: VpHRUao0AF0
-start: 5
-end: 171
+start: 4.2
+end: 170.8
 moments:
-- at: 5
+- at: 4
   label: 从 Sales 或 Service 开始
 - at: 41
   label: 三种使用方式

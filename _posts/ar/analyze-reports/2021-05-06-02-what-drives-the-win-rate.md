@@ -9,14 +9,14 @@ slug: what-drives-the-win-rate
 icon: target
 permalink: "/ar/analyze-reports/what-drives-the-win-rate/"
 video: TAsGCH0nJYM
-start: 123
-end: 237
+start: 124.5
+end: 254.2
 moments:
-- at: 123
+- at: 124
   label: أنشئ تحليلًا جديدًا
-- at: 131
+- at: 136
   label: أي الأعمدة يمكن أن يكون هدفًا
-- at: 144
+- at: 156
   label: متوسط معدل الفوز وأهم الأعمدة
 - at: 169
   label: الصفقات الصغيرة أفضل أداءً

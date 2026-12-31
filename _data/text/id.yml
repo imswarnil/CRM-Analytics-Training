@@ -32,6 +32,7 @@ ui:
   back10: "Mundur 10 detik"
   forward10: "Maju 10 detik"
   mute: "Nyalakan atau matikan suara"
+  volume: "Volume"
   pause: "Putar atau jeda"
   wide: "Pemutar lebar"
   share: "Salin tautan"
@@ -110,7 +111,7 @@ home:
     - q: "Apakah saya harus bisa coding?"
       a: "Tidak untuk memulai. Dataset, recipe, dan dashboard dibuat dengan klik. Kode baru muncul nanti, di bagian binding dan SAQL."
     - q: "Berapa lama kursus ini?"
-      a: "Sekitar 16 jam video dalam 300 pelajaran. Sebagian besar berdurasi dua sampai lima menit, jadi Anda bisa belajar sedikit setiap hari."
+      a: "Sekitar 16 jam video dalam 308 pelajaran. Sebagian besar berdurasi dua sampai lima menit, jadi Anda bisa belajar sedikit setiap hari."
 
 sections:
   basics: { title: "Dasar-dasar", description: "Istilah dan lapisan yang perlu Anda tahu dulu: dataset, recipe, lens, dashboard, app, dan Einstein Discovery, plus tur produknya." }

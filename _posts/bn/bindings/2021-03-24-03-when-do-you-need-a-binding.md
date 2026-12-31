@@ -9,10 +9,10 @@ nav: কখন লাগে
 icon: git-compare
 permalink: "/bn/bindings/when-do-you-need-a-binding/"
 video: vVw8j_tw7KQ
-start: 764
-end: 990
+start: 769.0
+end: 989.9
 moments:
-- at: 764
+- at: 769
   label: উইজেট যুক্তের তিন উপায়
 - at: 800
   label: দুটি ডেটাসেট কানেক্ট করুন

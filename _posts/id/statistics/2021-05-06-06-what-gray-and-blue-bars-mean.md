@@ -9,10 +9,10 @@ slug: what-gray-and-blue-bars-mean
 icon: palette
 permalink: "/id/statistics/what-gray-and-blue-bars-mean/"
 video: HqbInfF2-18
-start: 775
-end: 906
+start: 774.8
+end: 902.4
 moments:
-- at: 775
+- at: 774
   label: Satu kota lawan semua yang lain
 - at: 802
   label: San Francisco bukan keberuntungan

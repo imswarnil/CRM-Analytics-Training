@@ -9,12 +9,10 @@ slug: what-changed-since-last-time
 icon: history
 permalink: "/hi/analyze-reports/what-changed-since-last-time/"
 video: TAsGCH0nJYM
-start: 237
-end: 322
+start: 255.6
+end: 323.6
 moments:
-- at: 237
-  label: इनसाइट से क्या मिलता है
-- at: 249
+- at: 255
   label: रिपोर्ट बदलने पर रिफ़्रेश करें
 - at: 273
   label: what changed व्यू खोलें

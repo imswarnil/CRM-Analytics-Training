@@ -9,8 +9,8 @@ nav: 构建并看评分卡
 icon: list-checks
 permalink: "/zh/prediction-builder/how-to-read-the-scorecard/"
 video: xnCiaQRCIX8
-start: 489
-end: 653
+start: 489.2
+end: 650.8
 moments:
 - at: 489
   label: 保存分数的字段

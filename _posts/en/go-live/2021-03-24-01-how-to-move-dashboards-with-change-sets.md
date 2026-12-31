@@ -1,33 +1,33 @@
 ---
-title: "Move dashboards to production with change sets"
-nav: "Change sets"
-description: "Change sets are the simple way to move CRM Analytics dashboards from sandbox to production. See what the Metadata API leaves for you to fix."
+title: Move dashboards to production with change sets
+nav: Change sets
+description: Change sets are the simple way to move CRM Analytics dashboards from sandbox to production. See what the Metadata API leaves for you to fix.
 lang: en
 section: go-live
 number: 1
 slug: how-to-move-dashboards-with-change-sets
 icon: package-open
-permalink: /en/go-live/how-to-move-dashboards-with-change-sets/
+permalink: "/en/go-live/how-to-move-dashboards-with-change-sets/"
 video: "-_XMAbPTbW4"
-start: 13
-end: 121
+start: 15.2
+end: 124.3
 moments:
-  - at: 13
-    label: "Ways to move your work"
-  - at: 38
-    label: "Dataset Ids are different"
-  - at: 78
-    label: "Take the dataset XMD along"
-  - at: 90
-    label: "Conditional formatting is separate"
+- at: 15
+  label: Ways to move your work
+- at: 38
+  label: Dataset Ids are different
+- at: 78
+  label: Take the dataset XMD along
+- at: 90
+  label: Conditional formatting is separate
 questions:
-  - q: "A dashboard works in sandbox and shows errors after you copy its JSON to production. Why?"
-    a: "The JSON can hold the Id of the sandbox dataset. Production has another Id for the same dataset, so it must be replaced."
-  - q: "You deployed a dashboard and its dataflow, but the charts are empty. What is left to do?"
-    a: "Run the data sync and the dataflow or recipe in production. A deployment moves definitions, not the rows of a dataset."
+- q: A dashboard works in sandbox and shows errors after you copy its JSON to production. Why?
+  a: The JSON can hold the Id of the sandbox dataset. Production has another Id for the same dataset, so it must be replaced.
+- q: You deployed a dashboard and its dataflow, but the charts are empty. What is left to do?
+  a: Run the data sync and the dataflow or recipe in production. A deployment moves definitions, not the rows of a dataset.
 links:
-  - title: "Salesforce Developers: packaging considerations for XMD"
-    url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-packaging.html
+- title: 'Salesforce Developers: packaging considerations for XMD'
+  url: https://developer.salesforce.com/docs/analytics/bi-dev-guide-xmd/guide/bi-xmd-packaging.html
 ---
 You built a dashboard in a sandbox and want it in production. There are two common ways.
 

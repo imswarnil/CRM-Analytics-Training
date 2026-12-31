@@ -9,10 +9,10 @@ slug: what-is-cross-validation
 icon: split
 permalink: "/pt/statistics/what-is-cross-validation/"
 video: o2_2j4X1KQI
-start: 645
-end: 796
+start: 645.9
+end: 795.5
 moments:
-- at: 649
+- at: 645
   label: Troque os dados de treino e teste
 - at: 676
   label: A fraqueza de uma só divisão

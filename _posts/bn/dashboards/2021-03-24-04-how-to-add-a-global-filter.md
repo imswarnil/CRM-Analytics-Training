@@ -9,12 +9,12 @@ slug: how-to-add-a-global-filter
 icon: funnel
 permalink: "/bn/dashboards/how-to-add-a-global-filter/"
 video: pBkGxhKw5p4
-start: 583
-end: 832
+start: 583.5
+end: 830.5
 moments:
 - at: 583
   label: গ্লোবাল ফিল্টার কী করে
-- at: 590
+- at: 597
   label: ২ কোটি রো না ৫০ লাখ
 - at: 645
   label: প্যানেল ও ফিল্ড যোগ করুন

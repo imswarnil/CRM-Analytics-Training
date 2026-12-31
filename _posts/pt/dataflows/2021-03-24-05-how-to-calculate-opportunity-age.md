@@ -9,10 +9,10 @@ nav: Idade da oportunidade
 icon: calendar-clock
 permalink: "/pt/dataflows/how-to-calculate-opportunity-age/"
 video: fiVVRLc58Yw
-start: 892
-end: 1110
+start: 894.1
+end: 1112.4
 moments:
-- at: 892
+- at: 894
   label: Crie um campo numérico de idade
 - at: 918
   label: Como o daysBetween lê datas

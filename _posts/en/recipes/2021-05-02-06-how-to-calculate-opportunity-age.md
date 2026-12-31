@@ -1,54 +1,42 @@
 ---
-title: "Calculate opportunity age in a recipe"
-nav: "Opportunity age"
-description: "Count the days between two dates with the Date Difference button or datediff, and use a case statement so open deals are measured up to today."
+title: Calculate opportunity age in a recipe
+nav: Opportunity age
+description: Count the days between two dates with the Date Difference option in a recipe, no code needed, and fix an age that comes out negative.
 lang: en
 section: recipes
 number: 6
 slug: how-to-calculate-opportunity-age
 icon: hourglass
-permalink: /en/recipes/how-to-calculate-opportunity-age/
-video: "RwAjt3m4uBU"
-start: 1120
-end: 1428
+permalink: "/en/recipes/how-to-calculate-opportunity-age/"
+video: RwAjt3m4uBU
+start: 1117.5
+end: 1241.8
 moments:
-  - at: 1120
-    label: "How long was the deal open"
-  - at: 1146
-    label: "Use Date Difference without code"
-  - at: 1197
-    label: "Fix a negative result"
-  - at: 1246
-    label: "Write the same as a formula"
-  - at: 1287
-    label: "A case for deals still open"
-  - at: 1364
-    label: "Output type and default value"
+- at: 1117
+  label: How long was the deal open
+- at: 1146
+  label: Use Date Difference without code
+- at: 1197
+  label: Fix a negative result
 questions:
-  - q: "In which order do you give the dates to datediff in a recipe?"
-    a: "The end date first, then the start date. If you swap them, you get negative numbers."
-  - q: "Why is checking for an empty close date not enough to find open opportunities?"
-    a: "Salesforce requires a close date on every opportunity, so open deals hold an expected date. Use IsClosed to know if the deal is finished."
-snippets:
-  - title: "Age in days, open deals count up to now"
-    lang: text
-    code: |
-      case
-        when IsClosed = 'true' then datediff(CloseDate, CreatedDate)
-        else datediff(now(), CreatedDate)
-      end
+- q: Date Difference gives a negative number of days. What is wrong?
+  a: The two dates are the wrong way round. For opportunity age, start with the created date and use the close date as the end date.
+- q: How can you calculate the days between two dates without writing a formula?
+  a: Add a transformation on a date field and choose Date Difference. You pick the two dates, so you do not need to know the syntax.
 links:
-  - title: "Salesforce Blogger: Demystifying Dates in Recipes"
-    url: https://www.salesforceblogger.com/2022/03/18/demystifying-dates-in-recipes/
+- title: 'Salesforce Blogger: Demystifying Dates in Recipes'
+  url: https://www.salesforceblogger.com/2022/03/18/demystifying-dates-in-recipes/
 ---
-Age is the number of days from the created date to the close date.
+Age is the number of days from the created date to the close date. It tells you how long a deal was open.
 
-**Without code.** Select the created date, open the formula menu and choose **Date Difference**. Pick the close date as the end. If the result is negative, you started from the wrong date.
+1. In the recipe, select the created date and open the formula menu.
+2. Choose **Date Difference**.
+3. Pick the close date as the end date.
+4. Name the field, for example "Opportunity Age", and click Apply.
+5. Check the new column in the preview.
 
-**With a formula.** `datediff` takes the end date first and the start date second. You need this version when the rule has conditions.
+**What goes wrong.** If the numbers are negative, you started from the wrong date. Delete the transformation, or edit it, and begin with the created date.
 
-An open deal needs one: count up to today, and use the close date only for finished deals. A `case` statement does that. The video tests if the close date is empty. On standard opportunities it never is, because Salesforce fills it with the expected date. Test the closed flag, as in the snippet.
-
-Set the output to a number without decimals. Leave the default value empty if you want missing dates to stay visible. A zero looks like a deal that closed on day one.
+You do not need to know the formula syntax for this. Use a custom formula only when the rule has conditions, such as counting up to today for a deal that is still open.
 
 Do this in the recipe, and every dashboard shows the same age.

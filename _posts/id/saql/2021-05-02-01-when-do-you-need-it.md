@@ -9,8 +9,8 @@ nav: Kapan menulis SAQL
 icon: lightbulb
 permalink: "/id/saql/when-do-you-need-it/"
 video: jBpda8PQX58
-start: 3
-end: 157
+start: 3.1
+end: 157.5
 moments:
 - at: 3
   label: Apa itu SAQL
@@ -20,8 +20,6 @@ moments:
   label: Running total, peringkat, dan perubahan
 - at: 125
   label: Di mana query berjalan
-- at: 155
-  label: Kepanjangan huruf-hurufnya
 questions:
 - q: Apa yang dicoba sebelum menulis SAQL?
   a: Pertama chart biasa, lalu compare table dengan formula dan filter kolomnya. Kalau nilainya milik baris satuan dan banyak dashboard membutuhkannya, buat di recipe.

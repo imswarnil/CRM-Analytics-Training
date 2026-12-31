@@ -9,10 +9,10 @@ nav: Um segundo dataset
 icon: database
 permalink: "/pt/connect-datasets/how-to-use-two-on-one-dashboard/"
 video: ohWr_sTvH3c
-start: 3
-end: 231
+start: 4.3
+end: 231.0
 moments:
-- at: 3
+- at: 4
   label: Um dataset é o ideal, dois acontecem
 - at: 28
   label: Campos em comum tornam isso possível

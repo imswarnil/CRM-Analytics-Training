@@ -1,40 +1,42 @@
 ---
-title: "ما هو Analytics Security User؟"
-description: "يشغّل Security User معاينات الوصفات ويقرأ حقول المستخدم لشروط الأمان التي تحدد الصفوف التي يراها كل شخص. لا تحذفه أبدًا."
+title: ما هو Analytics Security User؟
+description: يشغّل Security User معاينات الوصفات ويقرأ حقول المستخدم لشروط الأمان التي تحدد الصفوف التي يراها كل شخص. لا تحذفه أبدًا.
 lang: ar
 section: setup
 number: 4
 slug: what-the-security-user-does
-nav: "شرح Security User"
+nav: شرح Security User
 icon: lock
-permalink: /ar/setup/what-the-security-user-does/
-video: "0UrasqsdHXU"
-start: 233
-end: 312
+permalink: "/ar/setup/what-the-security-user-does/"
+video: 0UrasqsdHXU
+start: 233.4
+end: 315.5
 moments:
-  - at: 233
-    label: "معاينات الوصفات"
-  - at: 265
-    label: "شروط الأمان على مستوى الصف"
-  - at: 294
-    label: "الوصول إلى حقول المستخدم المخصصة"
+- at: 233
+  label: معاينات الوصفات
+- at: 265
+  label: شروط الأمان على مستوى الصف
+- at: 294
+  label: الوصول إلى حقول المستخدم المخصصة
 questions:
-  - q: "ما هو شرط الأمان (security predicate)؟"
-    a: "عامل تصفية على مجموعة البيانات يحدد الصفوف التي يراها كل مستخدم. مثلًا، 'OwnerId' == \"$User.Id\" يعرض للأشخاص السجلات التي يملكونها فقط."
-  - q: "ما الفرق بين Integration User وSecurity User؟"
-    a: "يقرأ Integration User بيانات Salesforce ويدخلها إلى CRM Analytics. أما Security User فيقرأ حقول كائن User من أجل شروط الأمان."
+- q: ما هو شرط الأمان (security predicate)؟
+  a: عامل تصفية على مجموعة البيانات يحدد الصفوف التي يراها كل مستخدم. مثلًا، 'OwnerId' == "$User.Id" يعرض للأشخاص السجلات التي يملكونها فقط.
+- q: ما الفرق بين Integration User وSecurity User؟
+  a: يقرأ Integration User بيانات Salesforce ويدخلها إلى CRM Analytics. أما Security User فيقرأ حقول كائن User من أجل شروط الأمان.
 snippets:
-  - title: "شرط أمان: عرض سجلاتي فقط"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id"
-  - title: "شرط أمان: سجلاتي أو سجلات منطقتي"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id" || 'Region' == "$User.Region__c"
+- title: 'شرط أمان: عرض سجلاتي فقط'
+  lang: text
+  code: '''OwnerId'' == "$User.Id"
+
+    '
+- title: 'شرط أمان: سجلاتي أو سجلات منطقتي'
+  lang: text
+  code: '''OwnerId'' == "$User.Id" || ''Region'' == "$User.Region__c"
+
+    '
 links:
-  - title: "Trailhead: أمان البيانات في CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: أمان البيانات في CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 Analytics Security User هو المستخدم الخاص الثاني الذي تنشئه Salesforce. يذكر الفيديو له مهمتين.
 

@@ -1,34 +1,34 @@
 ---
-title: "Add a US state map to a dashboard"
-nav: "Map of US states"
-description: "Create the query and the chart in one go, switch from bars to a map, change World Countries to US States and turn on auto zoom for clicks."
+title: Add a US state map to a dashboard
+nav: Map of US states
+description: Create the query and the chart in one go, switch from bars to a map, change World Countries to US States and turn on auto zoom for clicks.
 lang: en
 section: dashboards
 number: 7
 slug: how-to-add-a-us-state-map
 icon: map-pinned
-permalink: /en/dashboards/how-to-add-a-us-state-map/
-video: "pBkGxhKw5p4"
-start: 1148
-end: 1320
+permalink: "/en/dashboards/how-to-add-a-us-state-map/"
+video: pBkGxhKw5p4
+start: 1150.0
+end: 1318.2
 moments:
-  - at: 1148
-    label: "The usual way to add a chart"
-  - at: 1184
-    label: "Two steps in one click"
-  - at: 1196
-    label: "Sum of amount by billing state"
-  - at: 1224
-    label: "Find the map chart"
-  - at: 1250
-    label: "Change the map to US states"
-  - at: 1291
-    label: "Theme, background and legend"
+- at: 1150
+  label: The usual way to add a chart
+- at: 1184
+  label: Two steps in one click
+- at: 1196
+  label: Sum of amount by billing state
+- at: 1224
+  label: Find the map chart
+- at: 1250
+  label: Change the map to US states
+- at: 1291
+  label: Theme, background and legend
 questions:
-  - q: "You choose a map chart for US states and it stays empty. What do you check?"
-    a: "The map type. It starts with world countries, so set it to US states. Then check the values in the state field."
-  - q: "What is the quick way to add a new chart to a dashboard?"
-    a: "Drag a chart widget to the canvas and click the button in its center. You build the query there, and it is connected to the widget when you press Done."
+- q: You choose a map chart for US states and it stays empty. What do you check?
+  a: The map type. It starts with world countries, so set it to US states. Then check the values in the state field.
+- q: What is the quick way to add a new chart to a dashboard?
+  a: Drag a chart widget to the canvas and click the button in its center. You build the query there, and it is connected to the widget when you press Done.
 ---
 Most of the time you will not create the query first. Drag a chart widget onto the canvas and click the button in the middle of it. The query editor opens.
 

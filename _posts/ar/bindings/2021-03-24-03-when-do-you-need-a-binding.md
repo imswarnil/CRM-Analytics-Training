@@ -9,10 +9,10 @@ nav: متى تحتاج إلى ربط
 icon: git-compare
 permalink: "/ar/bindings/when-do-you-need-a-binding/"
 video: vVw8j_tw7KQ
-start: 764
-end: 990
+start: 769.0
+end: 989.9
 moments:
-- at: 764
+- at: 769
   label: ثلاث طرق لوصل العناصر
 - at: 800
   label: صِل مجموعتي بيانات

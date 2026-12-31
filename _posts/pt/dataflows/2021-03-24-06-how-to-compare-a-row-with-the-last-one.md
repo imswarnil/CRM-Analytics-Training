@@ -9,8 +9,8 @@ nav: O que faz computeRelative
 icon: arrow-up-down
 permalink: "/pt/dataflows/how-to-compare-a-row-with-the-last-one/"
 video: fiVVRLc58Yw
-start: 1114
-end: 1308
+start: 1114.1
+end: 1309.1
 moments:
 - at: 1114
   label: Mesma linha ou entre linhas

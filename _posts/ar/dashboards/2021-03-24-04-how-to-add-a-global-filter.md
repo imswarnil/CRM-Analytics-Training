@@ -9,12 +9,12 @@ slug: how-to-add-a-global-filter
 icon: funnel
 permalink: "/ar/dashboards/how-to-add-a-global-filter/"
 video: pBkGxhKw5p4
-start: 583
-end: 832
+start: 583.5
+end: 830.5
 moments:
 - at: 583
   label: ماذا يفعل عامل التصفية العام
-- at: 590
+- at: 597
   label: 20 مليون صف أم 5 ملايين
 - at: 645
   label: أضف اللوحة وحقولها

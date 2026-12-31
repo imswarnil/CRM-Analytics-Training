@@ -9,10 +9,10 @@ nav: डैशबोर्ड धीमा क्यों
 icon: gauge
 permalink: "/hi/performance/why-is-my-dashboard-slow/"
 video: 7GnANeEAS60
-start: 30
-end: 168
+start: 29.5
+end: 168.2
 moments:
-- at: 30
+- at: 29
   label: डैशबोर्ड खुलने पर क्या चलता है
 - at: 67
   label: नेटवर्क, कंप्यूटर और ब्राउज़र

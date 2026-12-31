@@ -1,28 +1,28 @@
 ---
-title: "Lisensi untuk pengguna"
-description: "Pengguna CRM Analytics harus menjadi pengguna Salesforce dulu. Setelah itu, berikan permission set license CRM Analytics Plus dan sebuah permission set."
+title: Lisensi untuk pengguna
+description: Pengguna CRM Analytics harus menjadi pengguna Salesforce dulu. Setelah itu, berikan permission set license CRM Analytics Plus dan sebuah permission set.
 lang: id
 section: setup
 number: 1
 slug: which-license-do-users-need
-nav: "Lisensi untuk pengguna"
+nav: Lisensi untuk pengguna
 icon: badge-check
-permalink: /id/setup/which-license-do-users-need/
-video: "0UrasqsdHXU"
-start: 0
-end: 72
+permalink: "/id/setup/which-license-do-users-need/"
+video: 0UrasqsdHXU
+start: 3.2
+end: 72.3
 moments:
-  - at: 14
-    label: "Yang perlu diperiksa dulu"
-  - at: 29
-    label: "Pengguna berasal dari Salesforce"
-  - at: 43
-    label: "Berikan permission set license"
+- at: 3
+  label: Yang perlu diperiksa dulu
+- at: 29
+  label: Pengguna berasal dari Salesforce
+- at: 43
+  label: Berikan permission set license
 questions:
-  - q: "Apa yang diperlukan pengguna untuk membuka CRM Analytics?"
-    a: "Pengguna Salesforce yang aktif, permission set license seperti CRM Analytics Plus, permission set dengan izin analitik, dan akses ke sebuah app."
-  - q: "Apa perbedaan permission set license dan permission set?"
-    a: "Lisensi membuat fitur tersedia bagi pengguna. Permission set menentukan apa yang boleh dilakukan dengan fitur itu. Pengguna perlu keduanya."
+- q: Apa yang diperlukan pengguna untuk membuka CRM Analytics?
+  a: Pengguna Salesforce yang aktif, permission set license seperti CRM Analytics Plus, permission set dengan izin analitik, dan akses ke sebuah app.
+- q: Apa perbedaan permission set license dan permission set?
+  a: Lisensi membuat fitur tersedia bagi pengguna. Permission set menentukan apa yang boleh dilakukan dengan fitur itu. Pengguna perlu keduanya.
 ---
 Sebelum pelatihan atau proyek dimulai, sepakati dengan admin Salesforce bagaimana orang akan mendapat akses. Kalau Anda adminnya, ini tugas pertama Anda.
 

@@ -9,10 +9,10 @@ nav: ترتيب مخصص
 icon: arrow-down-narrow-wide
 permalink: "/ar/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: مشكلة ترتيب المراحل
 - at: 531
   label: جمّع حسب المرحلة واستنسخ العدد

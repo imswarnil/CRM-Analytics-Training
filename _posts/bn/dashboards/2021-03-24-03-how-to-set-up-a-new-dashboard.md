@@ -9,10 +9,10 @@ slug: how-to-set-up-a-new-dashboard
 icon: grid-3x3
 permalink: "/bn/dashboards/how-to-set-up-a-new-dashboard/"
 video: pBkGxhKw5p4
-start: 356
-end: 583
+start: 357.9
+end: 582.8
 moments:
-- at: 356
+- at: 357
   label: টেমপ্লেট ছাড়া বানান
 - at: 384
   label: গাঢ় বা হালকা ব্যাকগ্রাউন্ড বাছুন

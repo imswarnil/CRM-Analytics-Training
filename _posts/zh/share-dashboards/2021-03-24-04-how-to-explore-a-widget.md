@@ -9,10 +9,10 @@ nav: 探索组件
 icon: compass
 permalink: "/zh/share-dashboards/how-to-explore-a-widget/"
 video: O3VOuWrCsIY
-start: 606
-end: 712
+start: 607.9
+end: 709.7
 moments:
-- at: 606
+- at: 607
   label: 回答您自己的问题
 - at: 626
   label: 把组件打开为透镜

@@ -9,10 +9,10 @@ slug: what-to-check-before-you-go-live
 icon: clipboard-check
 permalink: "/ar/best-practices/what-to-check-before-you-go-live/"
 video: U0hTmWpG_1g
-start: 334
-end: 434
+start: 333.7
+end: 436.2
 moments:
-- at: 334
+- at: 333
   label: ما موضوع لوحة المعلومات هذه؟
 - at: 348
   label: التصفية والصفحات من أجل السرعة

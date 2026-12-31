@@ -9,8 +9,8 @@ nav: Liste de suivi
 icon: eye
 permalink: "/fr/share-dashboards/how-to-track-metrics-in-a-watchlist/"
 video: O3VOuWrCsIY
-start: 1143
-end: 1226
+start: 1143.6
+end: 1226.1
 moments:
 - at: 1143
   label: Ajouter un widget à la watchlist

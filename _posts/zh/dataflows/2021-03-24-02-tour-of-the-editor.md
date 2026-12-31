@@ -9,8 +9,8 @@ nav: 编辑器导览
 icon: scan-search
 permalink: "/zh/dataflows/tour-of-the-editor/"
 video: fiVVRLc58Yw
-start: 205
-end: 423
+start: 205.1
+end: 423.4
 moments:
 - at: 205
   label: 在 Data Manager 中找到您的数据流

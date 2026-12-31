@@ -9,8 +9,8 @@ nav: Compartir e imprimir
 icon: share-2
 permalink: "/es/share-dashboards/how-to-share-or-print/"
 video: O3VOuWrCsIY
-start: 12
-end: 114
+start: 12.5
+end: 114.2
 moments:
 - at: 12
   label: Por qué importan estas funciones

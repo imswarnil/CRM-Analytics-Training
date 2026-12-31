@@ -1,30 +1,30 @@
 ---
-title: "Correlation vs causation in Einstein Discovery"
-nav: "Correlation or cause"
-description: "Einstein Discovery finds things that move together, not proof of cause. See when a link is likely real and how a repeated test can confirm it."
+title: Correlation vs causation in Einstein Discovery
+nav: Correlation or cause
+description: Einstein Discovery finds things that move together, not proof of cause. See when a link is likely real and how a repeated test can confirm it.
 lang: en
 section: statistics
 number: 1
 slug: correlation-or-causation
 icon: git-compare
-permalink: /en/statistics/correlation-or-causation/
-video: "HqbInfF2-18"
-start: 31
-end: 126
+permalink: "/en/statistics/correlation-or-causation/"
+video: HqbInfF2-18
+start: 32.3
+end: 128.2
 moments:
-  - at: 31
-    label: "What the tool looks for"
-  - at: 52
-    label: "Shoe sales and vaccines"
-  - at: 78
-    label: "When a cause is likely"
-  - at: 104
-    label: "Test it on groups of customers"
+- at: 32
+  label: What the tool looks for
+- at: 52
+  label: Shoe sales and vaccines
+- at: 78
+  label: When a cause is likely
+- at: 104
+  label: Test it on groups of customers
 questions:
-  - q: "How would you prove that a coupon really increases sales?"
-    a: "Run a controlled test. Send it to a random group, keep a similar group without it, and compare. Repeat the test, because one result can still be chance."
-  - q: "What is a confounding variable?"
-    a: "Something that affects both the input and the result, so the two look linked. Warm weather raises both ice cream sales and swimming, but neither causes the other."
+- q: How would you prove that a coupon really increases sales?
+  a: Run a controlled test. Send it to a random group, keep a similar group without it, and compare. Repeat the test, because one result can still be chance.
+- q: What is a confounding variable?
+  a: Something that affects both the input and the result, so the two look linked. Warm weather raises both ice cream sales and swimming, but neither causes the other.
 ---
 Two things can go up together without one causing the other. Einstein Discovery looks for these links in your data. It cannot tell you by itself which of them are causes.
 

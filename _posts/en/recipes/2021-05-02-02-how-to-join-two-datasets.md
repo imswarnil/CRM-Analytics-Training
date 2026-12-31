@@ -1,35 +1,35 @@
 ---
-title: "Join two datasets in a recipe with a lookup"
-nav: "Look up two datasets"
-description: "Load two datasets as input nodes, drag one onto the other and choose Lookup. Learn which side to put on the left, which key to match and what the prefix is for."
+title: Join two datasets in a recipe with a lookup
+nav: Look up two datasets
+description: Load two datasets as input nodes, drag one onto the other and choose Lookup. Learn which side to put on the left, which key to match and what the prefix is for.
 lang: en
 section: recipes
 number: 2
 slug: how-to-join-two-datasets
 icon: combine
-permalink: /en/recipes/how-to-join-two-datasets/
-video: "RwAjt3m4uBU"
-start: 139
-end: 342
+permalink: "/en/recipes/how-to-join-two-datasets/"
+video: RwAjt3m4uBU
+start: 139.5
+end: 341.9
 moments:
-  - at: 139
-    label: "Two ways to open a new recipe"
-  - at: 190
-    label: "Pick the two datasets"
-  - at: 243
-    label: "Decide which side is on the left"
-  - at: 292
-    label: "Match the key fields"
-  - at: 304
-    label: "Prefix and single lookup"
+- at: 139
+  label: Two ways to open a new recipe
+- at: 190
+  label: Pick the two datasets
+- at: 243
+  label: Decide which side is on the left
+- at: 292
+  label: Match the key fields
+- at: 304
+  label: Prefix and single lookup
 questions:
-  - q: "In a recipe lookup, which input should be on the left?"
-    a: "The one whose rows you want to keep, because the lookup adds columns to it. Every left row stays, even if nothing matches."
-  - q: "Why is matching on a name risky in a join?"
-    a: "Names repeat, change and have spelling differences. A record ID is unique and stable, so use it whenever both sides have it."
+- q: In a recipe lookup, which input should be on the left?
+  a: The one whose rows you want to keep, because the lookup adds columns to it. Every left row stays, even if nothing matches.
+- q: Why is matching on a name risky in a join?
+  a: Names repeat, change and have spelling differences. A record ID is unique and stable, so use it whenever both sides have it.
 links:
-  - title: "Trailhead: Prepare Your Data"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_prepare_your_data
+- title: 'Trailhead: Prepare Your Data'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_data_integration_basics/wave_prepare_your_data
 ---
 You have opportunities with owner and account in one dataset, and amounts from a CSV file in another. A recipe can put them in one row.
 

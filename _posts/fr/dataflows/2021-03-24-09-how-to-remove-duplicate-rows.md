@@ -9,10 +9,10 @@ nav: Supprimer les doublons
 icon: copy-x
 permalink: "/fr/dataflows/how-to-remove-duplicate-rows/"
 video: RMf50gmKnng
-start: 11
-end: 426
+start: 11.1
+end: 426.4
 moments:
-- at: 15
+- at: 11
   label: 'Le but : une ligne par opportunité'
 - at: 58
   label: Ajouter un second computeRelative

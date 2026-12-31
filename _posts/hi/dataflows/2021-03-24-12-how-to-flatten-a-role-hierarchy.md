@@ -9,10 +9,10 @@ nav: hierarchy को flatten करें
 icon: network
 permalink: "/hi/dataflows/how-to-flatten-a-role-hierarchy/"
 video: RMf50gmKnng
-start: 926
-end: 1210
+start: 925.9
+end: 1215.1
 moments:
-- at: 930
+- at: 925
   label: flatten कब चाहिए
 - at: 976
   label: कागज़ पर एक छोटी hierarchy

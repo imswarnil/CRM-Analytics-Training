@@ -1,40 +1,42 @@
 ---
-title: "Analytics Security User: зачем он нужен"
-description: "Security User отвечает за предпросмотр рецептов и читает поля пользователей для предикатов безопасности, определяющих, кто какие строки видит. Не удаляйте его."
+title: 'Analytics Security User: зачем он нужен'
+description: Security User отвечает за предпросмотр рецептов и читает поля пользователей для предикатов безопасности, определяющих, кто какие строки видит. Не удаляйте его.
 lang: ru
 section: setup
 number: 4
 slug: what-the-security-user-does
-nav: "Security User"
+nav: Security User
 icon: lock
-permalink: /ru/setup/what-the-security-user-does/
-video: "0UrasqsdHXU"
-start: 233
-end: 312
+permalink: "/ru/setup/what-the-security-user-does/"
+video: 0UrasqsdHXU
+start: 233.4
+end: 315.5
 moments:
-  - at: 233
-    label: "Предпросмотр рецептов"
-  - at: 265
-    label: "Предикаты безопасности на уровне строк"
-  - at: 294
-    label: "Доступ к пользовательским полям объекта User"
+- at: 233
+  label: Предпросмотр рецептов
+- at: 265
+  label: Предикаты безопасности на уровне строк
+- at: 294
+  label: Доступ к пользовательским полям объекта User
 questions:
-  - q: "Что такое предикат безопасности?"
-    a: "Фильтр датасета, который определяет, какие строки видит каждый пользователь. Например, 'OwnerId' == \"$User.Id\" показывает людям только те записи, которыми они владеют."
-  - q: "В чём разница между Integration User и Security User?"
-    a: "Integration User читает данные Salesforce для загрузки в CRM Analytics. Security User читает поля объекта User для предикатов безопасности."
+- q: Что такое предикат безопасности?
+  a: Фильтр датасета, который определяет, какие строки видит каждый пользователь. Например, 'OwnerId' == "$User.Id" показывает людям только те записи, которыми они владеют.
+- q: В чём разница между Integration User и Security User?
+  a: Integration User читает данные Salesforce для загрузки в CRM Analytics. Security User читает поля объекта User для предикатов безопасности.
 snippets:
-  - title: "Предикат безопасности: только мои записи"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id"
-  - title: "Предикат безопасности: мои записи или записи моего региона"
-    lang: text
-    code: |
-      'OwnerId' == "$User.Id" || 'Region' == "$User.Region__c"
+- title: 'Предикат безопасности: только мои записи'
+  lang: text
+  code: '''OwnerId'' == "$User.Id"
+
+    '
+- title: 'Предикат безопасности: мои записи или записи моего региона'
+  lang: text
+  code: '''OwnerId'' == "$User.Id" || ''Region'' == "$User.Region__c"
+
+    '
 links:
-  - title: "Trailhead: безопасность данных в CRM Analytics"
-    url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
+- title: 'Trailhead: безопасность данных в CRM Analytics'
+  url: https://trailhead.salesforce.com/content/learn/modules/wave_enable_setup/wave_think_about_security_and_data_access
 ---
 Analytics Security User - второй служебный пользователь, которого создаёт Salesforce. В видео у него две задачи.
 

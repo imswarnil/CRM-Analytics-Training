@@ -9,10 +9,10 @@ slug: how-to-choose-the-root-object
 icon: git-branch
 permalink: "/zh/technical-terms/how-to-choose-the-root-object/"
 video: gIba679YfL0
-start: 29
-end: 138
+start: 33.3
+end: 137.8
 moments:
-- at: 29
+- at: 33
   label: 这个数据集讲什么？
 - at: 57
   label: 带上查找字段

@@ -9,10 +9,10 @@ nav: নিজের সর্ট ক্রম
 icon: arrow-down-narrow-wide
 permalink: "/bn/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: স্টেজ ক্রমের সমস্যা
 - at: 531
   label: স্টেজে গ্রুপ করে count ক্লোন করুন

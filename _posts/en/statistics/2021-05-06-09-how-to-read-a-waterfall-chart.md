@@ -1,32 +1,32 @@
 ---
-title: "How to read an Einstein Discovery waterfall chart"
-nav: "Waterfall chart"
-description: "Follow the bars from the yearly average to November, split the month's own effect from the promotions, and read the bar that adds up 25 terms."
+title: How to read an Einstein Discovery waterfall chart
+nav: Waterfall chart
+description: Follow the bars from the yearly average to November, split the month's own effect from the promotions, and read the bar that adds up 25 terms.
 lang: en
 section: statistics
 number: 9
 slug: how-to-read-a-waterfall-chart
 icon: chart-bar-stacked
-permalink: /en/statistics/how-to-read-a-waterfall-chart/
-video: "o2_2j4X1KQI"
-start: 3
-end: 156
+permalink: "/en/statistics/how-to-read-a-waterfall-chart/"
+video: o2_2j4X1KQI
+start: 6.5
+end: 156.8
 moments:
-  - at: 3
-    label: "Ask why November is different"
-  - at: 30
-    label: "From 335 to 803 units"
-  - at: 43
-    label: "November by itself: +231"
-  - at: 69
-    label: "Coupons in November: +71"
-  - at: 123
-    label: "25 small terms in one bar"
+- at: 6
+  label: Ask why November is different
+- at: 30
+  label: From 335 to 803 units
+- at: 43
+  label: 'November by itself: +231'
+- at: 69
+  label: 'Coupons in November: +71'
+- at: 123
+  label: 25 small terms in one bar
 questions:
-  - q: "Why does November have its own bar and also a \"coupon in November\" bar?"
-    a: "The first is the effect of the month when promotions are held apart. The second is the extra effect of coupons in that month, on top of what coupons do in general."
-  - q: "Why do some small effects end up in one bar?"
-    a: "The chart shows the biggest effects first and adds the rest together so the total is correct. A large combined bar does not mean that one strong factor is hidden in it."
+- q: Why does November have its own bar and also a "coupon in November" bar?
+  a: The first is the effect of the month when promotions are held apart. The second is the extra effect of coupons in that month, on top of what coupons do in general.
+- q: Why do some small effects end up in one bar?
+  a: The chart shows the biggest effects first and adds the rest together so the total is correct. A large combined bar does not mean that one strong factor is hidden in it.
 ---
 Sales are high in November, but why? Open **why it happened** and select the month. If the labels are missing, zoom out in the browser.
 

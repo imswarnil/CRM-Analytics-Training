@@ -9,10 +9,10 @@ slug: how-to-read-a-waterfall-chart
 icon: chart-bar-stacked
 permalink: "/pt/statistics/how-to-read-a-waterfall-chart/"
 video: o2_2j4X1KQI
-start: 3
-end: 156
+start: 6.5
+end: 156.8
 moments:
-- at: 3
+- at: 6
   label: Pergunte por que novembro é diferente
 - at: 30
   label: De 335 a 803 unidades

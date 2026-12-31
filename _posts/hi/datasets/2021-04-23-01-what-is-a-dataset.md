@@ -9,10 +9,10 @@ slug: what-is-a-dataset
 icon: table-2
 permalink: "/hi/datasets/what-is-a-dataset/"
 video: "-0mp2mUjyVI"
-start: 15
-end: 114
+start: 3.7
+end: 114.4
 moments:
-- at: 15
+- at: 3
   label: डेटा पहले क्यों कॉपी होता है
 - at: 46
   label: जुड़े ऑब्जेक्ट एक जगह

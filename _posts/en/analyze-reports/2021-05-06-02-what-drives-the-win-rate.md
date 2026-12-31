@@ -1,35 +1,35 @@
 ---
-title: "Find what drives win rate in a Salesforce report"
-nav: "Maximize the win rate"
-description: "Create an analysis with a goal, read which columns matter most, and compare deal sizes and regions to see where the win rate goes up or down."
+title: Find what drives win rate in a Salesforce report
+nav: Maximize the win rate
+description: Create an analysis with a goal, read which columns matter most, and compare deal sizes and regions to see where the win rate goes up or down.
 lang: en
 section: analyze-reports
 number: 2
 slug: what-drives-the-win-rate
 icon: target
-permalink: /en/analyze-reports/what-drives-the-win-rate/
-video: "TAsGCH0nJYM"
-start: 123
-end: 237
+permalink: "/en/analyze-reports/what-drives-the-win-rate/"
+video: TAsGCH0nJYM
+start: 124.5
+end: 254.2
 moments:
-  - at: 123
-    label: "Create a new analysis"
-  - at: 131
-    label: "Which columns can be a goal"
-  - at: 144
-    label: "Average win rate and top columns"
-  - at: 169
-    label: "Small deals do better"
-  - at: 193
-    label: "Compare regions"
+- at: 124
+  label: Create a new analysis
+- at: 136
+  label: Which columns can be a goal
+- at: 156
+  label: Average win rate and top columns
+- at: 169
+  label: Small deals do better
+- at: 193
+  label: Compare regions
 questions:
-  - q: "Which columns can you choose as the goal of a report analysis?"
-    a: "A number, or a column with two values such as won and lost. You then choose to maximize or minimize it."
-  - q: "Why should open opportunities be left out of a win rate analysis?"
-    a: "They have no result yet. If they count as not won, the average is too low and the insights describe unfinished deals."
+- q: Which columns can you choose as the goal of a report analysis?
+  a: A number, or a column with two values such as won and lost. You then choose to maximize or minimize it.
+- q: Why should open opportunities be left out of a win rate analysis?
+  a: They have no result yet. If they count as not won, the average is too low and the insights describe unfinished deals.
 links:
-  - title: "Trailhead: Discover New Report Insights"
-    url: https://trailhead.salesforce.com/content/learn/modules/einstein_data_insights_quick_look/discover-new-insights
+- title: 'Trailhead: Discover New Report Insights'
+  url: https://trailhead.salesforce.com/content/learn/modules/einstein_data_insights_quick_look/discover-new-insights
 ---
 The occurrence analysis tells you what is common. To learn what leads to a win, create a second analysis.
 

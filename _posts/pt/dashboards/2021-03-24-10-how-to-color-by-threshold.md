@@ -9,8 +9,8 @@ slug: how-to-color-by-threshold
 icon: traffic-cone
 permalink: "/pt/dashboards/how-to-color-by-threshold/"
 video: 947dd51bXE4
-start: 1
-end: 106
+start: 1.1
+end: 100.2
 moments:
 - at: 1
   label: Por que colorir um número

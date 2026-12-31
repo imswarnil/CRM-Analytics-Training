@@ -1,31 +1,31 @@
 ---
-title: "प्रैक्टिस ऑर्ग सेट अप करें"
-description: "प्रैक्टिस ऑर्ग बनाएँ, प्राइवेट विंडो में वेरिफ़ाई करें, फिर सेटअप में Getting Started पेज खोलकर रो की गिनती और काम के लिंक देखें।"
+title: प्रैक्टिस ऑर्ग सेट अप करें
+description: प्रैक्टिस ऑर्ग बनाएँ, प्राइवेट विंडो में वेरिफ़ाई करें, फिर सेटअप में Getting Started पेज खोलकर रो की गिनती और काम के लिंक देखें।
 lang: hi
 section: setup
 number: 6
 slug: how-to-set-up-your-practice-org
-nav: "प्रैक्टिस ऑर्ग का डेमो"
+nav: प्रैक्टिस ऑर्ग का डेमो
 icon: map
-permalink: /hi/setup/how-to-set-up-your-practice-org/
-video: "0UrasqsdHXU"
-start: 366
-end: 442
+permalink: "/hi/setup/how-to-set-up-your-practice-org/"
+video: 0UrasqsdHXU
+start: 365.2
+end: 442.3
 moments:
-  - at: 366
-    label: "ऑर्ग बनाएँ"
-  - at: 395
-    label: "सेटअप में Analytics खोजें"
-  - at: 412
-    label: "कुल रो देखें"
+- at: 365
+  label: ऑर्ग बनाएँ
+- at: 395
+  label: सेटअप में Analytics खोजें
+- at: 412
+  label: कुल रो देखें
 questions:
-  - q: "ऑर्ग कितनी रो इस्तेमाल कर रहा है, यह कहाँ दिखता है?"
-    a: "सेटअप में, Analytics के Getting Started पेज पर। आपके डेटासेट की रो लाइसेंस की लिमिट में गिनी जाती हैं।"
-  - q: "जब ऑर्ग रो लिमिट के करीब पहुँच जाए तो क्या करते हैं?"
-    a: "जो डेटासेट कोई इस्तेमाल नहीं करता उन्हें डिलीट करें, सिंक और रेसिपी में रो फ़िल्टर करें, पुरानी हिस्ट्री हटाएँ, और जहाँ डिटेल नहीं चाहिए वहाँ रो को ग्रुप करें।"
+- q: ऑर्ग कितनी रो इस्तेमाल कर रहा है, यह कहाँ दिखता है?
+  a: सेटअप में, Analytics के Getting Started पेज पर। आपके डेटासेट की रो लाइसेंस की लिमिट में गिनी जाती हैं।
+- q: जब ऑर्ग रो लिमिट के करीब पहुँच जाए तो क्या करते हैं?
+  a: जो डेटासेट कोई इस्तेमाल नहीं करता उन्हें डिलीट करें, सिंक और रेसिपी में रो फ़िल्टर करें, पुरानी हिस्ट्री हटाएँ, और जहाँ डिटेल नहीं चाहिए वहाँ रो को ग्रुप करें।
 links:
-  - title: "CRM Analytics Developer Edition ऑर्ग के लिए साइन-अप करें"
-    url: https://trailhead.salesforce.com/promo/orgs/analytics-de
+- title: CRM Analytics Developer Edition ऑर्ग के लिए साइन-अप करें
+  url: https://trailhead.salesforce.com/promo/orgs/analytics-de
 ---
 यहाँ प्रैक्टिस ऑर्ग चलाकर दिखाया गया है। CRM Analytics Developer Edition पेज से एक बनाएँ। वेरिफ़िकेशन ईमेल आने पर लिंक कॉपी करके प्राइवेट विंडो में खोलें। इससे पासवर्ड की ज़्यादातर दिक्कतें नहीं आतीं।
 

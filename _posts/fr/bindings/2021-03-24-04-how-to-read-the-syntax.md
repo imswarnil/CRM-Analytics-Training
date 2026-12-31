@@ -9,10 +9,10 @@ nav: Lire un binding
 icon: scan-eye
 permalink: "/fr/bindings/how-to-read-the-syntax/"
 video: vVw8j_tw7KQ
-start: 990
-end: 1258
+start: 989.7
+end: 1258.2
 moments:
-- at: 990
+- at: 989
   label: Tracer la valeur et son format
 - at: 1039
   label: Deux accolades marquent un binding

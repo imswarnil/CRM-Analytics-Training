@@ -9,10 +9,10 @@ nav: Left, right o full
 icon: git-compare
 permalink: "/es/saql/inner-left-right-or-full-cogroup/"
 video: jBpda8PQX58
-start: 1727
-end: 2008
+start: 1731.8
+end: 2018.2
 moments:
-- at: 1727
+- at: 1731
   label: Relaciona por año y mes
 - at: 1754
   label: Un ejemplo con meses faltantes

@@ -9,8 +9,8 @@ nav: 处理空值，添加图表
 icon: chart-column-big
 permalink: "/zh/compare-tables/how-to-replace-nulls/"
 video: N9PnO2TVC1o
-start: 311
-end: 504
+start: 311.1
+end: 497.9
 moments:
 - at: 311
   label: 查看列背后的公式

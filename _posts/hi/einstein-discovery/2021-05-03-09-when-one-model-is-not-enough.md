@@ -9,10 +9,10 @@ slug: when-one-model-is-not-enough
 icon: split
 permalink: "/hi/einstein-discovery/when-one-model-is-not-enough/"
 video: 8j8znCSR_SU
-start: 397
-end: 766
+start: 399.3
+end: 763.1
 moments:
-- at: 402
+- at: 399
   label: डील स्कोरिंग का आसान रूप
 - at: 462
   label: सारी डील बराबर नहीं

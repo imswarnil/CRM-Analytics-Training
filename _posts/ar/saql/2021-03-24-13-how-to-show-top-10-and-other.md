@@ -9,10 +9,10 @@ nav: أفضل 10 وOther
 icon: trophy
 permalink: "/ar/saql/how-to-show-top-10-and-other/"
 video: i0cy9wol9Oo
-start: 665
-end: 948
+start: 668.7
+end: 944.5
 moments:
-- at: 665
+- at: 668
   label: 'السؤال: العشرة الأوائل والبقية'
 - at: 743
   label: 'الجزء الأول: limit 10'

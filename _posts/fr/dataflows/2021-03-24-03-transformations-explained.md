@@ -9,8 +9,8 @@ nav: Les transformations
 icon: shapes
 permalink: "/fr/dataflows/transformations-explained/"
 video: fiVVRLc58Yw
-start: 423
-end: 704
+start: 423.2
+end: 704.7
 moments:
 - at: 423
   label: Le créateur de jeux de données

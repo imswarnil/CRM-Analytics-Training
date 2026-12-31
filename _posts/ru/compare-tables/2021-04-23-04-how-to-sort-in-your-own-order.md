@@ -9,10 +9,10 @@ nav: Свой порядок сортировки
 icon: arrow-down-narrow-wide
 permalink: "/ru/compare-tables/how-to-sort-in-your-own-order/"
 video: N9PnO2TVC1o
-start: 504
-end: 852
+start: 500.7
+end: 858.1
 moments:
-- at: 504
+- at: 500
   label: Проблема с порядком стадий
 - at: 531
   label: Группировка по стадии и клон счётчика
