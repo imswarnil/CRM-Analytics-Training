@@ -61,7 +61,6 @@ ui:
   notes: "Notas"
   snippets: "Exemplos de código"
   read_more: "Ler mais"
-  audio: "Para mudar o idioma, clique no botão de ajustes abaixo do vídeo. A engrenagem do YouTube aparece então no vídeo: escolha Faixa de áudio ou Legendas."
   completed: "Aula concluída"
   replay: "Assistir de novo"
   player_settings: "Áudio, legendas e qualidade"

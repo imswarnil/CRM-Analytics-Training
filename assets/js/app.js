@@ -119,7 +119,7 @@
       const reveal = () => { box.classList.remove('is-loading'); $('[data-play]', box)?.remove(); $('[data-loading]', box)?.remove() }
       player = new YT.Player(holder, {
         host: 'https://www.youtube-nocookie.com', videoId: video, width: '100%', height: '100%',
-        playerVars: { autoplay: 1, controls, disablekb: controls ? 0 : 1, start: Math.floor(start + from), end, rel: 0, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
+        playerVars: { autoplay: 1, controls, disablekb: controls ? 0 : 1, start: Math.floor(start + from), end, rel: 0, iv_load_policy: 3, playsinline: 1, hl: lang, cc_lang_pref: lang, cc_load_policy: lang === 'en' ? 0 : 1, origin: location.origin },
         events: {
           onReady: () => {
             ready = true
@@ -347,13 +347,10 @@
   const local = ['localhost', '127.0.0.1'].includes(location.hostname)
   if (promos.length && !local) {
     const request = p => {
-      if (p.dataset.fit === 'rest') {
-        if (p.clientHeight < 200) return p.parentElement.classList.add('is-empty')
-        p.dataset.fit = Math.min(p.clientHeight, 600)
-      }
       const ins = document.createElement('ins')
       ins.className = 'adsbygoogle'
-      const size = p.dataset.fit ? [Math.min(p.clientWidth, 300), p.dataset.fit] : p.dataset.size?.split('x')
+      const { fit, height } = p.dataset
+      const size = fit ? [Math.min(p.clientWidth, fit === 'wide' ? 1200 : 300), fit === 'tall' ? Math.min(p.clientHeight, 1200) : height] : p.dataset.size?.split('x')
       ins.style.cssText = size ? `display:inline-block;width:${size[0]}px;height:${size[1]}px` : 'display:block'
       Object.assign(ins.dataset, { adClient: p.dataset.client, adSlot: p.dataset.slot })
       if (p.dataset.format) ins.dataset.adFormat = p.dataset.format

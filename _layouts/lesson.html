@@ -3,9 +3,9 @@ layout: base
 ---
 {% assign t = page.t %}{% assign s = page.section %}{% assign l = page.lesson %}{% assign n = page.next_lesson %}
 <div class="lesson">
+{% include promo.html unit="top" class="top-banner" %}
 <div class="split-row">
 <div class="main">
-{% include promo.html unit="top" class="top-banner" %}
 <div class="stage">
 <div class="player" data-player data-video="{{ l.video }}" data-start="{{ l.start }}" data-end="{{ l.end }}" data-slug="{{ l.key }}"{% if n %} data-next="{{ n.url }}"{% endif %}>
 <a class="poster" data-play href="https://www.youtube.com/watch?v={{ l.video }}&amp;t={{ l.start }}s"><span class="art">{% include icon.html name=l.icon %}</span><span class="kicker">{{ l.label }} · {{ s.title }}</span><strong>{{ l.title }}</strong><span class="go">{% include icon.html name="play" %}</span><time>{{ l.time }}</time></a>
@@ -36,11 +36,11 @@ layout: base
 <h1>{{ l.title }}</h1>
 <p class="lead">{{ l.description }}</p>
 <div class="cta"><div class="actions">{% include about-video.html %}<a class="button" href="{{ site.practice_org }}" title="{{ t.practice }}">{% include icon.html name="key-round" %}<span>{{ t.practice }}</span></a><button class="button" type="button" data-done aria-pressed="false" data-on="{{ t.done }}" data-off="{{ t.mark_done }}" title="{{ t.mark_done }}">{% include icon.html name="check" %}<span>{{ t.mark_done }}</span></button>{% include share.html %}</div></div>
-<p class="hint">{% include icon.html name="volume" %}<span>{{ t.audio }}{% if l.dubs != "" %} {{ t.dubbed_in }}: <bdi>{{ l.dubs }}</bdi>.{% endif %}</span></p>
 </div>
 </div>
-{% include skyscraper.html %}
+<aside class="sky">{% include promo.html unit="sky" %}</aside>
 </div>
+{% include promo.html unit="middle" class="middle-banner" %}
 <div class="split-row below">
 <div class="about">
 <div class="tabs" data-tabs>

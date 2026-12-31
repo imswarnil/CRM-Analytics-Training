@@ -61,7 +61,6 @@ ui:
   notes: "Notas"
   snippets: "Ejemplos de código"
   read_more: "Leer más"
-  audio: "Para cambiar el idioma, pulsa el botón de ajustes debajo del video. Luego aparece el engranaje de YouTube en el video: elige Pista de audio o Subtítulos."
   completed: "Lección completada"
   replay: "Ver otra vez"
   player_settings: "Audio, subtítulos y calidad"

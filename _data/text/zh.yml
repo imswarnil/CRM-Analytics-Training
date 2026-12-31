@@ -61,7 +61,6 @@ ui:
   notes: "笔记"
   snippets: "代码片段"
   read_more: "阅读更多"
-  audio: "要更换语言，请点击视频下方的设置按钮，视频上会出现 YouTube 自己的齿轮图标，再选择“音轨”或“字幕”。"
   completed: "本课已完成"
   replay: "重新观看"
   player_settings: "音轨、字幕和画质"

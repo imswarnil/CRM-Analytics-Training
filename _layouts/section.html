@@ -2,9 +2,9 @@
 layout: base
 ---
 {% assign t = page.t %}{% assign s = page.section %}{% assign first = s.lessons[0] %}
+{% include promo.html unit="top" class="top-banner" %}
 <div class="split-row">
 <div class="about">
-{% include promo.html unit="top" class="top-banner" %}
 <nav class="crumbs"><a href="{{ page.home_url }}">{{ t.home }}</a><span>{{ t.section }} {{ s.number }}</span></nav>
 <header class="head"><span class="badge big">{% include icon.html name=s.icon %}</span><div><h1>{{ s.title }}</h1><p class="lead">{{ s.description }}</p>
 <p class="meta">{{ s.lessons.size }} {{ t.lessons }} · {{ s.minutes }} {{ t.min }} <span data-progress="{{ s.slug }}"></span></p></div></header>

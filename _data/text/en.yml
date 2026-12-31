@@ -61,7 +61,6 @@ ui:
   notes: Notes
   snippets: Snippets
   read_more: Read more
-  audio: "To change the language, press the settings button below the video. YouTube's own gear then shows on the video: choose Audio track or Captions."
   completed: "Lesson completed"
   replay: "Watch again"
   player_settings: "Audio, captions and quality"
